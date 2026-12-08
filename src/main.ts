@@ -95,7 +95,7 @@ async function route() {
       sleep();
     },
   };
-  document.title = `${book.title} – Ghostreader`;
+  document.title = 'Ghostreader';
 }
 
 function openBook(bookId: string) {
