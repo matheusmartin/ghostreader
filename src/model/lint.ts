@@ -58,8 +58,7 @@ export const WHERE_IT_STANDS = 'Where it stands';
 export const STILL_OPEN = 'Still open';
 export const STANDS_TITLES: Record<BookType, readonly string[]> = {
   fiction: ['When and where', 'Who is there', 'What they want', 'What just happened'],
-  reading: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
-  done: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
+  'non-fiction': ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
 };
 const STILL_OPEN_ROWS = 3;
 /** The sections of every chapter of a book summary, in this order (skill: references/guides.md). */
@@ -124,8 +123,8 @@ export function lintBook(book: Book): string[] {
       lab(sp, 'title', sec.title);
       sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
     });
-    if (book.guide || book.type === 'done') resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
-    if (book.type === 'done') summary(ch, cp, firstWritten === ch);
+    if (book.guide || book.type === 'non-fiction') resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
+    if (book.type === 'non-fiction') summary(ch, cp, firstWritten === ch);
   }));
   return out;
 

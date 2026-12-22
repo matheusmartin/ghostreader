@@ -1,7 +1,7 @@
 # Guide types
 
-These are the recipes of the three guide types. For a Story or Reading guide, the recipe is the Map
-style, the file every such guide starts with; Recap, Recall and Layers are built from it
+These are the recipes of the two guide types. For a Story guide, the recipe is the Map style, the
+file every Story guide starts with; Recap, Recall and Layers are built from it
 (`references/styles.md`). A Book summary has no styles: its recipe below is the whole file.
 
 Every guide has the same frame: the book's own parts and chapters, in the book's order, under the
@@ -106,41 +106,16 @@ the nearest scene. Order `people` so that people who meet are next to each other
 each scene's people with one line). One-scene extras stay in the scene text, not in `people`.
 Short-story collections: one chapter per story. Plays: one chapter per act.
 
-## Non-fiction reading — Reading guide
+## Non-fiction — Book summary
 
-**Purpose:** understand the book and follow the argument while reading: what each chapter claims,
-the terms it uses, how the reasoning moves.
-
-No overview chapter: the book's concepts are shown in the chapters that introduce them
-(`references/concepts.md`). A map of real places, as for fiction, goes in the chapter whose
-argument moves across them.
-
-### Chapter recipe
-
-| Screen | Limit |
-|---|---|
-| `summary` "Core idea" + takeaway "Takeaway" | 2–3 sentences ≤ 45 words; takeaway 1 sentence ≤ 20 words |
-| The chapter's diagram | the one chart that shows how the chapter's argument works (`references/visuals.md`) |
-| More diagrams | one for each group of relations that passes the usefulness test (`references/visuals.md`, "From relations to diagrams"); every concept and distinction the chapter introduces is in one of them or in the chapter's diagram (`references/concepts.md`) |
-| `points` "Key concepts" | up to 4: name ≤ 4 words, explanation ≤ 28 words |
-| `steps` "The logic" | 5 steps ≤ 14 words; the last is the conclusion |
-| `points` "Examples in the book", `style: "box"` | 2–3: name ≤ 6 words, ≤ 20 words |
-| `quiz` "Test yourself" | 2–3 questions ≤ 22 words that test understanding (why, how, apply), not trivia; answers ≤ 25 words, from this chapter |
-| PDF: `text` "The chapter in full" | 200–400 words, the argument in order |
-| PDF: `points` "All key concepts" | every concept the chapter introduces (the app shows 4: mark that one `only: "app"`) |
-| PDF: `points` "More examples", `list` "Terms" | when the chapter has them |
-| `points` "Where it stands" | The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger |
-| `list` "Still open" | 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each |
-
-## Non-fiction done — Book summary
-
-**Purpose:** a summary of a finished book to keep and come back to: the same five sections in
-every chapter, in the book's order. Always the whole book. **One file, no styles:**
+**Purpose:** a summary to come back to, during the book or after it: the same five sections in
+every chapter, in the book's order. The whole book, or up to the limit (`upTo`). **One file, no styles:**
 `src/books/<guide>.json`, without `"guide"` or `"style"`; the chapter opener lists the five
 sections, so a reader can jump to the one they need.
 
 No overview chapter: no "book in one page" and no key concepts chapter. Each concept is shown
-in the chapter that introduces it (`references/concepts.md`).
+in the chapter that introduces it (`references/concepts.md`). A map of real places, as for fiction,
+goes in the Key moments of the chapter whose argument moves across them.
 
 ### Chapter recipe: five sections
 
@@ -153,7 +128,7 @@ them; the first chapter has no "Before this chapter"):
 | **Recap** | `text` "Recap" | The chapter retold as causes, two short paragraphs, ≤ 120 words, at most six names, each with a role. For the PDF, a fuller `text` "Recap" (200–400 words) marked `only: "pdf"`, with the short one marked `only: "app"` |
 | **In short** | `points` "In short" | 2–3 bullets of the chapter's main claims and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
 | **Key moments** | diagrams only | The chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
-| **Where it stands** | `points` "Where it stands" + `list` "Still open" | As in the reading guide; in the last chapter, "Still open" lists the questions the book leaves open, or is left out |
+| **Where it stands** | `points` "Where it stands" + `list` "Still open" | The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
 
 No quiz and no "Terms" list: concepts live in the mind map and the diagrams of their groups,
 definitions in a branch note or a chart's labels. Every must-carry item (`SKILL.md` step 5) appears in In short,

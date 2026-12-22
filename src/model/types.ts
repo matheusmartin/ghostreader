@@ -12,7 +12,8 @@
 // The same file makes the app and the PDF. `only: "pdf"` marks detail for the PDF alone
 // (a longer synopsis, the full cast); `only: "app"` marks a screen the PDF leaves out.
 
-export type BookType = 'fiction' | 'reading' | 'done';
+/** fiction: a story guide, in four styles · non-fiction: a book summary, one file with five sections a chapter. */
+export type BookType = 'fiction' | 'non-fiction';
 
 /**
  * How the guide summarises, for a reader who comes back to a book after a pause (skill:
@@ -36,7 +37,7 @@ export interface Book {
   year?: number;
   /** Edition line for the cover, only when it matters ("Portuguese translation, 2025"). */
   edition?: string;
-  /** Last chapter covered ("Chapter 6"), for guides written while reading. */
+  /** Last chapter covered ("Chapter 6"), for guides that stop before the end of the book. */
   upTo?: string;
   /** How the guide summarises (see Style). Default: map. */
   style?: Style;

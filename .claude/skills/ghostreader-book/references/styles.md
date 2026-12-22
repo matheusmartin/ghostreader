@@ -1,22 +1,22 @@
 # Styles
 
-**Story guides and Reading guides only.** A Book summary has no styles: it is one file whose
+**Story guides only.** A Book summary has no styles: it is one file whose
 chapters have five sections (`references/guides.md`, Book summary). The resume screens ("Where it
 stands", "Still open") and the research below apply to every type.
 
 The app's main job is to help a reader **go back to a book after a long pause**: remember what
 happened or what was argued, remember the concepts, and continue with the same line of thought. A
-style is a way to summarise for that job. The type (Story guide, Reading guide, Book summary) says
+style is a way to summarise for that job. The type (Story guide, Book summary) says
 what the book is; the style says how the guide summarises it. Every style keeps the same rules:
 book content only, the book's own parts and chapters only (no overview or other guide-made
 chapter), anchors, the concept inventory, the limits of `src/model/lint.ts`, and the checks.
 
-**Every guide is written in all four styles**, one file each, so the reader can choose and switch:
+**Every Story guide is written in all four styles**, one file each, so the reader can choose and switch:
 `src/books/<guide>-map.json`, `-recap.json`, `-recall.json`, `-layers.json`, each with
 `"guide": "<guide>"` and its `"style"`. The library shows one tile per guide with a button for
 each style (the choice is kept on the device); the reader's menu switches style at the same
-chapter; the cover and the PDF name show the style ("Book summary · Recap"). `npm test` fails when
-a guide lacks a style, or when the styles differ in title, author or chapters.
+chapter; the cover and the PDF name show the style ("Story guide · Recap"). `npm test` fails when
+a Story guide lacks a style, or when the styles differ in title, author or chapters.
 
 How to write them: the Map file first (the recipes in `references/guides.md`, which end with the
 resume screens below), then a styles file with the texts only the other styles need, then
@@ -139,23 +139,23 @@ file:
 
 ```json
 {
-  "question": "Why is a wise species so self-destructive?",
-  "first_items": ["Sapiens gained power through networks", "Networks bind members with fictions"],
-  "parts": { "part-1": "Networks need stories and lists" },
+  "question": "Will the Bennet daughters marry well?",
+  "first_items": ["A rich bachelor rents Netherfield", "Mrs Bennet wants him for a daughter"],
+  "parts": { "volume-1": "Pride and prejudice keep couples apart" },
   "chapters": {
-    "ch2": {
-      "main": "Three kinds of reality",
-      "before": "Harari asks why a wise species is so self-destructive. Chapter 1: information …",
-      "line": "Shared stories let strangers cooperate and create realities between minds.",
-      "point": "Stories create shared realities",
-      "key": "Order built on fiction often clashes with truth",
+    "ch3": {
+      "main": "Who is where",
+      "before": "Mrs Bennet wants rich husbands for her five daughters. Chapter 2: Mr Bennet …",
+      "line": "At the ball Bingley charms everyone, but Darcy's pride offends the neighbourhood.",
+      "point": "Darcy slights Elizabeth at the ball",
+      "key": "Elizabeth dislikes Darcy because she overheard him",
       "recap": ["First paragraph …", "Second paragraph …"],
-      "moments": [{ "name": "Bitcoin pizza", "text": "Two pizzas for 10,000 bitcoins in 2010 …" }],
-      "remember": [{ "title": "Intersubjective reality", "text": "Laws, gods, nations and money …" }],
+      "moments": [{ "name": "The slight", "text": "Darcy will not dance with Elizabeth, and she overhears …" }],
+      "remember": [{ "title": "Mr Darcy", "text": "Bingley's rich friend, first admired, then judged proud …" }],
       "questions": [
-        { "q": "Is a pizza's price objective, subjective or intersubjective?", "a": "Intersubjective …" },
+        { "q": "Why are Mrs Bennet's hopes high after the ball?", "a": "Bingley dances twice with Jane …" },
         { "q": "…", "a": "…" },
-        { "q": "Why can shared stories make strangers cooperate?", "a": "…" }
+        { "q": "Why does Elizabeth dislike Mr Darcy after the ball?", "a": "…" }
       ]
     }
   }

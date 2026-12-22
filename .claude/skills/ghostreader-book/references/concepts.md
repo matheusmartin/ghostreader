@@ -238,7 +238,7 @@ The diagrams come from the relations: `references/visuals.md`, "From relations t
 
 - **Every concept and distinction is shown** in the chapter that introduces it: in a diagram, its
   own or the one of the group of relations it belongs to. A minor item, met in one or two
-  paragraphs and never built on, needs only a mind map leaf, a key point or (Story and Reading
+  paragraphs and never built on, needs only a mind map leaf, a key point or (Story
   guides) its row in the PDF-only `list` "Terms" (name in the book's words, a definition ≤ 18
   words).
 - **Examples go with their claim**, with their job clear: evidence under the claim it supports, a

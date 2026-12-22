@@ -1,6 +1,6 @@
 // The library: every src/books/<id>.json file is a book. Drop a file in that folder and it
 // appears in the library after the next build. Each file loads only when needed.
-// A story or reading guide comes in four styles, one file each ("<guide>-<style>"); the library
+// A story guide comes in four styles, one file each ("<guide>-<style>"); the library
 // groups them. A book summary is one file, with no styles.
 
 import { validateBook } from '../model/validate.ts';

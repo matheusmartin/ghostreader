@@ -53,7 +53,7 @@ order**; summaries also leave out key events and give too much weight to the end
 - No icons, emoji, photos, clip art, book covers or logos: only the app's shapes, lines and text.
 - No personal data: no highlights, notes, ratings or reading progress. The book only.
 
-## Limit ("Up to"; Fiction and Non-fiction reading)
+## Limit ("Up to")
 
 - Screens only up to and including the limit (front matter before it included, back matter
   excluded). Later chapters are listed in the book file without screens: the app shows them as

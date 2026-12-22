@@ -4,10 +4,9 @@ A progressive web app that helps you read a book with charts, infographics and s
 A chapter is a series of screens, and you move through them with your finger. Every book also has
 a downloadable A4 PDF with more detail, made from the same book file.
 
-Three guide types: **Story guide** (fiction: a "who is where" chart of each chapter's scenes, who
-is who and how they relate), **Reading guide** (non-fiction, while you read) and **Book summary**
-(non-fiction, a finished book). A guide holds only the book's own parts and chapters, in the
-book's order: no overview or key concepts chapter of its own.
+Two guide types: **Story guide** (fiction: a "who is where" chart of each chapter's scenes, who
+is who and how they relate) and **Book summary** (non-fiction). A guide holds only the book's own
+parts and chapters, in the book's order: no overview or key concepts chapter of its own.
 
 A **book summary** is one file, and every chapter has the same five sections: **Before this
 chapter** (the earlier parts and chapters, one line each), **Recap** (the chapter in short prose),
@@ -16,7 +15,7 @@ as diagrams: a mind map of its concepts and the book's examples, the argument as
 maps with arrows, x/y charts and more) and **Where it stands**. The chapter opener lists the five
 sections, so you can jump to the one you need.
 
-**Story guides** and **reading guides** come in four styles: **Map** (diagrams first), **Recap**
+**Story guides** come in four styles: **Map** (diagrams first), **Recap**
 (the story so far, in words), **Recall** (questions first, answers on a tap) and **Layers** (one
 line, three points, then the detail). The library shows one tile per book; the style is in the
 menu. Research and recipes: `.claude/skills/ghostreader-book/references/styles.md`.
@@ -130,8 +129,9 @@ Chapter 6" with the book file attached. The **ghostreader-book** skill
    and intersubjective reality) and examples, then for what each passage does and how the book
    links its ideas, by what the text means, not by key words. Each group of links that is hard to
    hold in words becomes a diagram in the chapter that introduces it.
-3. Writes the Map file `src/books/<guide>-map.json` from the fact sheets, diagrams first, with
-   PDF-only detail and the resume screens; then the texts of the other styles, from which
+3. Writes the book file from the fact sheets. Non-fiction: `src/books/<guide>.json`, the five
+   sections. Fiction: the Map file `src/books/<guide>-map.json`, diagrams first, with PDF-only
+   detail and the resume screens; then the texts of the other styles, from which
    `scripts/build_styles.py` builds the Recap, Recall and Layers files.
 4. Checks every chapter against the text (`scripts/check_guide.py`: anchors, names and numbers in
    the book; fresh reviewers claim by claim; a blind recall test), then runs `npm run validate`,

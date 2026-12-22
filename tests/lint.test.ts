@@ -3,7 +3,7 @@ import { lintBook } from '../src/model/lint.ts';
 import type { Book, Screen } from '../src/model/types.ts';
 
 const bookWith = (screens: Screen[], extra: Partial<Book> = {}): Book => ({
-  format: 1, id: 'b', type: 'reading', title: 'B', author: 'C',
+  format: 1, id: 'b', type: 'fiction', title: 'B', author: 'C',
   parts: [{ id: 'p', chapters: [{ id: 'c', number: '01', title: 'One', screens }] }],
   ...extra,
 });
@@ -73,12 +73,11 @@ describe('lintBook', () => {
     const open: Screen = { type: 'list', label: 'Still open', rows: [{ name: 'Jane and Bingley', text: 'Will Jane see Bingley again?' }] };
     const summary: Screen = { type: 'summary', label: 'In short', text: 'Text.' };
     const fiction = ['When and where', 'Who is there', 'What they want', 'What just happened'];
-    const guide = (screens: Screen[], type: Book['type'] = 'fiction') => lintBook(bookWith(screens, { guide: 'b', style: 'map', type }));
+    const guide = (screens: Screen[]) => lintBook(bookWith(screens, { guide: 'b', style: 'map' }));
 
     it('passes "Where it stands" last, or followed by "Still open"', () => {
       expect(guide([summary, stands(fiction)])).toEqual([]);
       expect(guide([summary, { ...summary, only: 'pdf' }, stands(fiction), open])).toEqual([]);
-      expect(guide([summary, stands(['The question', 'Established so far', 'This chapter adds', 'Where it stops'])], 'reading')).toEqual([]);
     });
 
     it('reports a missing, misplaced or wrong "Where it stands"', () => {
@@ -108,7 +107,7 @@ describe('lintBook', () => {
       { title: 'Where it stands', screens: [stands] },
     ];
     const summary = (chapters: { id: string; sections: ReturnType<typeof sections> }[]): Book => ({
-      format: 1, id: 's', type: 'done', title: 'S', author: 'A',
+      format: 1, id: 's', type: 'non-fiction', title: 'S', author: 'A',
       parts: [{ id: 'p', chapters: chapters.map((c, i) => ({ id: c.id, number: `0${i + 1}`, title: `Chapter ${i + 1}`, sections: c.sections })) }],
     });
 
@@ -142,7 +141,6 @@ describe('lintBook', () => {
     expect(lintBook(bookWith([], withK))).toEqual([
       'parts[0].chapters[1]: number "K" marks a guide-made overview chapter ("Key concepts"): a guide holds only the book\'s own chapters, so remove it',
     ]);
-    expect(lintBook(bookWith([], { ...withK, type: 'fiction' }))).toHaveLength(1);
     expect(lintBook(bookWith([]))).toEqual([]);
   });
 });

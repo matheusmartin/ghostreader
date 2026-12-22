@@ -1,7 +1,7 @@
 # Book format
 
-A book is one JSON file in `src/books/`. The file name is the book id: `src/books/nexus-reading.json`
-has `"id": "nexus-reading"`. Add a file, run `npm run validate`, and the book is in the library after
+A book is one JSON file in `src/books/`. The file name is the book id: `src/books/nexus-summary.json`
+has `"id": "nexus-summary"`. Add a file, run `npm run validate`, and the book is in the library after
 the next build. The same file makes the app's screens and the book's A4 PDF.
 
 The types in `src/model/types.ts` are the exact definition. This page explains them. The
@@ -35,15 +35,15 @@ The app adds three screens that you do not write:
 - **End**: last screen.
 
 A chapter with no screens is shown in the book map and the contents as "not in this guide yet",
-with its number only (titles can spoil). Use this for guides written while reading (`upTo`).
+with its number only (titles can spoil). Use this for guides that stop before the end of the book (`upTo`).
 
 ## Book
 
 ```json
 {
   "format": 1,
-  "id": "nexus-reading",
-  "type": "reading",
+  "id": "nexus-summary",
+  "type": "non-fiction",
   "title": "Nexus",
   "subtitle": "A Brief History of Information Networks from the Stone Age to AI",
   "author": "Yuval Noah Harari",
@@ -58,14 +58,14 @@ with its number only (titles can spoil). Use this for guides written while readi
 |---|---|---|
 | `format` | yes | Always `1`. |
 | `id` | yes | Letters, digits and hyphens. Same as the file name. |
-| `type` | yes | `fiction` (story guide), `reading` (reading guide) or `done` (book summary). |
+| `type` | yes | `fiction` (story guide) or `non-fiction` (book summary). |
 | `title`, `author` | yes | |
 | `subtitle` | no | Series, the book's own subtitle, or the English title. |
 | `year` | no | Year of first publication. |
 | `edition` | no | Only when it matters. |
-| `upTo` | no | Last chapter covered, for guides written while reading. |
-| `style` | no | How the file summarises: `map` (diagrams first), `recap` (the story so far, in words), `recall` (questions first) or `layers` (one line, three points, detail). Shown on the cover, in the menu and in the PDF name. The ghostreader-book skill has the recipe of each (`references/styles.md`). |
-| `guide` | no | The guide the file belongs to. A guide has all four styles, one file each, with the id `<guide>-<style>` (`nexus-summary-recap`); the library shows them as one tile with a button per style, and the menu switches style at the same chapter. `npm test` checks that every guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
+| `upTo` | no | Last chapter covered, for guides that stop before the end of the book. |
+| `style` | no | Fiction only. How the file summarises: `map` (diagrams first), `recap` (the story so far, in words), `recall` (questions first) or `layers` (one line, three points, detail). Shown on the cover, in the menu and in the PDF name. The ghostreader-book skill has the recipe of each (`references/styles.md`). |
+| `guide` | no | Fiction only (a book summary is one file, with no `style` or `guide`). The guide the file belongs to. A story guide has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-story-recap`); the library shows them as one tile with a button per style, and the menu switches style at the same chapter. `npm test` checks that every story guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
 | `sample` | no | `true` marks demo content in the library. |
 | `source` | no | Where the content comes from, not shown to readers: `{ "kind": "book-file" \| "summaries", "file": "EPUB", "written": "2026-11-14", "skill": "1.0.0" }`. |
 
@@ -96,7 +96,7 @@ with its number only (titles can spoil). Use this for guides written while readi
 - `length`: the real length (words or pages). The book map sizes chips by length only when every
   chapter has one; never estimate.
 - Use `screens` (a list of screens) or `sections` (a list of `{ "title", "screens" }`), not both.
-- In a guide file (one with `guide`), every written chapter ends with the resume screens: a
+- In a book summary, and in a story guide file (one with `guide`), every written chapter ends with the resume screens: a
   `points` screen "Where it stands" with four fixed items, then optionally a `list` "Still open"
   with 1–3 rows. The items are "When and where", "Who is there", "What they want", "What just
   happened" (fiction) or "The question", "Established so far", "This chapter adds", "Where it
