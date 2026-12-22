@@ -2,7 +2,7 @@
 name: ghostreader-book
 description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A True story, Ideas or How-to guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - scenes, timelines, mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a Fiction guide is four files, one per style (Map, Recap, Recall, Layers). Takes an effort level (light, standard or full) for how much detail and cost. Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Four types - Fiction (an invented story), True story (memoir, biography, narrative history), Ideas (a book of claims, such as science, economics or philosophy) and How-to (self-help, methods, practical skills). Reads the book from an EPUB, PDF, text, Markdown or HTML file, or from summaries when no file is given. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, true story, memoir, biography, self-help or how-to book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
 metadata:
-  version: "2.3.0"
+  version: "2.3.1"
 compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium for the screen check and the PDF). Python 3.9+ for the book extractor, the checks and maps; PDF books also need poppler-utils (pdftotext) or the pypdf package.
 ---
 
@@ -35,14 +35,7 @@ compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium
 
 The user can change one setting of a level: "standard, but one read".
 
-Examples:
-
-| Request | Inputs |
-|---|---|
-| "Add this book" + `educated.epub` | title and author from the file, `True story`, `full`, the whole book |
-| "Add Sapiens, light" + the file | `Ideas`, `light`, the whole book |
-| "Add Emma up to Chapter 6, standard, 4 diagrams at most" + the file | `Fiction`, `standard` with 4 diagrams, up to Chapter 6 |
-| "Add chapters 7–12 to Emma" + the file | the existing guide, chapters 7–12, the guide's own effort |
+More requests, from short to detailed: "Example prompts", below.
 
 **Before the work starts**, say in one line which inputs you use and which are defaults, then go on
 without waiting: "Sapiens · Ideas · effort full (default) · whole book · from the EPUB". Ask only when the book is
@@ -72,6 +65,76 @@ Edition:  Penguin Classics, 2003                 (optional: shown on the cover)
   the user names another.
 - **Highlights or notes**: the app holds the book's content only, no personal data. Say so in one
   line and continue without them.
+
+## Example prompts
+
+Write in plain words, in any order. A prompt has up to four parts; only the book is required:
+
+```
+<what to do>   <the book>             <how much>             <settings>
+Add            Sapiens (+ the file)   up to Chapter 6        standard, 4 diagrams at most
+Update         the Nexus guide        chapters 5 and 6       full
+```
+
+`/ghostreader-book` before the prompt starts the skill by name; without it, naming the book and the
+task is enough. Attach the book file to the same message.
+
+### A new guide
+
+| Prompt | What the skill does |
+|---|---|
+| "Add this book." + `educated.epub` | Title and author from the file; True story; `full`; the whole book |
+| "Add Sapiens, light." + the file | Ideas; one read and at most 3 diagrams for each chapter; no PDF-only detail |
+| "Add Atomic Habits as How-to, standard." + the file | The type is given, so it is not worked out from the book |
+| "Add Emma up to Chapter 6. I have not read further." + the file | Fiction, four files; chapters after 6 are never read, so nothing is given away |
+| "Add Part I of Thinking, Fast and Slow." + the file | Ideas; up to the last chapter of Part I |
+| "Add Sapiens. I have no file." | From summaries: it says that this is less exact, and runs no recall test |
+
+### Your own settings
+
+Name a level, then what to change (`references/effort.md`):
+
+| Prompt | Effort line in the plan |
+|---|---|
+| "Add Sapiens, standard, but one read." | `standard · reads 1 · diagrams ≤ 6 · PDF detail yes · thinking high · recall test end` |
+| "Add Sapiens, light with 5 diagrams." | `light · reads 1 · diagrams ≤ 5 · PDF detail no · thinking medium · recall test end` |
+| "Add Emma, full, without the PDF detail." | `full · reads 2 · diagrams no limit · PDF detail no · thinking the session's · recall test parts` |
+
+### An existing guide
+
+| Prompt | What the skill does |
+|---|---|
+| "Add chapters 7–12 to Emma." + the file | Writes those chapters at the guide's own effort; the others stay as they are |
+| "Write Chapter 5 of Nexus again, with 6 diagrams at most." + the file | That chapter only; the ids stay, so links keep working |
+| "Regenerate Nexus at standard." + the file | Every chapter again, at `standard` |
+
+### Try, stop and continue
+
+| Prompt | What the skill does |
+|---|---|
+| "Add Sapiens, standard. Do Chapter 1 only, then stop and show me." + the file | One chapter, checked; then it waits. A cheap way to judge a level before the whole book |
+| "Stop after this chapter." | Finishes and checks the chapter, then gives a zip of the working notes |
+| "Continue Sapiens." + the zip + the same file, in a new session | Goes on with the first chapter that is not finished |
+
+### A full prompt
+
+```
+Add this book to Ghostreader.
+Title:   Thinking, Fast and Slow
+Type:    Ideas
+Effort:  standard, 5 diagrams at most
+Up to:   Chapter 9
+```
+
+### Prompts to avoid
+
+| Prompt | Problem | Better |
+|---|---|---|
+| "Summarise my book." with no title and no file | The book is not known, so the skill must ask | "Add Emma, standard." + the file |
+| "Add Emma up to page 120." | Page numbers differ between editions | "Add Emma up to Chapter 14." |
+| "Add Sapiens and skip the checks to save cost." | The claim check always runs | "Add Sapiens, light." |
+| "Add Sapiens with what critics say about it." | A guide holds the book's content only | "Add Sapiens." |
+| "What is Emma about?" | A question for the chat: it makes no guide | "Add Emma, light." |
 
 ## Overview
 
