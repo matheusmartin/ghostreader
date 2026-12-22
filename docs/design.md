@@ -28,10 +28,14 @@ Rules:
 
 ## Themes
 
-156 themes, in `src/styles/themes.css`. The menu shows them as a rainbow, by page colour: light pages
-from pink and red to violet, dark pages the same way, then whites, greys and blacks. Near hues are
-grouped, and in each group the pages run from light to dark or back, so neighbours look alike.
-"Auto" (the default choice) uses Paper, or Dusk when the device is in dark mode.
+156 themes, in `src/styles/themes.css`. The menu's Theme row opens the theme screen
+(`src/ui/theme-screen.js`): every theme as a small page of a book, in rainbow order. The order goes by
+one base colour for each theme: its page colour if the page is colourful, else its accent. So a touch of
+green gives green pages and dark pages with a green accent. Each three themes, one row on a phone, run
+from light to dark. The strip at the top is the same rainbow, blended; it and the list move together.
+
+A tap on a theme shows three larger pages, and three choices: always, by day (the device in light
+mode) or by night (dark mode). The default is Paper by day and Dusk by night.
 
 Where the colours come from:
 
@@ -47,8 +51,8 @@ Where the colours come from:
 - **Colours of an app design.** Taken from pictures of app designs; only the colours.
 
 **A new theme must look different.** Two themes are too similar when both the page and the accent are
-nearly the same. Compare a new theme with its neighbours in the menu before you add it: it needs an
-entry in `src/lib/scheme.js`, a block in `themes.css` and its id in `index.html`. When a theme goes,
+nearly the same. Compare a new theme with its neighbours on the theme screen before you add it: it needs
+an entry in `src/lib/scheme.js`, beside the themes with the same base colour, a block in `themes.css` and its id in `index.html`. When a theme goes,
 add it to `REPLACED` in `scheme.js` and in `index.html`, so a saved choice moves to its replacement.
 
 ### Light pages

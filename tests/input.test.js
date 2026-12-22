@@ -1,7 +1,9 @@
+import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { attachHold, COMMIT_DISTANCE, FLICK_VELOCITY, HOLD_TIME, lockAxis, shouldCommit, SLOP } from '../src/input/gestures.js';
 import { moveForKey } from '../src/input/keys.js';
 import { parseRoute, readHash } from '../src/router.js';
+import { readScheme, resolveScheme, writeScheme } from '../src/lib/scheme.js';
 
 describe('swipe classification', () => {
   it('waits for the finger to leave the slop circle, then locks the dominant axis', () => {
@@ -143,11 +145,40 @@ describe('routes', () => {
 });
 
 describe('theme', () => {
-  it('resolves Auto from the device mode and keeps a fixed choice', async () => {
-    const { resolveScheme } = await import('../src/lib/scheme.js');
-    expect(resolveScheme('auto', false)).toBe('paper');
-    expect(resolveScheme('auto', true)).toBe('dusk');
-    expect(resolveScheme('night', false)).toBe('night');
-    expect(resolveScheme('quiet', true)).toBe('quiet');
+  const choices = [
+    // saved, by day, by night, saved again as
+    [null, 'paper', 'dusk', 'auto'],
+    ['auto', 'paper', 'dusk', 'auto'],
+    ['nord', 'nord', 'nord', 'nord'],
+    ['matcha dracula', 'matcha', 'dracula', 'matcha dracula'],
+    ['paper dusk', 'paper', 'dusk', 'auto'],
+    ['idle zenburnesque', 'paper', 'dashboard', 'paper dashboard'],
+    ['no-such-theme', 'paper', 'dusk', 'auto'],
+    ['matcha no-such-theme', 'matcha', 'dusk', 'matcha dusk'],
+  ];
+
+  it('reads and writes one theme, a day and night pair, and the default', () => {
+    for (const [saved, day, night, again] of choices) {
+      expect(readScheme(saved), String(saved)).toEqual({ day, night });
+      expect(writeScheme({ day, night })).toBe(again);
+      expect(resolveScheme({ day, night }, false)).toBe(day);
+      expect(resolveScheme({ day, night }, true)).toBe(night);
+    }
+  });
+
+  it('index.html applies the same theme before the first paint', () => {
+    const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+    const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
+    for (const [saved, day, night] of choices) {
+      for (const dark of [false, true]) {
+        let applied = '';
+        new Function('localStorage', 'matchMedia', 'document', script)(
+          { getItem: (k) => (k === 'ghostreader:scheme' ? saved : null) },
+          () => ({ matches: dark }),
+          { documentElement: { setAttribute: (_, v) => { applied = v; } } },
+        );
+        expect(applied, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : day);
+      }
+    }
   });
 });

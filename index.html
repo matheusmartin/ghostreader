@@ -14,8 +14,11 @@
         var replaced = { 'ayu-light': 'gruvbox-light', 'base16-tomorrow-dark': 'tokyo-night', 'idle': 'paper', 'sixteen': 'atom-light', 'slush-and-poppies': 'taxi', 'sunburst': 'yellow-on-black', 'zenburnesque': 'dashboard' };
         // 'ghostwriter:scheme': the app's old name; src/lib/storage.js moves it to the new key.
         try { c = localStorage.getItem('ghostreader:scheme') || localStorage.getItem('ghostwriter:scheme') || 'auto'; } catch (e) {}
+        // One id: that theme, always. Two ids: by day and by night. Else Paper by day, Dusk by night.
+        var dark = matchMedia('(prefers-color-scheme: dark)').matches, two = c.split(' ');
+        c = dark && two.length > 1 ? two[1] : two[0];
         if (replaced.hasOwnProperty(c)) c = replaced[c];
-        if (ok.indexOf(c) < 0) c = matchMedia('(prefers-color-scheme: dark)').matches ? 'dusk' : 'paper';
+        if (ok.indexOf(c) < 0) c = dark ? 'dusk' : 'paper';
         document.documentElement.setAttribute('data-scheme', c);
       })();
     </script>

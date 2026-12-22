@@ -2,166 +2,176 @@
 // Paper in light mode, Dusk in dark mode. index.html applies the saved choice before the
 // first paint, with the same rules, so the page never flashes the wrong colour.
 
-/** The themes (styles/themes.css), in the order of the menu: Auto, then a rainbow of light pages
- * (pink and red to violet), a rainbow of dark pages, and the whites, greys and blacks. */
+/** The themes (styles/themes.css), in the order of the theme screen: a rainbow by base colour, pink
+ * and red to violet, then the themes without a colour. The base colour is the page's if the page
+ * is colourful, else the accent's. Each three run from light to dark: one row on a phone. */
 export const SCHEMES = [
-  { id: 'auto', name: 'Auto', group: 'auto' },
-  { id: 'riso-pink', name: 'Riso Pink', group: 'light' },
-  { id: 'rose-garden', name: 'Rose Garden', group: 'light' },
-  { id: 'crowd-pink', name: 'Crowd Pink', group: 'light' },
-  { id: 'blossom-trip', name: 'Blossom Trip', group: 'light' },
-  { id: 'cosmetic', name: 'Cosmetic', group: 'light' },
-  { id: 'dawn', name: 'Dawn', group: 'light' },
-  { id: 'wada-seashell', name: 'Seashell', group: 'light' },
-  { id: 'peach', name: 'Peach', group: 'light' },
-  { id: 'adobe', name: 'Adobe', group: 'light' },
-  { id: 'paperback-orange', name: 'Paperback Orange', group: 'light' },
-  { id: 'kraft', name: 'Kraft', group: 'light' },
-  { id: 'harvest', name: 'Harvest', group: 'light' },
-  { id: 'wada-cinnamon', name: 'Cinnamon', group: 'light' },
-  { id: 'geometric', name: 'Geometric', group: 'light' },
-  { id: 'meditation', name: 'Meditation', group: 'light' },
-  { id: 'beige-home', name: 'Beige Home', group: 'light' },
-  { id: 'apricot-ink', name: 'Apricot Ink', group: 'light' },
-  { id: 'city-ride', name: 'City Ride', group: 'light' },
-  { id: 'rose-pine-dawn', name: 'Rosé Pine Dawn', group: 'light' },
-  { id: 'salmon-press', name: 'Salmon Press', group: 'light' },
-  { id: 'flexoki-light', name: 'Flexoki Light', group: 'light' },
-  { id: 'solarized-light', name: 'Solarized Light', group: 'light' },
-  { id: 'gruvbox-light-hard', name: 'Gruvbox Light Hard', group: 'light' },
-  { id: 'gruvbox-light', name: 'Gruvbox Light', group: 'light' },
-  { id: 'legal-pad', name: 'Legal Pad', group: 'light' },
-  { id: 'wada-sulphur', name: 'Sulphur & Violet', group: 'light' },
-  { id: 'everforest-light', name: 'Everforest Light', group: 'light' },
-  { id: 'warm', name: 'Warm', group: 'light' },
-  { id: 'kanagawa-lotus', name: 'Kanagawa Lotus', group: 'light' },
-  { id: 'eiffel', name: 'Eiffel', group: 'light' },
-  { id: 'rubric', name: 'Rubric', group: 'light' },
-  { id: 'sunflower', name: 'Sunflower', group: 'light' },
-  { id: 'gruvbox-light-soft', name: 'Gruvbox Light Soft', group: 'light' },
-  { id: 'wada-olive-buff', name: 'Olive Buff', group: 'light' },
-  { id: 'matcha', name: 'Matcha', group: 'light' },
-  { id: 'herbarium', name: 'Herbarium', group: 'light' },
-  { id: 'sweet-lime', name: 'Sweet Lime', group: 'light' },
-  { id: 'iplastic', name: 'iPlastic', group: 'light' },
-  { id: 'sage-plum', name: 'Sage & Plum', group: 'light' },
-  { id: 'wanderluxe', name: 'Wanderluxe', group: 'light' },
-  { id: 'invest', name: 'Invest', group: 'light' },
-  { id: 'wada-cobalt-green', name: 'Cobalt Green', group: 'light' },
-  { id: 'watermelon', name: 'Watermelon', group: 'light' },
-  { id: 'atom-light', name: 'Atom Light', group: 'light' },
-  { id: 'celeste', name: 'Celeste', group: 'light' },
-  { id: 'mountain-scape', name: 'Mountain Scape', group: 'light' },
-  { id: 'lagoon', name: 'Lagoon', group: 'light' },
-  { id: 'plant-shop', name: 'Plant Shop', group: 'light' },
-  { id: 'sky-fitness', name: 'Sky & Orange', group: 'light' },
-  { id: 'breakers', name: 'Breakers', group: 'light' },
-  { id: 'wada-kingfisher', name: 'Kingfisher', group: 'light' },
-  { id: 'market', name: 'Market', group: 'light' },
-  { id: 'language-lab', name: 'Language Lab', group: 'light' },
-  { id: 'taxi', name: 'Taxi', group: 'light' },
-  { id: 'campus', name: 'Campus', group: 'light' },
-  { id: 'doctor', name: 'Doctor', group: 'light' },
-  { id: 'metaverse', name: 'Metaverse', group: 'light' },
-  { id: 'venice', name: 'Venice', group: 'light' },
-  { id: 'flight-lilac', name: 'Flight Lilac', group: 'light' },
-  { id: 'lazy', name: 'LAZY', group: 'light' },
-  { id: 'base16-tomorrow-light', name: 'Base16 Tomorrow Light', group: 'light' },
-  { id: 'lavender-field', name: 'Lavender Field', group: 'light' },
-  { id: 'orchid', name: 'Orchid', group: 'light' },
-  { id: 'bubblegum', name: 'Bubblegum', group: 'light' },
-  { id: 'paperback-cerise', name: 'Paperback Cerise', group: 'dark' },
-  { id: 'wine', name: 'Wine', group: 'dark' },
-  { id: 'project-alpha', name: 'Project Alpha', group: 'dark' },
-  { id: 'volcano', name: 'Volcano', group: 'dark' },
-  { id: 'red', name: 'Red', group: 'dark' },
-  { id: 'birds-of-paradise', name: 'Birds of Paradise', group: 'dark' },
-  { id: 'ember', name: 'Ember', group: 'dark' },
-  { id: 'terracotta-night', name: 'Terracotta Night', group: 'dark' },
-  { id: 'espresso-libre', name: 'Espresso Libre', group: 'dark' },
-  { id: 'mint-chocolate', name: 'Mint Chocolate', group: 'dark' },
-  { id: 'amber-phosphor', name: 'Amber Phosphor', group: 'dark' },
-  { id: 'olive-grove', name: 'Olive Grove', group: 'dark' },
-  { id: 'moss', name: 'Moss', group: 'dark' },
-  { id: 'paperback-green', name: 'Paperback Green', group: 'dark' },
-  { id: 'pine-forest', name: 'Pine Forest', group: 'dark' },
-  { id: 'green-phosphor', name: 'Green Phosphor', group: 'dark' },
-  { id: 'monoindustrial', name: 'Monoindustrial', group: 'dark' },
-  { id: 'mountain-scape-night', name: 'Mountain Scape Night', group: 'dark' },
-  { id: 'resort', name: 'Resort', group: 'dark' },
-  { id: 'midnight-ocean', name: 'Midnight Ocean', group: 'dark' },
-  { id: 'solarized-dark', name: 'Solarized Dark', group: 'dark' },
-  { id: 'mariana', name: 'Mariana', group: 'dark' },
-  { id: 'petrol-coral', name: 'Petrol & Coral', group: 'dark' },
-  { id: 'wada-slate', name: 'Slate & Coral', group: 'dark' },
-  { id: 'social-kit', name: 'Social Kit', group: 'dark' },
-  { id: 'storm', name: 'Storm', group: 'dark' },
-  { id: 'invest-night', name: 'Invest Night', group: 'dark' },
-  { id: 'cobalt', name: 'Cobalt', group: 'dark' },
-  { id: 'everforest-dark', name: 'Everforest Dark', group: 'dark' },
-  { id: 'slate-ember', name: 'Slate Ember', group: 'dark' },
-  { id: 'aurora', name: 'Aurora', group: 'dark' },
-  { id: 'gadget', name: 'Gadget', group: 'dark' },
-  { id: 'night-owl', name: 'Night Owl', group: 'dark' },
-  { id: 'ayu-dark', name: 'Ayu Dark', group: 'dark' },
-  { id: 'wada-indigo', name: 'Deep Indigo', group: 'dark' },
-  { id: 'national-park', name: 'National Park', group: 'dark' },
-  { id: 'neon-racer', name: 'Neon Racer', group: 'dark' },
-  { id: 'blackboard', name: 'Blackboard', group: 'dark' },
-  { id: 'creativity', name: 'Creativity', group: 'dark' },
-  { id: 'tomorrow-night-blue', name: 'Tomorrow Night Blue', group: 'dark' },
-  { id: 'catppuccin-macchiato', name: 'Catppuccin Macchiato', group: 'dark' },
-  { id: 'trail', name: 'Trail', group: 'dark' },
-  { id: 'ayu-mirage', name: 'Ayu Mirage', group: 'dark' },
-  { id: 'dracula', name: 'Dracula', group: 'dark' },
-  { id: 'one-dark', name: 'One Dark', group: 'dark' },
-  { id: 'spacecadet', name: 'SpaceCadet', group: 'dark' },
-  { id: 'nord', name: 'Nord', group: 'dark' },
-  { id: 'julie-night', name: 'Julie Night', group: 'dark' },
-  { id: 'paper-plane', name: 'Paper Plane', group: 'dark' },
-  { id: 'blueprint', name: 'Blueprint', group: 'dark' },
-  { id: 'playlist', name: 'Playlist', group: 'dark' },
-  { id: 'violet-bank', name: 'Violet Bank', group: 'dark' },
-  { id: 'vinyl', name: 'Vinyl', group: 'dark' },
-  { id: 'fitness-pink', name: 'Fitness Pink', group: 'dark' },
-  { id: 'language-lab-night', name: 'Language Lab Night', group: 'dark' },
-  { id: 'night-flight', name: 'Night Flight', group: 'dark' },
-  { id: 'pastels-on-dark', name: 'Pastels on Dark', group: 'dark' },
-  { id: 'synthwave', name: "Synthwave '84", group: 'dark' },
-  { id: 'twilight', name: 'Twilight', group: 'dark' },
-  { id: 'midnight-bank', name: 'Midnight Bank', group: 'dark' },
-  { id: 'polyglot', name: 'Polyglot', group: 'dark' },
-  { id: 'catppuccin-mocha', name: 'Catppuccin Mocha', group: 'dark' },
-  { id: 'helpline', name: 'Helpline', group: 'dark' },
-  { id: 'tokyo-night', name: 'Tokyo Night', group: 'dark' },
-  { id: 'rose-pine', name: 'Rosé Pine', group: 'dark' },
-  { id: 'all-hallows-eve', name: "All Hallow's Eve", group: 'dark' },
-  { id: 'paperback-purple', name: 'Paperback Purple', group: 'dark' },
-  { id: 'plum', name: 'Plum', group: 'dark' },
-  { id: 'dusk', name: 'Dusk', group: 'dark' },
-  { id: 'amy', name: 'Amy', group: 'dark' },
-  { id: 'black-on-white', name: 'Black on White', group: 'grey' },
-  { id: 'paper', name: 'Paper', group: 'grey' },
-  { id: 'one-light', name: 'One Light', group: 'grey' },
-  { id: 'catppuccin-latte', name: 'Catppuccin Latte', group: 'grey' },
-  { id: 'quiet', name: 'Quiet', group: 'grey' },
-  { id: 'mac-classic', name: 'Mac Classic', group: 'grey' },
-  { id: 'e-ink', name: 'E-ink', group: 'grey' },
-  { id: 'magicwb-amiga', name: 'MagicWB (Amiga)', group: 'grey' },
-  { id: 'dashboard', name: 'Dashboard', group: 'grey' },
-  { id: 'gruvbox-dark-soft', name: 'Gruvbox Dark Soft', group: 'grey' },
-  { id: 'gruvbox-dark', name: 'Gruvbox Dark', group: 'grey' },
-  { id: 'monokai-bright', name: 'Monokai Bright', group: 'grey' },
-  { id: 'monokai', name: 'Monokai', group: 'grey' },
-  { id: 'gruvbox-dark-hard', name: 'Gruvbox Dark Hard', group: 'grey' },
-  { id: 'atom-dark', name: 'Atom Dark', group: 'grey' },
-  { id: 'messenger', name: 'Messenger', group: 'grey' },
-  { id: 'graphite', name: 'Graphite', group: 'grey' },
-  { id: 'kanagawa-dragon', name: 'Kanagawa Dragon', group: 'grey' },
-  { id: 'flexoki-dark', name: 'Flexoki Dark', group: 'grey' },
-  { id: 'neon-stats', name: 'Neon Stats', group: 'grey' },
-  { id: 'night', name: 'Night', group: 'grey' },
-  { id: 'yellow-on-black', name: 'Yellow on Black', group: 'grey' },
+  { id: 'riso-pink', name: 'Riso Pink' },
+  { id: 'fitness-pink', name: 'Fitness Pink' },
+  { id: 'monokai-bright', name: 'Monokai Bright' },
+  { id: 'salmon-press', name: 'Salmon Press' },
+  { id: 'language-lab', name: 'Language Lab' },
+  { id: 'paperback-cerise', name: 'Paperback Cerise' },
+  { id: 'rose-pine-dawn', name: 'Rosé Pine Dawn' },
+  { id: 'wine', name: 'Wine' },
+  { id: 'project-alpha', name: 'Project Alpha' },
+  { id: 'rose-garden', name: 'Rose Garden' },
+  { id: 'gruvbox-dark-soft', name: 'Gruvbox Dark Soft' },
+  { id: 'rose-pine', name: 'Rosé Pine' },
+  { id: 'blossom-trip', name: 'Blossom Trip' },
+  { id: 'crowd-pink', name: 'Crowd Pink' },
+  { id: 'wada-slate', name: 'Slate & Coral' },
+  { id: 'flight-lilac', name: 'Flight Lilac' },
+  { id: 'national-park', name: 'National Park' },
+  { id: 'flexoki-dark', name: 'Flexoki Dark' },
+  { id: 'taxi', name: 'Taxi' },
+  { id: 'rubric', name: 'Rubric' },
+  { id: 'wada-kingfisher', name: 'Kingfisher' },
+  { id: 'ember', name: 'Ember' },
+  { id: 'terracotta-night', name: 'Terracotta Night' },
+  { id: 'red', name: 'Red' },
+  { id: 'dawn', name: 'Dawn' },
+  { id: 'cosmetic', name: 'Cosmetic' },
+  { id: 'beige-home', name: 'Beige Home' },
+  { id: 'paper', name: 'Paper' },
+  { id: 'celeste', name: 'Celeste' },
+  { id: 'night', name: 'Night' },
+  { id: 'campus', name: 'Campus' },
+  { id: 'birds-of-paradise', name: 'Birds of Paradise' },
+  { id: 'volcano', name: 'Volcano' },
+  { id: 'slate-ember', name: 'Slate Ember' },
+  { id: 'gruvbox-dark', name: 'Gruvbox Dark' },
+  { id: 'dusk', name: 'Dusk' },
+  { id: 'adobe', name: 'Adobe' },
+  { id: 'paperback-orange', name: 'Paperback Orange' },
+  { id: 'pine-forest', name: 'Pine Forest' },
+  { id: 'peach', name: 'Peach' },
+  { id: 'wada-cinnamon', name: 'Cinnamon' },
+  { id: 'espresso-libre', name: 'Espresso Libre' },
+  { id: 'wada-seashell', name: 'Seashell' },
+  { id: 'apricot-ink', name: 'Apricot Ink' },
+  { id: 'meditation', name: 'Meditation' },
+  { id: 'geometric', name: 'Geometric' },
+  { id: 'harvest', name: 'Harvest' },
+  { id: 'mariana', name: 'Mariana' },
+  { id: 'warm', name: 'Warm' },
+  { id: 'solarized-dark', name: 'Solarized Dark' },
+  { id: 'amber-phosphor', name: 'Amber Phosphor' },
+  { id: 'kraft', name: 'Kraft' },
+  { id: 'dashboard', name: 'Dashboard' },
+  { id: 'ayu-dark', name: 'Ayu Dark' },
+  { id: 'sunflower', name: 'Sunflower' },
+  { id: 'olive-grove', name: 'Olive Grove' },
+  { id: 'monokai', name: 'Monokai' },
+  { id: 'legal-pad', name: 'Legal Pad' },
+  { id: 'storm', name: 'Storm' },
+  { id: 'yellow-on-black', name: 'Yellow on Black' },
+  { id: 'gruvbox-light', name: 'Gruvbox Light' },
+  { id: 'wada-sulphur', name: 'Sulphur & Violet' },
+  { id: 'kanagawa-lotus', name: 'Kanagawa Lotus' },
+  { id: 'gruvbox-light-soft', name: 'Gruvbox Light Soft' },
+  { id: 'herbarium', name: 'Herbarium' },
+  { id: 'matcha', name: 'Matcha' },
+  { id: 'flexoki-light', name: 'Flexoki Light' },
+  { id: 'wada-olive-buff', name: 'Olive Buff' },
+  { id: 'gruvbox-dark-hard', name: 'Gruvbox Dark Hard' },
+  { id: 'everforest-light', name: 'Everforest Light' },
+  { id: 'monoindustrial', name: 'Monoindustrial' },
+  { id: 'kanagawa-dragon', name: 'Kanagawa Dragon' },
+  { id: 'everforest-dark', name: 'Everforest Dark' },
+  { id: 'moss', name: 'Moss' },
+  { id: 'catppuccin-macchiato', name: 'Catppuccin Macchiato' },
+  { id: 'sweet-lime', name: 'Sweet Lime' },
+  { id: 'watermelon', name: 'Watermelon' },
+  { id: 'atom-dark', name: 'Atom Dark' },
+  { id: 'invest', name: 'Invest' },
+  { id: 'aurora', name: 'Aurora' },
+  { id: 'green-phosphor', name: 'Green Phosphor' },
+  { id: 'iplastic', name: 'iPlastic' },
+  { id: 'invest-night', name: 'Invest Night' },
+  { id: 'trail', name: 'Trail' },
+  { id: 'mountain-scape', name: 'Mountain Scape' },
+  { id: 'mint-chocolate', name: 'Mint Chocolate' },
+  { id: 'gadget', name: 'Gadget' },
+  { id: 'wada-cobalt-green', name: 'Cobalt Green' },
+  { id: 'wanderluxe', name: 'Wanderluxe' },
+  { id: 'paperback-green', name: 'Paperback Green' },
+  { id: 'breakers', name: 'Breakers' },
+  { id: 'resort', name: 'Resort' },
+  { id: 'mountain-scape-night', name: 'Mountain Scape Night' },
+  { id: 'sky-fitness', name: 'Sky & Orange' },
+  { id: 'ayu-mirage', name: 'Ayu Mirage' },
+  { id: 'midnight-ocean', name: 'Midnight Ocean' },
+  { id: 'plant-shop', name: 'Plant Shop' },
+  { id: 'lagoon', name: 'Lagoon' },
+  { id: 'nord', name: 'Nord' },
+  { id: 'atom-light', name: 'Atom Light' },
+  { id: 'city-ride', name: 'City Ride' },
+  { id: 'market', name: 'Market' },
+  { id: 'gruvbox-light-hard', name: 'Gruvbox Light Hard' },
+  { id: 'blueprint', name: 'Blueprint' },
+  { id: 'petrol-coral', name: 'Petrol & Coral' },
+  { id: 'social-kit', name: 'Social Kit' },
+  { id: 'julie-night', name: 'Julie Night' },
+  { id: 'cobalt', name: 'Cobalt' },
+  { id: 'quiet', name: 'Quiet' },
+  { id: 'doctor', name: 'Doctor' },
+  { id: 'one-dark', name: 'One Dark' },
+  { id: 'solarized-light', name: 'Solarized Light' },
+  { id: 'paper-plane', name: 'Paper Plane' },
+  { id: 'tokyo-night', name: 'Tokyo Night' },
+  { id: 'eiffel', name: 'Eiffel' },
+  { id: 'venice', name: 'Venice' },
+  { id: 'mac-classic', name: 'Mac Classic' },
+  { id: 'tomorrow-night-blue', name: 'Tomorrow Night Blue' },
+  { id: 'blackboard', name: 'Blackboard' },
+  { id: 'wada-indigo', name: 'Deep Indigo' },
+  { id: 'language-lab-night', name: 'Language Lab Night' },
+  { id: 'spacecadet', name: 'SpaceCadet' },
+  { id: 'polyglot', name: 'Polyglot' },
+  { id: 'magicwb-amiga', name: 'MagicWB (Amiga)' },
+  { id: 'playlist', name: 'Playlist' },
+  { id: 'creativity', name: 'Creativity' },
+  { id: 'lazy', name: 'LAZY' },
+  { id: 'metaverse', name: 'Metaverse' },
+  { id: 'pastels-on-dark', name: 'Pastels on Dark' },
+  { id: 'violet-bank', name: 'Violet Bank' },
+  { id: 'messenger', name: 'Messenger' },
+  { id: 'neon-stats', name: 'Neon Stats' },
+  { id: 'paperback-purple', name: 'Paperback Purple' },
+  { id: 'vinyl', name: 'Vinyl' },
+  { id: 'night-flight', name: 'Night Flight' },
+  { id: 'synthwave', name: "Synthwave '84" },
+  { id: 'twilight', name: 'Twilight' },
+  { id: 'all-hallows-eve', name: "All Hallow's Eve" },
+  { id: 'catppuccin-latte', name: 'Catppuccin Latte' },
+  { id: 'helpline', name: 'Helpline' },
+  { id: 'amy', name: 'Amy' },
+  { id: 'orchid', name: 'Orchid' },
+  { id: 'neon-racer', name: 'Neon Racer' },
+  { id: 'night-owl', name: 'Night Owl' },
+  { id: 'base16-tomorrow-light', name: 'Base16 Tomorrow Light' },
+  { id: 'lavender-field', name: 'Lavender Field' },
+  { id: 'catppuccin-mocha', name: 'Catppuccin Mocha' },
+  { id: 'one-light', name: 'One Light' },
+  { id: 'sage-plum', name: 'Sage & Plum' },
+  { id: 'plum', name: 'Plum' },
+  { id: 'bubblegum', name: 'Bubblegum' },
+  { id: 'dracula', name: 'Dracula' },
+  { id: 'midnight-bank', name: 'Midnight Bank' },
+  { id: 'black-on-white', name: 'Black on White' },
+  { id: 'e-ink', name: 'E-ink' },
+  { id: 'graphite', name: 'Graphite' },
+];
+
+/** The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended. */
+export const STRIP = [
+  '#e56d97', '#cc597f', '#ba5b76', '#c97886', '#e4888c', '#ec726f', '#d7564f', '#b45143', '#a85e4b',
+  '#bb6a4c', '#d97144', '#ec7d44', '#ef9155', '#eba46b', '#ecaf71', '#ebac5b', '#e2a443', '#dba946',
+  '#e0bb4f', '#e4ca64', '#ded185', '#ceca8e', '#b3ba76', '#a0af65', '#9fbc6d', '#9ad17d', '#77d88a',
+  '#4dce88', '#51c18a', '#5bb18c', '#53a391', '#58b0ae', '#68bbc4', '#5ba8bb', '#4388a8', '#447aa4',
+  '#5384bb', '#5086d8', '#3b6dd3', '#3457ad', '#3e5295', '#4e5ea7', '#6d72ca', '#7e74d1', '#7160b0',
+  '#654f90', '#74519c', '#9c6ac6', '#b17bce', '#b870ba', '#c46eb2', '#b97ba4', '#a27a93',
 ];
 
 /** Themes of earlier versions that were too similar to another one, and the theme that replaces each.
@@ -176,52 +186,63 @@ export const REPLACED = {
   'zenburnesque': 'dashboard',
 };
 
-/** @typedef {string} SchemeChoice The id of an entry of SCHEMES: a theme, or 'auto'. */
-
-let current = 'auto';
+/** @typedef {{ day: string, night: string }} SchemeChoice Theme ids: for light and for dark mode of the device. */
 
 const KEY = 'ghostreader:scheme';
 const IDS = SCHEMES.map((s) => s.id);
+const DEFAULT = { day: 'paper', night: 'dusk' };
 const darkQuery = () => matchMedia('(prefers-color-scheme: dark)');
+
+/** @type {SchemeChoice} */
+let current = DEFAULT;
 
 /**
  * @param {SchemeChoice} choice
  * @param {boolean} deviceDark
- * @returns {string} The id of a theme, never 'auto'.
+ * @returns {string} The id of a theme.
  */
 export function resolveScheme(choice, deviceDark) {
-  if (choice === 'auto') return deviceDark ? 'dusk' : 'paper';
-  return choice;
+  return deviceDark ? choice.night : choice.day;
 }
 
 /**
- * A saved choice as a theme of this version.
+ * Reads the saved setting: one id (that theme, always), two ids ("day night"), or 'auto' or nothing
+ * (Paper by day, Dusk by night). Themes that are gone give their replacement. index.html does the
+ * same before the first paint.
  * @param {string | null} saved
  * @returns {SchemeChoice}
  */
-export function currentScheme(saved) {
-  if (!saved) return 'auto';
-  const id = Object.hasOwn(REPLACED, saved) ? REPLACED[saved] : saved;
-  return IDS.includes(id) ? id : 'auto';
+export function readScheme(saved) {
+  const [day, night = day] = (saved ?? '').split(' ').map((id) => (Object.hasOwn(REPLACED, id) ? REPLACED[id] : id));
+  return {
+    day: IDS.includes(day) ? day : DEFAULT.day,
+    night: IDS.includes(night) ? night : DEFAULT.night,
+  };
+}
+
+/**
+ * The setting to save for a choice.
+ * @param {SchemeChoice} choice
+ * @returns {string}
+ */
+export function writeScheme({ day, night }) {
+  if (day === night) return day;
+  return day === DEFAULT.day && night === DEFAULT.night ? 'auto' : `${day} ${night}`;
 }
 
 /** @returns {SchemeChoice} */
 export function getSchemeChoice() {
-  try {
-    return currentScheme(localStorage.getItem(KEY));
-  } catch {
-    return 'auto';
-  }
+  return current;
 }
 
 /** @param {SchemeChoice} choice */
 export function setSchemeChoice(choice) {
+  current = choice;
   try {
-    localStorage.setItem(KEY, choice);
+    localStorage.setItem(KEY, writeScheme(choice));
   } catch {
     /* not kept, but still applied for this visit */
   }
-  current = choice;
   applyScheme();
 }
 
@@ -233,9 +254,13 @@ function applyScheme() {
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', paper);
 }
 
-/** Applies the saved choice and follows the device's light or dark mode for "Auto". */
+/** Applies the saved choice and follows the device's light or dark mode. */
 export function startScheme() {
-  current = getSchemeChoice();
+  try {
+    current = readScheme(localStorage.getItem(KEY));
+  } catch {
+    /* no storage: the default */
+  }
   applyScheme();
   darkQuery().addEventListener('change', applyScheme);
 }

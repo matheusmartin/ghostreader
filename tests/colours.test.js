@@ -4,7 +4,7 @@
 
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { SCHEMES as PICKER, REPLACED, currentScheme } from '../src/lib/scheme.js';
+import { SCHEMES as PICKER, REPLACED, readScheme } from '../src/lib/scheme.js';
 
 const css = readFileSync(new URL('../src/styles/themes.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 
@@ -31,8 +31,8 @@ const ratio = (a, b) => {
 const mix = (a, b, p) =>
   '#' + hex(a).map((v, i) => Math.round(v * p + hex(b)[i] * (1 - p)).toString(16).padStart(2, '0')).join('');
 
-// Every theme the picker offers (Auto is Paper or Dusk).
-const SCHEMES = PICKER.map((s) => s.id).filter((id) => id !== 'auto');
+// Every theme of the theme screen.
+const SCHEMES = PICKER.map((s) => s.id);
 
 it('index.html applies every theme before the first paint', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
@@ -52,11 +52,8 @@ it('a saved theme that is gone moves to its replacement, in the app and before t
   for (const [from, to] of Object.entries(REPLACED)) {
     expect(SCHEMES).not.toContain(from);
     expect(SCHEMES).toContain(to);
-    expect(currentScheme(from)).toBe(to);
+    expect(readScheme(from)).toEqual({ day: to, night: to });
   }
-  expect(currentScheme('nord')).toBe('nord');
-  expect(currentScheme('no-such-theme')).toBe('auto');
-  expect(currentScheme(null)).toBe('auto');
 });
 
 for (const id of SCHEMES) {
