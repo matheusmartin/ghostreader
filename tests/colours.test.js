@@ -52,7 +52,7 @@ it('a saved theme that is gone moves to its replacement, in the app and before t
   for (const [from, to] of Object.entries(REPLACED)) {
     expect(SCHEMES).not.toContain(from);
     expect(SCHEMES).toContain(to);
-    expect(readScheme(from)).toEqual({ day: to, night: to });
+    expect(readScheme(from)).toBe(to);
   }
 });
 

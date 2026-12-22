@@ -2,12 +2,12 @@
 //
 //   strip    one gradient of the themes' base colours. It and the list move together.
 //   list     every theme as a small page of a book, in the theme's own colours, in rainbow order
-//   one theme (a tap on the list)  three larger pages, and where to use it: always, by day, by night
+//   one theme (a tap on the list)  three larger pages and one button to use it
 //
 // The samples use the tokens of styles/themes.css through data-scheme, so they are never out of date.
 
 import { h } from '../lib/dom.js';
-import { SCHEMES, STRIP, getSchemeChoice, setSchemeChoice } from '../lib/scheme.js';
+import { SCHEMES, STRIP, getSchemeChoice, schemeInUse, setScheme } from '../lib/scheme.js';
 
 /** The width that the sample pages are drawn at (px), before they are scaled down. */
 const PAGE_WIDTH = 390;
@@ -15,22 +15,8 @@ const PAGE_HEIGHT = 640;
 
 const NAMES = new Map(SCHEMES.map((s) => [s.id, s.name]));
 
-/** The theme or themes in use, for the menu's row. @returns {string} */
-export function themeSummary() {
-  const { day, night } = getSchemeChoice();
-  return day === night ? NAMES.get(day) : `${NAMES.get(day)} by day, ${NAMES.get(night)} by night`;
-}
-
-/**
- * Where a theme is in use now.
- * @param {string} id
- * @returns {'' | 'always' | 'by day' | 'by night'}
- */
-function useOf(id) {
-  const { day, night } = getSchemeChoice();
-  if (day === id && night === id) return 'always';
-  return day === id ? 'by day' : night === id ? 'by night' : '';
-}
+/** The name of the theme in use, for the menu's row. @returns {string} */
+export const themeInUse = () => NAMES.get(schemeInUse());
 
 /* ---- the sample pages ---------------------------------------------------------------------------- */
 
@@ -77,11 +63,10 @@ export function themeScreen(back) {
   const sample = comparison();
   const list = h('div', { class: 'ts-list' },
     h('div', { class: 'ts-grid' }, SCHEMES.map(({ id, name }) => {
-      const use = h('span', { class: 'ts-use' });
       const thumb = h('span', { class: 'ts-thumb', 'data-scheme': id, 'aria-hidden': 'true' }, sample.cloneNode(true));
       const card = h('button', { type: 'button', class: 'ts-card', onclick: () => openTheme(id) },
-        h('span', { class: 'ts-ring' }, thumb), h('span', { class: 'ts-name' }, name, use));
-      cards.set(id, { card, use });
+        h('span', { class: 'ts-ring' }, thumb), h('span', { class: 'ts-name' }, name));
+      cards.set(id, card);
       return card;
     })),
   );
@@ -98,10 +83,11 @@ export function themeScreen(back) {
   const el = h('div', { class: 'theme-screen', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Theme', tabindex: -1 }, main);
 
   const sync = () => {
-    for (const [id, { card, use }] of cards) {
-      const u = useOf(id);
-      card.classList.toggle('on', u !== '');
-      use.textContent = u && ` · ${u}`;
+    const now = schemeInUse();
+    for (const [id, card] of cards) {
+      card.classList.toggle('on', id === now);
+      if (id === now) card.setAttribute('aria-current', 'true');
+      else card.removeAttribute('aria-current');
     }
   };
 
@@ -141,22 +127,9 @@ export function themeScreen(back) {
     one.el.remove();
     one = null;
     main.inert = false;
-    cards.get(id).card.focus({ preventScroll: true });
+    cards.get(id).focus({ preventScroll: true });
   };
   const openTheme = (id) => {
-    const now = h('p', { class: 'ts-now', role: 'status' });
-    const uses = [
-      ['Always', 'always', () => ({ day: id, night: id })],
-      ['By day', 'by day', () => ({ ...getSchemeChoice(), day: id })],
-      ['By night', 'by night', () => ({ ...getSchemeChoice(), night: id })],
-    ].map(([label, use, choice]) => ({
-      use,
-      b: h('button', { type: 'button', class: 'ts-pick', onclick: () => { setSchemeChoice(choice()); sync(); show(); } }, label),
-    }));
-    const show = () => {
-      for (const { use, b } of uses) b.setAttribute('aria-pressed', String(useOf(id) === use));
-      now.textContent = `Now: ${themeSummary()}.`;
-    };
     const pages = h('div', { class: 'ts-pages', role: 'img', 'aria-label': `Three pages in ${NAMES.get(id)}`, tabindex: 0 },
       [comparison(), text(), cover()].map((p) => h('span', { class: 'ts-page' }, p)));
     const close = h('button', { type: 'button', class: 'btn', onclick: closeTheme }, 'Close');
@@ -165,9 +138,10 @@ export function themeScreen(back) {
       el: h('div', { class: 'ts-one', 'data-scheme': id, role: 'group', 'aria-label': NAMES.get(id) },
         h('header', { class: 'ts-one-top' }, h('h2', null, NAMES.get(id)), close),
         pages,
-        h('div', { class: 'ts-uses' }, h('h3', null, 'Use this theme'), h('div', { class: 'ts-picks' }, uses.map((u) => u.b)), now)),
+        id === getSchemeChoice()
+          ? h('p', { class: 'ts-now' }, 'In use')
+          : h('button', { type: 'button', class: 'ts-pick', onclick: () => { setScheme(id); sync(); closeTheme(); } }, 'Use this theme')),
     };
-    show();
     main.inert = true;
     el.append(one.el);
     sizes.observe(pages);
@@ -195,7 +169,7 @@ export function themeScreen(back) {
     opened() {
       sync();
       sizes.observe(list);
-      const { card } = cards.get(document.documentElement.dataset.scheme) ?? cards.get(getSchemeChoice().day);
+      const card = cards.get(schemeInUse());
       list.scrollTop = card.offsetTop - (list.clientHeight - card.offsetHeight) / 2;
       card.focus({ preventScroll: true });
     },

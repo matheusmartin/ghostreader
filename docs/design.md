@@ -34,8 +34,9 @@ one base colour for each theme: its page colour if the page is colourful, else i
 green gives green pages and dark pages with a green accent. Each three themes, one row on a phone, run
 from light to dark. The strip at the top is the same rainbow, blended; it and the list move together.
 
-A tap on a theme shows three larger pages, and three choices: always, by day (the device in light
-mode) or by night (dark mode). The default is Paper by day and Dusk by night.
+A tap on a theme shows three larger pages and one button, "Use this theme". The app then always uses
+it, in light and in dark mode. Until a theme is picked, the app uses Paper, or Dusk when the device is
+in dark mode.
 
 Where the colours come from:
 
