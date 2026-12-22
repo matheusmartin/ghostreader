@@ -1,5 +1,5 @@
 // "Theme": one round swatch per theme, drawn in that theme's own colours, in rainbow order. The list
-// scrolls in its own box, so the sections below it (a book's contents) stay near.
+// scrolls in its own box, which opens at the chosen theme.
 
 import { h } from '../lib/dom.js';
 import { SCHEMES, getSchemeChoice, setSchemeChoice } from '../lib/scheme.js';
