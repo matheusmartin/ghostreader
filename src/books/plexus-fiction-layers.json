@@ -1,0 +1,437 @@
+{
+  "format": 1,
+  "id": "plexus-fiction-layers",
+  "guide": "plexus-fiction",
+  "style": "layers",
+  "type": "fiction",
+  "title": "Plexus",
+  "author": "Henry Miller",
+  "year": 1953,
+  "edition": "Penguin Classics, 2015",
+  "source": {
+    "kind": "book-file",
+    "file": "EPUB",
+    "written": "2026-12-22",
+    "skill": "3.1.0",
+    "effort": "full"
+  },
+  "parts": [
+    {
+      "id": "book",
+      "chapters": [
+        {
+          "id": "ch1",
+          "number": "01",
+          "title": "Chapter 1",
+          "length": 13397,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "A borrowed home with Mona gives Henry the calm to believe that he can write."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "A home on credit",
+                  "text": "The rent is twice their plan, so Mona gets $300 from an admirer and Henry buys furniture on credit. He knows it cannot last."
+                },
+                {
+                  "title": "A job he neglects",
+                  "text": "Henry thinks only of writing and misses more and more work. Mona tells him to write and leave the money to her, but he has not quit."
+                },
+                {
+                  "title": "A secret named",
+                  "text": "A synagogue song makes Mona cry, so Henry says he knows she is Jewish. She refuses his offer to convert and bans the subject."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry become a writer in his life with Mona?",
+              "groups": [
+                {
+                  "items": [
+                    "Henry and Mona start again in Brooklyn",
+                    "Mona borrows and tells him to write"
+                  ]
+                }
+              ],
+              "key": "He is sure he will write, with little to show"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "Crazy George"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Nahoum Yood"
+                },
+                {
+                  "name": "Dave Olinski"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{In spring} Henry and Mona look for a flat in [Brooklyn Heights], away from everyone they know. They take a splendid one at twice the rent they planned.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{While Mona rehearses}, Henry buys furniture on credit at [a Fulton Street store]. Dolores, the buyer who serves him, doubts that they can pay.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One night} Ulric, a painter friend, brings a map of Paris to [the flat]. A librarian's talk has already made Henry drunk on Europe, and he misses work the next day.",
+                  "with": [
+                    "Ulric",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One evening} on [Second Avenue], Henry studies a portrait of Dostoievsky, hoping to learn his secret. Nahoum Yood, a Yiddish writer, praises Hamsun's Mysteries to him and Mona.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Nahoum Yood"
+                  ]
+                },
+                {
+                  "text": "{Later that evening}, in [a cellar on Hester Street], Henry leads on Olinski, a former messenger selling insurance. Olinski is thrown out, and Mona calls Henry cruel.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Nahoum Yood",
+                    "Dave Olinski"
+                  ]
+                },
+                {
+                  "text": "{One Saturday afternoon} Henry finds Crazy George, a street preacher he taunted as a boy, at tea with Mona in [the flat]. George leaves his Bible behind.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Crazy George"
+                  ]
+                },
+                {
+                  "text": "{At dusk that day}, near [Borough Hall], a synagogue song makes Mona cry. Henry says he knows she is Jewish and offers to become a Jew; she refuses.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That night}, with Mona out, Henry reads of Naomi, who asks to be called Mara, once Mona's name. In [the empty rear apartment] he feels certain how one becomes a writer.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Mona has dreamed of such a flat, so the couple take it, though it is beyond their means",
+                "Henry thinks only of writing, so he neglects the job that pays him, and Mona encourages it",
+                "He expects the nest to end and a writer's life to leave him begging",
+                "A song exposes Mona's secret; Ruth shows him she dropped her people and a name she never understood",
+                "Alone and calm, he is sure he must first become a sensitive instrument, and that he will write"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "In spring Henry and Mona look in Brooklyn Heights for a new life, away from Kronski and Arthur Raymond. They take a costly flat because Mona has dreamed of such a place. A room clerk, her admirer, gives the money. Henry takes furniture on instalments from Dolores, who distrusts him, partly because he means to stop paying alimony. When he doubts, Mona gives him courage.",
+                "The first months are happy. Henry thinks only of writing. He has lost interest in his job, and invents colds to enjoy days off. Mona encourages him and promises money, but he does not resign.",
+                "One evening Henry stands before Dostoievsky's portrait as if in prayer. Nahoum Yood, who has met them there, takes them to a cellar. Henry leads on Dave Olinski, who sells insurance, until a quarrel gets Olinski thrown out. Henry imagines himself, once he writes, begging and more helpless than the area's immigrants.",
+                "One Saturday Mona brings home Crazy George, whose free life and joyful mission Henry admires. He forgets his Bible. That evening a cantor's song from a radio shop makes Mona cry. Henry says he knows she is Jewish, and offers to become a Jew. She laughs and forbids the subject.",
+                "At home Henry reads in George's Bible that each man once did what he thought right, to him the secret of a happy society. In Ruth he finds Mara, once Mona's name. She is out. In the empty apartment behind the flat he sees that a writer must first make himself a sensitive instrument, much as Ulric holds that work reflects a whole life. Most people he knows take him for a writer, for his odd behaviour and passion for language, though he has little to prove it. A great passage, he reflects, fills him so much that he must stop and walk; in it he meets himself."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Employment manager and narrator; settles in Brooklyn Heights, neglects his job and dreams of writing"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife, at the theatre; finds the money, urges him to write and will not discuss her origins"
+                },
+                {
+                  "name": "The landlords",
+                  "text": "A Southern couple who rent them the flat, charmed by Henry's position"
+                },
+                {
+                  "name": "The room clerk",
+                  "text": "Mona's pale young admirer at the Broztell; gives her $300, a dress and shoes"
+                },
+                {
+                  "name": "Dolores",
+                  "text": "Store buyer; sells Henry the furniture on credit and fears for herself if he does not pay"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; sketches the old streets and blames his failures on his whole way of living"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Acquaintance they avoid; unlike Ulric, he cares for nothing he owns"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Acquaintance they avoid; he knows Nahoum Yood and Mannie Hirsch"
+                },
+                {
+                  "name": "The librarian",
+                  "text": "Works at the Montague Street Library; brings rare books and tells Henry about Europe"
+                },
+                {
+                  "name": "Nahoum Yood",
+                  "text": "Yiddish writer; praises Hamsun's Mysteries and makes a street crowd laugh with a fable"
+                },
+                {
+                  "name": "Dave Olinski",
+                  "text": "Former messenger, disliked in every office; tries to sell Henry insurance and is thrown out"
+                },
+                {
+                  "name": "Mannie Hirsch",
+                  "text": "Lawyer mad about Scriabin; draws animals on Olinski's papers"
+                },
+                {
+                  "name": "Crazy George",
+                  "text": "George Denton, preacher with a wagon; blesses the couple and leaves his Bible"
+                },
+                {
+                  "name": "Al Burger",
+                  "text": "Remembered: boyhood friend of Sackett Street who taught Henry to swim and wrestle"
+                },
+                {
+                  "name": "Frank Schofield",
+                  "text": "Remembered: warm, trusting friend from the same street, long dead"
+                },
+                {
+                  "name": "O'Rourke",
+                  "text": "Remembered: detective who explored the East Side with Henry at midnight"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Remembered: old friend to whom Henry meant to lend a novel, Sanine, about 15 years ago"
+                },
+                {
+                  "name": "Dr Dawson",
+                  "text": "Remembered: old Presbyterian minister whose Bible readings stay in Henry's ear"
+                },
+                {
+                  "name": "Henry's grandfather",
+                  "text": "Remembered: sewed coats while Henry, as a boy, read aloud to him"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "New life",
+                  "text": "The couple's fresh start, free of intrusions from the outside world"
+                },
+                {
+                  "name": "The love nest",
+                  "text": "Their calm, bare flat, which Henry calls Japanese and knows will not last"
+                },
+                {
+                  "name": "Harmless admirers",
+                  "text": "The men who give Mona money; she says none would ask her for a night"
+                },
+                {
+                  "name": "Stolen holidays",
+                  "text": "Days off that Henry takes with a false cold, the kind he enjoys most"
+                },
+                {
+                  "name": "The instrument",
+                  "text": "What a person must make of himself before he can make music, that is, write"
+                },
+                {
+                  "name": "Reading as creation",
+                  "text": "A great passage in which the reader meets himself, more alone and yet joined to the world"
+                },
+                {
+                  "name": "Mara",
+                  "text": "Mona's earlier name; the bitter name that Naomi asks for in the Book of Ruth"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A night in the last days of summer, in the empty apartment behind the couple's flat in Brooklyn Heights."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, the employment manager who wants to write, is alone. Mona, his wife, has gone out, and he does not know where."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to write, though he expects to be poor. Mona wants him to write and leave the money to her."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mona refused to speak of being Jewish. Alone, Henry thinks of her old name, Mara, and feels certain how one becomes a writer."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Job and writing",
+                  "text": "Will Henry give up his job in order to write?"
+                },
+                {
+                  "name": "Money",
+                  "text": "How long can Mona's borrowing pay for the flat?"
+                },
+                {
+                  "name": "Mona's past",
+                  "text": "Will Mona ever speak openly about her people?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "number": "02",
+          "title": "Chapter 2",
+          "length": 16521
+        },
+        {
+          "id": "ch3",
+          "number": "03",
+          "title": "Chapter 3",
+          "length": 21075
+        },
+        {
+          "id": "ch4",
+          "number": "04",
+          "title": "Chapter 4",
+          "length": 10898
+        },
+        {
+          "id": "ch5",
+          "number": "05",
+          "title": "Chapter 5",
+          "length": 15406
+        },
+        {
+          "id": "ch6",
+          "number": "06",
+          "title": "Chapter 6",
+          "length": 18791
+        },
+        {
+          "id": "ch7",
+          "number": "07",
+          "title": "Chapter 7",
+          "length": 15570
+        },
+        {
+          "id": "ch8",
+          "number": "08",
+          "title": "Chapter 8",
+          "length": 14163
+        },
+        {
+          "id": "ch9",
+          "number": "09",
+          "title": "Chapter 9",
+          "length": 10759
+        },
+        {
+          "id": "ch10",
+          "number": "10",
+          "title": "Chapter 10",
+          "length": 10871
+        },
+        {
+          "id": "ch11",
+          "number": "11",
+          "title": "Chapter 11",
+          "length": 19333
+        },
+        {
+          "id": "ch12",
+          "number": "12",
+          "title": "Chapter 12",
+          "length": 8455
+        },
+        {
+          "id": "ch13",
+          "number": "13",
+          "title": "Chapter 13",
+          "length": 9818
+        },
+        {
+          "id": "ch14",
+          "number": "14",
+          "title": "Chapter 14",
+          "length": 5779
+        },
+        {
+          "id": "ch15",
+          "number": "15",
+          "title": "Chapter 15",
+          "length": 13234
+        },
+        {
+          "id": "ch16",
+          "number": "16",
+          "title": "Chapter 16",
+          "length": 10612
+        },
+        {
+          "id": "ch17",
+          "number": "17",
+          "title": "Chapter 17",
+          "length": 8220
+        }
+      ]
+    }
+  ]
+}
