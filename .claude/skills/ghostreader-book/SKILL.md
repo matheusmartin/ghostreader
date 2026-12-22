@@ -1,8 +1,8 @@
 ---
 name: ghostreader-book
-description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A True story, Ideas or How-to guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - scenes, timelines, mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a Fiction guide is four files, one per style (Map, Recap, Recall, Layers). Takes an effort level (light, standard or full) for how much detail and cost. Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Four types - Fiction (an invented story), True story (memoir, biography, narrative history), Ideas (a book of claims, such as science, economics or philosophy) and How-to (self-help, methods, practical skills). Reads the book from an EPUB, PDF, text, Markdown or HTML file, or from summaries when no file is given. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, true story, memoir, biography, self-help or how-to book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
+description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A True story, Ideas or How-to guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - scenes, timelines, mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a Fiction guide is four files, one per style (Map, Recap, Recall, Layers). Takes an effort level (light, standard or full) for how much detail and cost. Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Four types - Fiction (an invented story), True story (memoir, biography, narrative history), Ideas (a book of claims, such as science, economics or philosophy) and How-to (self-help, methods, practical skills). Reads the book from an EPUB, PDF, text, Markdown or HTML file, which is required; the title, author, edition and chapters come from it. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, true story, memoir, biography, self-help or how-to book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
 metadata:
-  version: "2.3.1"
+  version: "3.0.0"
 compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium for the screen check and the PDF). Python 3.9+ for the book extractor, the checks and maps; PDF books also need poppler-utils (pdftotext) or the pypdf package.
 ---
 
@@ -10,18 +10,17 @@ compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium
 
 ## Inputs
 
-**Required: the book.** Give its **title** or its **file**; everything else has a default.
+**Required: the book file.** Everything else is optional.
 
 | Input | Needed? | Values | When it is missing |
 |---|---|---|---|
-| **Title** | Required, unless the file gives it | the book's title | Take it from the file. No file: ask |
-| **Book file** | Strongly recommended | EPUB, PDF, TXT, MD or HTML | Say that the guide will come from summaries: less exact, no recall test |
+| **Book file** | **Required** | EPUB, PDF, TXT, MD or HTML | Ask for it, and do not start |
 | **Type** | Optional | `Fiction`, `True story`, `Ideas`, `How-to` | Take it from the book; ask only when it is not plain |
 | **Effort** | Optional | `light`, `standard`, `full` (below) | `full` |
-| **Up to** | Optional | a chapter or part | The whole book |
 | **Chapters** | Optional, for an existing guide | the chapters to add or write again: `7–12` | All of them |
-| **Author** | Optional | the author's name | Take it from the file; ask when two books have the title |
-| **Edition** | Optional | `Penguin Classics, 2003` | Take it from the file, or leave it out |
+
+**Taken from the file, never asked for as inputs** (step 2): the title, the subtitle, the author,
+the edition, and the parts and chapters. A guide covers the whole book.
 
 **Effort** in short (`references/effort.md` has every setting):
 
@@ -37,62 +36,61 @@ The user can change one setting of a level: "standard, but one read".
 
 More requests, from short to detailed: "Example prompts", below.
 
-**Before the work starts**, say in one line which inputs you use and which are defaults, then go on
-without waiting: "Sapiens · Ideas · effort full (default) · whole book · from the EPUB". Ask only when the book is
-not known, its type is not plain, or two books match. Ask once, with this block (also when the user
-asks how to use the skill):
+**Before the work starts**, extract the text (step 2), then say in one line what you found and which
+inputs are defaults, and go on without waiting: "Sapiens, by Yuval Noah Harari · 20 chapters ·
+Ideas · effort full (default)". Ask only when there is no book file or the type is not plain. Ask
+once, with this block (also when the user asks how to use the skill):
 
 ```
 Ghostreader book
-Title:    Pride and Prejudice                    (required, or the book file)
-File:     EPUB, PDF, TXT, MD or HTML             (strongly recommended)
+File:     EPUB, PDF, TXT, MD or HTML             (required)
 Type:     Fiction | True story | Ideas | How-to  (optional: taken from the book)
 Effort:   light | standard | full                (optional: full)
-Up to:    Chapter 6                              (optional: the whole book)
 Chapters: 7–12                                   (optional: for an existing guide)
-Author:   Jane Austen                            (optional)
-Edition:  Penguin Classics, 2003                 (optional: shown on the cover)
 ```
 
+- **No book file**, only a title: ask for the file. Never write a guide from summaries, from the web
+  or from memory. This holds for an existing guide too: its text is not kept in the repository.
 - **Type**: a novel is Fiction, a memoir or biography is True story, a book with a thesis is Ideas,
   a book of advice or method is How-to. For a book that fits two, use `docs/content-format.md`
   (Books that fit two types).
 - **Effort in other words**: "quick" or "cheap" is `light`; "thorough" or "in depth" is `full`. The
   user's own setting wins over the level's. Never drop the claim check or the recall test.
-- **Up to** takes a chapter or part name. For a page number or a percentage, ask which chapter.
+- **"Up to Chapter 6"** is not an input: say that the guide covers the whole book, and that no
+  chapter tells what happens after it. To write only some chapters now, see "Try, stop and continue".
 - **An existing guide** ("update", "regenerate", "add chapters 7–12"): read its frame first and keep
   its ids, so links to screens keep working. Keep its effort (`source.effort`; none: `full`) unless
-  the user names another.
+  the user names another. An older guide with `upTo` keeps it until its last chapter is written; then
+  remove it.
 - **Highlights or notes**: the app holds the book's content only, no personal data. Say so in one
   line and continue without them.
 
 ## Example prompts
 
-Write in plain words, in any order. A prompt has up to four parts; only the book is required:
+Write in plain words, in any order. A prompt has up to four parts; only the book file is required:
 
 ```
-<what to do>   <the book>             <how much>             <settings>
-Add            Sapiens (+ the file)   up to Chapter 6        standard, 4 diagrams at most
-Update         the Nexus guide        chapters 5 and 6       full
+<what to do>   <the book file>   <which chapters>    <settings>
+Add            sapiens.epub                          standard, 4 diagrams at most
+Update Nexus   nexus.epub        chapters 5 and 6    full
 ```
 
-`/ghostreader-book` before the prompt starts the skill by name; without it, naming the book and the
-task is enough. Attach the book file to the same message.
+`/ghostreader-book` before the prompt starts the skill by name; without it, the task and the file
+are enough. Attach the book file to the same message; name the book if you like, but the title and
+the author come from the file.
 
 ### A new guide
 
 | Prompt | What the skill does |
 |---|---|
-| "Add this book." + `educated.epub` | Title and author from the file; True story; `full`; the whole book |
+| "Add this book." + `educated.epub` | Title, author, edition and chapters from the file; True story; `full` |
 | "Add Sapiens, light." + the file | Ideas; one read and at most 3 diagrams for each chapter; no PDF-only detail |
 | "Add Atomic Habits as How-to, standard." + the file | The type is given, so it is not worked out from the book |
-| "Add Emma up to Chapter 6. I have not read further." + the file | Fiction, four files; chapters after 6 are never read, so nothing is given away |
-| "Add Part I of Thinking, Fast and Slow." + the file | Ideas; up to the last chapter of Part I |
-| "Add Sapiens. I have no file." | From summaries: it says that this is less exact, and runs no recall test |
+| "Add Emma. I am still reading it." + the file | Fiction, four files; no chapter gives away what comes after it |
 
 ### Your own settings
 
-Name a level, then what to change (`references/effort.md`):
+Attach the file, name a level, then what to change (`references/effort.md`):
 
 | Prompt | Effort line in the plan |
 |---|---|
@@ -120,21 +118,20 @@ Name a level, then what to change (`references/effort.md`):
 
 ```
 Add this book to Ghostreader.
-Title:   Thinking, Fast and Slow
+File:    thinking-fast-and-slow.epub (attached)
 Type:    Ideas
 Effort:  standard, 5 diagrams at most
-Up to:   Chapter 9
 ```
 
 ### Prompts to avoid
 
 | Prompt | Problem | Better |
 |---|---|---|
-| "Summarise my book." with no title and no file | The book is not known, so the skill must ask | "Add Emma, standard." + the file |
-| "Add Emma up to page 120." | Page numbers differ between editions | "Add Emma up to Chapter 14." |
-| "Add Sapiens and skip the checks to save cost." | The claim check always runs | "Add Sapiens, light." |
-| "Add Sapiens with what critics say about it." | A guide holds the book's content only | "Add Sapiens." |
-| "What is Emma about?" | A question for the chat: it makes no guide | "Add Emma, light." |
+| "Add Emma." with no file | The file is required, so the skill must ask | "Add Emma." + the file |
+| "Add Emma up to Chapter 14." + the file | A guide covers the whole book | "Add Emma. Do chapters 1–14, then stop." + the file |
+| "Add Sapiens and skip the checks to save cost." | The claim check always runs | "Add Sapiens, light." + the file |
+| "Add Sapiens with what critics say about it." | A guide holds the book's content only | "Add Sapiens." + the file |
+| "What is Emma about?" | A question for the chat: it makes no guide | "Add Emma, light." + the file |
 
 ## Overview
 
@@ -187,7 +184,6 @@ Principles:
 | PDF-only block | `only: "pdf"`: detail for the PDF, with looser limits |
 | resume screens | "Where it stands" and "Still open", the last two screens of every chapter |
 | effort | the "Effort" input, `light`, `standard` or `full`: reads, diagrams, PDF detail and thinking for each chapter (`references/effort.md`) |
-| limit | the "Up to" input: the last chapter covered (`upTo`) |
 | anchor | where a fact is in the extracted text: `005 p12` = file 005, paragraph 12 |
 | must carry | the 5–8 facts of a chapter a returning reader needs most, each with a test question |
 | ledger | the state at each chapter's end: people's places, goals, relations and knowledge (Fiction, True story); what is established, open, answered or promised (Ideas, How-to), and the goal and steps (How-to) |
@@ -199,17 +195,17 @@ finished.
 
 ```mermaid
 flowchart TD
-    A["1 · Inputs<br/>title or file, type, effort, up to"] --> R["2 · Rules<br/>rules.py main"]
-    R --> F{"Book file?"}
-    F -->|yes| X["3 · Extract the text<br/>extract_book.py"]
-    F -->|no| U["3 · Gather summaries<br/>chapter by chapter"]
-    X --> P["4 · Plan<br/>parts, chapters, effort settings"]
-    U --> P
+    A["1 · Inputs<br/>book file, type, effort"] --> F{"Book file?"}
+    F -->|no| Q["Ask for the file"]
+    Q --> F
+    F -->|yes| X["2 · Extract the text, title,<br/>author, edition, chapters<br/>extract_book.py"]
+    X --> R["3 · Rules for the type<br/>rules.py main"]
+    R --> P["4 · Plan<br/>parts, chapters, effort settings"]
     P --> L["5–7 · One chapter<br/>read, write, check, fix"]
     L --> M{"More chapters?"}
     M -->|yes| L
     M -->|no| V["8 · Check the whole book<br/>names, validate, screens, PDF"]
-    V --> T{"Recall test<br/>80% or more?<br/>(needs the book file)"}
+    V --> T{"Recall test<br/>80% or more?"}
     T -->|no| G["Carry the missed facts"]
     G --> V
     T -->|yes| D["9 · Deliver<br/>commit the src/books/ files"]
@@ -232,10 +228,10 @@ flowchart TD
 Copy this checklist into the task list and tick it off:
 
 ```
-- [ ] 1 Inputs: title or file, type, effort, up to, chapters; tell the user the inputs in one line
-- [ ] 2 Read the rules for the main session: rules.py main --type <type>
-- [ ] 3 Text: extract the book file into work/<guide>/source (or gather summaries); with a
-        limit, move the files after it to work/<guide>/after-limit/
+- [ ] 1 Inputs: the book file (required), type, effort, chapters
+- [ ] 2 Text: extract the book file into work/<guide>/source; title, subtitle, author and edition
+        from meta.json and the front matter; tell the user what you found in one line
+- [ ] 3 Read the rules for the main session: rules.py main --type <type>
 - [ ] 4 Plan: id, the book's own parts and chapters (real titles and word counts), concept
         inventory; Fiction, True story: the cast; work/<guide>/plan.md
         with the effort settings
@@ -255,20 +251,9 @@ Copy this checklist into the task list and tick it off:
 - [ ] 9 Deliver: commit the guide's src/books/ files only (one, or four with styles); final message
 ```
 
-**2 · Rules.** Load only the rules this step and this type need. The chapter agents load theirs
-(`rules.py chapter`), so do not read the reference files here as well:
-
-```bash
-python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
-```
-
-**One chapter, one agent.** Do steps 5 to 7 for one chapter, then for the next, as
-`references/chapter-agents.md` says: a chapter agent does steps 5 and 6, a fresh agent checks,
-the chapter agent fixes. The main session never reads a chapter's text: every later request would
-pay for it again. Stop only between chapters.
-
-**3 · Text.** Put the book file in `work/<guide>/` (the folder is in `.gitignore`: book text must
-never be committed, the repository is public). Then run, from the repository root:
+**2 · Text.** Put the book file in `work/<guide>/`, named after the book for now; step 4 sets
+the id, so rename the folder then. The folder is in `.gitignore`: book text must never be committed,
+the repository is public. Then run, from the repository root:
 
 ```bash
 python3 -I .claude/skills/ghostreader-book/scripts/extract_book.py work/<guide>/book.epub --out work/<guide>/source
@@ -280,16 +265,29 @@ the kinds (front, part, body, back), merge or skip what is not the author's own 
 editor's preface, the licence, illustration lists), and note each chapter's word count for
 `length`. PDF without bookmarks: find the heading pattern (`grep -n "CHAPTER"
 work/<guide>/source/*.txt`), then run again with `--split '^CHAPTER [0-9IVXLC]+'`. A DRM-protected
-EPUB or a scanned PDF stops with a message: ask for another copy, or continue from summaries.
+EPUB or a scanned PDF stops with a message: ask for another copy.
 
-**With a limit**, the spoiler gate: move every text file after the limit into
-`work/<guide>/after-limit/` now, before anyone reads the text (`references/content-rules.md`).
+**Title, subtitle, author, edition.** Read `meta.json`, then the front matter (the files of kind
+`front`: title page, copyright page; a PDF or text without sections: its first paragraphs). A file's
+metadata is often wrong or untidy, so when they differ, the title page wins for the title, the
+subtitle and the author, and the copyright page for the edition (publisher and year, "Penguin Classics, 2003") and
+the year of first publication (`year`). Use the title as the book prints it, without "(Kindle Edition)" or a series
+name. Leave out a subtitle, an edition or a year the file does not give. Only when the file gives
+no title or no author, ask the user for that one thing; never guess it from the file's name.
 
-No book file: confirm the table of contents (names, order, parts) from a reliable source, then use
-chapter-by-chapter summaries for the content, under the stricter rules of
-`references/content-rules.md` (Summaries). Set `"source": {"kind": "summaries"}`. Tell the user
-in the final message, and for Fiction and True story, tell them before you start: summaries miss and misplace
-scenes. The fact-sheet, names and recall checks need the book's text, so they do not run.
+**Type.** The user's, or else what the front matter and the contents list show (Inputs, above).
+
+**3 · Rules.** Load only the rules this step and this type need. The chapter agents load theirs
+(`rules.py chapter`), so do not read the reference files here as well:
+
+```bash
+python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
+```
+
+**One chapter, one agent.** Do steps 5 to 7 for one chapter, then for the next, as
+`references/chapter-agents.md` says: a chapter agent does steps 5 and 6, a fresh agent checks,
+the chapter agent fixes. The main session never reads a chapter's text: every later request would
+pay for it again. Stop only between chapters.
 
 **4 · Plan.** Decide before writing:
 - **guide id**: title and type in lower case with hyphens: `pride-and-prejudice-fiction`,
@@ -299,7 +297,7 @@ scenes. The fact-sheet, names and recall checks need the book's text, so they do
   `<guide>-recall.json` and `<guide>-layers.json`, each with `"guide"` and `"style"`.
 - **Parts and chapters** from `toc.json`: every chapter of the book, in order, with its real
   title (untitled: "Chapter 7"), number and `length` (its word count; all chapters or none). Part
-  titles are kickers, not pages. Chapters after the limit are listed without screens.
+  titles are kickers, not pages.
 - **Only the book's own parts, chapters and sections.** A prologue, preface, introduction,
   epilogue, conclusion or appendix is in the guide only if the book's contents list has it, under
   the book's name for it. Never add one, never turn the first chapter into an "Introduction", and
@@ -475,17 +473,14 @@ again.
 **9 · Deliver.** Commit only the guide's files in `src/books/` (`<guide>.json`, or the four
 `<guide>-<style>.json`) and app changes the user asked for; never `work/`. Then write:
 1. One line: the guide, its type, its effort level, what it covers, how many chapters and screens.
-2. Based on the book file (its format) or on summaries; chapters skipped and why; maps.
+2. The book file's format; the title, author and edition taken from it; chapters skipped and why; maps.
 3. Checks: validate, screen check, PDF, names check and the blind recall scores.
-4. Sources: "the book file", or the pages used to learn the book's content.
 
 ## Rules in short
 
 - Book content only; confirmed details only; when in doubt, leave it out
   (`references/content-rules.md`).
 - No quotations from the book: paraphrase. No opinions, ratings or outside facts.
-- With a limit: nothing from after it, on any screen, in any name or label; the files after it
-  are moved out before anyone reads.
 - The resume rule: every chapter ends with "Where it stands" (four fixed parts) and "Still open";
   no screen tells the reader about a later chapter.
 - Causes, not sequences ("because", "so"; never "and then"). A role with every name. The same name
@@ -563,14 +558,14 @@ again.
   `only: "pdf"` version.
 - Inventing a chapter title, a year, a place or a number → leave it out (`check_guide.py names`
   finds most of them).
-- A cast role or relation label that gives away the ending, or "eventually" with a limit.
+- A cast role or relation label that gives away the ending, or a word that hints at it ("eventually").
 - Committing `work/` or quoting the book: the repository and the site are public.
 
 ## Reference files
 
 | File | Read when |
 |---|---|
-| `scripts/rules.py` | step 2 (`--help`): prints the rules below for one step and one type |
+| `scripts/rules.py` | step 3 (`--help`): prints the rules below for one step and one type |
 | `references/effort.md` | steps 1, 4, 5 and 6: the settings of each effort level and how to apply them |
 | `references/chapter-agents.md` | steps 5–7: the agents for each chapter, their prompts, how to stop and continue |
 | `docs/content-format.md` | steps 4 and 6: every screen and chart type, with its JSON fields |
@@ -581,8 +576,8 @@ again.
 | `references/verify.md` | steps 5, 7 and 8: the checks, the fresh-eyes review and the blind recall test |
 | `scripts/build_styles.py` | step 6b (Fiction): builds the Recap, Recall and Layers files from the Map file and styles.json |
 | `scripts/check_guide.py` | steps 5, 7 and 8 (`--help`): facts, names, text, test |
-| `references/content-rules.md` | step 2: book content only, accuracy, spoilers, summaries mode, copyright |
+| `references/content-rules.md` | step 3: book content only, accuracy, spoilers, copyright |
 | `references/writing-style.md` | step 6: The Economist style, short form |
-| `scripts/extract_book.py` | step 3 (`--help`) |
+| `scripts/extract_book.py` | step 2 (`--help`) |
 | `scripts/map.py` | a map of real places (`--help`; data in `assets/geo/`, Natural Earth, public domain) |
 | `src/model/lint.js` | the exact limits the validator applies |

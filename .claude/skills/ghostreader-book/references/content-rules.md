@@ -10,10 +10,11 @@ who's who, story threads, "the book in one page" or "where you stopped").
 - Never add, mention or rely on information from outside the book, even when it is true:
   background, history, dates, numbers, people or places the book does not mention, the author's
   life, reviews, reception, sales, adaptations, comparisons with other books.
-- Summaries and study guides may be used only to learn what the book says (summaries mode, below).
-  Ignore their background, context and analysis sections.
+- The book file is the only source: no summaries, study guides or web pages, and nothing from the
+  model's own memory of the book. For a famous book that memory leaks in: delete every claim without
+  an anchor.
 - Takeaways and "why it matters" lines rest on what the book says or shows.
-- Only exceptions: the year of first publication (`year`); map outlines and place positions (map
+- Only exceptions: map outlines and place positions (map
   captions say so).
 
 ## Accuracy
@@ -53,25 +54,10 @@ order**; summaries also leave out key events and give too much weight to the end
 - No icons, emoji, photos, clip art, book covers or logos: only the app's shapes, lines and text.
 - No personal data: no highlights, notes, ratings or reading progress. The book only.
 
-## Limit ("Up to")
+## Spoilers
 
-- Screens only up to and including the limit (front matter before it included, back matter
-  excluded). Later chapters are listed in the book file without screens: the app shows them as
-  "not in this guide yet", with their number only.
-- **The spoiler gate.** After extraction, move every text file after the limit out of `source/`
-  into `work/<guide>/after-limit/`, so no writer or verifier can read it. `check_guide.py names`
-  then reports any name or number the book has not given by that chapter. Delete every claim
-  without an anchor: for a famous book, the model's own memory of the plot leaks in.
-- With summaries, use only chapter-level sources for the included chapters. Ignore later events
-  if a source mentions them.
-- Cast roles and relations: as known at the limit.
-- No words that hint at later events ("eventually", "will turn out", "in the end"). The validator
-  reports the common ones; time marks inside a chapter ("{Later that night}") are fine.
-
-## Spoilers in normal mode
-
-Cast roles and relations never reveal twists, deaths, secret identities or the
-ending, even for a whole-book guide: the reader may not have finished. Chapter screens may tell
+A guide covers the whole book, but cast roles and relations never reveal twists, deaths, secret
+identities or the ending: the reader may not have finished. Chapter screens may tell
 what happens in that chapter, and in the chapters before it, never after it (the resume rule:
 the reader opens the last chapter they read).
 
@@ -82,18 +68,10 @@ the reader opens the last chapter they read).
   the book answers later stays open until that chapter.
 - "Where it stops" and "Before this chapter" never say what the next chapter does, unless the
   book itself announces it (an author's bridge: "the next part looks at computers").
-
-## Summaries mode (no book file)
-
-- Confirm the table of contents (chapter names, order, parts) from a publisher page, library
-  record or detailed chapter-by-chapter summary. Never invent a chapter title.
-- Use chapter-by-chapter summaries for the content; send independent searches in one turn; keep
-  the URLs for the final message.
-- A detail that a source does not clearly attribute to the book (a year, a place, a study guide's
-  own interpretation) is left out. A detail found in only one source is left out.
-- `length`: only real lengths (page numbers from a table of contents: next start page minus this
-  one). Otherwise leave `length` out for every chapter.
-- Set `"source": { "kind": "summaries", "written": "<date>", "skill": "<version>" }`.
+- No words that hint at later events ("eventually", "will turn out", "in the end"); time marks
+  inside a chapter ("{Later that night}") are fine.
+- Each chapter's agent reads that chapter only, and `check_guide.py names` reports a name or number
+  the book has not given by then.
 
 ## Copyright and the public site
 

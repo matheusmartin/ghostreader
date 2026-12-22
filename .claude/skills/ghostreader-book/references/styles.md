@@ -83,7 +83,7 @@ here only after the source is checked.
 No style adds a chapter of its own: every file has exactly the book's parts and chapters. What
 helps a reader resume sits inside the chapters: "Where it stands" and "Still open" at the end of
 each, Recap's "Before this chapter", Recall's "Try to remember", Layers' "The argument so far".
-With a limit (`upTo`), nothing in any chapter looks past the limit.
+Nothing in any chapter looks past that chapter.
 
 ## Map
 

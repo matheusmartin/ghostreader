@@ -129,9 +129,8 @@ Settings → Pages → Build and deployment and set Source to **GitHub Actions**
 
 ## Add a book
 
-Ask Claude Code in this repository, for example "Add Pride and Prejudice up to
-Chapter 6" with the book file attached. Only the title or the file is
-required. Add an effort level to choose detail against cost: `light`, `standard` or `full` (the
+Ask Claude Code in this repository, for example "Add this book" with the book file attached. The file is
+required; the title, author, edition and chapters come from it. Add an effort level to choose detail against cost: `light`, `standard` or `full` (the
 default), for example "Add Sapiens, light"; every level checks every claim. The **ghostreader-book** skill
 (`.claude/skills/ghostreader-book/`) does the work. The main session keeps only the plan; each chapter gets its own agent to write it
 and a fresh one to check it, so no session holds the whole book:

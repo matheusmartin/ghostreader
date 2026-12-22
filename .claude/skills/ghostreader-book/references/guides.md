@@ -109,7 +109,7 @@ Short-story collections: one chapter per story. Plays: one chapter per act.
 ## True story, Ideas and How-to: the five sections
 
 **Purpose:** a summary to come back to, during the book or after it: the same five sections in
-every chapter, in the book's order. The whole book, or up to the limit (`upTo`). **One file, no styles:**
+every chapter, in the book's order. The whole book. **One file, no styles:**
 `src/books/<guide>.json`, without `"guide"` or `"style"`; the chapter opener lists the five
 sections, so a reader can jump to the one they need.
 

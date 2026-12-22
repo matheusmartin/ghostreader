@@ -18,8 +18,6 @@ needs a detail, it searches for that line or asks the chapter's agent.
   checker always gets the session's. A small checker misses real faults.
 - **One chapter at a time, in the book's order.** A chapter needs the final ledger and concept
   names of the chapters before it. Start the next one only when this one is checked and fixed.
-- **Summaries mode** (no book file): give the agent the summaries of its chapter in place of the
-  source files, and leave out `facts` and `names`, which need the book's text.
 - **No agents available:** do the same steps in the main session, chapter by chapter.
 
 ## Files that carry the book between agents
@@ -28,7 +26,7 @@ All in `work/<guide>/`. They keep names, concepts and the argument the same from
 
 - `plan.md` (main session, step 4): the type; the effort line (`references/effort.md`); the book's question or goal, word for word; the
   parts and chapters with their ids and source files; for Fiction, the point of each part (also in
-  `styles.json`, with the book's question); the cast with one role each; the limit; the
+  `styles.json`, with the book's question); the cast with one role each; the
   `--split` pattern when one was used.
 - `concepts.md` (each chapter agent adds to it): the concept inventory, with the exact name, the
   chapter that introduces it, its weight, and for a core concept the chart kind and labels that

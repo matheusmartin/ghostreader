@@ -256,7 +256,6 @@ The diagrams come from the relations: `references/visuals.md`, "From relations t
   of every chapter and style; a later chart that shows it again uses the same chart kind and the
   same labels for its members (the three kinds of reality are always "Objective", "Subjective" and
   "Intersubjective", in the same order). A cue the reader learned must work again.
-- With a limit (`upTo`): only concepts introduced up to the limit.
 
 ## Check it (step 7)
 
