@@ -31,7 +31,7 @@
               "text": "Henry, an employment manager who wants to write, starts a new life with his wife, Mona, in a flat they cannot afford. One night there, he feels sure how a writer is made.",
               "takeaway": {
                 "label": "Why it matters",
-                "text": "The calm that lets Henry think of writing rests on borrowed money and a job he neglects."
+                "text": "The calm that lets Henry think of writing rests on an admirer's money and a job he neglects."
               }
             },
             {
@@ -535,7 +535,641 @@
           "id": "ch2",
           "number": "02",
           "title": "Chapter 2",
-          "length": 16521
+          "length": 16521,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry quits his job without notice to write, and Mona, his wife, undertakes to keep them both. Editors reject everything, his child's grief haunts him, and he sees himself in Van Gogh.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry is free to write at last, but others pay for it: Mona with money, his child with grief."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Steve Romero",
+                  "tag": "New"
+                },
+                {
+                  "name": "Hymie",
+                  "tag": "New"
+                },
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "The old minister"
+                },
+                {
+                  "name": "The child",
+                  "tag": "New"
+                },
+                {
+                  "name": "Maude",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{One September morning}, urged on by Mona, Henry tells Hymie at [the office] that he quits. He leaves his pay behind and vows never to work for anyone again.",
+                  "with": [
+                    "Hymie",
+                    "Henry"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{At midday} in [the flat], Mona promises to find the money. She wants only that Henry become a great writer, but he must rest first.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One midwinter day} Henry finds nothing to write about at deserted [Coney Island]. He goes home blank, sleeps, and writes the article with ease next morning.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One evening} at [the French-Italian grocery], Henry and Ulric praise Italy's painters and towns so warmly that two Italians applaud. Hymie and Steve Romero keep the drinks coming.",
+                  "with": [
+                    "Steve Romero",
+                    "Hymie",
+                    "Ulric",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Towards dawn} in [the flat], Mona wakes Henry, who is sick from drink, and cleans up without complaint. He is glad that he need not go to work.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{On one visit}, in [the park], Henry's child puts her arms around him while Maude, her mother, walks near by. He breaks down in tears.",
+                  "with": [
+                    "Henry",
+                    "The child",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{One day} Henry walks around [Glendale] and his old neighbourhood, and recalls the people of his boyhood, among them his grandfather, a master tailor.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{That evening}, full of his boyhood, Henry decides to send his old minister some work, to please him. It comes back as crude; he replies with insults, and repents.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "off": [
+                    "The old minister"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Maude",
+                  "text": "The mother of Henry's child. He owes her weekly alimony, and finds her talk of prices and lessons trivial.",
+                  "tag": "New"
+                },
+                {
+                  "title": "The child",
+                  "text": "Henry's daughter with Maude. She clings to him at each visit and begs him to stay.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Hymie",
+                  "text": "The switchboard operator at Henry's old office. He thinks Henry is mad to quit, but still drinks with him.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mona",
+                  "text": "She keeps Henry, her mother and two brothers. She is jealous of his writing, and unhappy that she alone cannot make him happy."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Ulric",
+                  "note": "Painter"
+                },
+                {
+                  "name": "His friends",
+                  "note": "Evening talks"
+                },
+                {
+                  "name": "Hymie",
+                  "note": "Old office"
+                },
+                {
+                  "name": "Mona",
+                  "note": "His wife"
+                },
+                {
+                  "name": "Mona's family",
+                  "note": "Mother, brothers"
+                },
+                {
+                  "name": "Maude",
+                  "note": "Gets alimony"
+                },
+                {
+                  "name": "The child",
+                  "note": "His daughter"
+                },
+                {
+                  "name": "Old minister",
+                  "note": "Boyhood church"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Henry",
+                  "to": "Ulric",
+                  "label": "Must convince him",
+                  "arrow": true
+                },
+                {
+                  "from": "His friends",
+                  "to": "Henry",
+                  "label": "Enjoy but disagree",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Hymie",
+                  "label": "Says he quits",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Keeps him",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Mona's family",
+                  "label": "Keeps them",
+                  "arrow": true
+                },
+                {
+                  "from": "Maude",
+                  "to": "The child",
+                  "label": "Mother and child"
+                },
+                {
+                  "from": "The child",
+                  "to": "Henry",
+                  "label": "Begs him to stay",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Old minister",
+                  "label": "Insults, repents",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How the article came",
+              "start": "An article on Coney Island in winter",
+              "groups": [
+                {
+                  "label": "Struggle",
+                  "items": [
+                    "He goes there to hunt for matter",
+                    "The place is shut and empty",
+                    "His mind goes blank"
+                  ]
+                },
+                {
+                  "label": "Surrender",
+                  "items": [
+                    "Thomas Mann's perfect story humbles him",
+                    "He sleeps instead of forcing it",
+                    "By noon the article is finished"
+                  ]
+                }
+              ],
+              "key": "Do your best, then let go"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Where his voice is",
+              "columns": [
+                "Talk and letters",
+                "Articles and stories"
+              ],
+              "negative": 1,
+              "rows": [
+                [
+                  "He is himself",
+                  "He tries a thousand stances"
+                ],
+                [
+                  "Words tumble out without thought",
+                  "He struggles for the right word"
+                ],
+                [
+                  "Friends love to hear him",
+                  "His readings seldom excite them"
+                ],
+                [
+                  "Letters take six or seven hours",
+                  "The piece itself takes two or three"
+                ]
+              ],
+              "key": "The literary man hides his true voice"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Where one article leads",
+              "start": "An article about chewing gum",
+              "groups": [
+                {
+                  "items": [
+                    "The chicleros, who toil in Yucatan's jungles",
+                    "The Mayans, Atlantis and lost continents",
+                    "Paul Gauguin among the Polynesians",
+                    "Van Gogh's life and letters"
+                  ]
+                }
+              ],
+              "key": "A writer reads best by following his nose"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What freedom costs",
+              "start": "Henry earns nothing",
+              "groups": [
+                {
+                  "label": "Mona",
+                  "items": [
+                    "Her theatre pay is not enough",
+                    "She raises most of his alimony",
+                    "He feels more guilty towards her"
+                  ]
+                },
+                {
+                  "label": "The child",
+                  "items": [
+                    "She begs him to stay",
+                    "Every parting is a torment",
+                    "He stays away and sends the money"
+                  ]
+                }
+              ],
+              "key": "He asks if writing is worth such sacrifices"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Henry and his past",
+              "centre": "Henry reveres the past and spits on it",
+              "branches": [
+                {
+                  "title": "Is drawn to",
+                  "leaves": [
+                    "Mr Imhof, his first artist"
+                  ]
+                },
+                {
+                  "title": "Loves",
+                  "leaves": [
+                    "Uncle Charlie, full of stories",
+                    "Tante Grussy, always kind"
+                  ]
+                },
+                {
+                  "title": "Admires his grandfather",
+                  "leaves": [
+                    "More dignified than Henry's father",
+                    "Closer to Renoir and Seurat",
+                    "Hates bosses and war"
+                  ]
+                },
+                {
+                  "title": "Insults the old minister",
+                  "key": true,
+                  "leaves": [
+                    "Sends work to please him",
+                    "Is told it is crude",
+                    "Repents of his insults"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Van Gogh and Henry",
+              "columns": [
+                "Van Gogh",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "Wants only to be an artist",
+                  "Will be a writer or starve"
+                ],
+                [
+                  "Praises the simple life of Japanese artists",
+                  "Finds that bare beauty in the flat"
+                ],
+                [
+                  "Shows the splendour of common things",
+                  "Walks to become an enormous eye"
+                ],
+                [
+                  "Expects no recognition in his lifetime",
+                  "Has every article sent back"
+                ],
+                [
+                  "Sacrifices himself for artists to come",
+                  "Need not repeat it, but enjoy and create"
+                ]
+              ],
+              "key": "Henry's lesson, years later: creation is play"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Free, but kept",
+                  "text": "After three days off Henry cannot go back. Mona urges him, so he quits, vowing never to work for anyone. She will find the money."
+                },
+                {
+                  "title": "Rejected, but learning",
+                  "text": "Every article comes back, yet he keeps going. Coney Island shows him that forcing fails. He is himself in talk and letters, not in articles."
+                },
+                {
+                  "title": "The cost of freedom",
+                  "text": "Mona raises most of his alimony. Partings from his child are so painful that he puts off visits. He asks if writing is worth it."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Three free days make the job unbearable, so Henry quits, urged by Mona, who takes on money worries",
+                "The Coney Island article comes only when he stops forcing it, but editors reject all that he writes",
+                "His letters and talk keep the natural voice that his articles lack",
+                "Mona bears most of the alimony and the child suffers, so he asks if writing is worth it",
+                "He insults the old minister but reveres Van Gogh, from whom he later learns that creation is play"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "After a few happy months, Henry stays away from work for three days and cannot go back. He also feels unfair to Clancy, the boss who defends him, and fears that Spivak will catch him. Mona begs him to resign at once. One September morning he tells Hymie, the switchboard operator, that he quits. He leaves his pay behind, vows to be his own master, and brings home flowers, wine and records. Mona wants him to rest and never to think about money.",
+                "He is so in love with being a writer that he can hardly write. He tunes up with prose poems, and walks about to turn himself into an enormous eye. He offers subjects to editors. At Coney Island in midwinter he finds nothing to note, yet next morning the article comes easily. No editor accepts it, or any other. He spends more hours on letters about his work than on the work. Friends enjoy his talk, though they never fully agree with him, and say that he should write as he talks.",
+                "Research delights him. A piece on chewing gum leads him by way of the Mayans to Gauguin and Van Gogh. He lies his way into a library job and flees the same day. He reads Ulric a book on the Renaissance. One night they praise Italy at the grocery until he goes home drunk, and Mona cleans up without complaint.",
+                "The visits to Maude and the child are painful. In the park the child embraces him and he weeps. He begins to stay away and send the money. Mona, who must raise most of it, knows that he weeps in his sleep, and is miserable that she alone cannot make him happy. She buys the child a present and urges him to go.",
+                "Longing for the past takes him to Glendale and his old neighbourhood. He remembers Uncle Charlie's war stories, Tante Grussy's kindness and his grandfather's scorn for soldiers. Once, taken to the police station for swearing, he found the sergeant friendly, and came away with contempt for authority. He sends his old minister some work to please him, is told that it is crude, answers with abuse, and is sorry.",
+                "Looking back years later, he describes Van Gogh, for whom art was a religion. Van Gogh sacrificed himself for later artists. They need not repeat it, Henry says: they should embrace the everyday world and create, as play."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Quits his job, writes articles that nobody accepts, and grieves for his child"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; keeps him and her own family, and took up the theatre only to please him"
+                },
+                {
+                  "name": "Hymie",
+                  "text": "Switchboard operator; hears at the office that Henry quits; later joins the evening at the grocery"
+                },
+                {
+                  "name": "Clancy",
+                  "text": "Henry's boss, who constantly makes excuses for him"
+                },
+                {
+                  "name": "Mr Twilliger",
+                  "text": "Clancy's boss, to whom Clancy defends Henry"
+                },
+                {
+                  "name": "Spivak",
+                  "text": "The firm's man on Henry's trail; Henry would love to meet him while idle"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend, cautious; the one friend whom Henry must convince of his ability"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Old friend, absent; Henry imagines him laughing at the trip to Coney Island"
+                },
+                {
+                  "name": "Steve Romero",
+                  "text": "Friend; pours the drinks with Hymie while Henry and Ulric talk of Italy"
+                },
+                {
+                  "name": "Joe and Louis",
+                  "text": "Owners of the French-Italian grocery; Louis weeps for joy, Joe foresees Henry in Europe"
+                },
+                {
+                  "name": "Battling Siki",
+                  "text": "Senegalese customer at the grocery; does tricks, dances and nearly wrecks the place"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Mother of Henry's child; receives the alimony and spends it, he thinks, on trifles"
+                },
+                {
+                  "name": "The child",
+                  "text": "Their daughter; clings to Henry and grows more reproachful as she grows older"
+                },
+                {
+                  "name": "Melanie",
+                  "text": "Member of Maude's household, whose ailments are part of the talk"
+                },
+                {
+                  "name": "Mona's family",
+                  "text": "Her mother and two healthy brothers, all kept by her"
+                },
+                {
+                  "name": "Uncle Charlie",
+                  "text": "Remembered: uncle of Joey and Tony; his war stories made Henry side with the Filipino rebel Aguinaldo"
+                },
+                {
+                  "name": "Joey and Tony",
+                  "text": "Remembered: boyhood friends in Glendale, sons of Mr Imhof"
+                },
+                {
+                  "name": "Mr Imhof",
+                  "text": "Remembered: stern maker of church windows, the first artist Henry met"
+                },
+                {
+                  "name": "Tante Grussy",
+                  "text": "Remembered: gentle relative with a drunken husband; said to have become religious, or mad"
+                },
+                {
+                  "name": "Henry's grandfather",
+                  "text": "Remembered: Valentin Nieting, a master tailor who hated bosses and the military"
+                },
+                {
+                  "name": "Mr Crow",
+                  "text": "Remembered: Socialist from Birmingham, liked in the family only by the grandfather"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Amazed by the article on Solomon's Temple; remembered as a boss tailor"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Remembered: made him wash the windows, high above the street"
+                },
+                {
+                  "name": "Johnnie Ludlow and Alfie Betcha",
+                  "text": "Remembered: rough playmates, about whom his parents suspected nothing"
+                },
+                {
+                  "name": "Mrs O'Melio",
+                  "text": "Remembered: fed over a hundred stray cats on her roof"
+                },
+                {
+                  "name": "Mr Roberts",
+                  "text": "Remembered: the warm, cheerful Englishman who ran the Sunday school"
+                },
+                {
+                  "name": "The old minister",
+                  "text": "Returns Henry's work with a pained letter, and gets insults in reply"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "My own master",
+                  "text": "Henry's vow never to take orders again: he will be a writer or starve"
+                },
+                {
+                  "name": "The instrument",
+                  "text": "From Chapter 1; his first prose poems are a tuning up, before the real performance"
+                },
+                {
+                  "name": "The enormous eye",
+                  "text": "What Henry tries to become on walks, so that the commonest thing becomes a world"
+                },
+                {
+                  "name": "Surrender, not struggle",
+                  "text": "Do your best, then let go: the article came after a night's sleep"
+                },
+                {
+                  "name": "The true voice",
+                  "text": "Natural in his talk and letters, missing from what he writes for editors"
+                },
+                {
+                  "name": "Following his nose",
+                  "text": "Reading whatever comes to hand, worth more to a writer than the classics"
+                },
+                {
+                  "name": "Revere and spit",
+                  "text": "How Henry treats the past, friends and authors: he keeps only what helps him create"
+                },
+                {
+                  "name": "Creation is play",
+                  "text": "The message that Henry, years later, takes from Van Gogh's life: stop labouring and create"
+                },
+                {
+                  "name": "Human suns",
+                  "text": "Great artists such as Van Gogh, whose glory people notice only as they sink"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date: some time after Henry quit in September, with the couple in the Brooklyn flat. The chapter closes on Henry's much later reflections."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, now a full-time but unpublished writer, and Mona, his wife, who keeps him. Maude and his child live apart from them."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to live for art alone, like Van Gogh, and to be printed. Mona wants him to be a great writer."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry insulted his old minister, who called his work crude, and repented. He reveres and spits on his past. Creation, he later concludes, is play."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "In print",
+                  "text": "Will any editor accept what Henry writes?"
+                },
+                {
+                  "name": "Money",
+                  "text": "How long can Mona keep them both and raise the alimony?"
+                },
+                {
+                  "name": "The child",
+                  "text": "Can Henry live with Mona without losing his child?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch3",
