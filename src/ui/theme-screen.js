@@ -9,7 +9,7 @@
 import { h } from '../lib/dom.js';
 import { SCHEMES, STRIP, getSchemeChoice, schemeInUse, setScheme } from '../lib/scheme.js';
 
-/** The width that the sample pages are drawn at (px), before they are scaled down. */
+/** The size that the sample pages are drawn at (px), before they are scaled down; as in theme-screen.css. */
 const PAGE_WIDTH = 390;
 const PAGE_HEIGHT = 640;
 

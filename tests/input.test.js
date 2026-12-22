@@ -153,7 +153,7 @@ describe('theme', () => {
     ['nord', 'nord', 'nord', 'nord'],
     ['paper', 'paper', 'paper', 'paper'],
     ['zenburnesque', 'dashboard', 'dashboard', 'dashboard'],
-    ['matcha dracula', 'matcha', 'matcha', 'matcha'], // a day and night pair of version 0.3.0
+    ['matcha dracula', 'matcha', 'matcha', 'matcha'], // a day and night pair, no longer offered
   ];
 
   it('uses the picked theme always, and Paper or Dusk before a pick', () => {

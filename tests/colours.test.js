@@ -1,5 +1,5 @@
-// Reads src/styles/themes.css and checks the contrast rules of the colour system in every page
-// colour, so an edit to a token cannot quietly break them. WCAG 2 ratios: 4.5:1 for text,
+// Reads src/styles/themes.css and checks the contrast rules of the colour system in every theme,
+// so an edit to a token cannot quietly break them. WCAG 2 ratios: 4.5:1 for text,
 // 3:1 for shapes and data marks.
 
 import { readFileSync } from 'node:fs';
@@ -40,7 +40,7 @@ it('index.html applies every theme before the first paint', () => {
   expect(ok?.slice().sort()).toEqual([...SCHEMES].sort());
 });
 
-it('every theme of the menu has its colours, and no colours are left over', () => {
+it('every theme of the theme screen has its colours, and no colours are left over', () => {
   const inCss = [...css.matchAll(/\[data-scheme="([\w-]+)"\]/g)].map((m) => m[1]);
   expect(inCss.sort()).toEqual([...SCHEMES].sort());
 });

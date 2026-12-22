@@ -1,6 +1,6 @@
-// Theme (called "scheme" in the code). The choice is kept on this device. "Auto" follows the device:
-// Paper in light mode, Dusk in dark mode. index.html applies the saved choice before the
-// first paint, with the same rules, so the page never flashes the wrong colour.
+// Theme (called "scheme" in the code). The theme that the reader picks is kept on this device and always
+// used. Before a pick ('auto'), the app follows the device: Paper in light mode, Dusk in dark mode.
+// index.html applies the theme before the first paint, with the same rules, so it never flashes.
 
 /** The themes (styles/themes.css), in the order of the theme screen: a rainbow by base colour, pink
  * and red to violet, then the themes without a colour. The base colour is the page's if the page
@@ -164,7 +164,8 @@ export const SCHEMES = [
   { id: 'graphite', name: 'Graphite' },
 ];
 
-/** The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended. */
+/** The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended.
+ * It need not change for a new theme that stands among themes of its colour. */
 export const STRIP = [
   '#e56d97', '#cc597f', '#ba5b76', '#c97886', '#e4888c', '#ec726f', '#d7564f', '#b45143', '#a85e4b',
   '#bb6a4c', '#d97144', '#ec7d44', '#ef9155', '#eba46b', '#ecaf71', '#ebac5b', '#e2a443', '#dba946',
@@ -206,9 +207,8 @@ export function resolveScheme(choice, deviceDark) {
 }
 
 /**
- * The saved setting as a theme of this version. Themes that are gone give their replacement. Version
- * 0.3.0 could save two ids, for day and night: the first one counts. index.html does the same before
- * the first paint.
+ * The saved setting as a theme of this version. Themes that are gone give their replacement. The app
+ * could once save two ids, for day and night: the first one counts. index.html does the same.
  * @param {string | null} saved
  * @returns {SchemeChoice}
  */
