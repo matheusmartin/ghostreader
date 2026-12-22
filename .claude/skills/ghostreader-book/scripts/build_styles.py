@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the Recap, Recall and Layers files of a guide from its Map file and a styles file.
 
-Every guide is written in all four styles (references/styles.md). Write the Map file first
+Every Fiction guide is written in all four styles (references/styles.md). Write the Map file first
 (src/books/<guide>-map.json, with "guide" and "style": "map"), then the per-style texts in
 work/<guide>/styles.json, then run:
 
@@ -251,8 +251,8 @@ def main():
         map_book = json.load(f)
     with open(args.styles_file) as f:
         notes = json.load(f)
-    if map_book.get('type') == 'done':
-        fail('a Book summary has no styles: it is one file with five sections per chapter (references/guides.md)')
+    if map_book.get('type') != 'fiction':
+        fail('only Fiction ("type": "fiction") has styles; the other types are one file with five sections per chapter (references/guides.md)')
     if map_book.get('style') != 'map':
         fail('the first file must be the Map file ("style": "map")')
     out_dir = os.path.dirname(os.path.abspath(args.map_file))

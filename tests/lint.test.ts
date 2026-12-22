@@ -3,7 +3,7 @@ import { lintBook } from '../src/model/lint.ts';
 import type { Book, Screen } from '../src/model/types.ts';
 
 const bookWith = (screens: Screen[], extra: Partial<Book> = {}): Book => ({
-  format: 1, id: 'b', type: 'reading', title: 'B', author: 'C',
+  format: 1, id: 'b', type: 'fiction', title: 'B', author: 'C',
   parts: [{ id: 'p', chapters: [{ id: 'c', number: '01', title: 'One', screens }] }],
   ...extra,
 });
@@ -73,12 +73,11 @@ describe('lintBook', () => {
     const open: Screen = { type: 'list', label: 'Still open', rows: [{ name: 'Jane and Bingley', text: 'Will Jane see Bingley again?' }] };
     const summary: Screen = { type: 'summary', label: 'In short', text: 'Text.' };
     const fiction = ['When and where', 'Who is there', 'What they want', 'What just happened'];
-    const guide = (screens: Screen[], type: Book['type'] = 'fiction') => lintBook(bookWith(screens, { guide: 'b', style: 'map', type }));
+    const guide = (screens: Screen[]) => lintBook(bookWith(screens, { guide: 'b', style: 'map' }));
 
     it('passes "Where it stands" last, or followed by "Still open"', () => {
       expect(guide([summary, stands(fiction)])).toEqual([]);
       expect(guide([summary, { ...summary, only: 'pdf' }, stands(fiction), open])).toEqual([]);
-      expect(guide([summary, stands(['The question', 'Established so far', 'This chapter adds', 'Where it stops'])], 'reading')).toEqual([]);
     });
 
     it('reports a missing, misplaced or wrong "Where it stands"', () => {
@@ -97,7 +96,7 @@ describe('lintBook', () => {
     });
   });
 
-  describe('book summary', () => {
+  describe('five sections (True story, Ideas, How-to)', () => {
     const stands: Screen = { type: 'points', label: 'Where it stands', items: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'].map((title) => ({ title, text: 'Text.' })) };
     const chart: Screen = { type: 'chart', chart: 'cycle', nodes: [{ title: 'A' }, { title: 'B' }, { title: 'C' }] };
     const sections = (withBefore: boolean) => [
@@ -107,8 +106,8 @@ describe('lintBook', () => {
       { title: 'Key moments', screens: [chart, { ...chart, label: 'Another' } as Screen] },
       { title: 'Where it stands', screens: [stands] },
     ];
-    const summary = (chapters: { id: string; sections: ReturnType<typeof sections> }[]): Book => ({
-      format: 1, id: 's', type: 'done', title: 'S', author: 'A',
+    const summary = (chapters: { id: string; sections: ReturnType<typeof sections> }[], type: Book['type'] = 'ideas'): Book => ({
+      format: 1, id: 's', type, title: 'S', author: 'A',
       parts: [{ id: 'p', chapters: chapters.map((c, i) => ({ id: c.id, number: `0${i + 1}`, title: `Chapter ${i + 1}`, sections: c.sections })) }],
     });
 
@@ -132,6 +131,30 @@ describe('lintBook', () => {
         'parts[0].chapters[0].sections[2]: "Key moments" holds diagrams (charts, figures, scenes) only',
       ]);
     });
+
+    it('wants the How-to items and the steps as a flow or a cycle', () => {
+      const s = sections(false);
+      s[3].screens = [{ type: 'points', label: 'Where it stands', items: ['The goal', 'Steps so far', 'This chapter adds', 'What to try'].map((title) => ({ title, text: 'Text.' })) }];
+      expect(lintBook(summary([{ id: 'a', sections: s }], 'how-to'))).toEqual([]);
+      s[2].screens = [{ type: 'figure', alt: 'A', svg: '<svg></svg>' }, { type: 'figure', alt: 'B', svg: '<svg></svg>' }];
+      s[3].screens = [stands];
+      expect(lintBook(summary([{ id: 'a', sections: s }], 'how-to'))).toEqual([
+        'parts[0].chapters[0]: "Where it stands" needs the items "The goal", "Steps so far", "This chapter adds", "What to try", in this order (has "The question", "Established so far", "This chapter adds", "Where it stops")',
+        'parts[0].chapters[0].sections[2]: "Key moments" of a How-to book needs the steps as a flow or a cycle on the phone',
+      ]);
+    });
+
+    it('wants the story items and a scenes chart or timeline in a True story', () => {
+      const s = sections(false);
+      expect(lintBook(summary([{ id: 'a', sections: s }], 'true-story'))).toEqual([
+        'parts[0].chapters[0]: "Where it stands" needs the items "When and where", "Who is there", "What they want", "What just happened", in this order (has "The question", "Established so far", "This chapter adds", "Where it stops")',
+        'parts[0].chapters[0].sections[2]: "Key moments" of a True story needs a scenes chart or a timeline on the phone',
+      ]);
+      const timeline: Screen = { type: 'chart', chart: 'timeline', items: [{ when: '1838', title: 'Escape', text: 'Text.' }, { when: '1845', title: 'Book', text: 'Text.' }] };
+      s[2].screens = [timeline, chart];
+      s[3].screens = [{ type: 'points', label: 'Where it stands', items: ['When and where', 'Who is there', 'What they want', 'What just happened'].map((title) => ({ title, text: 'Text.' })) }];
+      expect(lintBook(summary([{ id: 'a', sections: s }], 'true-story'))).toEqual([]);
+    });
   });
 
   it('reports guide-made overview chapters: a guide holds only the book\'s own chapters', () => {
@@ -142,7 +165,6 @@ describe('lintBook', () => {
     expect(lintBook(bookWith([], withK))).toEqual([
       'parts[0].chapters[1]: number "K" marks a guide-made overview chapter ("Key concepts"): a guide holds only the book\'s own chapters, so remove it',
     ]);
-    expect(lintBook(bookWith([], { ...withK, type: 'fiction' }))).toHaveLength(1);
     expect(lintBook(bookWith([]))).toEqual([]);
   });
 });

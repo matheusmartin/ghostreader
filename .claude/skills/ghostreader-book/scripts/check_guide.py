@@ -33,7 +33,8 @@ from pathlib import Path
 STYLES = ('map', 'recap', 'recall', 'layers')
 MUST_MIN, MUST_MAX = 5, 8
 KINDS = {'state', 'cause', 'claim', 'concept', 'open'}
-LEDGER_NONFICTION = {'established', 'open', 'answered', 'promised'}
+LEDGER_KINDS = {'ideas': {'established', 'open', 'answered', 'promised'}}
+LEDGER_KINDS['how-to'] = LEDGER_KINDS['ideas'] | {'goal', 'step'}
 ANCHOR = re.compile(r'\b(\d{3}) p(\d+)(?:\s*[–-]\s*p?(\d+))?')
 NOT_PROSE = {'type', 'chart', 'only', 'style', 'tag', 'svg', 'from', 'to', 'with', 'off', 'appears',
              'major', 'columns', 'id', 'number', 'guide', 'kind', 'file', 'written', 'skill', 'format', 'meta'}
@@ -84,7 +85,7 @@ class Source:
 # ------------------------------------------------------------------ the guide
 
 def load_guide(books, guide):
-    """The guide's files by style; a book summary is one file, under the key "book"."""
+    """The guide's files by style; the other types are one file, under the key "book"."""
     single = Path(books) / f'{guide}.json'
     if single.exists():
         return {'book': load_json(single)}
@@ -168,7 +169,7 @@ def check_anchor(src, sheet_sources, n, p, p2, where, say):
 def cmd_facts(args, guide, work, say):
     src = Source(work)
     book = main_file(guide)
-    fiction = book['type'] == 'fiction'
+    story = book['type'] in ('fiction', 'true-story')  # Fiction and True story: the ledger tracks people
     facts = Path(work) / 'facts'
     chapter_sources = {}
     for _, ch, _ in written(book):
@@ -233,11 +234,11 @@ def cmd_facts(args, guide, work, say):
             check_anchor(src, chapter_sources[current], int(a.group(1)), int(a.group(2)),
                          int(a.group(3)) if a.group(3) else None, where, say)
         kind = line[2:].split('·')[0].strip().lower()
-        if fiction:
+        if story:
             if kind != 'time' and '→' not in line:
-                say(f'{where}: a fiction ledger line is a change, "Person · field: old → new · anchor" (or "time · … · anchor")')
-        elif kind not in LEDGER_NONFICTION:
-            say(f'{where}: starts with one of {", ".join(sorted(LEDGER_NONFICTION))}')
+                say(f'{where}: a Fiction or True story ledger line is a change, "Person · field: old → new · anchor" (or "time · … · anchor")')
+        elif kind not in LEDGER_KINDS[book['type']]:
+            say(f'{where}: starts with one of {", ".join(sorted(LEDGER_KINDS[book["type"]]))}')
     for _, ch, _ in written(book):
         if ch['id'] not in seen:
             say(f'{ledger}: no "## {ch["id"]}" section')

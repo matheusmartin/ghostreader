@@ -1,22 +1,22 @@
 # Styles
 
-**Story guides and Reading guides only.** A Book summary has no styles: it is one file whose
-chapters have five sections (`references/guides.md`, Book summary). The resume screens ("Where it
+**Fiction only.** True story, Ideas and How-to have no styles: each is one file whose
+chapters have five sections (`references/guides.md`). The resume screens ("Where it
 stands", "Still open") and the research below apply to every type.
 
 The app's main job is to help a reader **go back to a book after a long pause**: remember what
 happened or what was argued, remember the concepts, and continue with the same line of thought. A
-style is a way to summarise for that job. The type (Story guide, Reading guide, Book summary) says
+style is a way to summarise for that job. The type (Fiction, True story, Ideas, How-to) says
 what the book is; the style says how the guide summarises it. Every style keeps the same rules:
 book content only, the book's own parts and chapters only (no overview or other guide-made
 chapter), anchors, the concept inventory, the limits of `src/model/lint.ts`, and the checks.
 
-**Every guide is written in all four styles**, one file each, so the reader can choose and switch:
+**Every Fiction guide is written in all four styles**, one file each, so the reader can choose and switch:
 `src/books/<guide>-map.json`, `-recap.json`, `-recall.json`, `-layers.json`, each with
 `"guide": "<guide>"` and its `"style"`. The library shows one tile per guide with a button for
 each style (the choice is kept on the device); the reader's menu switches style at the same
-chapter; the cover and the PDF name show the style ("Book summary · Recap"). `npm test` fails when
-a guide lacks a style, or when the styles differ in title, author or chapters.
+chapter; the cover and the PDF name show the style ("Fiction · Recap"). `npm test` fails when
+a Fiction guide lacks a style, or when the styles differ in title, author or chapters.
 
 How to write them: the Map file first (the recipes in `references/guides.md`, which end with the
 resume screens below), then a styles file with the texts only the other styles need, then
@@ -36,8 +36,8 @@ Every written chapter, in every style, ends with these two screens (the Map file
 
 | Screen | Content |
 |---|---|
-| `points` "Where it stands" | Exactly four items, with these titles in this order (the validator checks them). Fiction: **When and where** (story time and place at the chapter's end) · **Who is there** (the people present at the end, each with a role: "Mr Collins, the cousin who will inherit Longbourn") · **What they want** (goals the book states, as known now) · **What just happened** (the chapter's last turn, as cause and effect). Non-fiction: **The question** (the book's question, in the same words in every chapter) · **Established so far** (one short clause per earlier part, then the earlier chapters of this part) · **This chapter adds** (the chapter's claim, with its because or so) · **Where it stops** (the chapter's last step, or the bridge the author gives to what comes next). Each text ≤ 25 words |
-| `list` "Still open" | 1–3 rows: questions the book itself has raised by the end of this chapter and not yet answered. `name` ≤ 5 words, `text` the question ≤ 16 words. Fiction: the stakes the characters face ("Will Jane see Bingley again?"), never a hint of what happens. Non-fiction: open questions, and what the author says a later chapter will show ("Can computer networks correct their own errors?"). Leave the screen out only when nothing is open (often the last chapter) |
+| `points` "Where it stands" | Exactly four items, with these titles in this order (the validator checks them). Fiction and True story: **When and where** (story time and place at the chapter's end) · **Who is there** (the people present at the end, each with a role: "Mr Collins, the cousin who will inherit Longbourn") · **What they want** (goals the book states, as known now) · **What just happened** (the chapter's last turn, as cause and effect). Ideas: **The question** (the book's question, in the same words in every chapter) · **Established so far** (one short clause per earlier part, then the earlier chapters of this part) · **This chapter adds** (the chapter's claim, with its because or so) · **Where it stops** (the chapter's last step, or the bridge the author gives to what comes next). How-to: **The goal** · **Steps so far** · **This chapter adds** · **What to try** (`references/guides.md`, How-to). Each text ≤ 25 words |
+| `list` "Still open" | 1–3 rows: questions the book itself has raised by the end of this chapter and not yet answered. `name` ≤ 5 words, `text` the question ≤ 16 words. Fiction and True story: the stakes the people face ("Will Jane see Bingley again?"), never a hint of what happens. Ideas and How-to: open questions, and what the author says a later chapter will show ("Can computer networks correct their own errors?"). Leave the screen out only when nothing is open (often the last chapter) |
 
 Both screens show in the app and in the PDF (no `only`) and stand after the PDF-only blocks, so
 they are the chapter's last block in the PDF too. They come from the ledger (`SKILL.md` step 5):
@@ -97,7 +97,7 @@ examples, then the PDF-only blocks, then the resume screens.
 | `summary` "Before this chapter" | everything before this chapter, ≤ 50 words, no takeaway; not in the first chapter. First the frame: the book's question or the story's main situation, in the same words each time, then one clause per earlier part; then one or two sentences on the chapter just before. Written from the fact sheets and the ledger, never from earlier "before" texts (errors grow when summaries are made from summaries) |
 | `text` "Recap" | the chapter retold as causes ("because", "so"), two short paragraphs, ≤ 120 words, at most six names, each with a role at its first mention |
 | `list` "Key moments" | 4–6 rows: examples, scenes or claims in book order, ≤ 18 words, taken from the whole chapter (the start and the middle too, not only the end) |
-| the chapter's diagram | one chart (fiction: the scenes chart) |
+| the chapter's diagram | one chart (usually the scenes chart) |
 | `points` "Remember" | 2–3 concepts or people introduced, ≤ 25 words |
 | PDF: `text` "The chapter in full", `list` "Terms" | as in the Map recipes |
 | "Where it stands", "Still open" | copied from the Map chapter |
@@ -139,23 +139,23 @@ file:
 
 ```json
 {
-  "question": "Why is a wise species so self-destructive?",
-  "first_items": ["Sapiens gained power through networks", "Networks bind members with fictions"],
-  "parts": { "part-1": "Networks need stories and lists" },
+  "question": "Will the Bennet daughters marry well?",
+  "first_items": ["A rich bachelor rents Netherfield", "Mrs Bennet wants him for a daughter"],
+  "parts": { "volume-1": "Pride and prejudice keep couples apart" },
   "chapters": {
-    "ch2": {
-      "main": "Three kinds of reality",
-      "before": "Harari asks why a wise species is so self-destructive. Chapter 1: information …",
-      "line": "Shared stories let strangers cooperate and create realities between minds.",
-      "point": "Stories create shared realities",
-      "key": "Order built on fiction often clashes with truth",
+    "ch3": {
+      "main": "Who is where",
+      "before": "Mrs Bennet wants rich husbands for her five daughters. Chapter 2: Mr Bennet …",
+      "line": "At the ball Bingley charms everyone, but Darcy's pride offends the neighbourhood.",
+      "point": "Darcy slights Elizabeth at the ball",
+      "key": "Elizabeth dislikes Darcy because she overheard him",
       "recap": ["First paragraph …", "Second paragraph …"],
-      "moments": [{ "name": "Bitcoin pizza", "text": "Two pizzas for 10,000 bitcoins in 2010 …" }],
-      "remember": [{ "title": "Intersubjective reality", "text": "Laws, gods, nations and money …" }],
+      "moments": [{ "name": "The slight", "text": "Darcy will not dance with Elizabeth, and she overhears …" }],
+      "remember": [{ "title": "Mr Darcy", "text": "Bingley's rich friend, first admired, then judged proud …" }],
       "questions": [
-        { "q": "Is a pizza's price objective, subjective or intersubjective?", "a": "Intersubjective …" },
+        { "q": "Why are Mrs Bennet's hopes high after the ball?", "a": "Bingley dances twice with Jane …" },
         { "q": "…", "a": "…" },
-        { "q": "Why can shared stories make strangers cooperate?", "a": "…" }
+        { "q": "Why does Elizabeth dislike Mr Darcy after the ball?", "a": "…" }
       ]
     }
   }

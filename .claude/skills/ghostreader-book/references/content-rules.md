@@ -27,7 +27,7 @@ who's who, story threads, "the book in one page" or "where you stopped").
 - **When in doubt, leave it out.** A detail with one weak source, from memory, or that interprets
   motives, feelings or causes beyond what the book shows does not go in the guide.
 
-### Fiction needs extra care
+### Fiction and True story need extra care
 
 Research on AI summaries of novels (FABLES, 2024) found that most false statements are about
 **what characters feel, want or know**, about **relationships**, and about **events and their
@@ -53,7 +53,7 @@ order**; summaries also leave out key events and give too much weight to the end
 - No icons, emoji, photos, clip art, book covers or logos: only the app's shapes, lines and text.
 - No personal data: no highlights, notes, ratings or reading progress. The book only.
 
-## Limit ("Up to"; Fiction and Non-fiction reading)
+## Limit ("Up to")
 
 - Screens only up to and including the limit (front matter before it included, back matter
   excluded). Later chapters are listed in the book file without screens: the app shows them as

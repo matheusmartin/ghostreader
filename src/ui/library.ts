@@ -6,7 +6,7 @@ import { h } from '../lib/dom.ts';
 import { groupGuides, loadAllBooks, type GuideEntry, type LoadedBook } from '../data/books.ts';
 import { getSetting, setSetting } from '../lib/storage.ts';
 import { STYLES, type Style } from '../model/types.ts';
-import { GUIDE_NAMES, STYLE_NAMES } from '../screens/render.ts';
+import { TYPE_NAMES, STYLE_NAMES } from '../screens/render.ts';
 import { pdfLink } from '../lib/pdf.ts';
 import { onUpdateReady } from '../pwa.ts';
 import { HOLD_HELP, openMenu, useMenu } from './menu.ts';
@@ -114,7 +114,7 @@ function card(entry: GuideEntry, opts: LibraryOptions): { el: HTMLElement; sync(
   };
   sync();
 
-  const kicker = [GUIDE_NAMES[b.type], b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
+  const kicker = [TYPE_NAMES[b.type], b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
   // The whole card opens the chosen style; the actions sit on top of it.
   const el = h('div', { class: 'book-card' },
     open,

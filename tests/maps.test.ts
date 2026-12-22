@@ -4,7 +4,7 @@ import { lintBook } from '../src/model/lint.ts';
 import type { Book } from '../src/model/types.ts';
 
 const bookWith = (chart: object) => ({
-  format: 1, id: 'b', type: 'reading', title: 'B', author: 'C',
+  format: 1, id: 'b', type: 'fiction', title: 'B', author: 'C',
   parts: [{ id: 'p', chapters: [{ id: 'c', number: '01', title: 'One', screens: [{ type: 'chart', ...chart }] }] }],
 });
 

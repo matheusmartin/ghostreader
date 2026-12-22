@@ -1,8 +1,8 @@
-# Guide types
+# Book types
 
-These are the recipes of the three guide types. For a Story or Reading guide, the recipe is the Map
-style, the file every such guide starts with; Recap, Recall and Layers are built from it
-(`references/styles.md`). A Book summary has no styles: its recipe below is the whole file.
+These are the recipes of the four book types (`docs/content-format.md`, Book types). For Fiction, the recipe is the Map style, the
+file every Fiction guide starts with; Recap, Recall and Layers are built from it
+(`references/styles.md`). The other types have no styles: their recipe below is the whole file.
 
 Every guide has the same frame: the book's own parts and chapters, in the book's order, under the
 book's names, and nothing else. A book without parts has one part without a label; a prologue or
@@ -41,7 +41,7 @@ conclusion, `A1` appendix, each only when the book has that section. The letters
 `W`, `T` and `M` marked the guide-made overview chapters of earlier versions; `npm run validate`
 reports them.
 
-## Fiction — Story guide
+## Fiction
 
 **Purpose:** follow the story while reading: who is who, who is where, what happens, chapter by
 chapter. Charts first, little text.
@@ -106,41 +106,16 @@ the nearest scene. Order `people` so that people who meet are next to each other
 each scene's people with one line). One-scene extras stay in the scene text, not in `people`.
 Short-story collections: one chapter per story. Plays: one chapter per act.
 
-## Non-fiction reading — Reading guide
+## True story, Ideas and How-to: the five sections
 
-**Purpose:** understand the book and follow the argument while reading: what each chapter claims,
-the terms it uses, how the reasoning moves.
-
-No overview chapter: the book's concepts are shown in the chapters that introduce them
-(`references/concepts.md`). A map of real places, as for fiction, goes in the chapter whose
-argument moves across them.
-
-### Chapter recipe
-
-| Screen | Limit |
-|---|---|
-| `summary` "Core idea" + takeaway "Takeaway" | 2–3 sentences ≤ 45 words; takeaway 1 sentence ≤ 20 words |
-| The chapter's diagram | the one chart that shows how the chapter's argument works (`references/visuals.md`) |
-| More diagrams | one for each group of relations that passes the usefulness test (`references/visuals.md`, "From relations to diagrams"); every concept and distinction the chapter introduces is in one of them or in the chapter's diagram (`references/concepts.md`) |
-| `points` "Key concepts" | up to 4: name ≤ 4 words, explanation ≤ 28 words |
-| `steps` "The logic" | 5 steps ≤ 14 words; the last is the conclusion |
-| `points` "Examples in the book", `style: "box"` | 2–3: name ≤ 6 words, ≤ 20 words |
-| `quiz` "Test yourself" | 2–3 questions ≤ 22 words that test understanding (why, how, apply), not trivia; answers ≤ 25 words, from this chapter |
-| PDF: `text` "The chapter in full" | 200–400 words, the argument in order |
-| PDF: `points` "All key concepts" | every concept the chapter introduces (the app shows 4: mark that one `only: "app"`) |
-| PDF: `points` "More examples", `list` "Terms" | when the chapter has them |
-| `points` "Where it stands" | The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger |
-| `list` "Still open" | 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each |
-
-## Non-fiction done — Book summary
-
-**Purpose:** a summary of a finished book to keep and come back to: the same five sections in
-every chapter, in the book's order. Always the whole book. **One file, no styles:**
+**Purpose:** a summary to come back to, during the book or after it: the same five sections in
+every chapter, in the book's order. The whole book, or up to the limit (`upTo`). **One file, no styles:**
 `src/books/<guide>.json`, without `"guide"` or `"style"`; the chapter opener lists the five
 sections, so a reader can jump to the one they need.
 
 No overview chapter: no "book in one page" and no key concepts chapter. Each concept is shown
-in the chapter that introduces it (`references/concepts.md`).
+in the chapter that introduces it (`references/concepts.md`). A map of real places, as for Fiction,
+goes in the Key moments of the chapter whose story or argument moves across them.
 
 ### Chapter recipe: five sections
 
@@ -149,15 +124,66 @@ them; the first chapter has no "Before this chapter"):
 
 | Section | Screens | Content and limits |
 |---|---|---|
-| **Before this chapter** | `list` "Before this chapter" | The frame, then the recent past: one row per finished part (name: the part's label and title, "Part I · Human Networks", or "Prologue"), then one row per earlier chapter of this part (name: "Chapter 3"). Text ≤ 18 words, the point it established, as a cause or a claim. ≤ 8 rows; the last row is the chapter just before |
+| **Before this chapter** | `list` "Before this chapter" | The frame, then the recent past: one row per finished part (name: the part's label and title, "Part I · Human Networks", or "Prologue"), then one row per earlier chapter of this part (name: "Chapter 3"). Text ≤ 18 words, what happened there, as a cause (True story), the point it established (Ideas), or what it taught (How-to). ≤ 8 rows; the last row is the chapter just before |
 | **Recap** | `text` "Recap" | The chapter retold as causes, two short paragraphs, ≤ 120 words, at most six names, each with a role. For the PDF, a fuller `text` "Recap" (200–400 words) marked `only: "pdf"`, with the short one marked `only: "app"` |
-| **In short** | `points` "In short" | 2–3 bullets of the chapter's main claims and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
-| **Key moments** | diagrams only | The chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
-| **Where it stands** | `points` "Where it stands" + `list` "Still open" | As in the reading guide; in the last chapter, "Still open" lists the questions the book leaves open, or is left out |
+| **In short** | `points` "In short" | 2–3 bullets of the chapter's main events (True story), claims (Ideas) or advice (How-to) and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
+| **Key moments** | diagrams only | True story and How-to: see below. Ideas: the chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
+| **Where it stands** | `points` "Where it stands" + `list` "Still open" | True story: the four Fiction items (below). How-to: its own four items (below). Ideas: The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
 
-No quiz and no "Terms" list: concepts live in the mind map and the diagrams of their groups,
+No quiz and no "Terms" list: in Ideas and How-to, concepts live in the mind map and the diagrams of their groups,
 definitions in a branch note or a chart's labels. Every must-carry item (`SKILL.md` step 5) appears in In short,
 the Recap or a Key moments diagram; the blind recall test checks it.
+
+### True story
+
+**Books:** memoir, biography, diary, narrative history, reportage. The reader comes back for what
+happened and to whom, so Key moments and "Where it stands" follow Fiction. The rest is the table
+above.
+
+| Part | Content and limits |
+|---|---|
+| Key moments, first | `scenes` "Who is where": the chapter's scenes in book order, with the limits and rules of Fiction. A chapter that covers years in summary, with no scenes to tell apart, opens with a `timeline` instead, using only the times the book gives. `npm run validate` asks for one of the two |
+| Key moments, second | `network` "Relations now", when the chapter brings people in or changes how they relate: centre the main person, link labels ≤ 4 words, as known at the end of the chapter. When nothing changes, another diagram that passes the usefulness test |
+| Key moments, more | a map when people move between real places; a `flow` of causes; a diagram of an idea the author explains (`references/visuals.md`) |
+| Where it stands | **When and where** · **Who is there** · **What they want** · **What just happened**; each ≤ 25 words, from the ledger. Example (*Educated*): "What they want: Tara, the narrator, wants to go to college, but her father distrusts schools." |
+| Still open | 1–3 stakes the people face, ≤ 16 words each, with no hint of what happens, even when history is well known |
+
+- **The narrator.** In a memoir, call the narrator by name with the
+  role "the narrator" at the first mention, not "the author".
+- **Real people.** State a feeling, motive or accusation only as the book gives it, and attribute
+  what the author judges or remembers ("Westover recalls") (`references/content-rules.md`).
+- **Spoilers.** A true story has them too: roles say only what the book has shown by then.
+- **Reflection.** When the author stops the story to make a point, the point is a claim: put it in
+  In short, or in a diagram when it has links.
+
+### Ideas
+
+**Books:** science, history with a thesis, economics, philosophy, essays. The
+reader comes back for the claims, so Key moments draws the argument and "Where it stands" gives its
+state. The table above is the whole recipe.
+
+### How-to
+
+**Books:** self-help, methods, practical skills. The reader comes back for what to do and when, so
+Key moments draws the method and "Where it stands" ends with something to try. The rest is the
+table above.
+
+| Part | Content and limits |
+|---|---|
+| Key moments, first | "The steps": a `flow` from the problem the chapter solves (`start`), through its steps in order, to the result (`key`); or a `cycle` when the method repeats (cue, routine, reward). `npm run validate` asks for one of the two. Steps that are separate rules with no order: one flow group per rule, with its example |
+| Key moments, second | "When to use it": `branches` from a situation to the advice for it, when the book gives conditions. When it gives none, another diagram that passes the usefulness test |
+| Key moments, more | `compare` the usual way with the book's way, with the reason as a row; a `mindmap` of the chapter's rules and the book's examples; a `flow` of why the method works (`references/visuals.md`) |
+| Where it stands | **The goal** (what the book will help the reader do, in the same words in every chapter) · **Steps so far** (one short clause per earlier part, then the earlier chapters of this part) · **This chapter adds** (its advice, with the because or so) · **What to try** (one action the chapter itself recommends); each ≤ 25 words, from the ledger. Example (*Atomic Habits*): "What to try: Attach a new habit to one you already have." |
+| Still open | 1–3 problems the method has not solved yet, or what the book says a later chapter will teach; ≤ 16 words each |
+
+- **The book's advice only.** Every step, condition and action has an anchor. Add no tip, warning
+  or exercise of the guide's own, and keep the limits the book states ("only when the task is
+  small").
+- **Whose advice.** Say who recommends it where it could read as a fact ("Clear advises"),
+  above all on health, money and law.
+- **A chapter that only explains or motivates** still shows its reasoning as a flow, and "What to
+  try" gives the question or exercise the chapter ends on. When the chapter asks for nothing yet,
+  say so: "Nothing yet: the first step comes in the chapters on method."
 
 ## Limits the validator applies
 
@@ -186,7 +212,7 @@ They come from `src/model/lint.ts`; a recipe above may be stricter.
 | bars | 8 · 16 bars; real numbers only |
 | mindmap | 6 · 8 branches; titles 4 words; notes 5 words; 3 · 4 leaves of 5 words; centre 8 words |
 | xy | 8 · 12 points; labels 4 words; notes 4 words; axis names 4 words; axis ends 3 words; quadrant names 3 words; 3 · 5 arrows, labels 3 words |
-| Book summary | the five sections in order; Key moments: diagrams only, at least two on the phone; In short ends with "Takeaway" |
+| True story, Ideas, How-to | the five sections in order; Key moments: diagrams only, at least two on the phone, and in a True story a `scenes` chart or a `timeline`, in How-to a `flow` or a `cycle`; In short ends with "Takeaway" |
 | Where it stands | `points`, exactly the four titles of the type, in order; the chapter's last screen or the one before "Still open" |
 | Still open | `list`, 1–3 rows; the chapter's last screen |
 | any prose | no "and then", no sentence or item that starts with "Then" (timeline times and `{when}` marks excepted) |

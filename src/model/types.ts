@@ -12,7 +12,14 @@
 // The same file makes the app and the PDF. `only: "pdf"` marks detail for the PDF alone
 // (a longer synopsis, the full cast); `only: "app"` marks a screen the PDF leaves out.
 
-export type BookType = 'fiction' | 'reading' | 'done';
+/**
+ * What a reader comes back to the book for (docs/content-format.md, Book types).
+ * fiction: an invented story; four files, one per style · true-story: what happened, and to whom;
+ * one file, five sections per chapter · ideas: what the author claims, and how-to: what to do; one
+ * file each, the same five sections.
+ */
+export type BookType = 'fiction' | 'true-story' | 'ideas' | 'how-to';
+export const BOOK_TYPES: readonly BookType[] = ['fiction', 'true-story', 'ideas', 'how-to'];
 
 /**
  * How the guide summarises, for a reader who comes back to a book after a pause (skill:
@@ -36,12 +43,12 @@ export interface Book {
   year?: number;
   /** Edition line for the cover, only when it matters ("Portuguese translation, 2025"). */
   edition?: string;
-  /** Last chapter covered ("Chapter 6"), for guides written while reading. */
+  /** Last chapter covered ("Chapter 6"), for guides that stop before the end of the book. */
   upTo?: string;
   /** How the guide summarises (see Style). Default: map. */
   style?: Style;
   /**
-   * The guide this file belongs to. A guide is written in all four styles, one file each, with the
+   * Fiction only: the guide this file belongs to. It is written in all four styles, one file each, with the
    * id "<guide>-<style>"; the library shows them as one tile, and the menu chooses the style.
    */
   guide?: string;
@@ -111,7 +118,7 @@ interface ScreenBase {
   only?: Only;
 }
 
-/** The point first: In short, Core idea, Thesis, Story so far, with an optional takeaway. */
+/** The point first: In short, Thesis, Story so far, with an optional takeaway. */
 export interface SummaryScreen extends ScreenBase {
   type: 'summary';
   label: string;
@@ -156,7 +163,7 @@ export interface TextScreen extends ScreenBase {
 }
 
 /**
- * Fiction: the scenes of a chapter and who is in each one, as a storyline chart: the scenes go
+ * Fiction and True story: the scenes of a chapter and who is in each one, as a storyline chart: the scenes go
  * down, each person is a line, and the lines meet in a band when people share a scene. The app
  * shows the chart with a number at each band, then the scenes as a numbered list; the PDF shows
  * the scene text next to each band. Scene text weaves in the time and the place:
@@ -224,7 +231,7 @@ export interface TimelineChart extends ChartBase {
 }
 
 /**
- * Who or what connects to whom: a cast map (fiction) or a concept map (non-fiction).
+ * Who or what connects to whom: a cast map (Fiction, True story) or a concept map (Ideas, How-to).
  * `centre` (1–2 names) sits in the middle; the first one is the key element. `nodes` sit on a
  * ring around it, in order (keep a group together). Links join any two names.
  */

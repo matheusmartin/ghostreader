@@ -12,7 +12,7 @@ meaning, not for key words. Record each with its anchor, then show them as diagr
 ## Read twice (step 5)
 
 1. **First read: what is there.** Read the chapter in full. Write its claims, concepts and
-   examples (and, for fiction, its scenes and people).
+   examples (and, for Fiction and True story, its scenes and people).
 2. **Second read: how it fits.** Read it again with that list beside you. For each passage, decide
    what it does in the chapter (the outline), and record the relations between the items.
 
@@ -184,13 +184,14 @@ see it? Mark it:
   every anchor.
 - Possible but not shown, or it needs knowledge from outside the book: leave it out.
 
-In fiction the same reading finds why people act and what causes what. A feeling, motive or piece
+In Fiction and True story the same reading finds why people act and what causes what. A feeling, motive or piece
 of knowledge goes in only where the text gives the reader clear grounds for it: many false
 statements in AI summaries of novels are of this kind (`references/verify.md`).
 
 ## Record it (step 5)
 
-The fact sheet of a non-fiction chapter has these sections (the anchors are examples):
+The fact sheet of an Ideas or How-to chapter has these sections (the anchors are examples; How-to adds
+"Method", `SKILL.md` step 5):
 
 ```
 ## Outline (each passage: point · job)
@@ -238,7 +239,7 @@ The diagrams come from the relations: `references/visuals.md`, "From relations t
 
 - **Every concept and distinction is shown** in the chapter that introduces it: in a diagram, its
   own or the one of the group of relations it belongs to. A minor item, met in one or two
-  paragraphs and never built on, needs only a mind map leaf, a key point or (Story and Reading
+  paragraphs and never built on, needs only a mind map leaf, a key point or (Fiction
   guides) its row in the PDF-only `list` "Terms" (name in the book's words, a definition ≤ 18
   words).
 - **Examples go with their claim**, with their job clear: evidence under the claim it supports, a

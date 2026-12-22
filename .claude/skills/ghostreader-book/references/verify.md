@@ -32,7 +32,7 @@ check.
 python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py names <guide>
 ```
 
-Every capitalised word and every figure from 11 up on a chapter's screens, in all four styles,
+Every capitalised word and every figure from 11 up on a chapter's screens, in every file of the guide,
 must be in the book's text up to and including that chapter. For each line it reports:
 
 - an outside fact (a name, place or number the book does not give) → remove it;
@@ -44,7 +44,7 @@ must be in the book's text up to and including that chapter. For each line it re
 ## 3 and 4 · Claims and must carry (fresh eyes)
 
 For each chapter, start a subagent with only these: the chapter's text files, its fact sheet,
-the ledger up to it, and the guide's text for the chapter in every style:
+the ledger up to it, and the guide's text for the chapter, in every file of the guide:
 
 ```bash
 python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py text <guide> --style map --upto <chapter-id> --pdf
@@ -80,13 +80,13 @@ events; give those the closest look.
 ## 5 · Blind recall
 
 The direct test of the app's goal: can a reader who has only the guide answer what a returning
-reader needs? For a Book summary, the one file at the last chapter of each part and at the end;
-for a styled guide, the Map file at the last chapter of each part and every other style at the
+reader needs? For True story, Ideas and How-to, the one file at the last chapter of each part and at the end;
+for Fiction, the Map file at the last chapter of each part and every other style at the
 last written chapter:
 
 ```bash
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --upto <chapter-id>            # a Book summary
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --style map --upto <chapter-id>  # a styled guide
+python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --upto <chapter-id>            # True story, Ideas, How-to
+python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --style map --upto <chapter-id>  # Fiction
 ```
 
 It writes `work/<guide>/recall-test/<style>-<chapter>.md` (the guide's app screens up to the
