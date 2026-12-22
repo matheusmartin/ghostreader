@@ -72,9 +72,10 @@ book on A4 pages: a cover with the book map and contents, every chapter with all
 synopses, full casts), and an answers page for the test questions.
 
 **Theme.** Paper (off-white) by day and Dusk (soft dark) when the device is in dark mode. The
-menu shows 48 themes in one grid: Quiet, Warm and Night, and every theme built into Atom, Sublime
-Text and Zed, with the editors' names (for example One Dark, Monokai, Solarized, Gruvbox, Ayu and
-Cobalt), plus Rosé Pine. Each has one accent colour for the whole book.
+menu shows 156 themes as a rainbow: light pages from pink and red to violet, dark pages the same
+way, then whites, greys and blacks. Among them are well-known palettes (One Dark, Solarized, Nord,
+Dracula, Catppuccin, Gruvbox), themes after paper and print (Salmon Press, Blueprint, E-ink) and two
+with the most contrast. Each has one accent colour for the whole book.
 Colours, roles and contrast rules:
 [docs/design.md](docs/design.md).
 
