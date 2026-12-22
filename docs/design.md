@@ -89,7 +89,7 @@ needs an entry in `src/lib/scheme.js`, beside the themes with the same base colo
 | Legal Pad | Paper, print and screens | `#fff3a0` | `#c0301f` |
 | Sulphur & Violet | Sanzo Wada's colour dictionary | `#f5ecc2` | `#a93a72` |
 | Everforest Light | Known palette | `#efebd4` | `#6d7c05` |
-| Warm | `#95661a` (ochre) | `#f7e8cc` | `#95661a` |
+| Warm | Ghostreader | `#f7e8cc` | `#95661a` |
 | Kanagawa Lotus | Known palette | `#f2ecbc` | `#624c83` |
 | Eiffel | Sublime Text | `#ebe0c8` | `#0100b6` |
 | Rubric | Paper, print and screens | `#eedfb8` | `#b3261a` |

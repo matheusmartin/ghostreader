@@ -55,13 +55,8 @@ Book
             └── Screen   one piece of information: what one swipe shows
 ```
 
-The reader moves through the screens in this order:
-
-| Gesture | Keyboard | Move |
-|---|---|---|
-| Swipe up / down | ↓ ↑, Space, Page Down / Up | Next / previous screen. Continues into the next chapter. |
-| Swipe left / right | → ← | Start of the next / previous chapter. |
-| Hold anywhere (0.6 s) | Enter, Esc | Menu: style, theme, contents, library, full screen. |
+The reader goes through the screens in this order, one swipe up for each. A swipe left goes to the
+next chapter ([README](../README.md#open-a-book-and-move)).
 
 The app adds three screens that you do not write:
 
@@ -101,7 +96,7 @@ with its number only (titles can spoil). Use this for guides that stop before th
 | `edition` | no | Only when it matters. |
 | `upTo` | no | Last chapter covered, for guides that stop before the end of the book. |
 | `style` | no | Fiction only. How the file summarises: `map` (diagrams first), `recap` (the story so far, in words), `recall` (questions first) or `layers` (one line, three points, detail). Shown on the cover, in the menu and in the PDF name. The ghostreader-book skill has the recipe of each (`references/styles.md`). |
-| `guide` | no | Fiction only (the other types are one file, with no `style` or `guide`). The guide the file belongs to. Fiction has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-fiction-recap`); the library shows them as one tile with a button per style, and the menu switches style at the same chapter. `npm test` checks that every Fiction guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
+| `guide` | no | Fiction only (the other types are one file, with no `style` or `guide`). The guide the file belongs to. Fiction has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-fiction-recap`); the library shows them as one tile, which opens in the style chosen in the menu, and in a book the menu switches style at the same chapter. `npm test` checks that every Fiction guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
 | `sample` | no | `true` marks demo content in the library. |
 | `source` | no | Where the content comes from, not shown to readers: `{ "kind": "book-file" \| "summaries", "file": "EPUB", "written": "2026-11-14", "skill": "1.0.0", "effort": "full" }`. `effort` is the skill's level: `light`, `standard` or `full`. |
 
@@ -115,7 +110,7 @@ with its number only (titles can spoil). Use this for guides that stop before th
   Use the book's own labels and titles. Front and back matter outside the book's parts (a
   prologue, an epilogue) go in a part without `label` and `title`; its kicker is the book's title.
 - There is no colour field. The whole book uses one colour scheme; chapters are told apart only by
-  the breaks in the progress strip (docs/design.md).
+  the breaks in the progress strip ([design.md](design.md)).
 
 ## Chapter
 
@@ -150,7 +145,7 @@ screen shows in both. A chapter whose screens are all `only: "pdf"` counts as no
 { "type": "text", "label": "What happens in full", "paragraphs": ["…", "…"], "only": "pdf" }
 ```
 
-The PDF is built with the app (`npm run build` writes `dist/pdf/<id>.pdf`; see the README).
+The PDF is built with the app (`npm run build` writes `dist/pdf/<id>.pdf`; see [development.md](development.md#commands)).
 
 ## Screens
 
@@ -204,7 +199,7 @@ The last step is the conclusion and is set in bold.
   "questions": [{ "q": "Why does bad news travel badly …?", "a": "Every message must pass …" }] }
 ```
 
-The reader taps a question to see its answer. There is no separate answers page.
+In the app, the reader taps a question to see its answer. In the PDF, the answers are on a page at the end.
 
 ### text — short prose
 
