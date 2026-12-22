@@ -309,7 +309,520 @@
           "id": "ch1",
           "number": "01",
           "title": "Chapter 1",
-          "length": 3318
+          "length": 3318,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "app",
+                  "paragraphs": [
+                    "The Bible gives no date for the birth of Christ. In the fourth century the church set it on December 25th, because that day, at the winter solstice, already marked the birth of a Roman god. Almost at once an archbishop had to warn against dancing and excess, so Christmas was a day of pleasure from the start.",
+                    "Customs of the Kalends, the Roman New Year, lived on in it. The church added plays and nativity scenes, often more entertainment than liturgy. Fasts and royal laws failed to stop the feasting, because the farming year almost dictated it. So by the close of the Middle Ages Christmas was a religious festival, but primarily a time of food, family and giving."
+                  ]
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "pdf",
+                  "paragraphs": [
+                    "Only two Gospels, Luke and Matthew, tell of the birth of Christ, and their stories differ. Much of what they say does not fit the historical record, and neither they nor any early church writing gives a date. Birthdays mattered little to the early church; baptism did. From the second century the Eastern churches marked Epiphany, on January 6th.",
+                    "In the fourth century Julius I, Bishop of Rome, decreed that the nativity be observed on December 25th. Scholars find other dates more likely. This one was chosen because it was already the birth day of Sol Invictus, the unconquered sun and main god of the Roman Empire, whose festival drew Christians too and had taken over customs of the Kalends, the New Year holiday. The feast grew: in 567 the Council of Tours joined Christmas to Epiphany in a single holiday, the twelve days.",
+                    "Pleasure came with it. Before 389 Gregory of Nazianzus, Archbishop of Constantinople, was warning against dancing and excess, and nobody warns against what is not happening. The church's own additions were often entertainment: Epiphany plays, nativity scenes, cradle-rocking services. The Kalends habit of turning society upside down came back in the rowdy Feast of Fools, later replaced by the tamer boy bishops.",
+                    "Courts feasted lavishly, and so did the prosperous. Henry I proclaimed a fast around 1100, yet on Christmas Day 1213 the household and guests of King John ate 3,000 fowl and 15,000 herring. Edward III limited the courses, with little success. Advent was a fast too, but in the poem Sir Gawain and the Green Knight even the fast-day fish is a feast. The farming year almost dictated this, since slaughter and new wine came after the harvest.",
+                    "Gambling was allowed at the holiday, and Kalends gifts became Christmas gifts, mostly given upwards, from knight to lord and from lord to ruler. So the church never overwhelmed the secular pastimes: by the close of the Middle Ages Christmas was primarily food, family and giving."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "A borrowed date",
+                      "text": "The Bible gives no date. The church chose December 25th because it already marked the birth of Sol Invictus, the Roman Empire's sun god."
+                    },
+                    {
+                      "title": "Pleasure from the start",
+                      "text": "Within decades an archbishop was warning against dancing and excess, which shows that people already spent Christmas on secular pleasure."
+                    },
+                    {
+                      "title": "Rules fail, feasts win",
+                      "text": "Fasts and royal laws had little success, because the farming year almost dictated a feast after the harvest and the slaughter."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "The medieval Christmas was a religious festival, but primarily a time of food, family and giving."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "How did Christmas begin?",
+                  "branches": [
+                    {
+                      "title": "The nativity story",
+                      "note": "thin, doubtful and undated",
+                      "leaves": [
+                        "Only Luke and Matthew",
+                        "Problems: census, winter sheep"
+                      ]
+                    },
+                    {
+                      "title": "December 25th",
+                      "note": "seems tied to the solstice",
+                      "leaves": [
+                        "Birth day of Sol Invictus",
+                        "Customs from the Kalends"
+                      ]
+                    },
+                    {
+                      "title": "Yule",
+                      "note": "midwinter in northern Europe",
+                      "leaves": [
+                        "Norse rites: little known",
+                        "Haakon: fixed on December 25th"
+                      ]
+                    },
+                    {
+                      "title": "Church entertainment",
+                      "note": "less liturgy than show",
+                      "leaves": [
+                        "Epiphany plays, nativity scenes",
+                        "Cradle-rocking services",
+                        "Role reversal: boy bishops"
+                      ]
+                    },
+                    {
+                      "title": "Feasting over fasting",
+                      "note": "rules had little success",
+                      "key": true,
+                      "leaves": [
+                        "King John's feast, 1213",
+                        "Fast-day fish in Gawain",
+                        "Wassail: an invented past"
+                      ]
+                    },
+                    {
+                      "title": "Gambling and gifts",
+                      "note": "as at the Kalends",
+                      "leaves": [
+                        "Dice: allowed at Christmas",
+                        "Gifts: from knight to lord"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Did Christmas begin as a purely religious day?",
+                  "groups": [
+                    {
+                      "items": [
+                        "No early text dates the birth",
+                        "Christians leaned to the sun god's festival",
+                        "So the church put the nativity there",
+                        "Older customs kept merging; curbs failed"
+                      ]
+                    }
+                  ],
+                  "key": "A religious festival, but primarily food, family and giving"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two accounts of the birth",
+                  "columns": [
+                    "Luke",
+                    "Matthew"
+                  ],
+                  "rows": [
+                    [
+                      "A census sends Joseph to Bethlehem",
+                      "Jesus is born in Bethlehem, as if at home"
+                    ],
+                    [
+                      "The child lies in a manger; no stable is named",
+                      "The child lies in a house"
+                    ],
+                    [
+                      "An angel tells the shepherds",
+                      "A star leads the wise men"
+                    ],
+                    [
+                      "The shepherds hurry to see him",
+                      "They bring gold, frankincense and myrrh"
+                    ]
+                  ],
+                  "key": "Neither gives the date of the birth"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Does the story fit history?",
+                  "columns": [
+                    "The story",
+                    "The problem"
+                  ],
+                  "rows": [
+                    [
+                      "Herod reigns at the time of the birth",
+                      "The known census came ten years after he died"
+                    ],
+                    [
+                      "Joseph must go to his family's city",
+                      "No known census made people return there"
+                    ],
+                    [
+                      "The couple cannot lodge in Bethlehem",
+                      "Censuses counted owners of property"
+                    ],
+                    [
+                      "Mary travels with Joseph",
+                      "Women were not included in censuses"
+                    ],
+                    [
+                      "Shepherds are out in the fields",
+                      "In winter the sheep should be in the villages"
+                    ]
+                  ],
+                  "key": "Much of the story is historically doubtful",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "network",
+                  "label": "Why December 25th?",
+                  "centre": [
+                    "December 25th"
+                  ],
+                  "nodes": [
+                    {
+                      "name": "Epiphany",
+                      "note": "In Constantinople"
+                    },
+                    {
+                      "name": "Winter solstice",
+                      "note": "Shortest day"
+                    },
+                    {
+                      "name": "Mithras",
+                      "note": "A god"
+                    },
+                    {
+                      "name": "Sol Invictus",
+                      "note": "The unconquered sun"
+                    },
+                    {
+                      "name": "Kalends",
+                      "note": "New Year"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "from": "Mithras",
+                      "to": "Winter solstice",
+                      "label": "Birth marked at",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Mithras",
+                      "to": "Sol Invictus",
+                      "label": "Born on day of",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Winter solstice",
+                      "to": "December 25th",
+                      "label": "Seems to set",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Sol Invictus",
+                      "to": "December 25th",
+                      "label": "Birth already on",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Kalends",
+                      "to": "Sol Invictus",
+                      "label": "Lends customs to",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Epiphany",
+                      "to": "December 25th",
+                      "label": "Birth feast moves to",
+                      "arrow": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "How the holiday took shape",
+                  "items": [
+                    {
+                      "when": "313",
+                      "text": "Constantine the Great extends tolerance to Christianity in the Roman Empire"
+                    },
+                    {
+                      "when": "337–352",
+                      "title": "The date is set",
+                      "text": "Julius I, Bishop of Rome, decrees the nativity be observed on December 25th",
+                      "key": true
+                    },
+                    {
+                      "when": "By 389",
+                      "text": "Gregory, Archbishop of Constantinople, has warned against dancing and excess"
+                    },
+                    {
+                      "when": "567",
+                      "text": "The Council of Tours joins Christmas to Epiphany in one holiday"
+                    },
+                    {
+                      "when": "877",
+                      "text": "Alfred the Great makes the twelve days a general holiday in Wessex"
+                    },
+                    {
+                      "when": "By 960",
+                      "text": "King Haakon of Norway fixes Yule on December 25th"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Old customs, new feast",
+                  "columns": [
+                    "Roman festivals",
+                    "Medieval Christmas"
+                  ],
+                  "rows": [
+                    [
+                      "Laden tables for the rich, better food for the poor",
+                      "Feasts for all who can afford them"
+                    ],
+                    [
+                      "Gambling at Saturnalia",
+                      "Dice and cards allowed at the holiday"
+                    ],
+                    [
+                      "Small New Year gifts at the Kalends",
+                      "New Year's gifts become a Christmas custom"
+                    ],
+                    [
+                      "Masters wait on their slaves at the Kalends",
+                      "Minor clergy take their seniors' roles"
+                    ]
+                  ],
+                  "key": "The customs outlived the Roman festivals"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The holy day as theatre",
+                  "start": "The Christian year marks the nativity",
+                  "groups": [
+                    {
+                      "label": "Church",
+                      "items": [
+                        "Epiphany plays with a star",
+                        "Francis of Assisi's stable; cradle-rocking services"
+                      ]
+                    },
+                    {
+                      "label": "Civic guilds",
+                      "items": [
+                        "Miracle plays in English, not Latin",
+                        "Coventry's pageant, from at least 1392"
+                      ]
+                    },
+                    {
+                      "label": "Kings",
+                      "items": [
+                        "Christmas crownings: Charlemagne, William I",
+                        "Edward I offers the Magi's gifts"
+                      ]
+                    }
+                  ],
+                  "key": "Often more entertainment than liturgy"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "How role reversal was tamed",
+                  "start": "At the Kalends, masters wait on slaves",
+                  "groups": [
+                    {
+                      "items": [
+                        "Feast of Fools: minor clergy replace seniors",
+                        "They dance and dice in church",
+                        "Boy bishops replace these rowdy games",
+                        "King Conrad I attends: approved from above"
+                      ]
+                    }
+                  ],
+                  "key": "The masters now control the reversal",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Feasting over fasting",
+                  "columns": [
+                    "What the rules asked",
+                    "What people did"
+                  ],
+                  "rows": [
+                    [
+                      "Theodore, Archbishop of Canterbury, frowns on gluttony",
+                      "Many probably indulge on the day"
+                    ],
+                    [
+                      "Advent and Christmas Eve are fasts",
+                      "In Gawain, even fast-day fish is a feast"
+                    ],
+                    [
+                      "Henry I proclaims a year-end fast",
+                      "King John holds a vast feast in 1213"
+                    ],
+                    [
+                      "Edward III allows two courses on seven days",
+                      "Rulers' curbs have little success"
+                    ]
+                  ],
+                  "key": "Feasting overcame all prohibitions"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why the feast won",
+                  "start": "The farming year reaches its end",
+                  "groups": [
+                    {
+                      "items": [
+                        "The autumn harvest is stored",
+                        "Around St Martin's: slaughter, or new wine"
+                      ]
+                    }
+                  ],
+                  "key": "The season almost dictates a feast"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Wassail, an invented past",
+                  "start": "Seasonal drinking wants a tradition",
+                  "groups": [
+                    {
+                      "items": [
+                        "Geoffrey of Monmouth writes a history",
+                        "In it, leader Vortigern hears a toast",
+                        "The tale is almost entirely fabricated",
+                        "Yet the toast becomes wassail"
+                      ]
+                    }
+                  ],
+                  "key": "Another Christmas legend: it makes drinking look ancient"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Gifts go upwards",
+                  "start": "New Year's gifts become a Christmas custom",
+                  "groups": [
+                    {
+                      "label": "At court",
+                      "items": [
+                        "Knights give to their lord",
+                        "Lords give to their ruler"
+                      ]
+                    },
+                    {
+                      "label": "On the land",
+                      "items": [
+                        "Tenants bring their landlord a capon",
+                        "They fear to lose the lease"
+                      ]
+                    }
+                  ],
+                  "key": "Gifts reinforce the social hierarchy"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "The introduction doubted the usual story, from nativity to commerce, and called today's Christmas a hybrid with religion as a small element."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Christmas was never only religious: the church set it on an existing festival, and never overwhelmed the feasting, gambling and gifts."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "At the close of the Middle Ages, Christmas is a religious festival, but primarily a time of food, family and giving."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The Christmas tree",
+                      "text": "The legend that Prince Albert brought German trees to Britain is untrue: how did they come?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch2",
