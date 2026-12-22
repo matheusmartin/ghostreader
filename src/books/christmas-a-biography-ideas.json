@@ -3830,7 +3830,729 @@
           "id": "ch7",
           "number": "07",
           "title": "Chapter 7",
-          "length": 5317
+          "length": 5317,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapter 1",
+                      "text": "The church set Christmas on an existing festival and never overwhelmed the feasting, family and giving"
+                    },
+                    {
+                      "name": "Chapter 2",
+                      "text": "Rulers' feasts and shows served power and loyalty, and the golden age of open hospitality is a legend"
+                    },
+                    {
+                      "name": "Chapter 3",
+                      "text": "Reformers banned Christmas but made it more secular; it returned as a sociable season"
+                    },
+                    {
+                      "name": "Chapter 4",
+                      "text": "The people held a street carnival, while the comfortable classes imagined a tame, generous past"
+                    },
+                    {
+                      "name": "Chapter 5",
+                      "text": "The middle classes revived old customs and gave more gifts, so the bringers of gifts gained prominence"
+                    },
+                    {
+                      "name": "Chapter 6",
+                      "text": "New York made Santa, print spread the tree, and invented pasts passed for fact"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Charles Dickens, author of A Christmas Carol, joined Christmas to the modern world of offices, travel and bought food. Through the conversion of Scrooge, who disdains the day, he made its new customs a sacred duty. Mrs Cratchit, the mother, takes the centre, not a squire. Yet Dickens did not invent Christmas: he relied on customs readers knew.",
+                    "Cash wages and cheap goods let more people buy presents, and print promoted them. Shops used Santa to sell, and their windows became a show. But a bought gift felt cold beside a handmade one, so people wrapped it to mark it with care. Holly boxes soon turned everyday goods into gifts."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Charles Dickens now stands for the good old days, but in his work Christmas first meets the modern world. His early Pickwick Papers still shows a country party for adults. In A Christmas Carol people work in offices, hurry home for dinner and buy their food in shops, and charity is the task of the middle classes, not of a squire. Through the conversion of Scrooge, who disdains the day, Dickens makes this new life a sacred duty. Mrs Cratchit, the mother, takes the centre, while her husband Bob does little. A book of 1852 pictures the same change: a tavern full of drinkers, and a drawing room of women and children round a tree.",
+                    "Neither Dickens nor the writer Washington Irving invented Christmas, because both relied on customs their readers knew. Both also wrote gift books, for a market that booksellers had built since the eighteenth century.",
+                    "Print and industry increased the spending. More people earned cash and could afford mass-produced goods. Middle-class families had fewer children and gave each more attention, and books and magazines promoted this private home and advertised what it should own. Advertisers used Santa as early as the 1820s, and shops by the 1840s. Once the image by the cartoonist Thomas Nast had spread, they shared it, because one figure linked the man with gifts in customers' minds. Department stores turned their windows into scenes, so by the 1890s Christmas in the USA meant shopping or, in cities, going to see the windows. Presents were now expected: one American schoolgirl in 1898 named only the watch that she did not get.",
+                    "The ceremony of giving mattered as much as the object, perhaps more. Presents once lay open under the tree. From the middle of the century they began to be covered, partly because Victorians covered everything against soot and gas. Also, a present from a shop felt cold beside a handmade one, and wrapping took it out of the world of the shop. Boxes and cheap colour printing made this easier, and it became a business. Shops then found that a box printed with holly could turn everyday goods into gifts."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Dickens makes Christmas modern",
+                      "text": "His A Christmas Carol sets the day among offices and shops, and makes home, charity and buying a duty. He did not invent the holiday."
+                    },
+                    {
+                      "title": "Shops turn Christmas into a show",
+                      "text": "Cash wages and cheap goods increase the buying of presents, and print promotes them. Shops share one image of Santa, and people go to see their windows."
+                    },
+                    {
+                      "title": "Wrapping hides the shop",
+                      "text": "A bought gift feels cold, so wrapping marks it with care. Holly boxes also turn everyday goods into gifts."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Christmas and the modern world suited each other: factories and shops supplied the presents, and wrapping made them personal."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "How Christmas meets the modern world",
+                  "branches": [
+                    {
+                      "title": "Dickens's modern Christmas",
+                      "note": "a new sacred duty",
+                      "leaves": [
+                        "The Cratchits' dinner",
+                        "Fezziwig's office party",
+                        "Martha's rush home from work"
+                      ]
+                    },
+                    {
+                      "title": "Gift books",
+                      "note": "made to be given",
+                      "leaves": [
+                        "Annuals, from 1822",
+                        "A Christmas Carol"
+                      ]
+                    },
+                    {
+                      "title": "The private home",
+                      "note": "print promotes it",
+                      "leaves": [
+                        "Fewer children, more attention",
+                        "Goods for the model home"
+                      ]
+                    },
+                    {
+                      "title": "Santa the salesman",
+                      "note": "one image suits shops",
+                      "leaves": [
+                        "Parkinson's sweet shop, 1841",
+                        "Nast's bearded man"
+                      ]
+                    },
+                    {
+                      "title": "Shop windows as shows",
+                      "note": "a new tradition",
+                      "leaves": [
+                        "Berlin's Christmas strolls",
+                        "Macy's scenes with dolls"
+                      ]
+                    },
+                    {
+                      "title": "Wrapping",
+                      "note": "makes a bought gift personal",
+                      "leaves": [
+                        "Dresdens hide their contents",
+                        "Dennison's holly paper, 1908",
+                        "Holly boxes for everyday goods"
+                      ],
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "How does Christmas meet the modern world?",
+                  "groups": [
+                    {
+                      "label": "In Dickens",
+                      "items": [
+                        "Trains and offices seem to threaten Christmas",
+                        "Dickens sets Christmas among them",
+                        "He makes its new customs a duty"
+                      ]
+                    },
+                    {
+                      "label": "In the shops",
+                      "items": [
+                        "Factories make cheap goods; print promotes them",
+                        "More people can afford presents",
+                        "Shops sell with Santa and shows"
+                      ]
+                    },
+                    {
+                      "label": "In the parcel",
+                      "items": [
+                        "A bought present feels cold",
+                        "Wrapping marks it with care",
+                        "Holly boxes make everyday goods gifts"
+                      ]
+                    }
+                  ],
+                  "key": "The modern world and Christmas suit each other"
+                },
+                {
+                  "type": "chart",
+                  "chart": "bars",
+                  "label": "Leigh Hunt's favourite things",
+                  "caption": "Entries in the essayist's list, 1836/7: little drink or street revelry. Theatre and cards: one each",
+                  "data": [
+                    {
+                      "label": "Games",
+                      "value": 13
+                    },
+                    {
+                      "label": "Food",
+                      "value": 12
+                    },
+                    {
+                      "label": "Carols, waits and the like",
+                      "value": 6
+                    },
+                    {
+                      "label": "Pastimes at home",
+                      "value": 6
+                    },
+                    {
+                      "label": "Greenery",
+                      "value": 3
+                    },
+                    {
+                      "label": "Drink",
+                      "value": 3,
+                      "focus": true
+                    },
+                    {
+                      "label": "Money or gifts",
+                      "value": 2
+                    },
+                    {
+                      "label": "Mischief, possibly",
+                      "value": 2
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two pictures from 1852",
+                  "columns": [
+                    "Old Christmas",
+                    "The modern tree"
+                  ],
+                  "rows": [
+                    [
+                      "A pub or tavern",
+                      "A middle-class drawing room in town"
+                    ],
+                    [
+                      "Mostly men; one child is at work",
+                      "Mostly women and children"
+                    ],
+                    [
+                      "The crowd raise their drinks",
+                      "No drink in sight"
+                    ],
+                    [
+                      "A couple kiss under the greenery",
+                      "Presents, toys and a ceiling-high tree"
+                    ]
+                  ],
+                  "key": "Christmas moves from the tavern to the home"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Who runs Christmas?",
+                  "columns": [
+                    "Before",
+                    "After"
+                  ],
+                  "rows": [
+                    [
+                      "Squire Bracebridge organises the festivities",
+                      "Mrs Cratchit takes the centre with her pudding"
+                    ],
+                    [
+                      "In Pickwick, women serve or look decorative",
+                      "Bob Cratchit sees to church, punch and a toast"
+                    ],
+                    [
+                      "Hospitality in the country",
+                      "Parents and children, with no relatives visiting"
+                    ],
+                    [
+                      "The man of the house is the host",
+                      "In Little Women, the father returns like a present"
+                    ]
+                  ],
+                  "key": "Women and children take the centre"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Dickens changes the picture",
+                  "columns": [
+                    "Old England's Christmas",
+                    "A Christmas Carol"
+                  ],
+                  "rows": [
+                    [
+                      "A squire in his manor house",
+                      "Working people in offices and counting-houses"
+                    ],
+                    [
+                      "The gentry look after their tenants",
+                      "The rising middle classes give to charity"
+                    ],
+                    [
+                      "Food from the kitchen garden",
+                      "Food bought in shops"
+                    ],
+                    [
+                      "Servants cook in great halls",
+                      "Cookshops and laundry coppers do the cooking"
+                    ]
+                  ],
+                  "key": "Scrooge's conversion makes the new Christmas a sacred duty"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Great Expectations: Pip's real Christmas",
+                  "columns": [
+                    "Pip's family dinner",
+                    "Pip and the convict Magwitch"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "Pip, an orphan, is grudged every mouthful",
+                      "The food he steals for Magwitch is the real dinner"
+                    ],
+                    [
+                      "His sister greets him with abuse",
+                      "Magwitch shows him the love of a family"
+                    ],
+                    [
+                      "The adults only talk of charity",
+                      "Magwitch says that he stole the food himself"
+                    ]
+                  ],
+                  "key": "Dickens knows that the wished-for Christmas is not the real one",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Did Dickens invent Christmas?",
+                  "start": "Irving and Dickens: hailed as inventors",
+                  "groups": [
+                    {
+                      "label": "Their readers",
+                      "items": [
+                        "The books leave many customs unexplained",
+                        "So readers must know them already"
+                      ]
+                    },
+                    {
+                      "label": "Their characters",
+                      "items": [
+                        "The squire's love is plainly right",
+                        "Scrooge's disdain is plainly wrong"
+                      ]
+                    },
+                    {
+                      "label": "Their form",
+                      "items": [
+                        "Both books are made to be given",
+                        "So Christmas is already for giving"
+                      ]
+                    }
+                  ],
+                  "key": "No: Christmas had long been important"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Books become presents",
+                  "items": [
+                    {
+                      "when": "18th century",
+                      "text": "Booksellers sell special ranges for New Year; children's books teach morals, religion or lessons"
+                    },
+                    {
+                      "when": "1821",
+                      "text": "The Children's Friend, an American children's book, is for Christmas and also about it"
+                    },
+                    {
+                      "when": "1822",
+                      "text": "Annuals reach Britain, and America in 1826: costly collections, mainly for women, for Christmas but not about it"
+                    },
+                    {
+                      "when": "1828",
+                      "text": "Fifteen annuals together sell over 100,000 copies"
+                    },
+                    {
+                      "when": "1841",
+                      "text": "Punch, a comic magazine, begins special Christmas numbers for adults"
+                    },
+                    {
+                      "when": "1843",
+                      "text": "A Christmas Carol brings the idea to adult fiction: a present at Christmas, about Christmas",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "cycle",
+                  "label": "Print and the private home",
+                  "centre": "Each promotes the other",
+                  "nodes": [
+                    {
+                      "title": "Private home matters more",
+                      "text": "Fewer children, more attention each",
+                      "key": true
+                    },
+                    {
+                      "title": "Print promotes it",
+                      "text": "New books and magazines"
+                    },
+                    {
+                      "title": "Print sells its goods",
+                      "text": "What a model family should own"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "branches",
+                  "label": "Did Santa make Christmas commercial?",
+                  "start": "Where does the commerce come from?",
+                  "options": [
+                    {
+                      "title": "One view",
+                      "text": "Santa brings commerce to a pure holiday",
+                      "negative": true
+                    },
+                    {
+                      "title": "Flanders's question",
+                      "text": "Toy stalls in 1802: did Santa hide commerce?",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Santa goes to work",
+                  "items": [
+                    {
+                      "when": "1820s",
+                      "text": "A New York newspaper advertisement uses St Nicholas to sell jewellery"
+                    },
+                    {
+                      "when": "1841",
+                      "text": "Santa comes down a chimney at Parkinson's, a sweet shop in Philadelphia, in costume or in print"
+                    },
+                    {
+                      "when": "After Nast",
+                      "text": "The cartoonist's Santa spreads, so shops share one image that links the man with gifts",
+                      "key": true
+                    },
+                    {
+                      "when": "Late in the century",
+                      "text": "An American magazine ranks Santa above every other businessman"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Who gives to whom?",
+                  "start": "Gifts still follow rank, now within the family",
+                  "groups": [
+                    {
+                      "label": "Usual",
+                      "items": [
+                        "Parents give to children",
+                        "Husbands give to wives",
+                        "Boston, 1809: all five adverts fit this"
+                      ]
+                    },
+                    {
+                      "label": "Unusual",
+                      "items": [
+                        "Children give to their parents",
+                        "Dependants give to the breadwinner"
+                      ]
+                    }
+                  ],
+                  "key": "Most presents go to those who depend on the giver"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Shop windows become a show",
+                  "items": [
+                    {
+                      "when": "1826–1859",
+                      "text": "Ludwig Rellstab, a Berlin journalist, describes his yearly walk past the Christmas shops"
+                    },
+                    {
+                      "when": "1830s",
+                      "text": "Shop windows on Broadway, in New York, are crammed with Christmas goods"
+                    },
+                    {
+                      "when": "By the 1870s",
+                      "text": "Richer Berliners leave the Christmas market for department stores and their displays"
+                    },
+                    {
+                      "when": "1874",
+                      "text": "Macy's, a New York store, claims $10,000 of dolls; its novelty is to arrange them in scenes"
+                    },
+                    {
+                      "when": "1889",
+                      "text": "Macy's stages a chase across the ice from Uncle Tom's Cabin"
+                    },
+                    {
+                      "when": "By the 1890s",
+                      "text": "In the USA Christmas means buying presents or, in cities, going to see the windows",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "A stroll becomes an advertisement",
+                  "start": "Rellstab shares his thoughts on the Berlin shops",
+                  "groups": [
+                    {
+                      "label": "By the end of the century",
+                      "items": [
+                        "Other journalists describe goods and list prices",
+                        "A trade magazine plans displays for each November",
+                        "Newspapers cover them as Christmas strolls"
+                      ]
+                    }
+                  ],
+                  "key": "Advertising passes for independent journalism",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Open gifts, covered gifts",
+                  "columns": [
+                    "Cornucopias",
+                    "Dresdens, 1880s"
+                  ],
+                  "rows": [
+                    [
+                      "A paper cone hung on the tree",
+                      "A pressed-cardboard box that looks like metal"
+                    ],
+                    [
+                      "Can be made at home for almost nothing",
+                      "A luxury, often dearer than its contents"
+                    ],
+                    [
+                      "Shows the sweets inside",
+                      "Closed, so its contents are a mystery"
+                    ],
+                    [
+                      "In 1848 royal presents lie unwrapped",
+                      "By now presents are being covered too"
+                    ]
+                  ],
+                  "key": "Hidden contents make the gift mysterious"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why wrap a present?",
+                  "start": "Presents were never covered before",
+                  "groups": [
+                    {
+                      "label": "Dirt and taste",
+                      "items": [
+                        "Gas and coal leave sticky soot",
+                        "Victorians put covers on everything",
+                        "Covering a present seems natural"
+                      ]
+                    },
+                    {
+                      "label": "Bought gifts",
+                      "items": [
+                        "Cheap goods let children buy presents",
+                        "A shop present feels cold beside handmade"
+                      ]
+                    },
+                    {
+                      "label": "New materials",
+                      "items": [
+                        "Factories and stores use boxes",
+                        "Colour printing makes pretty paper cheap"
+                      ]
+                    }
+                  ],
+                  "key": "People wrap presents, which removes the shop and adds care"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Which presents need paper?",
+                  "columns": [
+                    "The present",
+                    "To wrap or not?"
+                  ],
+                  "rows": [
+                    [
+                      "Luxury toys from parents",
+                      "Too splendid to hide"
+                    ],
+                    [
+                      "Socks, shirts and boots from parents",
+                      "Not worth the trouble"
+                    ],
+                    [
+                      "Handmade cases and folders from children",
+                      "Already covers for other things"
+                    ],
+                    [
+                      "Shop presents from children",
+                      "None of these, so wrapping adds the missing care"
+                    ]
+                  ],
+                  "key": "The present that a child buys creates the need",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Wrapping becomes a business",
+                  "items": [
+                    {
+                      "when": "1870s",
+                      "text": "Dennison, an American maker of boxes, imports tissue paper for shops"
+                    },
+                    {
+                      "when": "1890s",
+                      "text": "Many shops wrap presents for tired customers"
+                    },
+                    {
+                      "when": "1908",
+                      "text": "Dennison sells what may be the first seasonal gift wrap, printed with holly",
+                      "key": true
+                    },
+                    {
+                      "when": "World War I",
+                      "text": "A Kansas City salesman runs out of Dennison's goods, sells printed envelope linings and later makes his own paper"
+                    },
+                    {
+                      "when": "The Depression",
+                      "text": "Demand grows, because wrapping makes cheap presents look more lavish"
+                    },
+                    {
+                      "when": "1932",
+                      "text": "Sticky tape makes wrapping at home easier"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Holly boxes make gifts",
+                  "start": "A small shop sells out of Christmas goods",
+                  "groups": [
+                    {
+                      "label": "Turn of the century",
+                      "items": [
+                        "Staff pack everyday stock in holly boxes",
+                        "Ordinary things now sell as gifts",
+                        "Makers print holly and labels on boxes"
+                      ]
+                    }
+                  ],
+                  "key": "Packaging creates a new market: knives and stockings become gifts"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "Christmas is a hybrid wrapped in legends. Feasting came first, a ban made it more secular, the middle classes revived customs, and New York made Santa."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Christmas suits the modern world, because Dickens made its new customs a duty, shops sold its presents and wrapping made them personal."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "Holly boxes turn everyday goods into gifts. As the presents grow more decorated, so does the tree."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    },
+                    {
+                      "name": "The tree",
+                      "text": "How did the tree grow more decorated, as the presents did?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch8",
