@@ -2841,7 +2841,320 @@
           "id": "ch9",
           "number": "09",
           "title": "Chapter 9",
-          "length": 10759
+          "length": 10759,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Henry become a writer in his life with Mona? He quit his job, she keeps him, and they lost their homes. In Chapter 8 they worked unpaid for Karen, a statistician, then walked out; Henry wanted to write about life in the raw."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Marjorie, their landlady, spoils Henry and his wife; Mathias, a property man, and Rothermel, his wife's admirer, supply most of the money. Life is too good for serious writing. Ulric, his painter friend, reports that Maude, the mother of Henry's child, begs for his return. Henry promises to handle it. He calls his laughter another way of weeping.",
+                "He reads aloud that ancient peoples emerge from the soul in dreams. That night he dreams of his child's toys, so next day he goes to look for her, unshaven and shabby. Some children see him and run home. He is certain that his daughter fears him. He resolves never to see Maude again, without knowing why, and flees into the rain."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The haven",
+                  "text": "Mona finds two rooms, and Marjorie gives the couple clothes, rich meals and evenings at the theatre"
+                },
+                {
+                  "name": "The red castle",
+                  "text": "In a dream a spider on Maude makes Henry flee; he falls towards an ogre"
+                },
+                {
+                  "name": "Maude on her knees",
+                  "text": "Ulric says that she begged him to make Henry return, and that the child asks for him constantly"
+                },
+                {
+                  "name": "The reading",
+                  "text": "Henry reads Gottfried Benn aloud; Ulric says that Henry could have written it"
+                },
+                {
+                  "name": "The toys",
+                  "text": "In a dream Henry enters the child's room with Stanley, his old friend, and weeps"
+                },
+                {
+                  "name": "The grocery door",
+                  "text": "Children look out at Henry, then run home; he sees that he looks like a kidnapper"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "Marjorie",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "The child"
+                },
+                {
+                  "name": "Maude"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "The child"
+              ],
+              "scenes": [
+                {
+                  "text": "{In September} the couple live high in two rooms near [Fort Greene Park]. Marjorie, their landlady, spoils them, and life is too good for Henry to write anything serious.",
+                  "with": [
+                    "Marjorie",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One night} Henry dreams of a blood-red castle. A spider on Maude, the mother of his child, makes him flee up a tower, which throws him down.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{The next day} Ulric, his painter friend, says that Maude wept and begged for Henry's return. Henry promises to handle it, and takes him [home] to lunch.",
+                  "with": [
+                    "Ulric",
+                    "Marjorie",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{That evening}, at [the rooms], both couples dine and make love. Henry calls his laughter at tragic things another way of weeping, and reads aloud that ancient peoples emerge from the soul in dreams.",
+                  "with": [
+                    "Ulric",
+                    "Marjorie",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later that night} Henry dreams that he is in [the child's room] with Stanley, his old friend. He weeps over her toys and takes a doll.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The next afternoon}, unshaven and in old clothes, Henry spies near [Maude's house]. Children see him, hide in a shop, then run home. He is certain that his daughter is one, and afraid.",
+                  "with": [
+                    "Henry",
+                    "The child"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Soon after}, in [the subway], Henry sobs, and an elderly lady tries to comfort him. He runs out into the rain, and wants to be cleansed, then destroyed.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Marjorie",
+                  "text": "The couple's landlady, a generous young widow. Her rooms are a haven, where life is too good for serious work."
+                },
+                {
+                  "title": "Another way of weeping",
+                  "text": "What Henry calls his laughter at tragic or hopeless things. It worries Mona, who hears it at night."
+                },
+                {
+                  "title": "The ancient peoples in the soul",
+                  "text": "Gottfried Benn's view, read aloud by Henry: older layers of the soul emerge when reason relaxes, as in dreams."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "In September Mona has found two rooms near Fort Greene Park, let by Marjorie, a generous young widow who loves artists. Most of their money comes from Mathias and Rothermel. Henry writes for an hour or two each day, but life is too good for serious work. He walks into the slums, or sits at the window in reverie. One night he dreams of a red castle, of Maude with a spider on her breast, and of a fall towards an ogre.",
+                "The next day he runs into Ulric. Maude, he says, came and begged him on her knees to make Henry return. Henry says that he will handle it, and takes Ulric home. They talk of the old days. Mona says that Henry's laughter at night worries her; he calls it another way of weeping. After a walk and a rich dinner both couples make love. Ulric tells how he tries, asleep, to prove that he is dreaming; the magazine Transition set him off, so Henry reads aloud a passage by Gottfried Benn on the ancient peoples in the soul. Ulric says that he always knew that Henry would become somebody.",
+                "That night Henry dreams what he calls a scene from life: with Stanley he enters the child's room, weeps and takes a doll. The next day, unshaven and shabby, he goes to look for her. Some children see him on a stoop, hide in a grocery and run home. He is certain that his daughter was there, and afraid. In the subway he resolves, not knowing why, never to see Maude again, and prays for one more chance with the child. An elderly lady tries to comfort him, as if for a death. He runs into the rain, laughing and crying, and wants to be cleansed, then annihilated."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Lives in comfort, writes a little, promises to handle Maude, spies on his child and breaks down"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; finds the rooms, and worries about his laughter"
+                },
+                {
+                  "name": "Marjorie",
+                  "text": "Landlady and young widow; feeds the couple and becomes Ulric's lover for an evening"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Henry's painter friend; brings Maude's plea, tells of his dreams and praises Henry"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Told of and dreamt of: the mother of Henry's child, who begs for his return, Ulric says"
+                },
+                {
+                  "name": "The child",
+                  "text": "Henry's daughter; he is certain that she sees him and runs; no name given"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Only in the dream: goes with Henry to the child's room and sees no point in it"
+                },
+                {
+                  "name": "The elderly lady",
+                  "text": "Dressed in black; tries to comfort Henry in the subway; no name given"
+                },
+                {
+                  "name": "Mathias and Rothermel",
+                  "text": "Told of: the men who supply most of the couple's money"
+                },
+                {
+                  "name": "Govindar",
+                  "text": "Told of: a Hindu who wrote several books; back in India, a disciple of Gandhi, Henry has heard"
+                },
+                {
+                  "name": "Skukrullah and Mohamed Eli Sarwat",
+                  "text": "Told of: Egyptians of the old days; Sarwat wrote endless flowery letters"
+                },
+                {
+                  "name": "Sid Harris",
+                  "text": "Told of: a cheerful boy who applied each week for a job; Henry thinks that he had no home"
+                },
+                {
+                  "name": "President Carmichael",
+                  "text": "Told of: the man to whom Sid Harris sends his Christmas greetings"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Told of: Henry's old friend, who once shared a flat near by with him and Govindar"
+                },
+                {
+                  "name": "Ulric's girl",
+                  "text": "Told of: with him for five years; he fears marriage, and says that he ruins her chances"
+                },
+                {
+                  "name": "Ulric's brother",
+                  "text": "Told of: sits in the armchair that Ulric lifts in his dreams"
+                },
+                {
+                  "name": "Miss Bairnsfeather",
+                  "text": "Told of: a teacher whom Ulric invited to his studio years after school; they slept together"
+                },
+                {
+                  "name": "Tina and Henrietta",
+                  "text": "Told of: classmates whom Ulric remembers from the walks of his youth"
+                },
+                {
+                  "name": "Gottfried Benn",
+                  "text": "Writer of the passage on dreams that Henry reads aloud"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Too good a life",
+                  "text": "The easy life at Marjorie's, which inspires no serious work"
+                },
+                {
+                  "name": "The sedate streets and the slums",
+                  "text": "Henry's contrast: lifeless order on one side of Myrtle Avenue, the thick of life on the other"
+                },
+                {
+                  "name": "The reverie",
+                  "text": "Henry's waking dream at the window: his own past fades, and imaginary pasts float by"
+                },
+                {
+                  "name": "Another way of weeping",
+                  "text": "What Henry calls his laughter over tragic or hopeless things"
+                },
+                {
+                  "name": "The dreamer's proof",
+                  "text": "Ulric's puzzle: to prove that he dreams, he would have to be awake"
+                },
+                {
+                  "name": "The ancient peoples in the soul",
+                  "text": "Benn's view: older layers of the soul emerge when reason relaxes, as in dreams"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A cold, wet day in early autumn, after lunch. Henry has left the subway and walks through the rain."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone among strangers. He has run away from an elderly lady who tried to comfort him."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants one more chance to talk to his child, some day. Maude, her mother, wants him back, says Ulric."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Children saw Henry, shabby and hiding like a spy, and ran. He is certain that his daughter fears him, and breaks down."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Henry and the child",
+                  "text": "Will Henry get another chance to talk to his daughter?"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Will Henry leave Maude without an answer, after his promise to Ulric?"
+                },
+                {
+                  "name": "The writing",
+                  "text": "Will Henry write anything serious in this easy life?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch10",
