@@ -757,7 +757,7 @@
                 },
                 {
                   "title": "What just happened",
-                  "text": "Val could not move Mona, so he withdrew into his mind. Sometimes a stranger seemed to open a door, and he saw only love."
+                  "text": "Val could not move Mona, and lived only in his mind. Sometimes a stranger seemed to open a door, and he saw only love."
                 }
               ]
             },
@@ -785,7 +785,288 @@
           "id": "ch4",
           "number": "04",
           "title": "Chapter 4",
-          "length": 6241
+          "length": 6241,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Val keep Mona and become a writer? Mona is his wife, and his books are unwritten. He is jealous of Stasia, her close friend, who now lives with them. In Chapter 3 nothing he did moved Mona. He lived only in his mind, but still believed in love."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Val, the narrator, plans to court Mona, his wife, again. Kronski, a man he knows, examines Stasia, Mona's friend, and attacks her; the women fight him off. Stasia, sick of pretending, tears up her guardians' cheque. She asks Val to help her change Mona's ways. Mona loves both equally, she says, but her protest sounds like his mother's, so he decides that she is guilty, but not of what.",
+                "Mona misses a date, so Val slaps her. She says that Stasia was raped and is pregnant, but Kronski finds no pregnancy. The home turns hostile. Val complains of Stasia to Curley, whom he knows. Curley searches her trunk, and they find a note to a lover, in Mona's hand."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "Gifts never chosen",
+                  "text": "Val plans to win back Mona, his wife, but knows that he will never decide on a gift"
+                },
+                {
+                  "name": "The examination",
+                  "text": "Kronski, called in as a doctor, attacks Stasia, Mona's friend, so the two women fight him off"
+                },
+                {
+                  "name": "The torn cheque",
+                  "text": "Sick of pretending, Stasia tears up a cheque from her guardians that would pay next month's rent"
+                },
+                {
+                  "name": "Coffee with Stasia",
+                  "text": "Mona's love for Val is real, she says, but they must stop her getting money from men"
+                },
+                {
+                  "name": "The missed date",
+                  "text": "Mona does not come, so Val slaps her at home. Only afterwards does she mention waiting for groceries"
+                },
+                {
+                  "name": "The trunk",
+                  "text": "Curley and his friend open Stasia's casket, and find a note to a lover, in Mona's hand"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Curley",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Stasia"
+              ],
+              "scenes": [
+                {
+                  "text": "{At three in the morning} Mona and Stasia often come [home] with nothing to eat. Val taunts them, and they answer with chatter that he calls a smoke-screen.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "Kronski examines Stasia, at her own request, in [her little room]. He tries to rape her, so she and Mona fight him off until Val parts them.",
+                  "with": [
+                    "Kronski",
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{Later that evening} Val finds an envelope in Mona's bag, and she fights him for it. Scraps of it turn up in [the toilet], but he is sure the letter survives.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{A few days later} Mona quarrels with Stasia over money and goes out. At [the table] Stasia makes Val coffee and says that they must act together.",
+                  "with": [
+                    "Stasia",
+                    "Val"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Soon after}, Mona comes [home] with violets and says that she loves both equally. When they press her to be honest, she protests, and Val decides that she is guilty.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{One evening} Mona misses a date with Val, so he slaps her at [home]. She shows him groceries, and says that Stasia was raped and is pregnant.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{The next day} Kronski finds no pregnancy. Life in [the basement] turns hostile: whispers, notes, Val's skull painted on Stasia's door, her knife hung over it, a revolver.",
+                  "with": [
+                    "Kronski",
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{Another evening} Curley, whom Val knows, searches [Stasia's room] with a friend. In her locked casket they find a note to a lover, in Mona's hand. Val takes it for the letter she hid.",
+                  "with": [
+                    "Val",
+                    "Curley"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Pretending",
+                  "text": "Stasia plays parts for money and is sick of it. In Mona, she says, only the make-believe and her love for Val are real."
+                },
+                {
+                  "title": "The letter",
+                  "text": "Mona hid it from Val in panic. He takes the note to a lover, found in Stasia's casket, for the same letter."
+                },
+                {
+                  "title": "Curley",
+                  "text": "A man Val already knows, who searches Stasia's trunk and offers to help him against her."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Val, the narrator, schemes to drive Stasia mad and plans to court Mona, his wife, again, weighing gifts that he knows he will never choose. When the women come home empty-handed at three in the morning he taunts them, and once or twice convinces them that he has eaten steak.",
+                "Stasia offers to let Kronski examine her. Alone with her, he tries to rape her. She and Mona fight him off until Val parts them. Kronski calls her normal and asks what was wrong with it, and Val echoes him. In a rage she says that paid acts raise the rent. Calm again, she tears up her guardians' cheque. Kronski urges her to leave the other two.",
+                "Val finds a letter that Mona hides in panic. Days later he overhears her scold Stasia for giving away a thousand dollars. Over coffee Stasia tells him that all of Mona is invented, except her love for him. Mona returns with violets. Mona loves both equally, she says; but her protest, once his mother's phrase, makes him decide that she is guilty, but not of what.",
+                "Mona misses their date at the theatre. She did not think him serious, she says, so Val slaps her. Only afterwards does she say that she had to wait for groceries. She also says that Stasia was raped by four men in the Village and is pregnant. Kronski finds no pregnancy, and the home turns hostile. The women accuse Val of searching Stasia's room.",
+                "In a pool room he runs into Curley, whom he already knows, and whose friend is just out of prison. They open Stasia's trunk and find a note in Mona's hand to a lover. Curley tells Val to keep it, leaves the room as it was and offers his aid."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; plans to court Mona again, slaps her, thinks her guilty and sees her note"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; hides a letter, says she loves both equally, and misses a date with him"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; attacked by Kronski, sick of pretending, and wants Val as an ally"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Man Val knows; examines Stasia twice, attacks her the first time, and urges her to leave"
+                },
+                {
+                  "name": "Curley",
+                  "text": "A man Val already knows, and runs into in a pool room; searches Stasia's room and offers his aid"
+                },
+                {
+                  "name": "Curley's friend",
+                  "text": "Not named; young, excitable, just out of prison. He opens the trunk and the casket"
+                },
+                {
+                  "name": "Barley",
+                  "text": "Stasia's poet friend; visits her some afternoons"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Calls once and finds the home so depressing that Val expects no second visit"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Visits from time to time, and takes Val for beer in a speak-easy over a funeral parlour"
+                },
+                {
+                  "name": "Ricardo",
+                  "text": "Only mentioned; Stasia says that Mona tortured him"
+                },
+                {
+                  "name": "Val's mother",
+                  "text": "Only remembered; Mona repeats her favourite phrase in distress"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The second courtship",
+                  "text": "Val's plan to win Mona again. He calls it asinine, and choosing gifts for her is only a pastime"
+                },
+                {
+                  "name": "Pretending",
+                  "text": "Stasia's word for the parts that she and Mona play for money. She asks why they do not pretend to be simply human"
+                },
+                {
+                  "name": "The mind machine",
+                  "text": "What drives a life lived only in the mind; one problem is as good as another to it"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "One evening in the same snowy winter, in Stasia's untidy room in the basement home that she shares with Val and Mona."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator; Curley, a man he already knows; and Curley's friend, just out of prison. The two visitors now leave."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants to win back Mona, his wife, and be rid of Stasia. Stasia, Mona's friend, wants Val to help her change Mona's ways."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val complained of Stasia to Curley, who searched her room with a friend. Her trunk held a note to a lover, in Mona's hand."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's note",
+                  "text": "Who is the lover to whom Mona wrote?"
+                },
+                {
+                  "name": "Stasia's proposal",
+                  "text": "Will Val and Stasia act together to change Mona's ways?"
+                },
+                {
+                  "name": "Curley's offer",
+                  "text": "What does Curley mean to do about Stasia?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch5",
