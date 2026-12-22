@@ -1,8 +1,8 @@
 # Guide types
 
-These are the recipes of the two guide types. For a Story guide, the recipe is the Map style, the
-file every Story guide starts with; Recap, Recall and Layers are built from it
-(`references/styles.md`). A Book summary has no styles: its recipe below is the whole file.
+These are the recipes of the two guide types. For a fiction guide, the recipe is the Map style, the
+file every fiction guide starts with; Recap, Recall and Layers are built from it
+(`references/styles.md`). A non-fiction guide has no styles: its recipe below is the whole file.
 
 Every guide has the same frame: the book's own parts and chapters, in the book's order, under the
 book's names, and nothing else. A book without parts has one part without a label; a prologue or
@@ -41,7 +41,7 @@ conclusion, `A1` appendix, each only when the book has that section. The letters
 `W`, `T` and `M` marked the guide-made overview chapters of earlier versions; `npm run validate`
 reports them.
 
-## Fiction — Story guide
+## Fiction guide
 
 **Purpose:** follow the story while reading: who is who, who is where, what happens, chapter by
 chapter. Charts first, little text.
@@ -106,7 +106,7 @@ the nearest scene. Order `people` so that people who meet are next to each other
 each scene's people with one line). One-scene extras stay in the scene text, not in `people`.
 Short-story collections: one chapter per story. Plays: one chapter per act.
 
-## Non-fiction — Book summary
+## Non-fiction guide
 
 **Purpose:** a summary to come back to, during the book or after it: the same five sections in
 every chapter, in the book's order. The whole book, or up to the limit (`upTo`). **One file, no styles:**
@@ -161,7 +161,7 @@ They come from `src/model/lint.ts`; a recipe above may be stricter.
 | bars | 8 · 16 bars; real numbers only |
 | mindmap | 6 · 8 branches; titles 4 words; notes 5 words; 3 · 4 leaves of 5 words; centre 8 words |
 | xy | 8 · 12 points; labels 4 words; notes 4 words; axis names 4 words; axis ends 3 words; quadrant names 3 words; 3 · 5 arrows, labels 3 words |
-| Book summary | the five sections in order; Key moments: diagrams only, at least two on the phone; In short ends with "Takeaway" |
+| Non-fiction guide | the five sections in order; Key moments: diagrams only, at least two on the phone; In short ends with "Takeaway" |
 | Where it stands | `points`, exactly the four titles of the type, in order; the chapter's last screen or the one before "Still open" |
 | Still open | `list`, 1–3 rows; the chapter's last screen |
 | any prose | no "and then", no sentence or item that starts with "Then" (timeline times and `{when}` marks excepted) |

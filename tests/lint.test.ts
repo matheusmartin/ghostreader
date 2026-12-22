@@ -96,7 +96,7 @@ describe('lintBook', () => {
     });
   });
 
-  describe('book summary', () => {
+  describe('non-fiction guide', () => {
     const stands: Screen = { type: 'points', label: 'Where it stands', items: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'].map((title) => ({ title, text: 'Text.' })) };
     const chart: Screen = { type: 'chart', chart: 'cycle', nodes: [{ title: 'A' }, { title: 'B' }, { title: 'C' }] };
     const sections = (withBefore: boolean) => [

@@ -8,10 +8,10 @@
 //   spoilers    with "upTo": no words that look past the limit ("eventually", "in the end")
 //   charts      scene text with the {when} and [where] the book gives; ring links between neighbours
 //   structure   only the book's own chapters: no guide-made overview chapter (S, B, K, W, T, M)
-//   resume      in a guide file, every written chapter ends with "Where it stands" (four fixed
+//   resume      in every guide, every written chapter ends with "Where it stands" (four fixed
 //               parts) and, optionally, "Still open": the screens a reader returns to
 //   causes      events are linked by cause ("because", "so"), not by time alone ("and then")
-//   summary     a book summary's chapters have five sections, in order: Before this chapter (not in
+//   non-fiction a non-fiction guide's chapters have five sections, in order: Before this chapter (not in
 //               the first chapter), Recap, In short, Key moments (diagrams only), Where it stands
 //
 // `npm run validate` fails on any problem in a bundled book.
@@ -61,8 +61,8 @@ export const STANDS_TITLES: Record<BookType, readonly string[]> = {
   'non-fiction': ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
 };
 const STILL_OPEN_ROWS = 3;
-/** The sections of every chapter of a book summary, in this order (skill: references/guides.md). */
-export const SUMMARY_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'] as const;
+/** The sections of every chapter of a non-fiction guide, in this order (skill: references/guides.md). */
+export const NON_FICTION_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'] as const;
 const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
 /** "and then", or a sentence or item that starts with "Then": order without a cause. */
 const THEN = /\band then\b|(?:^|[.!?;:]\s+)then\b/i;
@@ -124,18 +124,18 @@ export function lintBook(book: Book): string[] {
       sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
     });
     if (book.guide || book.type === 'non-fiction') resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
-    if (book.type === 'non-fiction') summary(ch, cp, firstWritten === ch);
+    if (book.type === 'non-fiction') nonFiction(ch, cp, firstWritten === ch);
   }));
   return out;
 
-  /** A book summary chapter: the five sections in order, each with the screens it is made of. */
-  function summary(ch: Chapter, cp: string, first: boolean) {
+  /** A non-fiction guide chapter: the five sections in order, each with the screens it is made of. */
+  function nonFiction(ch: Chapter, cp: string, first: boolean) {
     const written = (ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf');
     if (!written) return;
-    const want = SUMMARY_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
+    const want = NON_FICTION_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
     const got = (ch.sections ?? []).map((sec) => sec.title);
     if (got.join('|') !== want.join('|')) {
-      say(cp, `a book summary chapter has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
+      say(cp, `a non-fiction guide chapter has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
       return;
     }
     ch.sections!.forEach((sec, si) => {

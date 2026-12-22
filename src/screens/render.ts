@@ -19,8 +19,8 @@ export interface ScreenContext {
 }
 
 export const GUIDE_NAMES: Record<BookType, string> = {
-  fiction: 'Story guide',
-  'non-fiction': 'Book summary',
+  fiction: 'Fiction guide',
+  'non-fiction': 'Non-fiction guide',
 };
 
 export const STYLE_NAMES: Record<Style, string> = {
@@ -30,7 +30,7 @@ export const STYLE_NAMES: Record<Style, string> = {
   layers: 'Layers',
 };
 
-/** "Story guide · Recap · to Chapter 3": the guide type, its style when set, and the limit. */
+/** "Fiction guide · Recap · to Chapter 3": the guide type, its style when set, and the limit. */
 export function guideLabel(b: Book): string {
   return [GUIDE_NAMES[b.type], b.style ? STYLE_NAMES[b.style] : '', b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
 }

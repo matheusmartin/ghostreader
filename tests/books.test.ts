@@ -26,15 +26,15 @@ describe('bundled books', () => {
     });
   }
 
-  it('writes story guides in all four styles, and a book summary as one file', () => {
+  it('writes fiction guides in all four styles, and a non-fiction guide as one file', () => {
     const books = Object.values(files) as Book[];
     const guides = new Map<string, string[]>();
     for (const b of books) {
       if (b.type === 'non-fiction') {
-        expect(b.guide ?? b.style, `${b.id}: a book summary has no styles`).toBeUndefined();
+        expect(b.guide ?? b.style, `${b.id}: a non-fiction guide has no styles`).toBeUndefined();
         continue;
       }
-      expect(b.guide, `${b.id}: every story guide file belongs to a guide ("guide")`).toBeTruthy();
+      expect(b.guide, `${b.id}: every fiction guide file belongs to a guide ("guide")`).toBeTruthy();
       guides.set(b.guide!, [...(guides.get(b.guide!) ?? []), b.style ?? 'map']);
     }
     for (const [guide, styles] of guides) expect(styles.sort(), guide).toEqual(['layers', 'map', 'recall', 'recap']);
@@ -109,8 +109,8 @@ describe('style', () => {
 
 describe('guide', () => {
   const base = { format: 1, type: 'fiction', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
-  it('allows no style or guide on a book summary', () => {
-    expect(validateBook({ ...base, type: 'non-fiction', id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual(['a book summary is one file with no styles: remove "style" and "guide"']);
+  it('allows no style or guide on a non-fiction guide', () => {
+    expect(validateBook({ ...base, type: 'non-fiction', id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual(['a non-fiction guide is one file with no styles: remove "style" and "guide"']);
   });
 
   it('needs a style and the id "<guide>-<style>"', () => {

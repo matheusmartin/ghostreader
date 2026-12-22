@@ -1,22 +1,22 @@
 # Styles
 
-**Story guides only.** A Book summary has no styles: it is one file whose
-chapters have five sections (`references/guides.md`, Book summary). The resume screens ("Where it
+**Fiction guides only.** A non-fiction guide has no styles: it is one file whose
+chapters have five sections (`references/guides.md`, Non-fiction guide). The resume screens ("Where it
 stands", "Still open") and the research below apply to every type.
 
 The app's main job is to help a reader **go back to a book after a long pause**: remember what
 happened or what was argued, remember the concepts, and continue with the same line of thought. A
-style is a way to summarise for that job. The type (Story guide, Book summary) says
+style is a way to summarise for that job. The type (Fiction guide, Non-fiction guide) says
 what the book is; the style says how the guide summarises it. Every style keeps the same rules:
 book content only, the book's own parts and chapters only (no overview or other guide-made
 chapter), anchors, the concept inventory, the limits of `src/model/lint.ts`, and the checks.
 
-**Every Story guide is written in all four styles**, one file each, so the reader can choose and switch:
+**Every fiction guide is written in all four styles**, one file each, so the reader can choose and switch:
 `src/books/<guide>-map.json`, `-recap.json`, `-recall.json`, `-layers.json`, each with
 `"guide": "<guide>"` and its `"style"`. The library shows one tile per guide with a button for
 each style (the choice is kept on the device); the reader's menu switches style at the same
-chapter; the cover and the PDF name show the style ("Story guide · Recap"). `npm test` fails when
-a Story guide lacks a style, or when the styles differ in title, author or chapters.
+chapter; the cover and the PDF name show the style ("Fiction guide · Recap"). `npm test` fails when
+a fiction guide lacks a style, or when the styles differ in title, author or chapters.
 
 How to write them: the Map file first (the recipes in `references/guides.md`, which end with the
 resume screens below), then a styles file with the texts only the other styles need, then

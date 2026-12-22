@@ -84,7 +84,7 @@ class Source:
 # ------------------------------------------------------------------ the guide
 
 def load_guide(books, guide):
-    """The guide's files by style; a book summary is one file, under the key "book"."""
+    """The guide's files by style; a non-fiction guide is one file, under the key "book"."""
     single = Path(books) / f'{guide}.json'
     if single.exists():
         return {'book': load_json(single)}

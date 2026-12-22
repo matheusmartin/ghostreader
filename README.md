@@ -4,18 +4,19 @@ A progressive web app that helps you read a book with charts, infographics and s
 A chapter is a series of screens, and you move through them with your finger. Every book also has
 a downloadable A4 PDF with more detail, made from the same book file.
 
-Two guide types: **Story guide** (fiction: a "who is where" chart of each chapter's scenes, who
-is who and how they relate) and **Book summary** (non-fiction). A guide holds only the book's own
-parts and chapters, in the book's order: no overview or key concepts chapter of its own.
+Two guide types: **Fiction guide** (a "who is where" chart of each chapter's scenes, who is who and
+how they relate) and **Non-fiction guide** (what each chapter claims and how its ideas connect). A guide
+holds only the book's own parts and chapters, in the book's order: no overview or key concepts
+chapter of its own.
 
-A **book summary** is one file, and every chapter has the same five sections: **Before this
+A **non-fiction guide** is one file, and every chapter has the same five sections: **Before this
 chapter** (the earlier parts and chapters, one line each), **Recap** (the chapter in short prose),
 **In short** (its main points and the takeaway), **Key moments** (everything the chapter discusses,
 as diagrams: a mind map of its concepts and the book's examples, the argument as a flow, concept
 maps with arrows, x/y charts and more) and **Where it stands**. The chapter opener lists the five
 sections, so you can jump to the one you need.
 
-**Story guides** come in four styles: **Map** (diagrams first), **Recap**
+**Fiction guides** come in four styles: **Map** (diagrams first), **Recap**
 (the story so far, in words), **Recall** (questions first, answers on a tap) and **Layers** (one
 line, three points, then the detail). The library shows one tile per book; the style is in the
 menu. Research and recipes: `.claude/skills/ghostreader-book/references/styles.md`.
@@ -117,7 +118,7 @@ Settings → Pages → Build and deployment and set Source to **GitHub Actions**
 
 ## Add a book
 
-Ask Claude Code in this repository, for example "Add a story guide of Pride and Prejudice up to
+Ask Claude Code in this repository, for example "Add a fiction guide to Pride and Prejudice up to
 Chapter 6" with the book file attached. The **ghostreader-book** skill
 (`.claude/skills/ghostreader-book/`) does the work:
 
@@ -144,8 +145,8 @@ real places come from its `scripts/map.py` (Natural Earth data, public domain).
 To write a book file by hand, follow [docs/content-format.md](docs/content-format.md) and run
 `npm run validate`.
 
-The library has **Nexus** by Yuval Noah Harari: a book summary of every chapter, written from the
-EPUB, in the five sections. Story guides for fiction use the same format: see the scenes and network charts in
+The library has **Nexus** by Yuval Noah Harari: a non-fiction guide to every chapter, written from the
+EPUB, in the five sections. Fiction guides use the same format: see the scenes and network charts in
 [docs/content-format.md](docs/content-format.md).
 
 ## Code map

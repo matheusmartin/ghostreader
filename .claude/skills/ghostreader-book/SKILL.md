@@ -1,6 +1,6 @@
 ---
 name: ghostreader-book
-description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A Book summary is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a Story guide is four files, one per style (Map, Recap, Recall, Layers). Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Two types - Story guide (fiction) and Book summary (non-fiction). Reads the book from an EPUB, PDF, text, Markdown or HTML file, or from summaries when no file is given. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
+description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A non-fiction guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a fiction guide is four files, one per style (Map, Recap, Recall, Layers). Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Two types - fiction and non-fiction. Reads the book from an EPUB, PDF, text, Markdown or HTML file, or from summaries when no file is given. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
 metadata:
   version: "1.9.0"
 compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium for the screen check and the PDF). Python 3.9+ for the book extractor, the checks and maps; PDF books also need poppler-utils (pdftotext) or the pypdf package.
@@ -10,11 +10,11 @@ compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium
 
 ## Overview
 
-A **Book summary** is one JSON file, `src/books/<guide>.json`, with no styles: every chapter has
-the same five sections, in this order (`references/guides.md`, Book summary): **Before this
+A **non-fiction guide** is one JSON file, `src/books/<guide>.json`, with no styles: every chapter has
+the same five sections, in this order (`references/guides.md`, Non-fiction guide): **Before this
 chapter** (a list), **Recap** (text), **In short** (points ending with the takeaway), **Key
 moments** (diagrams only: everything the chapter discusses, as mind maps, flows, concept maps
-with arrows, x/y charts and the other charts) and **Where it stands**. A **Story guide**
+with arrows, x/y charts and the other charts) and **Where it stands**. A **fiction guide**
 is four files, one per style: `src/books/<guide>-map.json`, `-recap.json`, `-recall.json` and `-layers.json` (`references/styles.md`); the library shows them as one tile, and
 the menu chooses the style. The app shows each file as screens (one idea per swipe); the build
 prints each as an A4 PDF, with the extra detail marked `"only": "pdf"`.
@@ -48,10 +48,10 @@ Principles:
 
 | Term | Meaning |
 |---|---|
-| type | `fiction` (Story guide) or `non-fiction` (Book summary) |
-| style | Story guides only: how a file summarises, `map`, `recap`, `recall` or `layers`; such a guide has all four (`references/styles.md`). A Book summary has no styles |
-| guide | the guide's id: a Book summary's file is `<guide>.json`; a Story guide's files are `<guide>-<style>.json` |
-| sections | a Book summary chapter's five parts: Before this chapter, Recap, In short, Key moments, Where it stands |
+| type | `fiction` or `non-fiction` |
+| style | Fiction guides only: how a file summarises, `map`, `recap`, `recall` or `layers`; such a guide has all four (`references/styles.md`). A non-fiction guide has no styles |
+| guide | the guide's id: a non-fiction guide's file is `<guide>.json`; a fiction guide's files are `<guide>-<style>.json` |
+| sections | a non-fiction guide chapter's five parts: Before this chapter, Recap, In short, Key moments, Where it stands |
 | screen / block | one item of a chapter's `screens`: one swipe in the app, one block in the PDF |
 | app screen | a screen without `only`, or with `only: "app"`: must fit a phone screen |
 | PDF-only block | `only: "pdf"`: detail for the PDF, with looser limits |
@@ -88,7 +88,7 @@ Edition:  Penguin Classics, 2003             (optional: shown on the cover)
 Copy this checklist into the task list and tick it off:
 
 ```
-- [ ] 1 Inputs: type, title, author, limit, edition, book file (Book summary: one file; Story guide: four styles)
+- [ ] 1 Inputs: type, title, author, limit, edition, book file (Non-fiction guide: one file; Fiction guide: four styles)
 - [ ] 2 Read docs/content-format.md, references/guides.md (the type), references/styles.md,
         references/visuals.md, references/concepts.md, references/content-rules.md,
         references/writing-style.md, references/verify.md
@@ -99,10 +99,10 @@ Copy this checklist into the task list and tick it off:
 - [ ] 5 Fact sheets work/<guide>/facts/<chapter-id>.md, two reads per chapter (every fact
         anchored; outline, claims, concepts, examples, relations; must carry) and the ledger
         work/<guide>/ledger.md; check_guide.py facts
-- [ ] 6 Book summary: write src/books/<guide>.json chapter by chapter, the five sections, Key
-        moments as diagrams only. Story guide: the Map file
+- [ ] 6 Non-fiction guide: write src/books/<guide>.json chapter by chapter, the five sections, Key
+        moments as diagrams only. Fiction guide: the Map file
         src/books/<guide>-map.json: app screens, PDF-only detail, then the resume screens
-- [ ] 6b Story guide only: work/<guide>/styles.json and scripts/build_styles.py, for
+- [ ] 6b Fiction guide only: work/<guide>/styles.json and scripts/build_styles.py, for
         the Recap, Recall and Layers files (references/styles.md)
 - [ ] 7 Verify (references/verify.md): check_guide.py names; claims and must carry with fresh
         subagents; fix what does not hold
@@ -136,9 +136,10 @@ in the final message, and for fiction, tell them before you start: summaries mis
 scenes. The fact-sheet, names and recall checks need the book's text, so they do not run.
 
 **4 · Plan.** Decide before writing:
-- **guide id**: title and type in lower case with hyphens: `pride-and-prejudice-story`,
-  `nexus-summary`. A Book summary is `<guide>.json`, with no `"guide"` or
-  `"style"`. A Story guide is `<guide>-map.json`, `<guide>-recap.json`,
+- **guide id**: title and type in lower case with hyphens: `pride-and-prejudice-fiction`,
+  `sapiens-non-fiction`. An existing guide keeps its id (`nexus-summary`), so its links work.
+  A non-fiction guide is `<guide>.json`, with no `"guide"` or
+  `"style"`. A fiction guide is `<guide>-map.json`, `<guide>-recap.json`,
   `<guide>-recall.json` and `<guide>-layers.json`, each with `"guide"` and `"style"`.
 - **Parts and chapters** from `toc.json`: every chapter of the book, in order, with its real
   title (untitled: "Chapter 7"), number and `length` (its word count; all chapters or none). Part
@@ -220,14 +221,14 @@ python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py facts <guide>
 **6 · Write.** Work chapter by chapter from the fact sheets and the ledger, never from memory:
 the type's recipe (`references/guides.md`).
 
-- **Book summary:** the five sections in order. Key moments draws the chapter's structure, as
+- **Non-fiction guide:** the five sections in order. Key moments draws the chapter's structure, as
   diagrams only (`references/visuals.md`, "From relations to diagrams" and Key moments): open with
   the mind map, the chapter's outline (its claims and concepts in its order, with the examples and
   concepts that serve each under it), then the argument as a flow whose steps follow from each
   other, then one diagram for each group of relations that passes the usefulness test, in the
   chapter's order. No set number of diagrams or of any chart kind. Every must-carry item is on a
   screen: In short, the Recap or a Key moments diagram.
-- **Story guide:** the app screens of the recipe, then the PDF-only blocks, then
+- **Fiction guide:** the app screens of the recipe, then the PDF-only blocks, then
   "Where it stands" and "Still open". Every must-carry item goes on a screen all four styles show:
   "Key points" first, then "In short", "The logic", the main chart or the resume screens
   (`references/styles.md`, "Must carry in every style").
@@ -236,7 +237,7 @@ Write each chapter into the file as soon as it is done, and run `npm run validat
 chapters. For more than 30 chapters, send a short progress note after
 each part.
 
-**6b · The other styles** (Story guides only). From the same fact sheets, write `work/<guide>/styles.json`: the
+**6b · The other styles** (Fiction guides only). From the same fact sheets, write `work/<guide>/styles.json`: the
 book's question, a point per part, and per chapter one line, the point it adds, a recap, key
 moments, the concepts to remember, three questions, and "before this chapter". The format is in
 `references/styles.md`. Then build the three files:
@@ -250,7 +251,7 @@ file, so fix those in the Map file and run it again; never edit the generated fi
 
 **7 · Verify** (`references/verify.md`). Run `check_guide.py names <guide>` and fix each line.
 Then, for each chapter, start a fresh subagent with the chapter's text, fact sheet and ledger,
-and the chapter in every style (`check_guide.py text`), for a claim-by-claim check and a
+and the chapter in every file of the guide (`check_guide.py text`), for a claim-by-claim check and a
 must-carry check. Fix or remove each claim that does not hold; add each missing must-carry item;
 never "improve" a claim from memory; every link a chart draws is checked against its relation line
 and that line's passages. Then go through the concept inventory: every concept and distinction
@@ -269,7 +270,7 @@ npm run validate
 npm run check:screens -- <guide>-map <guide>-recap <guide>-recall <guide>-layers
 ```
 
-(a Book summary: `npm run check:screens -- <guide>`)
+(a non-fiction guide: `npm run check:screens -- <guide>`)
 
 ```bash
 npm run build
@@ -288,8 +289,8 @@ npm run build
   work/<guide>/pdf` and open the images. No Chromium: `npx playwright install chromium`.
 - To see the app: `npm run dev`, then `http://localhost:5173/#/read/<id>` (and `#/print/<id>`).
 
-Then the blind recall test (`references/verify.md`, step 5): a Book summary at the last chapter
-of each part and at the end; a Story guide's Map file at the last chapter of each part, every
+Then the blind recall test (`references/verify.md`, step 5): a non-fiction guide at the last chapter
+of each part and at the end; a fiction guide's Map file at the last chapter of each part, every
 other style at the last written chapter. A fresh subagent answers the
 must-carry questions from the guide alone; 80% or more passes. Carry each missed fact and test
 again.
@@ -319,8 +320,8 @@ again.
   order. No set number of diagrams or of any chart kind (`references/visuals.md`).
 - Concepts and distinctions the book introduces are shown, not just named: each in a diagram of
   the chapter that introduces it; each example with the claim it serves (`references/concepts.md`).
-- Book summary: the five sections in every chapter, Key moments as diagrams only, no quiz and no
-  text screen in Key moments. Story guides: tests come last in Map (at most one quiz
+- Non-fiction guide: the five sections in every chapter, Key moments as diagrams only, no quiz and no
+  text screen in Key moments. Fiction guides: tests come last in Map (at most one quiz
   per chapter, after the visuals); Recall puts its quiz first.
 - One idea per app screen, within the limits; more detail goes in PDF-only blocks.
 - One colour scheme for the whole book. Only the book's own parts, chapters and sections: no
@@ -328,8 +329,8 @@ again.
 
 ## Common mistakes
 
-- A Book summary in styles, or a Story guide in one style → a Book summary is one file with five
-  sections; a Story guide has all four files.
+- A non-fiction guide in styles, or a fiction guide in one style → a non-fiction guide is one file with five
+  sections; a fiction guide has all four files.
 - A text, points or list screen in Key moments → turn it into a diagram (a flow, a concept map
   with arrows, a mind map, a matrix) or move the words to the Recap or In short.
 - A mind map whose examples are not the book's own, or hang under the wrong concept → only the
@@ -389,9 +390,9 @@ again.
 | `references/guides.md` | step 2: the frame, the type's chapter recipe, PDF detail and limits |
 | `references/visuals.md` | step 6: from relations to diagrams, the usefulness test, which chart for which shape; layout rules for each chart |
 | `references/concepts.md` | steps 4–7: read twice; find and record claims, concepts, examples and the relations between them, by meaning |
-| `references/styles.md` | steps 6 and 6b: the resume rule; for Story guides, the four styles, their research basis, recipes and the styles.json format |
+| `references/styles.md` | steps 6 and 6b: the resume rule; for fiction guides, the four styles, their research basis, recipes and the styles.json format |
 | `references/verify.md` | steps 5, 7 and 8: the checks, the fresh-eyes review and the blind recall test |
-| `scripts/build_styles.py` | step 6b (Story guides): builds the Recap, Recall and Layers files from the Map file and styles.json |
+| `scripts/build_styles.py` | step 6b (Fiction guides): builds the Recap, Recall and Layers files from the Map file and styles.json |
 | `scripts/check_guide.py` | steps 5, 7 and 8 (`--help`): facts, names, text, test |
 | `references/content-rules.md` | step 2: book content only, accuracy, spoilers, summaries mode, copyright |
 | `references/writing-style.md` | step 6: The Economist style, short form |

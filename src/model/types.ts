@@ -12,7 +12,7 @@
 // The same file makes the app and the PDF. `only: "pdf"` marks detail for the PDF alone
 // (a longer synopsis, the full cast); `only: "app"` marks a screen the PDF leaves out.
 
-/** fiction: a story guide, in four styles · non-fiction: a book summary, one file with five sections a chapter. */
+/** fiction: four files, one per style · non-fiction: one file, with five sections per chapter. */
 export type BookType = 'fiction' | 'non-fiction';
 
 /**
@@ -42,7 +42,7 @@ export interface Book {
   /** How the guide summarises (see Style). Default: map. */
   style?: Style;
   /**
-   * The guide this file belongs to. A guide is written in all four styles, one file each, with the
+   * The fiction guide this file belongs to. It is written in all four styles, one file each, with the
    * id "<guide>-<style>"; the library shows them as one tile, and the menu chooses the style.
    */
   guide?: string;
@@ -112,7 +112,7 @@ interface ScreenBase {
   only?: Only;
 }
 
-/** The point first: In short, Core idea, Thesis, Story so far, with an optional takeaway. */
+/** The point first: In short, Thesis, Story so far, with an optional takeaway. */
 export interface SummaryScreen extends ScreenBase {
   type: 'summary';
   label: string;

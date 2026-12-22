@@ -17,7 +17,7 @@ words. The guide does the same, from the fact sheet's outline, examples and rela
 (`references/concepts.md`):
 
 1. **The outline.** The chapter's claims in its own order, with the concepts and examples under
-   the claim each serves. In a Book summary it is the mind map "The chapter at a glance" (Key
+   the claim each serves. In a non-fiction guide it is the mind map "The chapter at a glance" (Key
    moments, below).
 2. **Group the relations.** Relations that share items, and answer one question the chapter asks,
    form a group: how stories build networks; why order often wins over truth. Each group is a
@@ -50,7 +50,7 @@ Keep a diagram only when all four hold:
 
 A group that fails goes into words: the Recap, In short or a key point. No number of diagrams, and
 no number of any chart kind, is set: a chapter gets one diagram for each group of relations that
-passes. (A Book summary's Key moments always open with the mind map and the argument; the
+passes. (A non-fiction guide's Key moments always open with the mind map and the argument; the
 validator asks for those two.) Diagrams that do not serve the point cost the reader attention and
 lower learning (Mayer, coherence principle).
 
@@ -82,7 +82,7 @@ sides each lead somewhere is two chains (`flow`, two groups), not a table; a con
 with no links between them is a `compare`. A web drawn as a list of boxes loses its links: draw it
 as a `network`.
 
-## Key moments (Book summary)
+## Key moments (Non-fiction guide)
 
 The section where the chapter's structure is drawn. Diagrams only: no text, points, list or quiz
 screen.
