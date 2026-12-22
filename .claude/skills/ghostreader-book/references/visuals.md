@@ -17,7 +17,7 @@ words. The guide does the same, from the fact sheet's outline, examples and rela
 (`references/concepts.md`):
 
 1. **The outline.** The chapter's claims in its own order, with the concepts and examples under
-   the claim each serves. In a non-fiction guide it is the mind map "The chapter at a glance" (Key
+   the claim each serves. In Ideas it is the mind map "The chapter at a glance" (Key
    moments, below).
 2. **Group the relations.** Relations that share items, and answer one question the chapter asks,
    form a group: how stories build networks; why order often wins over truth. Each group is a
@@ -50,8 +50,8 @@ Keep a diagram only when all four hold:
 
 A group that fails goes into words: the Recap, In short or a key point. No number of diagrams, and
 no number of any chart kind, is set: a chapter gets one diagram for each group of relations that
-passes. (A non-fiction guide's Key moments always open with the mind map and the argument; the
-validator asks for those two.) Diagrams that do not serve the point cost the reader attention and
+passes. (In Ideas, Key moments always open with the mind map and the argument; in a True story,
+with the scenes chart or a timeline. The validator asks for at least two diagrams.) Diagrams that do not serve the point cost the reader attention and
 lower learning (Mayer, coherence principle).
 
 ## Which chart for which shape
@@ -71,9 +71,9 @@ lower learning (Mayer, coherence principle).
 | items placed on two dimensions the book names (centralised to distributed, weak to strong) | `chart: "xy"`, scale mode | the item the chapter is about (`key`) |
 | stages in time, with the times the book gives | `chart: "timeline"` | the turning point |
 | real numbers the book gives | `chart: "bars"`; two kinds of number for the same items: `chart: "xy"`, `"mode": "data"` | the `focus` bar, the `key` point |
-| fiction: who is in which scene, who meets whom | `scenes` | the turning-point scene |
-| fiction: who is who and how people relate ("Relations now") | `chart: "network"` (relations) | the main character (centre) |
-| fiction: where each plotline moves across chapters | `chart: "threads"` (not in the recipes: a guide has no overview chapter to hold it) | none: a data chart |
+| Fiction, True story: who is in which scene, who meets whom | `scenes` | the turning-point scene |
+| Fiction, True story: who is who and how people relate ("Relations now") | `chart: "network"` (relations) | the main character (centre) |
+| Fiction, True story: where each plotline moves across chapters | `chart: "threads"` (not in the recipes: a guide has no overview chapter to hold it) | none: a data chart |
 | real places | `figure` from `scripts/map.py` + a `list` of places | the key place (section maps) |
 | any other shape | `figure` (hand-made SVG, see below) | one `k` shape |
 
@@ -82,7 +82,9 @@ sides each lead somewhere is two chains (`flow`, two groups), not a table; a con
 with no links between them is a `compare`. A web drawn as a list of boxes loses its links: draw it
 as a `network`.
 
-## Key moments (Non-fiction guide)
+## Key moments (Ideas)
+
+For a True story, see `references/guides.md`, True story.
 
 The section where the chapter's structure is drawn. Diagrams only: no text, points, list or quiz
 screen.
@@ -128,7 +130,7 @@ refutes.
 - **Links from the fact sheet.** Every arrow, link label and grouping is a relation or an example
   line of the fact sheet (`references/concepts.md`); draw no link the sheet does not hold.
 
-## Fiction charts
+## Story charts (Fiction, True story)
 
 ### Scenes (`scenes`)
 
@@ -180,7 +182,7 @@ top left: the first half across the top, the second half back along the bottom. 
 it `appears` and its `major` developments (also in `appears`). Names ≤ 3 words that never say how
 a thread ends. Give each a `text`: the app adds the thread list after the chart.
 
-## Non-fiction charts
+## Charts for ideas
 
 - **Network (concept map)**: link labels are the link words of the fact sheet's relations;
   `arrow: true` on every relation with a direction (causes, needs, limits, corrects); a node from an

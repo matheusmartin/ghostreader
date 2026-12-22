@@ -12,8 +12,13 @@
 // The same file makes the app and the PDF. `only: "pdf"` marks detail for the PDF alone
 // (a longer synopsis, the full cast); `only: "app"` marks a screen the PDF leaves out.
 
-/** fiction: four files, one per style · non-fiction: one file, with five sections per chapter. */
-export type BookType = 'fiction' | 'non-fiction';
+/**
+ * What a reader comes back to the book for (docs/content-format.md, Book types).
+ * fiction: an invented story; four files, one per style · true-story: what happened, and to whom;
+ * one file, five sections per chapter · ideas: what the author claims; one file, the same five sections.
+ */
+export type BookType = 'fiction' | 'true-story' | 'ideas';
+export const BOOK_TYPES: readonly BookType[] = ['fiction', 'true-story', 'ideas'];
 
 /**
  * How the guide summarises, for a reader who comes back to a book after a pause (skill:
@@ -42,7 +47,7 @@ export interface Book {
   /** How the guide summarises (see Style). Default: map. */
   style?: Style;
   /**
-   * The fiction guide this file belongs to. It is written in all four styles, one file each, with the
+   * Fiction only: the guide this file belongs to. It is written in all four styles, one file each, with the
    * id "<guide>-<style>"; the library shows them as one tile, and the menu chooses the style.
    */
   guide?: string;
@@ -157,7 +162,7 @@ export interface TextScreen extends ScreenBase {
 }
 
 /**
- * Fiction: the scenes of a chapter and who is in each one, as a storyline chart: the scenes go
+ * Fiction and True story: the scenes of a chapter and who is in each one, as a storyline chart: the scenes go
  * down, each person is a line, and the lines meet in a band when people share a scene. The app
  * shows the chart with a number at each band, then the scenes as a numbered list; the PDF shows
  * the scene text next to each band. Scene text weaves in the time and the place:
@@ -225,7 +230,7 @@ export interface TimelineChart extends ChartBase {
 }
 
 /**
- * Who or what connects to whom: a cast map (fiction) or a concept map (non-fiction).
+ * Who or what connects to whom: a cast map (Fiction, True story) or a concept map (Ideas).
  * `centre` (1–2 names) sits in the middle; the first one is the key element. `nodes` sit on a
  * ring around it, in order (keep a group together). Links join any two names.
  */

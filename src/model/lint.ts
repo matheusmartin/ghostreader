@@ -11,8 +11,9 @@
 //   resume      in every guide, every written chapter ends with "Where it stands" (four fixed
 //               parts) and, optionally, "Still open": the screens a reader returns to
 //   causes      events are linked by cause ("because", "so"), not by time alone ("and then")
-//   non-fiction a non-fiction guide's chapters have five sections, in order: Before this chapter (not in
-//               the first chapter), Recap, In short, Key moments (diagrams only), Where it stands
+//   sections    in True story and Ideas, chapters have five sections, in order: Before this chapter
+//               (not in the first chapter), Recap, In short, Key moments (diagrams only; in True
+//               story, with a scenes chart or a timeline), Where it stands
 //
 // `npm run validate` fails on any problem in a bundled book.
 
@@ -56,13 +57,15 @@ const NAME_CHARS = 22;
  * "Where it stands" has these four parts, in this order. */
 export const WHERE_IT_STANDS = 'Where it stands';
 export const STILL_OPEN = 'Still open';
+const STORY_STANDS = ['When and where', 'Who is there', 'What they want', 'What just happened'] as const;
 export const STANDS_TITLES: Record<BookType, readonly string[]> = {
-  fiction: ['When and where', 'Who is there', 'What they want', 'What just happened'],
-  'non-fiction': ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
+  fiction: STORY_STANDS,
+  'true-story': STORY_STANDS,
+  ideas: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
 };
 const STILL_OPEN_ROWS = 3;
-/** The sections of every chapter of a non-fiction guide, in this order (skill: references/guides.md). */
-export const NON_FICTION_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'] as const;
+/** The sections of every True story and Ideas chapter, in this order (skill: references/guides.md). */
+export const FIVE_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'] as const;
 const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
 /** "and then", or a sentence or item that starts with "Then": order without a cause. */
 const THEN = /\band then\b|(?:^|[.!?;:]\s+)then\b/i;
@@ -123,19 +126,19 @@ export function lintBook(book: Book): string[] {
       lab(sp, 'title', sec.title);
       sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
     });
-    if (book.guide || book.type === 'non-fiction') resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
-    if (book.type === 'non-fiction') nonFiction(ch, cp, firstWritten === ch);
+    if (book.guide || book.type !== 'fiction') resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
+    if (book.type !== 'fiction') fiveSections(ch, cp, firstWritten === ch);
   }));
   return out;
 
-  /** A non-fiction guide chapter: the five sections in order, each with the screens it is made of. */
-  function nonFiction(ch: Chapter, cp: string, first: boolean) {
+  /** A True story or Ideas chapter: the five sections in order, each with the screens it is made of. */
+  function fiveSections(ch: Chapter, cp: string, first: boolean) {
     const written = (ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf');
     if (!written) return;
-    const want = NON_FICTION_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
+    const want = FIVE_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
     const got = (ch.sections ?? []).map((sec) => sec.title);
     if (got.join('|') !== want.join('|')) {
-      say(cp, `a non-fiction guide chapter has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
+      say(cp, `a chapter of this type has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
       return;
     }
     ch.sections!.forEach((sec, si) => {
@@ -160,6 +163,9 @@ export function lintBook(book: Book): string[] {
         case 'Key moments':
           kinds((s) => DIAGRAMS.has(s.type), 'diagrams (charts, figures, scenes)');
           if (app.length < 2) say(sp, `"Key moments" needs at least two diagrams on the phone (has ${app.length})`);
+          if (book.type === 'true-story' && !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))) {
+            say(sp, '"Key moments" of a True story needs a scenes chart or a timeline on the phone');
+          }
           break;
       }
     });

@@ -18,9 +18,10 @@ export interface ScreenContext {
   exit(): void;
 }
 
-export const GUIDE_NAMES: Record<BookType, string> = {
-  fiction: 'Fiction guide',
-  'non-fiction': 'Non-fiction guide',
+export const TYPE_NAMES: Record<BookType, string> = {
+  fiction: 'Fiction',
+  'true-story': 'True story',
+  ideas: 'Ideas',
 };
 
 export const STYLE_NAMES: Record<Style, string> = {
@@ -30,9 +31,9 @@ export const STYLE_NAMES: Record<Style, string> = {
   layers: 'Layers',
 };
 
-/** "Fiction guide · Recap · to Chapter 3": the guide type, its style when set, and the limit. */
+/** "Fiction · Recap · to Chapter 3": the book type, its style when set, and the limit. */
 export function guideLabel(b: Book): string {
-  return [GUIDE_NAMES[b.type], b.style ? STYLE_NAMES[b.style] : '', b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
+  return [TYPE_NAMES[b.type], b.style ? STYLE_NAMES[b.style] : '', b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
 }
 
 /** Element.append() would print null as "null"; this skips empty children. */
@@ -108,7 +109,7 @@ function end(body: HTMLElement, ctx: ScreenContext) {
   const b = ctx.plan.book;
   add(body, 
     h('div', { class: 'end' },
-      label(`End of the ${GUIDE_NAMES[b.type].toLowerCase()}`, 'span'),
+      label('The end', 'span'),
       h('h1', { class: 'end-title' }, b.title),
       h('p', { class: 'end-text' }, b.upTo ? `This guide covers the book to ${b.upTo}.` : 'You have reached the end of the guide.'),
       h('div', { class: 'end-actions' },

@@ -4,26 +4,34 @@ A progressive web app that helps you read a book with charts, infographics and s
 A chapter is a series of screens, and you move through them with your finger. Every book also has
 a downloadable A4 PDF with more detail, made from the same book file.
 
-Two guide types: **Fiction guide** (a "who is where" chart of each chapter's scenes, who is who and
-how they relate) and **Non-fiction guide** (what each chapter claims and how its ideas connect). A guide
-holds only the book's own parts and chapters, in the book's order: no overview or key concepts
-chapter of its own.
+Every book has one of three types, named after what a reader comes back for:
 
-A **non-fiction guide** is one file, and every chapter has the same five sections: **Before this
-chapter** (the earlier parts and chapters, one line each), **Recap** (the chapter in short prose),
-**In short** (its main points and the takeaway), **Key moments** (everything the chapter discusses,
-as diagrams: a mind map of its concepts and the book's examples, the argument as a flow, concept
-maps with arrows, x/y charts and more) and **Where it stands**. The chapter opener lists the five
+| Type | You come back for | Examples |
+|---|---|---|
+| **Fiction** | What happened, in an invented story | *Pride and Prejudice*, *1984*, *The Great Gatsby*, *The Lord of the Rings* |
+| **True story** | What happened, and to whom | *The Diary of a Young Girl*, *Long Walk to Freedom*, *Educated*, *Steve Jobs* |
+| **Ideas** | What the author claims, and why | *Nexus*, *Sapiens*, *Thinking, Fast and Slow*, *A Brief History of Time* |
+
+What each type shows, more examples and how to choose:
+[docs/content-format.md](docs/content-format.md#book-types). A guide holds only the book's own parts
+and chapters, in the book's order: no overview or key concepts chapter of its own.
+
+A **True story** or **Ideas** guide is one file, and every chapter has the same five sections:
+**Before this chapter** (the earlier parts and chapters, one line each), **Recap** (the chapter in
+short prose), **In short** (its main points and the takeaway), **Key moments** (the chapter as
+diagrams) and **Where it stands**. In a True story, the diagrams show who is where, how people
+relate and when things happen. In Ideas, they show a mind map of the concepts and the book's
+examples, the argument as a flow, concept maps with arrows, x/y charts and more. The chapter opener lists the five
 sections, so you can jump to the one you need.
 
-**Fiction guides** come in four styles: **Map** (diagrams first), **Recap**
+**Fiction** comes in four styles: **Map** (diagrams first), **Recap**
 (the story so far, in words), **Recall** (questions first, answers on a tap) and **Layers** (one
 line, three points, then the detail). The library shows one tile per book; the style is in the
 menu. Research and recipes: `.claude/skills/ghostreader-book/references/styles.md`.
 
 **Coming back after a pause.** Open the last chapter you read and swipe through it.
-Every chapter ends with **Where it stands** (fiction: when and where, who is there, what they
-want, what just happened; non-fiction: the book's question, what is established so far, what this
+Every chapter ends with **Where it stands** (Fiction and True story: when and where, who is there, what they
+want, what just happened; Ideas: the book's question, what is established so far, what this
 chapter adds, where it stops) and **Still open** (the questions the book has raised and not yet
 answered). Then go back to the book. No screen tells you about a chapter after it.
 
@@ -118,7 +126,7 @@ Settings → Pages → Build and deployment and set Source to **GitHub Actions**
 
 ## Add a book
 
-Ask Claude Code in this repository, for example "Add a fiction guide to Pride and Prejudice up to
+Ask Claude Code in this repository, for example "Add Pride and Prejudice up to
 Chapter 6" with the book file attached. The **ghostreader-book** skill
 (`.claude/skills/ghostreader-book/`) does the work:
 
@@ -130,7 +138,7 @@ Chapter 6" with the book file attached. The **ghostreader-book** skill
    and intersubjective reality) and examples, then for what each passage does and how the book
    links its ideas, by what the text means, not by key words. Each group of links that is hard to
    hold in words becomes a diagram in the chapter that introduces it.
-3. Writes the book file from the fact sheets. Non-fiction: `src/books/<guide>.json`, the five
+3. Writes the book file from the fact sheets. True story and Ideas: `src/books/<guide>.json`, the five
    sections. Fiction: the Map file `src/books/<guide>-map.json`, diagrams first, with PDF-only
    detail and the resume screens; then the texts of the other styles, from which
    `scripts/build_styles.py` builds the Recap, Recall and Layers files.
@@ -139,14 +147,14 @@ Chapter 6" with the book file attached. The **ghostreader-book** skill
    `npm run check:screens` and `npm run build`.
 
 The skill holds the content rules (book content only, no quotations, no spoilers), the writing
-style, the screen recipes of each guide type and the guidance on which chart fits which idea. Maps of
+style, the screen recipes of each book type and the guidance on which chart fits which idea. Maps of
 real places come from its `scripts/map.py` (Natural Earth data, public domain).
 
 To write a book file by hand, follow [docs/content-format.md](docs/content-format.md) and run
 `npm run validate`.
 
-The library has **Nexus** by Yuval Noah Harari: a non-fiction guide to every chapter, written from the
-EPUB, in the five sections. Fiction guides use the same format: see the scenes and network charts in
+The library has **Nexus** by Yuval Noah Harari: an Ideas guide to every chapter, written from the
+EPUB, in the five sections. Fiction and True story use the same format: see the scenes and network charts in
 [docs/content-format.md](docs/content-format.md).
 
 ## Code map

@@ -6,7 +6,47 @@ the next build. The same file makes the app's screens and the book's A4 PDF.
 
 The types in `src/model/types.ts` are the exact definition. This page explains them. The
 ghostreader-book skill (`.claude/skills/ghostreader-book/`) writes these files: it says which
-screens each guide type uses and how to choose a chart.
+screens each book type uses and how to choose a chart.
+
+## Book types
+
+A book has one type. It is named after what a reader needs back after a pause, not after the
+book's subject: a crime novel and a romance are both Fiction.
+
+| Name in the app | `type` | You come back for | Well-known examples |
+|---|---|---|---|
+| **Fiction** | `fiction` | What happened, in an invented story: novels, plays, short stories | *Pride and Prejudice* (Jane Austen) · *1984* (George Orwell) · *The Great Gatsby* (F. Scott Fitzgerald) · *To Kill a Mockingbird* (Harper Lee) · *Crime and Punishment* (Fyodor Dostoevsky) · *One Hundred Years of Solitude* (Gabriel García Márquez) · *The Lord of the Rings* (J. R. R. Tolkien) · *Harry Potter and the Philosopher's Stone* (J. K. Rowling) · *Hamlet* (William Shakespeare) |
+| **True story** | `true-story` | What happened, and to whom: memoir, biography, diary, narrative history, reportage | *The Diary of a Young Girl* (Anne Frank) · *Long Walk to Freedom* (Nelson Mandela) · *Becoming* (Michelle Obama) · *Educated* (Tara Westover) · *Born a Crime* (Trevor Noah) · *Steve Jobs* (Walter Isaacson) · *Into Thin Air* (Jon Krakauer) · *Band of Brothers* (Stephen E. Ambrose) · *The Immortal Life of Henrietta Lacks* (Rebecca Skloot) |
+| **Ideas** | `ideas` | What the author claims, and why: science, history with a thesis, economics, philosophy, essays | *Nexus* and *Sapiens* (Yuval Noah Harari) · *Thinking, Fast and Slow* (Daniel Kahneman) · *A Brief History of Time* (Stephen Hawking) · *On the Origin of Species* (Charles Darwin) · *The Selfish Gene* (Richard Dawkins) · *Guns, Germs, and Steel* (Jared Diamond) · *The Wealth of Nations* (Adam Smith) · *Freakonomics* (Steven D. Levitt and Stephen J. Dubner) |
+
+### What each type shows
+
+| | **Fiction** | **True story** | **Ideas** |
+|---|---|---|---|
+| **Files** | Four, one per style: Map, Recap, Recall, Layers | One | One |
+| **Before this chapter** | Recap style only | What happened in each part or chapter | What each part or chapter established |
+| **Recap** | Recap style only | The events, linked by cause | The claims, linked by cause |
+| **In short** | Summary and "Why it matters" | Main events and the takeaway | Main claims and the takeaway |
+| **Main diagrams** | Scenes chart, relations | Scenes chart or timeline, relations | Mind map, argument flow, concept maps |
+| **People** | "Who they are" | In the scenes chart and the relations, each with a role | Named with a role in the text |
+| **Where it stands** | When and where · Who is there · What they want · What just happened | The same four items as Fiction | The question · Established so far · This chapter adds · Where it stops |
+| **Still open** | The stakes the characters face | The stakes the people face | The questions not yet answered |
+
+The Fiction column shows the Map style, except where it names another style.
+
+### Books that fit two types
+
+Choose by what most of the book asks the reader to remember. Do not ask only whether it is true.
+
+| Book | Type | Why |
+|---|---|---|
+| *Sapiens* (Yuval Noah Harari) | Ideas | It tells history, but the reader comes back for its claims |
+| *In Cold Blood* (Truman Capote) | True story | It reads like a novel, but it reports a real crime |
+| *War and Peace* (Leo Tolstoy) | Fiction | The war is real, but the main characters are invented |
+| *Atomic Habits* (James Clear), *How to Win Friends and Influence People* (Dale Carnegie) | Ideas | How-to books have no type of their own: their advice is drawn as claims and steps |
+
+Poetry and reference books (dictionaries, cookbooks, travel guides) have no type: in poetry the
+exact words matter, and a guide does not quote; a reference book has no thread to resume.
 
 ## Hierarchy
 
@@ -43,7 +83,7 @@ with its number only (titles can spoil). Use this for guides that stop before th
 {
   "format": 1,
   "id": "nexus-summary",
-  "type": "non-fiction",
+  "type": "ideas",
   "title": "Nexus",
   "subtitle": "A Brief History of Information Networks from the Stone Age to AI",
   "author": "Yuval Noah Harari",
@@ -58,14 +98,14 @@ with its number only (titles can spoil). Use this for guides that stop before th
 |---|---|---|
 | `format` | yes | Always `1`. |
 | `id` | yes | Letters, digits and hyphens. Same as the file name. |
-| `type` | yes | `fiction` or `non-fiction`: the app shows "Fiction guide" or "Non-fiction guide". |
+| `type` | yes | `fiction`, `true-story` or `ideas`. The app shows "Fiction", "True story" or "Ideas". See [Book types](#book-types). |
 | `title`, `author` | yes | |
 | `subtitle` | no | Series, the book's own subtitle, or the English title. |
 | `year` | no | Year of first publication. |
 | `edition` | no | Only when it matters. |
 | `upTo` | no | Last chapter covered, for guides that stop before the end of the book. |
 | `style` | no | Fiction only. How the file summarises: `map` (diagrams first), `recap` (the story so far, in words), `recall` (questions first) or `layers` (one line, three points, detail). Shown on the cover, in the menu and in the PDF name. The ghostreader-book skill has the recipe of each (`references/styles.md`). |
-| `guide` | no | Fiction only (a non-fiction guide is one file, with no `style` or `guide`). The guide the file belongs to. A fiction guide has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-fiction-recap`); the library shows them as one tile with a button per style, and the menu switches style at the same chapter. `npm test` checks that every fiction guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
+| `guide` | no | Fiction only (True story and Ideas are one file, with no `style` or `guide`). The guide the file belongs to. Fiction has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-fiction-recap`); the library shows them as one tile with a button per style, and the menu switches style at the same chapter. `npm test` checks that every Fiction guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
 | `sample` | no | `true` marks demo content in the library. |
 | `source` | no | Where the content comes from, not shown to readers: `{ "kind": "book-file" \| "summaries", "file": "EPUB", "written": "2026-11-14", "skill": "1.0.0" }`. |
 
@@ -96,11 +136,11 @@ with its number only (titles can spoil). Use this for guides that stop before th
 - `length`: the real length (words or pages). The book map sizes chips by length only when every
   chapter has one; never estimate.
 - Use `screens` (a list of screens) or `sections` (a list of `{ "title", "screens" }`), not both.
-- In a non-fiction guide, and in a fiction guide file (one with `guide`), every written chapter ends with the resume screens: a
+- In True story and Ideas, and in a Fiction file with `guide`, every written chapter ends with the resume screens: a
   `points` screen "Where it stands" with four fixed items, then optionally a `list` "Still open"
   with 1–3 rows. The items are "When and where", "Who is there", "What they want", "What just
-  happened" (fiction) or "The question", "Established so far", "This chapter adds", "Where it
-  stops" (non-fiction). `npm run validate` checks them; the skill's `references/styles.md` says
+  happened" (Fiction, True story) or "The question", "Established so far", "This chapter adds", "Where it
+  stops" (Ideas). `npm run validate` checks them; the skill's `references/styles.md` says
   what goes in them.
 
 ## App and PDF: `only`
@@ -176,7 +216,7 @@ The reader taps a question to see its answer. There is no separate answers page.
 { "type": "text", "label": "Background in the book", "paragraphs": ["…", "…"] }
 ```
 
-### scenes — who is where (fiction)
+### scenes — who is where (Fiction, True story)
 
 The scenes of a chapter and who is in each one, as a storyline chart. The scenes go from top to
 bottom. Each person is one line, and the lines of the people in a scene come together in a band.
@@ -245,7 +285,7 @@ groups make an argument map.
   "items": [{ "when": "1450s", "text": "Print spreads texts" }, { "when": "1789", "title": "Revolution", "text": "…", "key": true }] }
 ```
 
-**network** — a cast map (fiction) or a concept map. `centre` (one or two names; the first is the
+**network** — a cast map (Fiction, True story) or a concept map (Ideas). `centre` (one or two names; the first is the
 key element) sits in the middle; `nodes` sit on a ring around it, clockwise from the top left (first
 half across the top, second half back along the bottom). Put linked nodes next to each other. `note`
 is a small line under a name (a group, a household); `tag` a small pill ("New"); a link takes an
@@ -258,7 +298,7 @@ optional `label` (≤ 4 words) and `arrow: true`.
             { "from": "Mr Bingley", "to": "Jane", "label": "Admires her", "arrow": true }] }
 ```
 
-**threads** — story threads by chapter (fiction). `columns` are chapter labels; each thread has the
+**threads** — story threads by chapter (Fiction, True story). `columns` are chapter labels; each thread has the
 columns where it `appears` and its `major` developments (large dots). The app splits a tracker of
 more than 18 chapters into several screens and, when threads have a `text`, adds the thread list.
 

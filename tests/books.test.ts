@@ -26,15 +26,15 @@ describe('bundled books', () => {
     });
   }
 
-  it('writes fiction guides in all four styles, and a non-fiction guide as one file', () => {
+  it('writes Fiction in all four styles, and True story and Ideas as one file', () => {
     const books = Object.values(files) as Book[];
     const guides = new Map<string, string[]>();
     for (const b of books) {
-      if (b.type === 'non-fiction') {
-        expect(b.guide ?? b.style, `${b.id}: a non-fiction guide has no styles`).toBeUndefined();
+      if (b.type !== 'fiction') {
+        expect(b.guide ?? b.style, `${b.id}: only Fiction has styles`).toBeUndefined();
         continue;
       }
-      expect(b.guide, `${b.id}: every fiction guide file belongs to a guide ("guide")`).toBeTruthy();
+      expect(b.guide, `${b.id}: every Fiction file belongs to a guide ("guide")`).toBeTruthy();
       guides.set(b.guide!, [...(guides.get(b.guide!) ?? []), b.style ?? 'map']);
     }
     for (const [guide, styles] of guides) expect(styles.sort(), guide).toEqual(['layers', 'map', 'recall', 'recap']);
@@ -54,16 +54,16 @@ describe('bundled books', () => {
 describe('validateBook', () => {
   it('rejects personal data: there is no highlights or notes screen', () => {
     const { errors } = validateBook({
-      format: 1, id: 'x', type: 'non-fiction', title: 'X', author: 'Y',
+      format: 1, id: 'x', type: 'ideas', title: 'X', author: 'Y',
       parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'highlights', label: 'Your highlights', items: [] }] }] }],
     });
     expect(errors).toEqual(['parts[0].chapters[0].screens[0]: "type" must be one of summary, points, steps, list, quiz, text, scenes, chart, figure']);
   });
 
-  it('has two types only: the old "reading" and "done" are errors', () => {
+  it('has three types only: the old names are errors', () => {
     const base = { format: 1, id: 'x', title: 'X', author: 'Y', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'text', paragraphs: ['Text.'] }] }] }] };
-    for (const type of ['fiction', 'non-fiction']) expect(validateBook({ ...base, type }).errors).toEqual([]);
-    for (const type of ['reading', 'done']) expect(validateBook({ ...base, type }).errors).toEqual(['"type" must be one of fiction, non-fiction']);
+    for (const type of ['fiction', 'true-story', 'ideas']) expect(validateBook({ ...base, type }).errors).toEqual([]);
+    for (const type of ['reading', 'done', 'non-fiction']) expect(validateBook({ ...base, type }).errors).toEqual(['"type" must be one of fiction, true-story, ideas']);
   });
 
   it('reports every problem with its path', () => {
@@ -87,7 +87,7 @@ describe('validateBook', () => {
     });
     expect(book).toBeNull();
     expect(errors).toEqual([
-      '"type" must be one of fiction, non-fiction',
+      '"type" must be one of fiction, true-story, ideas',
       'parts[0]: "theme" is no longer used (one colour for the whole book): remove it',
       'parts[0].chapters[0].screens[0]: missing "text"',
       'parts[0].chapters[0].screens[1]: "chart" must be one of bars, compare, flow, timeline, network, threads, cycle, matrix, branches, layers, mindmap, xy',
@@ -109,8 +109,10 @@ describe('style', () => {
 
 describe('guide', () => {
   const base = { format: 1, type: 'fiction', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
-  it('allows no style or guide on a non-fiction guide', () => {
-    expect(validateBook({ ...base, type: 'non-fiction', id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual(['a non-fiction guide is one file with no styles: remove "style" and "guide"']);
+  it('allows a style and guide on Fiction only', () => {
+    for (const type of ['true-story', 'ideas']) {
+      expect(validateBook({ ...base, type, id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual(['only Fiction has styles: remove "style" and "guide"']);
+    }
   });
 
   it('needs a style and the id "<guide>-<style>"', () => {

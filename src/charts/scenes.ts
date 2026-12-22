@@ -1,4 +1,4 @@
-// Fiction charts drawn from data: the scene chart ("who is where") and the thread tracker.
+// Story charts (Fiction, True story) drawn from data: the scene chart ("who is where") and the thread tracker.
 //
 // Scene chart: a storyline chart. The scenes go down the chart, in book order. Each person is one
 // line; the lines of the people in a scene come together in a band, so you see who meets whom and

@@ -27,7 +27,7 @@ who's who, story threads, "the book in one page" or "where you stopped").
 - **When in doubt, leave it out.** A detail with one weak source, from memory, or that interprets
   motives, feelings or causes beyond what the book shows does not go in the guide.
 
-### Fiction needs extra care
+### Fiction and True story need extra care
 
 Research on AI summaries of novels (FABLES, 2024) found that most false statements are about
 **what characters feel, want or know**, about **relationships**, and about **events and their

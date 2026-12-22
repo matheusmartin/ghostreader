@@ -5,7 +5,7 @@ import type { Book } from '../src/model/types.ts';
 const book: Book = {
   format: 1,
   id: 'test',
-  type: 'non-fiction',
+  type: 'ideas',
   title: 'Test',
   author: 'A. Author',
  
