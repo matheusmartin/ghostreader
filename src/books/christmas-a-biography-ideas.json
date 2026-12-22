@@ -1,0 +1,389 @@
+{
+  "format": 1,
+  "id": "christmas-a-biography-ideas",
+  "type": "ideas",
+  "title": "Christmas: A Biography",
+  "author": "Judith Flanders",
+  "year": 2017,
+  "edition": "First US e-book edition, Thomas Dunne Books, 2017",
+  "source": {
+    "kind": "book-file",
+    "file": "EPUB",
+    "written": "2026-12-22",
+    "skill": "3.1.0",
+    "effort": "full"
+  },
+  "parts": [
+    {
+      "id": "book",
+      "chapters": [
+        {
+          "id": "intro",
+          "number": "I",
+          "title": "When Mince Pies Reign",
+          "length": 851,
+          "sections": [
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "The usual story of Christmas runs from nativity to church, family and commerce. Flanders doubts it, because every Christmas is different and religion is ultimately a small element. Memory blends many Christmases into one perfect day, so we believe legends about it without noticing: that Prince Albert brought the tree to Britain, for example.",
+                    "Two assumptions are the most common: that Christmas was religious in origin, and that our own country's customs are the real ones. Yet most people in the West who celebrate Christmas keep a mixture, drawn mainly from the Anglo-American world and the German-speaking lands and remade by the mass media. That hybrid, from nowhere in particular, is the book's subject."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "pdf",
+                  "paragraphs": [
+                    "The history of Christmas is often told as a decline: it begins with the nativity, passes through church and family, and ends in commerce. Flanders asks whether that is the real story. Customs differ between Catholic Spain, Portugal and South America, and between Protestant Germany, Denmark, England and New England, so a shared religion does not make a shared Christmas. Religion, she says, is ultimately a small element in the day as we know it.",
+                    "One reason is that there are many Christmases at once: the one in our culture, the one in our home and the one in the mass media. They are related but not identical. Beside them stands the perfect Christmas of memory, which the poet C Day Lewis describes as a single day made from many. We can never quite recapture it. Because each of us stores up such Christmases, we resemble the White Queen in Alice in Wonderland, who believes impossible things.",
+                    "So the holiday gathers legends: that Santa Claus was created in the Netherlands, or his red suit by Coca-Cola; that Prince Albert brought German trees to Britain; that medieval lords fed all comers; that Christmas Day began as the Roman Saturnalia or the feast of Woden. None is true, Flanders says, but what is true is hard to separate from what we would like to believe.",
+                    "Two assumptions are the most common. The first is that a solemn religious day has been spoiled by a secular, capitalist age; yet the day's actual make-up comes as a surprise. The second is that Christmas belongs to our own culture. Germans, the British and Americans each think their customs the real ones, but most people in the West who celebrate it now keep a mixture, mainly of Anglo-American and German-speaking traditions, remade by print, radio, film and television. This hybrid is what the book will explore."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "The usual story is doubtful",
+                      "text": "Christmas is said to run from nativity to church, family and commerce. But every Christmas is different, and religion is ultimately a small element."
+                    },
+                    {
+                      "title": "Memory breeds legends",
+                      "text": "Memory blends many Christmases into one perfect day, so we believe legends that are untrue, such as Prince Albert bringing the tree to Britain."
+                    },
+                    {
+                      "title": "Two common assumptions",
+                      "text": "People assume that Christmas was religious in origin, and that their own country's customs are the real ones, which others only imitate."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "The Christmas we call ours is a hybrid of several traditions and the mass media, from nowhere in particular."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "What is the real Christmas?",
+                  "branches": [
+                    {
+                      "title": "The usual story",
+                      "note": "from nativity to commerce",
+                      "leaves": [
+                        "Doubtful: every Christmas differs",
+                        "Religion: a small element"
+                      ]
+                    },
+                    {
+                      "title": "The perfect Christmas",
+                      "note": "many days blended by memory",
+                      "leaves": [
+                        "C Day Lewis, poet",
+                        "Never quite recaptured"
+                      ]
+                    },
+                    {
+                      "title": "Legend upon legend",
+                      "note": "we believe impossible things",
+                      "leaves": [
+                        "Santa: Netherlands, Coca-Cola",
+                        "Trees: Prince Albert",
+                        "Origins: Saturnalia, Woden"
+                      ]
+                    },
+                    {
+                      "title": "Two common assumptions",
+                      "note": "both open to doubt",
+                      "leaves": [
+                        "Religious in origin",
+                        "Native to our culture"
+                      ]
+                    },
+                    {
+                      "title": "The hybrid Christmas",
+                      "note": "from nowhere in particular",
+                      "key": true,
+                      "leaves": [
+                        "Several countries' traditions",
+                        "Mixed by mass media"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Is the usual story the real one?",
+                  "groups": [
+                    {
+                      "items": [
+                        "No: every Christmas is different",
+                        "But memory blends them into one",
+                        "So we believe legends without noticing",
+                        "Even that the real Christmas is ours"
+                      ]
+                    }
+                  ],
+                  "key": "Yet ours is a hybrid, from nowhere in particular"
+                },
+                {
+                  "type": "chart",
+                  "chart": "branches",
+                  "label": "More than one Christmas",
+                  "caption": "Religion is only one element among these",
+                  "start": "Which Christmas do we mean?",
+                  "options": [
+                    {
+                      "title": "In our culture",
+                      "text": "As the people around us celebrate it"
+                    },
+                    {
+                      "title": "In our home",
+                      "text": "As our own household celebrates it"
+                    },
+                    {
+                      "title": "In the mass media",
+                      "text": "In print, on film and on television"
+                    },
+                    {
+                      "title": "In memory",
+                      "text": "The perfect Christmas, blended from many",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two common assumptions",
+                  "columns": [
+                    "What we assume",
+                    "What Flanders says"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "Christmas was religious in origin",
+                      "The church set the day; religion is a small element"
+                    ],
+                    [
+                      "Commerce spoiled a solemn holy day",
+                      "The day's actual make-up comes as a surprise"
+                    ],
+                    [
+                      "Our country's customs are the real ones",
+                      "Most who celebrate in the West keep a mixture"
+                    ],
+                    [
+                      "Other countries only imitate ours",
+                      "The mixture belongs to no one culture"
+                    ]
+                  ],
+                  "key": "Neither assumption tells the whole story"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Whose Christmas is real?",
+                  "start": "Each country looks at its own customs",
+                  "groups": [
+                    {
+                      "label": "Germany",
+                      "items": [
+                        "Solstice myths, trees, advent wreaths",
+                        "Seasonal markets, roast goose, red cabbage",
+                        "A feeling no other place can match"
+                      ]
+                    },
+                    {
+                      "label": "Britain",
+                      "items": [
+                        "Mince pies, plum puddings, trees",
+                        "Ghost stories and Dickens readings",
+                        "A day for home and children"
+                      ]
+                    },
+                    {
+                      "label": "America",
+                      "items": [
+                        "Santa Claus and Christmas stockings",
+                        "Giant outdoor trees, turkeys, eggnog",
+                        "The rest of the world imitates"
+                      ]
+                    }
+                  ],
+                  "key": "Each believes that its Christmas is the real one"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "How the hybrid was made",
+                  "start": "Traditions meet the mass media",
+                  "groups": [
+                    {
+                      "label": "Traditions",
+                      "items": [
+                        "From the Anglo-American world",
+                        "From the German-speaking lands"
+                      ]
+                    },
+                    {
+                      "label": "Mass media",
+                      "items": [
+                        "Two centuries of newspapers, magazines, books",
+                        "A century of radio, film, television"
+                      ]
+                    }
+                  ],
+                  "key": "A new holiday, known across the globe"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "The book starts here, so nothing comes before. Flanders opens by doubting the usual story, from nativity to commerce."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Today's Christmas is a hybrid, because the mass media mixed mainly Anglo-American and German-speaking traditions into something new."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "Flanders turns to that hybrid Christmas: the book will explore its history, myths, traditions, stories and symbols."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "Religion's part",
+                      "text": "If religion is a small element, what has Christmas mostly been about?"
+                    },
+                    {
+                      "name": "The true origins",
+                      "text": "If the legends are untrue, how did the Christmas tree and the day itself come about?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one Christmas known across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch1",
+          "number": "01",
+          "title": "Chapter 1",
+          "length": 3318
+        },
+        {
+          "id": "ch2",
+          "number": "02",
+          "title": "Chapter 2",
+          "length": 4885
+        },
+        {
+          "id": "ch3",
+          "number": "03",
+          "title": "Chapter 3",
+          "length": 5647
+        },
+        {
+          "id": "ch4",
+          "number": "04",
+          "title": "Chapter 4",
+          "length": 5296
+        },
+        {
+          "id": "ch5",
+          "number": "05",
+          "title": "Chapter 5",
+          "length": 3619
+        },
+        {
+          "id": "ch6",
+          "number": "06",
+          "title": "Chapter 6",
+          "length": 6053
+        },
+        {
+          "id": "ch7",
+          "number": "07",
+          "title": "Chapter 7",
+          "length": 5317
+        },
+        {
+          "id": "ch8",
+          "number": "08",
+          "title": "Chapter 8",
+          "length": 4518
+        },
+        {
+          "id": "ch9",
+          "number": "09",
+          "title": "Chapter 9",
+          "length": 3695
+        },
+        {
+          "id": "ch10",
+          "number": "10",
+          "title": "Chapter 10",
+          "length": 4009
+        },
+        {
+          "id": "ch11",
+          "number": "11",
+          "title": "Chapter 11",
+          "length": 3408
+        },
+        {
+          "id": "ch12",
+          "number": "12",
+          "title": "Chapter 12",
+          "length": 5752
+        },
+        {
+          "id": "ch13",
+          "number": "13",
+          "title": "Chapter 13",
+          "length": 3554
+        }
+      ]
+    }
+  ]
+}
