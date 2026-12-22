@@ -484,7 +484,259 @@
           "id": "ch3",
           "number": "03",
           "title": "Chapter 3",
-          "length": 4014
+          "length": 4014,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What is left of Val on the morning after Kronski's harmless pills?",
+                  "a": "Only the mind machine, he feels. He is amazed to be alive, but what made up his life has faded away."
+                },
+                {
+                  "q": "Why does Val believe that love is never really lost?",
+                  "a": "Love is like energy: nobody created it and nothing destroys it. To lose love is only to close a door, and love can open every door."
+                },
+                {
+                  "q": "From Chapter 1: Why is Val jealous of Stasia?",
+                  "a": "His wife, Mona, is strongly drawn to her, and he suspects that Mona loves Stasia and dares not tell him."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Nothing Val does moves Mona, his wife, yet he cannot leave her. He tries to end his life, but survives. He lives only in his mind, yet still believes that love is never lost.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val says that he lost his Paradise with Mona because he had lost the power to love."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Osiecki"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Slowly} Val realises that neither anger nor tenderness makes a difference to Mona, his wife. He does not leave: the less he is wanted, the closer he sticks.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Day and night}, lost in a darkness of his own making, Val attacks whatever seems to threaten [their home]: a puppet, a dead rat, a piece of cheese.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{One night of snow} Kronski, a man Val knows, visits [Val's room], gives him harmless pills and leaves.",
+                  "with": [
+                    "Kronski",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{Shortly after dawn} Val wakes in [his room], amazed that he is not dead. His life has faded, his sense of wonder has died, and only the mind machine is left.",
+                  "with": [
+                    "Val"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{In those days} Val writes a line from the Aeneid above [Stasia's cot]: one day it will be pleasant to remember these things.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{In the small hours} Mona and Stasia, her close friend, usually come [home] arm in arm, excited by their day. Val has waited for them, hungry.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Stasia"
+                  ]
+                },
+                {
+                  "text": "{Between whiles} a bill collector knocks and Osiecki, a madman to Val, taps at [the window]. Friends call; Val cadges cigarettes and small change, and the talk runs out.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "Osiecki"
+                  ]
+                },
+                {
+                  "text": "{In the dark}, in [empty streets], strangers often stop Val and confess crimes, and he understands. Once they are gone, he sees them as angels in disguise.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Unwanted, but he stays",
+                  "text": "Nothing Val does moves Mona, his wife, yet he sticks closer. He had lost the power to love, and fear of losing her blinded him."
+                },
+                {
+                  "title": "The mind machine",
+                  "text": "Val lives only in his mind, a vacuum where the mind machine never stops grinding. He calls himself a coward, but the coward and the fool resemble the Knight Errant."
+                },
+                {
+                  "title": "Love is never lost",
+                  "text": "Love is like energy, Val argues: nobody made it and nothing destroys it. To lose love is only to close a door."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Val, the narrator, looks back on a winter of despair. Neither anger nor tenderness makes any difference to Mona, his wife, but he will not walk out: the less he is wanted, the closer he sticks. He can blame nobody, though he knows that the trouble had long been growing. What he had lost, he says, was the power to love.",
+                "In a darkness of his own making he attacks enemies that he imagines. He tries to end his life, but survives. Living only in his mind, he finds, empties life more surely. He calls himself a coward, and finds that the coward and the fool have much in common with the Knight Errant. Whoever keeps exposing himself to insult, he suggests, is running from love. Yet love, like energy, cannot be destroyed.",
+                "One night of snow Kronski gives him harmless pills. Val wakes after dawn, amazed to be alive, and feels that only the mind machine is left: his sense of wonder died that night. Above Stasia's cot he writes a line from the Aeneid.",
+                "He waits, hungry, for Mona and Stasia, who usually come home arm in arm in the small hours. A bill collector knocks, Osiecki taps at the window, and friends call until the cigarettes, the candles and the talk run out.",
+                "In the empty streets strangers confess crimes to him. He understands them, because a writer is a fellow criminal, and once they have gone he sees them as angels in disguise. Sometimes one of them opens a door, and he sees that there is no death, that nothing can be given or taken away, and that all stand before the same ocean of love. He had banged his head against a wall; people, he says, smash walls where doors wait to open."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; will not leave Mona, lives only in his mind and talks to strangers at night"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife, not named here; unmoved by him, and out with Stasia until the small hours"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; sleeps on a cot in the home, and comes in arm in arm with Mona"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "A man Val knows; brings him harmless pills one night of snow"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "A madman, in Val's words; taps softly at the window"
+                },
+                {
+                  "name": "Friends and a bill collector",
+                  "text": "Not named; Val cadges cigarettes and small change from the friends, and sometimes proposes chess"
+                },
+                {
+                  "name": "The strangers",
+                  "text": "Not named; they stop Val in the street and confess crimes. One, who used an axe, always wanted to write"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The mind machine",
+                  "text": "What drives a life lived only in the mind; it spins and grinds without rest"
+                },
+                {
+                  "name": "The lost Paradise",
+                  "text": "What Val had with Mona, and wants back"
+                },
+                {
+                  "name": "Knight Errant",
+                  "text": "Cervantes's hero, who seeks danger everywhere in order to overcome it"
+                },
+                {
+                  "name": "Pure love",
+                  "text": "Love whose giver does not know that he gives. It may exist only in the imagination; Val has met nobody capable of it"
+                },
+                {
+                  "name": "The minus side",
+                  "text": "Life lived without love, as most lives are, Val says"
+                },
+                {
+                  "name": "The phantom world",
+                  "text": "The endless enemies that Val imagines and fights. Stymer, the lawyer in Val's memory, called death, disease, sin and fear phantoms"
+                },
+                {
+                  "name": "Angels in disguise",
+                  "text": "Outcasts whom Val meets at night, and sees for what they are only once they have gone"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A winter of endless snow, in the dark home that Val shares with Mona and Stasia, and in the empty streets at night."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, often alone. Mona, his wife, and Stasia, her close friend, usually come home in the small hours."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants back the Paradise he lost with Mona. The chapter does not say what Mona or Stasia wants."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val could not move Mona, so he withdrew into his mind. Sometimes a stranger seemed to open a door, and he saw only love."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The lost Paradise",
+                  "text": "Can Val regain the power to love, and Mona with it?"
+                },
+                {
+                  "name": "Mona's love",
+                  "text": "Does Mona love Val, Stasia or both?"
+                },
+                {
+                  "name": "Val's books",
+                  "text": "Will Val write the books that Mona already praises?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch4",
