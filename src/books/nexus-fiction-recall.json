@@ -1841,7 +1841,255 @@
           "id": "ch8",
           "number": "08",
           "title": "Chapter 8",
-          "length": 6641
+          "length": 6641,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What does Stasia tell Val on the bridge about her love for Mona, and about life without her?",
+                  "a": "That she was never desperately in love. She has held Val and Mona together, she says, so it will be hell for him when she leaves."
+                },
+                {
+                  "q": "How does Val get money for Stasia's journey, and what comes to him in the library?",
+                  "a": "He tells Doc Zabriskie, a dentist, that Mona needs an operation, and gets a cheque. In the library he hears a book that he thinks he could never write."
+                },
+                {
+                  "q": "From Chapter 6: What did Mona tell Val's mother about his writing on Christmas Day?",
+                  "a": "That she would never have him as a son unless she accepted him as a writer. Mona, his wife, would always have faith in him."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Stasia, Mona's close friend, tells Val that she will leave. He has her pretend to stay, so that Mona, his wife, will not go too, and tricks a dentist into a cheque for her journey.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val could soon have Mona to himself, but Stasia warns that life without her will be hell for him."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Doc Zabriskie",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Stasia"
+              ],
+              "scenes": [
+                {
+                  "text": "{One day}, at [home], while Mona is out, Stasia tells Val that she is going to leave. Her bag is packed, and she asks him to take a walk.",
+                  "with": [
+                    "Stasia",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On the way out}, on [the bridge], she says that she was never desperately in love with Mona. Val tells her to pretend to stay, and slip away later.",
+                  "with": [
+                    "Stasia",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{During a rest} on [a bench], Stasia, hungry and without money, fears to face Mona alone, because she would weaken. Val finds two peanuts for them.",
+                  "with": [
+                    "Stasia",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On the way back} over [the bridge], Stasia says that she has held Val and Mona together. She tells him how art took her away from nature.",
+                  "with": [
+                    "Stasia",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On their return} [home], Mona weeps and begs, and Val begs too. Stasia agrees to stay if there are no more scenes. He feels a scoundrel.",
+                  "with": [
+                    "Mona",
+                    "Stasia",
+                    "Val"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Now} Val hunts for money for Stasia. Three hospitals do not buy his blood, and at [Grand Central Station] he knows none of the messengers.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{After a filling}, at [Doc Zabriskie's office], Val tells the dentist that Mona needs an operation. Doc Zabriskie gives him a post-dated cheque.",
+                  "with": [
+                    "Val",
+                    "Doc Zabriskie"
+                  ]
+                },
+                {
+                  "text": "{Afterwards}, in [the library], Val falls into a reverie. A marvellous book comes to him in his head, but he thinks that he could never write it.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Stasia means to leave",
+                  "text": "She tells Val that she was never desperately in love with Mona. Art took her from nature, she says. She hates the city, and wants the West again."
+                },
+                {
+                  "title": "The farce",
+                  "text": "Stasia pretends to stay, so that Mona will not go with her. But Mona's grief makes Val beg too. He feels a scoundrel, and thinks Mona probably the most sincere."
+                },
+                {
+                  "title": "The cheque and the book",
+                  "text": "For Stasia's journey Val gets a cheque from Doc Zabriskie, a dentist, by a lie. In the library he hears a book that he thinks he cannot write."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "While Mona, Val's wife, is out, Stasia, her close friend, tells him that she is going to leave. Stunned and delighted, he walks with her over the bridge. She says that she loved Mona but was never desperately in love, as Mona was, and that companionship bound them more. She wants to be a sculptor, and their life gives her little chance to work. Mona, she says, is always on stage, while Val is at least honest. He tells her to pretend to change her mind and slip away later, or Mona will insist on going too. She asks him to raise money.",
+                "They rest on a bench, hungry, and share two peanuts. On the way back Stasia says that she has held the couple together and that her leaving will be hell for him. He answers that if she does not go, he will drive her away. She recalls her girlhood among the redwoods, when she was at one with nature, until art changed how she saw it. A married woman whom she loved, and the woman's husband, paid for her to come East. She calls herself a fake; Val calls her a misfit.",
+                "At home Mona has found the packed valise. She weeps, accuses Val and begs. He begs too, and Stasia stays, on condition that there are no more scenes. Asked for his feelings, he says that he has none left. To raise money he tries to sell his blood, but there are too many donors, so he lies to Doc Zabriskie, a dentist, who gives him a post-dated cheque. In the library he thinks about how books open, and a whole book comes to him in his head, though a book, he thinks, must also hold the small things of daily life."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator, going on forty; plans Stasia's false change of mind, begs her to stay and raises money for her journey"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; means to leave, tells Val about her past, and says aloud that she will stay"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; finds the packed valise, weeps, accuses Val and begs both to stay"
+                },
+                {
+                  "name": "Doc Zabriskie",
+                  "text": "A dentist with a new office in Manhattan; fills a cavity, pours Scotch and gives Val a post-dated cheque"
+                },
+                {
+                  "name": "The married woman",
+                  "text": "In Stasia's account, not named; opened her eyes to art, and pushed her out into the world"
+                },
+                {
+                  "name": "The woman's husband",
+                  "text": "In Stasia's account, not named; got along well with the two women, and helped to pay for the journey East"
+                },
+                {
+                  "name": "Carlotta",
+                  "text": "Only remembered; a widow with whom Val once lived, in the building of the dentist's old office"
+                },
+                {
+                  "name": "Ludwig",
+                  "text": "Only thought of; a ticket-chopper, kind-hearted by Mona's account"
+                },
+                {
+                  "name": "Costigan",
+                  "text": "Only remembered; a reliable man among the messengers, now dead"
+                },
+                {
+                  "name": "Jim Londos",
+                  "text": "Only mentioned; a wrestler, the subject of the prose poem that delighted Doc Zabriskie"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The farce",
+                  "text": "Stasia's pretended change of mind, which Val proposed, and which goes further than he meant"
+                },
+                {
+                  "name": "The hidden stream",
+                  "text": "What Val seeks in writers' lives and in himself: a store within, waiting to be turned into words"
+                },
+                {
+                  "name": "The archons",
+                  "text": "Mysterious powers at work in every seed and tree, and in a book once the author takes up the pen"
+                },
+                {
+                  "name": "The source",
+                  "text": "From Chapter 6: the depth within, where Val hears a whole work that writing cannot reach"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Some time after the scene at home, no date given. Val is in the reading room of the library, lost in a reverie."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone with a biographical dictionary. Mona, his wife, and Stasia, her close friend, are not with him."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Stasia wants to be a sculptor, and go probably to California. Val wants her gone. Mona wants both, and does not know of their plan."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val got a post-dated cheque from Doc Zabriskie, a dentist, by a lie, because Stasia needs money. A book came to him in his head."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Stasia's departure",
+                  "text": "Will Stasia leave as planned, or has her own acting won her over?"
+                },
+                {
+                  "name": "Val and Mona alone",
+                  "text": "How would Val and Mona get along without Stasia?"
+                },
+                {
+                  "name": "The book in his head",
+                  "text": "Can Val write what he hears in his head?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch9",
