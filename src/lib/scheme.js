@@ -1,6 +1,6 @@
-// Theme (called "scheme" in the code). The choice is kept on this device. "Auto" follows the device:
-// Paper in light mode, Dusk in dark mode. index.html applies the saved choice before the
-// first paint, with the same rules, so the page never flashes the wrong colour.
+// Theme (called "scheme" in the code). The theme that the reader picks is kept on this device and always
+// used. Before a pick ('auto'), the app follows the device: Paper in light mode, Dusk in dark mode.
+// index.html applies the theme before the first paint, with the same rules, so it never flashes.
 
 /** The themes (styles/themes.css), in the order of the theme screen: a rainbow by base colour, pink
  * and red to violet, then the themes without a colour. The base colour is the page's if the page
@@ -164,7 +164,8 @@ export const SCHEMES = [
   { id: 'graphite', name: 'Graphite' },
 ];
 
-/** The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended. */
+/** The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended.
+ * It need not change for a new theme that stands among themes of its colour. */
 export const STRIP = [
   '#e56d97', '#cc597f', '#ba5b76', '#c97886', '#e4888c', '#ec726f', '#d7564f', '#b45143', '#a85e4b',
   '#bb6a4c', '#d97144', '#ec7d44', '#ef9155', '#eba46b', '#ecaf71', '#ebac5b', '#e2a443', '#dba946',
@@ -186,48 +187,35 @@ export const REPLACED = {
   'zenburnesque': 'dashboard',
 };
 
-/** @typedef {{ day: string, night: string }} SchemeChoice Theme ids: for light and for dark mode of the device. */
+/** @typedef {string} SchemeChoice The id of a theme, or 'auto' until the reader picks one. */
 
 const KEY = 'ghostreader:scheme';
 const IDS = SCHEMES.map((s) => s.id);
-const DEFAULT = { day: 'paper', night: 'dusk' };
 const darkQuery = () => matchMedia('(prefers-color-scheme: dark)');
 
 /** @type {SchemeChoice} */
-let current = DEFAULT;
+let current = 'auto';
 
 /**
  * @param {SchemeChoice} choice
  * @param {boolean} deviceDark
- * @returns {string} The id of a theme.
+ * @returns {string} The id of a theme: the one picked, always. Before a pick, Paper, or Dusk in dark mode.
  */
 export function resolveScheme(choice, deviceDark) {
-  return deviceDark ? choice.night : choice.day;
+  if (choice === 'auto') return deviceDark ? 'dusk' : 'paper';
+  return choice;
 }
 
 /**
- * Reads the saved setting: one id (that theme, always), two ids ("day night"), or 'auto' or nothing
- * (Paper by day, Dusk by night). Themes that are gone give their replacement. index.html does the
- * same before the first paint.
+ * The saved setting as a theme of this version. Themes that are gone give their replacement. The app
+ * could once save two ids, for day and night: the first one counts. index.html does the same.
  * @param {string | null} saved
  * @returns {SchemeChoice}
  */
 export function readScheme(saved) {
-  const [day, night = day] = (saved ?? '').split(' ').map((id) => (Object.hasOwn(REPLACED, id) ? REPLACED[id] : id));
-  return {
-    day: IDS.includes(day) ? day : DEFAULT.day,
-    night: IDS.includes(night) ? night : DEFAULT.night,
-  };
-}
-
-/**
- * The setting to save for a choice.
- * @param {SchemeChoice} choice
- * @returns {string}
- */
-export function writeScheme({ day, night }) {
-  if (day === night) return day;
-  return day === DEFAULT.day && night === DEFAULT.night ? 'auto' : `${day} ${night}`;
+  const [first] = (saved ?? '').split(' ');
+  const id = Object.hasOwn(REPLACED, first) ? REPLACED[first] : first;
+  return IDS.includes(id) ? id : 'auto';
 }
 
 /** @returns {SchemeChoice} */
@@ -235,11 +223,16 @@ export function getSchemeChoice() {
   return current;
 }
 
-/** @param {SchemeChoice} choice */
-export function setSchemeChoice(choice) {
-  current = choice;
+/** @returns {string} The id of the theme in use. */
+export function schemeInUse() {
+  return resolveScheme(current, darkQuery().matches);
+}
+
+/** @param {string} id The theme to use from now on. */
+export function setScheme(id) {
+  current = id;
   try {
-    localStorage.setItem(KEY, writeScheme(choice));
+    localStorage.setItem(KEY, id);
   } catch {
     /* not kept, but still applied for this visit */
   }
@@ -248,18 +241,18 @@ export function setSchemeChoice(choice) {
 
 function applyScheme() {
   const root = document.documentElement;
-  root.dataset.scheme = resolveScheme(current, darkQuery().matches);
+  root.dataset.scheme = schemeInUse();
   // Browser and system bars take the theme's page colour.
   const paper = getComputedStyle(root).getPropertyValue('--paper').trim();
   document.querySelector('meta[name="theme-color"]')?.setAttribute('content', paper);
 }
 
-/** Applies the saved choice and follows the device's light or dark mode. */
+/** Applies the saved choice and follows the device's light or dark mode until a theme is picked. */
 export function startScheme() {
   try {
     current = readScheme(localStorage.getItem(KEY));
   } catch {
-    /* no storage: the default */
+    /* no storage: as before a pick */
   }
   applyScheme();
   darkQuery().addEventListener('change', applyScheme);

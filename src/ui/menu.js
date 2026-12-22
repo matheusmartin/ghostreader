@@ -15,7 +15,7 @@ import { canFullscreen, isFullscreen, isInstalled, toggleFullscreen } from '../l
 import { attachHold, HOLD_TIME } from '../input/gestures.js';
 import { moveForKey } from '../input/keys.js';
 import { applyUpdate, installPrompt, onUpdateReady } from '../pwa.js';
-import { themeScreen, themeSummary } from './theme-screen.js';
+import { themeScreen, themeInUse } from './theme-screen.js';
 
 /** @typedef {HTMLElement | null} MenuPart */
 
@@ -183,11 +183,11 @@ function build() {
 }
 
 function themeRow() {
-  const now = h('span', { class: 'theme-now' }, themeSummary());
+  const now = h('span', { class: 'theme-now' }, themeInUse());
   const row = h('button', { type: 'button', class: 'theme-row', onclick: () => {
     themes = themeScreen(() => {
       closeThemes();
-      now.textContent = themeSummary();
+      now.textContent = themeInUse();
       row.focus({ preventScroll: true });
     });
     sheet.inert = true;

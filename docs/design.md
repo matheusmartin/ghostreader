@@ -30,12 +30,14 @@ Rules:
 
 156 themes, in `src/styles/themes.css`. The menu's Theme row opens the theme screen
 (`src/ui/theme-screen.js`): every theme as a small page of a book, in rainbow order. The order goes by
-one base colour for each theme: its page colour if the page is colourful, else its accent. So a touch of
-green gives green pages and dark pages with a green accent. Each three themes, one row on a phone, run
-from light to dark. The strip at the top is the same rainbow, blended; it and the list move together.
+one base colour for each theme: its page colour if the page is colourful, else its accent; themes
+without a colour come last. So a touch of green gives green pages and dark pages with a green accent.
+Each three themes, one row on a phone, run from light to dark. The strip at the top is the same
+rainbow, blended; it and the list move together.
 
-A tap on a theme shows three larger pages, and three choices: always, by day (the device in light
-mode) or by night (dark mode). The default is Paper by day and Dusk by night.
+A tap on a theme shows three larger pages and one button, "Use this theme". The app then always uses
+it, in light and in dark mode. Until a theme is picked, the app uses Paper, or Dusk when the device is
+in dark mode.
 
 Where the colours come from:
 
@@ -51,9 +53,10 @@ Where the colours come from:
 - **Colours of an app design.** Taken from pictures of app designs; only the colours.
 
 **A new theme must look different.** Two themes are too similar when both the page and the accent are
-nearly the same. Compare a new theme with its neighbours on the theme screen before you add it: it needs
-an entry in `src/lib/scheme.js`, beside the themes with the same base colour, a block in `themes.css` and its id in `index.html`. When a theme goes,
-add it to `REPLACED` in `scheme.js` and in `index.html`, so a saved choice moves to its replacement.
+nearly the same. Compare a new theme with its neighbours on the theme screen before you add it. It
+needs an entry in `src/lib/scheme.js`, beside the themes with the same base colour; a block in
+`themes.css`; its id in `index.html`; and a line in the tables below. When a theme goes, add it to
+`REPLACED` in `scheme.js` and in `index.html`, so a saved choice moves to its replacement.
 
 ### Light pages
 

@@ -3,7 +3,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { attachHold, COMMIT_DISTANCE, FLICK_VELOCITY, HOLD_TIME, lockAxis, shouldCommit, SLOP } from '../src/input/gestures.js';
 import { moveForKey } from '../src/input/keys.js';
 import { parseRoute, readHash } from '../src/router.js';
-import { readScheme, resolveScheme, writeScheme } from '../src/lib/scheme.js';
+import { readScheme, resolveScheme } from '../src/lib/scheme.js';
 
 describe('swipe classification', () => {
   it('waits for the finger to leave the slop circle, then locks the dominant axis', () => {
@@ -146,30 +146,28 @@ describe('routes', () => {
 
 describe('theme', () => {
   const choices = [
-    // saved, by day, by night, saved again as
-    [null, 'paper', 'dusk', 'auto'],
-    ['auto', 'paper', 'dusk', 'auto'],
+    // saved, the choice, the theme in light mode, in dark mode
+    [null, 'auto', 'paper', 'dusk'],
+    ['auto', 'auto', 'paper', 'dusk'],
+    ['no-such-theme', 'auto', 'paper', 'dusk'],
     ['nord', 'nord', 'nord', 'nord'],
-    ['matcha dracula', 'matcha', 'dracula', 'matcha dracula'],
-    ['paper dusk', 'paper', 'dusk', 'auto'],
-    ['idle zenburnesque', 'paper', 'dashboard', 'paper dashboard'],
-    ['no-such-theme', 'paper', 'dusk', 'auto'],
-    ['matcha no-such-theme', 'matcha', 'dusk', 'matcha dusk'],
+    ['paper', 'paper', 'paper', 'paper'],
+    ['zenburnesque', 'dashboard', 'dashboard', 'dashboard'],
+    ['matcha dracula', 'matcha', 'matcha', 'matcha'], // a day and night pair, no longer offered
   ];
 
-  it('reads and writes one theme, a day and night pair, and the default', () => {
-    for (const [saved, day, night, again] of choices) {
-      expect(readScheme(saved), String(saved)).toEqual({ day, night });
-      expect(writeScheme({ day, night })).toBe(again);
-      expect(resolveScheme({ day, night }, false)).toBe(day);
-      expect(resolveScheme({ day, night }, true)).toBe(night);
+  it('uses the picked theme always, and Paper or Dusk before a pick', () => {
+    for (const [saved, choice, light, dark] of choices) {
+      expect(readScheme(saved), String(saved)).toBe(choice);
+      expect(resolveScheme(choice, false)).toBe(light);
+      expect(resolveScheme(choice, true)).toBe(dark);
     }
   });
 
   it('index.html applies the same theme before the first paint', () => {
     const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
     const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
-    for (const [saved, day, night] of choices) {
+    for (const [saved, , light, night] of choices) {
       for (const dark of [false, true]) {
         let applied = '';
         new Function('localStorage', 'matchMedia', 'document', script)(
@@ -177,7 +175,7 @@ describe('theme', () => {
           () => ({ matches: dark }),
           { documentElement: { setAttribute: (_, v) => { applied = v; } } },
         );
-        expect(applied, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : day);
+        expect(applied, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : light);
       }
     }
   });

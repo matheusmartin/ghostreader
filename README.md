@@ -71,14 +71,12 @@ book on A4 pages: a cover with the book map and contents, every chapter with all
 (larger, with the full scene lists and thread lists), the detail marked for the PDF only (longer
 synopses, full casts), and an answers page for the test questions.
 
-**Theme.** Paper (off-white) by day and Dusk (soft dark) when the device is in dark mode. The menu
-opens a screen with 156 themes in rainbow order, each drawn as a small page; a colour strip at the
-top goes to any colour. Use a theme always, only by day or only by night. Among them are well-known
-palettes (One Dark, Solarized, Nord, Dracula, Catppuccin, Gruvbox), themes after paper and print
-(Salmon Press, Blueprint, E-ink) and two with the most contrast. Each has one accent colour for the
-whole book.
-Colours, roles and contrast rules:
-[docs/design.md](docs/design.md).
+**Theme.** The app always uses the theme you pick. Until then it is Paper (off-white), or Dusk
+(soft dark) when the device is in dark mode. The menu opens a screen with 156 themes in rainbow
+order, each drawn as a small page; a colour strip at the top goes to any colour. Among them are
+well-known palettes (One Dark, Solarized, Nord, Dracula, Catppuccin, Gruvbox), themes after paper
+and print (Salmon Press, Blueprint, E-ink) and two with the most contrast. Each has one accent
+colour for the whole book. Colours, roles and contrast rules: [docs/design.md](docs/design.md).
 
 **Book only, no personal data.** The app shows the book's content and nothing else: no highlights,
 notes or ratings, and it keeps no record of what or how far you read. It stores three settings on
