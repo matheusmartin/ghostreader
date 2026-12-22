@@ -1,0 +1,361 @@
+{
+  "format": 1,
+  "id": "nexus-fiction-layers",
+  "guide": "nexus-fiction",
+  "style": "layers",
+  "type": "fiction",
+  "title": "Nexus",
+  "author": "Henry Miller",
+  "year": 1960,
+  "edition": "Penguin Classics, 2015",
+  "source": {
+    "kind": "book-file",
+    "file": "EPUB",
+    "written": "2026-12-22",
+    "skill": "3.1.0",
+    "effort": "full"
+  },
+  "parts": [
+    {
+      "id": "book",
+      "chapters": [
+        {
+          "id": "ch1",
+          "number": "01",
+          "title": "Chapter 1",
+          "length": 5589,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Val doubts his wife Mona's stories and admits he is jealous of Stasia, her close friend."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "A rival in the marriage",
+                  "text": "Val admits he is jealous of Stasia, because Mona, his wife, is so strongly drawn to this close friend."
+                },
+                {
+                  "title": "Stories that do not fit",
+                  "text": "Val saw Mona with Jim Driscoll, a wrestler, when she claims she was home. Kronski, a man Val knows, says he freed Stasia."
+                },
+                {
+                  "title": "Dostoievsky as the measure",
+                  "text": "Mona calls Val, whose books are unwritten, another Dostoievsky. When he wants facts he turns bourgeois, and the spell breaks."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Val keep Mona and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Mona's stories do not fit together",
+                    "Val suspects they hide love for Stasia"
+                  ]
+                }
+              ],
+              "key": "Val admits he is jealous, and Stasia stays the night"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Jim Driscoll"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Stasia"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{At night}, alone in [a hall bedroom], Val broods amid barking and calls himself Isaac Dust, while Stasia is in an observation ward.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{About four, the morning before}, on the way to [the subway station], Val sees Mona strolling through the snow with Jim Driscoll, her wrestler friend. He follows for a while, then turns off.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Jim Driscoll"
+                  ]
+                },
+                {
+                  "text": "{By six that morning}, at [home], Mona says she came back hours ago. Val invents a visit to Stasia's ward, and she answers that she has already got Stasia out.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Now and then} the three talk at length. The women never describe their childhood, and Val plays along when Stasia makes up scenes from Dostoievsky.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Stasia"
+                  ]
+                },
+                {
+                  "text": "{Often}, after the release, Val stands outside [the Iron Cauldron] and watches Mona serve, then laugh with Stasia over talk he cannot hear.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "Mona",
+                    "Stasia"
+                  ]
+                },
+                {
+                  "text": "{One evening} Stasia says Mona invents but does not really lie. Val disagrees, admits he is jealous of Stasia and attacks Mona's stories, so Stasia weeps that he wants to poison her mind.",
+                  "with": [
+                    "Val",
+                    "Stasia"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That same night} Mona comes [home], finds Stasia in tears and comforts her. The upshot is that Stasia stays the night, and Val agrees.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Stasia"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Mona and Stasia both invent stories, so Val tests what they say",
+                "Val often watches Mona and Stasia from outside the Iron Cauldron, and wonders what absorbs them so",
+                "Stasia tells Val that Mona invents to be more interesting and respects him too much to lie",
+                "Val rejects this, and later says that Mona hints at earlier women friends, then denies it",
+                "Val admits he is jealous and attacks Mona's stories, so Stasia weeps, and Mona takes her side"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "In a snowbound bedroom Val, the narrator, broods through a night of barking and calls himself Isaac Dust, telling himself that a rival does not matter. Stasia, his wife's close friend, is in an observation ward, by her own choice, he is told; the puppet Count Bruga and Stasia's books are on the bureau.",
+                "About four, the morning before, Val goes to look for his wife, Mona, and sees her in the snow with Jim Driscoll, a wrestler. At home she says she has been back for hours. He pretends he has visited Stasia, and Mona answers that she has just left Stasia herself, having got her out of the ward. Over several weeks Val pieces together Mona's story of the release, but Kronski, a man he knows, gives another: it was his own doing. Val's own guess is that the wards were too full.",
+                "Val finds that both women invent, and that neither will speak of her childhood. Mona measures people by Dostoievsky: she praises Val as his equal, until Val asks for facts. He takes to watching the two through the window of the Iron Cauldron, where Mona serves, and waits at Sheridan Square until they have settled there.",
+                "One evening Stasia tells him he is wrong to call Mona a liar. Val asks whom Mona really loves, doubts that Stasia chose to enter the ward, and admits that he is jealous after all. He says Mona's hints about earlier women friends are meant to prepare him. Stasia accuses him of poisoning her mind and weeps. Mona arrives, comforts her, and she stays. Val closes with thoughts on Dostoievsky, who ended his hopes and whose characters he sees all over America."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator and Mona's husband; doubts her stories and admits he is jealous of Stasia"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; serves at the Iron Cauldron, gives accounts that do not fit and shields Stasia"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend, in full Anastasia; leaves the ward, defends Mona and stays the night"
+                },
+                {
+                  "name": "Jim Driscoll",
+                  "text": "Mona's wrestler friend; walks with her through the snow before dawn"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Man Val knows; gives him another version of Stasia's release"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Has a flat that Val passes at night; the lights are on and the pianola plays"
+                },
+                {
+                  "name": "Saul",
+                  "text": "Named in Val's night thoughts as barking in delirium and believing he is Isaac Dust"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A winter night after Stasia's release from the observation ward, at the home of Val and Mona."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator; Mona, his wife; and Stasia, her close friend, who is staying the night."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants the truth about the two women. Stasia wants him to stop accusing Mona. Mona shields Stasia, from Val too."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val admitted he is jealous of Stasia and attacked Mona's stories, so Stasia wept, and Mona took her side."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's love",
+                  "text": "Does Mona love Val, Stasia or both?"
+                },
+                {
+                  "name": "Stasia's release",
+                  "text": "Whose story is true, Mona's or Kronski's?"
+                },
+                {
+                  "name": "Val's books",
+                  "text": "Will Val write the books that Mona already praises?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "number": "02",
+          "title": "Chapter 2",
+          "length": 7067
+        },
+        {
+          "id": "ch3",
+          "number": "03",
+          "title": "Chapter 3",
+          "length": 4014
+        },
+        {
+          "id": "ch4",
+          "number": "04",
+          "title": "Chapter 4",
+          "length": 6241
+        },
+        {
+          "id": "ch5",
+          "number": "05",
+          "title": "Chapter 5",
+          "length": 3995
+        },
+        {
+          "id": "ch6",
+          "number": "06",
+          "title": "Chapter 6",
+          "length": 12464
+        },
+        {
+          "id": "ch7",
+          "number": "07",
+          "title": "Chapter 7",
+          "length": 5567
+        },
+        {
+          "id": "ch8",
+          "number": "08",
+          "title": "Chapter 8",
+          "length": 6641
+        },
+        {
+          "id": "ch9",
+          "number": "09",
+          "title": "Chapter 9",
+          "length": 6530
+        },
+        {
+          "id": "ch10",
+          "number": "10",
+          "title": "Chapter 10",
+          "length": 7783
+        },
+        {
+          "id": "ch11",
+          "number": "11",
+          "title": "Chapter 11",
+          "length": 4674
+        },
+        {
+          "id": "ch12",
+          "number": "12",
+          "title": "Chapter 12",
+          "length": 5582
+        },
+        {
+          "id": "ch13",
+          "number": "13",
+          "title": "Chapter 13",
+          "length": 5508
+        },
+        {
+          "id": "ch14",
+          "number": "14",
+          "title": "Chapter 14",
+          "length": 6787
+        },
+        {
+          "id": "ch15",
+          "number": "15",
+          "title": "Chapter 15",
+          "length": 6121
+        },
+        {
+          "id": "ch16",
+          "number": "16",
+          "title": "Chapter 16",
+          "length": 5580
+        },
+        {
+          "id": "ch17",
+          "number": "17",
+          "title": "Chapter 17",
+          "length": 8295
+        },
+        {
+          "id": "ch18",
+          "number": "18",
+          "title": "Chapter 18",
+          "length": 6575
+        },
+        {
+          "id": "ch19",
+          "number": "19",
+          "title": "Chapter 19",
+          "length": 6473
+        },
+        {
+          "id": "ch20",
+          "number": "20",
+          "title": "Chapter 20",
+          "length": 4427
+        }
+      ]
+    }
+  ]
+}
