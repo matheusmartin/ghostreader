@@ -61,81 +61,51 @@ flowchart LR
 
 ## Use the app
 
-### 1. Open a book
+### Open a book and move
 
-The library shows every book. Tap **Read** to open one at its cover. The cover has a map of the book's
-parts and chapters.
-
-| Library | Cover | Start of a chapter |
+| Tap a book, then swipe up | Swipe up: next screen | Swipe left: next chapter |
 |:---:|:---:|:---:|
-| <img src="docs/images/library.png" width="240" alt="The library with one book, Nexus, and its Read and Download PDF buttons"> | <img src="docs/images/cover.png" width="240" alt="The cover of the Nexus guide, with the book map below it"> | <img src="docs/images/opener.png" width="240" alt="The first screen of Chapter 5, with its five sections"> |
+| <img src="docs/images/open.gif" width="240" alt="A tap on Nexus in the library opens its cover; a swipe up goes to the Prologue"> | <img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"> | <img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"> |
 
-### 2. Move with your finger
+Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
 
-| Gesture | Keyboard | Move |
-|---|---|---|
-| Swipe up / down | ↓ ↑, Space, Page Down / Up | Next / previous screen |
-| Swipe left / right | → ← | Next / previous chapter |
-| Hold still, anywhere (0.6 s) | Esc | Menu |
+### Get a chapter back
 
-A mouse wheel or a trackpad also moves the screens. The strip at the top shows your place: one segment
-for each chapter. Below it are the chapter, the section and the screen number, for example 5/20.
-
-### 3. Get the chapter back
-
-A True story, Ideas or How-to chapter has the same five sections each time. These are from Chapter 5 of
-*Nexus*:
-
-| Before this chapter | Recap | In short |
+| 1. The sections | 2. Before this chapter | 3. Recap |
 |:---:|:---:|:---:|
-| <img src="docs/images/before.png" width="240" alt="Before this chapter: one line for each earlier chapter"> | <img src="docs/images/recap.png" width="240" alt="Recap: the chapter in two paragraphs"> | <img src="docs/images/in-short.png" width="240" alt="In short: three main points and the takeaway"> |
-| The earlier chapters, one line each | The chapter in short prose | The main points and the takeaway |
+| <img src="docs/images/opener.png" width="240" alt="The first screen of Chapter 5, with its five sections"> | <img src="docs/images/before.png" width="240" alt="One line for each earlier chapter"> | <img src="docs/images/recap.png" width="240" alt="The chapter in two paragraphs"> |
 
-**Key moments** shows the chapter as diagrams. The type of diagram depends on the idea:
-
-| A mind map | A timeline | A comparison |
+| 4. In short | 5. Key moments | 6. Where it stands |
 |:---:|:---:|:---:|
-| <img src="docs/images/mind-map.png" width="240" alt="A mind map of the chapter's concepts and examples"> | <img src="docs/images/timeline.png" width="240" alt="A timeline from the Stone Age to 1960"> | <img src="docs/images/compare.png" width="240" alt="Chernobyl and Three Mile Island compared, row by row"> |
+| <img src="docs/images/in-short.png" width="240" alt="Three main points and the takeaway"> | <img src="docs/images/mind-map.png" width="240" alt="A mind map of the chapter, the first of its diagrams"> | <img src="docs/images/where-it-stands.png" width="240" alt="The question, established so far, this chapter adds, where it stops"> |
 
-**Where it stands** ends the chapter. It tells you what the book has established so far and which
-questions are still open. Then go back to the book.
+### See the ideas as diagrams
 
-<p align="center">
-  <img src="docs/images/where-it-stands.png" width="240" alt="Where it stands: the question, established so far, this chapter adds, where it stops">
-</p>
-
-**Fiction** works differently. Each novel comes in four styles, and you choose one in the menu:
-
-| Style | What you get |
-|---|---|
-| **Map** | Diagrams first: who is where, and how people relate |
-| **Recap** | The story so far, in words |
-| **Recall** | Questions first; tap to see the answer |
-| **Layers** | One line, then three points, then the detail |
-
-### 4. Use the menu
-
-Hold a finger still on any screen. The menu has the contents, the theme, full screen, **Share this
-screen** (a link that opens the same screen) and the PDF.
-
-There are 156 themes. Before you choose one, the app uses Paper, or Dusk if your device is in dark mode.
-
-| Menu | Themes | One theme: Dusk |
+| Timeline | Comparison | Loop |
 |:---:|:---:|:---:|
-| <img src="docs/images/menu.png" width="240" alt="The menu of a book: actions, theme and contents"> | <img src="docs/images/themes.png" width="240" alt="The theme screen, with a colour strip and small sample pages"> | <img src="docs/images/theme-dusk.png" width="240" alt="The argument of Chapter 5 in the Dusk theme"> |
+| <img src="docs/images/timeline.png" width="240" alt="A timeline from the Stone Age to 1960"> | <img src="docs/images/compare.png" width="240" alt="Chernobyl and Three Mile Island compared, row by row"> | <img src="docs/images/cycle.png" width="240" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement"> |
 
-### 5. Print it, or read it offline
+| Matrix | Choices | Numbers |
+|:---:|:---:|:---:|
+| <img src="docs/images/matrix.png" width="240" alt="Six examples in a table of three kinds of reality"> | <img src="docs/images/branches.png" width="240" alt="Three ways to tell a founding story"> | <img src="docs/images/bars.png" width="240" alt="A bar chart of child survival, from Goethe's family to Germany in 2020"> |
 
-**Download PDF** gives you the guide on A4 pages. The PDF can have more detail than the screens, for
-example a longer recap.
+### Hold a finger still for the menu
+
+| Go to any section | Choose one of 156 themes |
+|:---:|:---:|
+| <img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"> | <img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"> |
+
+On a computer, press Esc. The menu also has full screen, **Install app** (for offline use) and **Share
+this screen**.
+
+### Download the PDF
 
 <p align="center">
   <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF: the cover with the contents, and two pages of Chapter 1">
 </p>
 
-To use the app offline and in full screen, install it: use **Install app** in the menu, or your browser's
-"Add to Home Screen". The app and every guide then work without a connection. A PDF works offline after
-you download it one time.
+These pictures show *Nexus*, an Ideas guide. A Fiction guide has four styles, which you choose in the menu:
+**Map** (diagrams), **Recap** (words), **Recall** (questions) and **Layers** (short, then detailed).
 
 ## Add a book
 

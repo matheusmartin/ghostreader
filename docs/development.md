@@ -179,8 +179,9 @@ for t in fiction true-story ideas how-to; do for r in main chapter check; do pyt
 
 ### Update the README's pictures
 
-The pictures are in `docs/images/`. Take new ones when a screen in them changes. They are screenshots of a
-360 × 660 window at double resolution; `pdf.png` is pages 1, 6 and 7 of the Nexus PDF.
+The pictures are in `docs/images/`. Take new ones when a screen in them changes. All show a
+360 × 660 window: the PNG files at double resolution, the GIF files at single resolution. `pdf.png` is
+pages 1, 6 and 7 of the Nexus PDF.
 
 ## Deploy
 

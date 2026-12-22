@@ -56,7 +56,7 @@ Book
 ```
 
 The reader goes through the screens in this order, one swipe up for each. A swipe left goes to the
-next chapter ([README](../README.md#2-move-with-your-finger)).
+next chapter ([README](../README.md#open-a-book-and-move)).
 
 The app adds three screens that you do not write:
 
