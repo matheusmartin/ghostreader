@@ -1483,7 +1483,289 @@
           "id": "ch6",
           "number": "06",
           "title": "Chapter 6",
-          "length": 10391
+          "length": 10391,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why is Henry overjoyed to find Carruthers, Mara's admirer, still in town?",
+                  "a": "He takes it as proof that Mara told the truth about her trip. She then writes that she wants to be his wife, but does not telephone on Friday."
+                },
+                {
+                  "q": "What does the young husband's speech do at the roadhouse, and what does Henry conclude?",
+                  "a": "Strangers talk, sing and dance together. Henry thinks that Americans only look united and are lonely, so one who wakes up can move thousands."
+                },
+                {
+                  "q": "From Chapter 4: How does Maude learn that Henry loves someone else, and what does she ask?",
+                  "a": "She finds him writing to Mara at night, and he admits it. She begs him not to leave yet; he sees their night as a farewell."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mara, the dance-hall girl Henry loves, writes that she wants to be his wife, but does not telephone as promised. A stranger's joyful speech cheers him. One friend mocks him; another calls him an artist.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Even MacGregor, the friend who mocks Henry's dreams, admits that he thinks him an artist."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Carruthers"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Tess",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "MacGregor"
+              ],
+              "scenes": [
+                {
+                  "text": "{When Mara's postcard comes} from the woods, Henry calls at [the den] of Carruthers, her older admirer. He is there, and cold, so Henry, overjoyed, believes that she told the truth.",
+                  "with": [
+                    "Henry",
+                    "Carruthers"
+                  ],
+                  "off": [
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{Over the next days}, in [a library and a hotel lobby], Henry writes her long letters and telegrams. She answers that she is coming back and wants to be his wife.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{On Friday night}, the night she promised to be back, Henry waits at [Ulric's studio] until two. She does not telephone, and he goes home dejected.",
+                  "with": [
+                    "Henry",
+                    "Ulric"
+                  ]
+                },
+                {
+                  "text": "{The next day}, MacGregor, a lawyer friend out with his wife Tess, insists on taking Henry to Long Island. They fetch Ulric from [his studio], where Tess buys an unfinished picture.",
+                  "with": [
+                    "Henry",
+                    "Ulric",
+                    "MacGregor",
+                    "Tess"
+                  ]
+                },
+                {
+                  "text": "{On the drive out} across [Long Island], MacGregor says a good artist gets paid. Henry, he says, only dreams and expects his friends to support him.",
+                  "with": [
+                    "Henry",
+                    "Ulric",
+                    "MacGregor",
+                    "Tess"
+                  ]
+                },
+                {
+                  "text": "{Before dinner}, on [the beach], Henry feels that Mara is back and waiting for him. He wants to marry again, but in his despair he lets the others decide.",
+                  "with": [
+                    "Henry",
+                    "Ulric",
+                    "MacGregor",
+                    "Tess"
+                  ]
+                },
+                {
+                  "text": "{After dinner}, at [a roadhouse], a young husband tells the whole room how happy his marriage makes him. Strangers begin to talk, sing and dance together.",
+                  "with": [
+                    "Henry",
+                    "Ulric",
+                    "MacGregor",
+                    "Tess"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On the drive home}, in [the car], they sing. MacGregor mocks Henry's unseen masterpieces, Ulric defends him, and MacGregor admits that he thinks Henry an artist.",
+                  "with": [
+                    "Henry",
+                    "Ulric",
+                    "MacGregor",
+                    "Tess"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Mara's promise",
+                  "text": "Carruthers, her admirer, is still in town, so Henry believes Mara. She writes that she wants to be his wife, but does not telephone on the Friday she promised."
+                },
+                {
+                  "title": "The happy husband",
+                  "text": "At a roadhouse a young husband shares his joy, and strangers come together. Henry thinks Americans only look united: they are lonely, so one who wakes up can move thousands."
+                },
+                {
+                  "title": "Is Henry an artist?",
+                  "text": "MacGregor, who mocks Henry from pity for born writers, admits he thinks him an artist. He says artists can keep their ideas to themselves; Ulric says they must share them."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "A postcard comes from Mara, who is in Maine with Hannah and Florrie. Henry goes to the den at once, on a pretext, and finds Carruthers there, sober and cold, with the drawing of Henry stabbed on his wall. So Henry believes that Mara told the truth. Overjoyed, he sends her long letters and telegrams. Her first short letter does not mention his telegram, which makes him frantic. Another letter says that she is coming back and wants to be his wife. She will telephone Ulric's studio on Friday night. He waits until two, but no call comes.",
+                "The next day MacGregor, out with his wife Tess in a new car, insists on taking him to Long Island. Ulric comes too. MacGregor respects him more when he hears what a magazine cover pays, and Tess buys his unfinished water colour for $20. Henry leaves no note for Mara. On the way MacGregor says that Henry dreams and lets his friends pay. On the beach Henry feels that Mara is back, and worries what she will think. At a roadhouse a young man celebrates a year of marriage with a long speech. Strangers mingle, sing and dance. Henry thinks of evangelists, and of a lonely country that believes itself united.",
+                "They drive home singing. MacGregor asks where Henry's books are. Ulric has seen a manuscript. MacGregor says he mocks Henry because he pities a born writer. As an artist, he would keep his ideas to himself. Ulric protests: nobody creates alone, and an artist must give back what he receives. MacGregor lacks faith and love of life, he says, and sees only the worm in everything. MacGregor takes it well. He has doubts, he admits, but has always thought Henry an artist and would change places with him."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; waits for Mara, is taken to Long Island and enjoys MacGregor's tirades"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; writes from Maine and does not telephone on Friday"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "Mara's older admirer; still in town, and cold when Henry calls at his den"
+                },
+                {
+                  "name": "Hannah and Florrie",
+                  "text": "Mara's friends; in love with the two backwoodsmen, she writes (spoken of only)"
+                },
+                {
+                  "name": "Two backwoodsmen",
+                  "text": "Look after the women in Maine; find Mara when she is lost, she writes (spoken of only)"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; doubts that Mara will call, comes on the trip and defends Henry"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Lawyer friend; drives, talks at length, mocks Henry and at last gives way"
+                },
+                {
+                  "name": "Tess Molloy",
+                  "text": "MacGregor's wife; buys Ulric's picture, quarrels with her husband and sings on the way home"
+                },
+                {
+                  "name": "The young husband",
+                  "text": "Unnamed; celebrates his first wedding anniversary with a speech to the whole roadhouse"
+                },
+                {
+                  "name": "His wife",
+                  "text": "Sits with him at the roadhouse; he raises his glass to her"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; MacGregor thinks Henry wants to leave her because she makes him work (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "A lonely people",
+                  "text": "Henry's view of Americans: alike and linked on the outside, but not really united or listening"
+                },
+                {
+                  "name": "The evangelist",
+                  "text": "Someone who wakes from everyday life and can draw thousands after him with a hope of joy and peace"
+                },
+                {
+                  "name": "Permanent happiness",
+                  "text": "A danger, Henry thinks: it would set the world on fire. The great figures were tragic, not happy"
+                },
+                {
+                  "name": "The orchestra",
+                  "text": "Ulric's picture of art: music played in the dark by millions, so nobody creates alone"
+                },
+                {
+                  "name": "The worm",
+                  "text": "Ulric's picture of a flaw: MacGregor sees only that; an artist makes it part of something bigger"
+                },
+                {
+                  "name": "Names in the letters",
+                  "text": "Henry signs as the Cabinet Minister; Mara's telegram is for Glahn the Hunter, her letter signed Victoria"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The night after the Friday when Mara promised to be back. The friends are driving home to New York from Long Island."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; Ulric, his painter friend; MacGregor, a lawyer friend, at the wheel; and Tess, MacGregor's wife."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants Mara back and wants to marry again. MacGregor would like to change places with him, but wants to get along in the world."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "MacGregor mocked Henry for showing no books, so Ulric defended him. MacGregor gave way and admitted that he thinks Henry an artist."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mara's return",
+                  "text": "Is Mara back, and why has she not telephoned?"
+                },
+                {
+                  "name": "Marriage",
+                  "text": "Will Henry leave Maude, his wife, so that he and Mara can marry?"
+                },
+                {
+                  "name": "The masterpiece",
+                  "text": "Will Henry write the great book that MacGregor says he keeps promising?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch7",
