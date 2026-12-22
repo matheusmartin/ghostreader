@@ -1382,7 +1382,605 @@
           "id": "ch3",
           "number": "03",
           "title": "Chapter 3",
-          "length": 5647
+          "length": 5647,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapter 1",
+                      "text": "The church set Christmas on an existing festival and never overwhelmed the feasting, family and giving"
+                    },
+                    {
+                      "name": "Chapter 2",
+                      "text": "Rulers' feasts and shows served power and loyalty, so the golden age of open hospitality is a legend"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "app",
+                  "paragraphs": [
+                    "Protestant reformers condemned Christmas because it honoured saints, had no warrant in the Bible and encouraged licence. Scotland's Kirk banned it, and in the Civil War England's Parliament did too. Apprentices rioted, and Christmas customs became royalist symbols. With churches and shops shut, people went to taverns, so the ban made the day more secular.",
+                    "The monarchy's return in 1660 ended England's ban. Robert Herrick, a royalist poet, had already recorded rural customs, partly to make a political point. Gifts of loyalty faded while gifts between equals grew. Grand shows declined too, but the sociable side thrived: small dinners, carols and Twelfth Night parties at home."
+                  ]
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "pdf",
+                  "paragraphs": [
+                    "In sixteenth-century England, those who disliked the pleasures of Christmas were a tolerated minority. But a growing number of ardent Protestants condemned the holiday: it honoured saints, the Bible gave no support for December 25th, and there was too much licence. In 1561 Scotland's reformed church, the Kirk, banned the holidays. James VI, who loved the holiday, stood in the Kirk's way, but in 1638, after his death, Scotland outlawed Christmas outright.",
+                    "Emigrants carried their customs to North America. Virginia kept Christmas as in England, and New France had midnight Mass and good food. In Massachusetts it was contested: William Bradford, the governor, let some settlers stay away from work, but not play in the streets.",
+                    "In 1643, during the Civil War, England's Parliament forbade every observance. Apprentices forced shops to close, crowds defended greenery on London's walls, and soldiers raided a private service that John Evelyn, a diarist, attended. Shops did close in the end, because the day brought disorder. With churches shut as well, people went to inns and drank, so the reformers had made Christmas more secular.",
+                    "The Restoration of 1660 ended England's ban. Massachusetts took two decades to follow, and Scotland brought its own ban back in 1690. Supporters of the monarchy valued old customs. Robert Herrick, a vicar and royalist poet, is often our first source for them, so his motives matter: he was showing what would vanish if the king lost.",
+                    "Gifts that showed loyalty to a lord were dying away, while gifts between equals grew. Christmas boxes, banished by the ban, returned. Samuel Pepys, a diarist and naval administrator, tipped tradespeople on Christmas Day itself: open shops were now a sign of the feast, because some food had to be bought fresh.",
+                    "Carols were everywhere, many with just a nod to religion. Civic bodies and guilds still gave feasts, but formal shows declined, and the war's real disorder may have suspended the taste for pretend disorder. The legend of the open house lived on, yet new houses had no great hall: small tenants ate in kitchens, kin and equals in the parlour. Twelfth Night became a party at home. Christmas was now a season of warmth, family feeling, carols, food and drink."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Reformers outlaw the day",
+                      "text": "Protestants objected to saints' days, a feast without biblical warrant and too much licence. Scotland, England and Massachusetts all banned Christmas."
+                    },
+                    {
+                      "title": "The ban backfires",
+                      "text": "With churches and shops closed, people went to inns and drank, so banning Christmas made the day ever more secular."
+                    },
+                    {
+                      "title": "A sociable Christmas returns",
+                      "text": "Many had kept the day in defiance. After 1660 formal shows declined, while food, friends and small gatherings at home thrived."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Reformers banned Christmas as a superstition, but made it more secular; it came back as a sociable season."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "Christmas banned, and what came back",
+                  "branches": [
+                    {
+                      "title": "Reasons to ban it",
+                      "note": "from ardent Protestants",
+                      "leaves": [
+                        "Saints' days",
+                        "No warrant in the Bible",
+                        "Licence"
+                      ]
+                    },
+                    {
+                      "title": "The bans",
+                      "note": "in three lands",
+                      "leaves": [
+                        "Scotland, 1561 and 1638",
+                        "England, 1643",
+                        "Massachusetts, 1659"
+                      ]
+                    },
+                    {
+                      "title": "A more secular day",
+                      "note": "the ban backfires",
+                      "leaves": [
+                        "Taverns fill",
+                        "Shops shut after disorder"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Customs as politics",
+                      "note": "politics in holiday dress",
+                      "leaves": [
+                        "Greenery on London's walls",
+                        "Herrick's poems",
+                        "Jonson's masque"
+                      ]
+                    },
+                    {
+                      "title": "Figures and gifts",
+                      "note": "gifts of duty fade",
+                      "leaves": [
+                        "St Nicholas, with Zwarte Piet",
+                        "Books and food for equals",
+                        "Tips: the Christmas box"
+                      ]
+                    },
+                    {
+                      "title": "A sociable season",
+                      "note": "formal shows decline",
+                      "leaves": [
+                        "Small dinners",
+                        "Carols about food",
+                        "Twelfth Night characters"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "What happens when reformers ban Christmas?",
+                  "groups": [
+                    {
+                      "items": [
+                        "Reformers find no warrant in the Bible",
+                        "So Parliament forbids it, and churches shut",
+                        "People resist, and disorder shuts the shops",
+                        "So people go to inns and drink"
+                      ]
+                    }
+                  ],
+                  "key": "The ban makes Christmas ever more secular"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two views of Christmas",
+                  "columns": [
+                    "Reasons to ban it",
+                    "Reasons to keep it"
+                  ],
+                  "rows": [
+                    [
+                      "Its feasts honour saints, against the Reformation",
+                      "Under Edward VI, apostles' and evangelists' days stay exempt"
+                    ],
+                    [
+                      "The Bible never mentions it: a mark of the antichrist",
+                      "Bishop of Winchester: a season of neighbourly hospitality"
+                    ],
+                    [
+                      "It leads to drunkenness, gaming and idleness",
+                      "Later, Ofspring Blackall, a clergyman: time for good eating"
+                    ]
+                  ],
+                  "key": "In the Civil War the reformers' view becomes law"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Christmas is banned",
+                  "items": [
+                    {
+                      "when": "1561",
+                      "text": "Scotland's reformed Kirk calls Christmas popish and bans the holidays"
+                    },
+                    {
+                      "when": "1638",
+                      "text": "With James VI, who loved the holiday, dead, Scotland bans it outright"
+                    },
+                    {
+                      "when": "1643",
+                      "title": "England too",
+                      "text": "The Long Parliament, now allied with Scotland's government, forbids every observance, religious or secular",
+                      "key": true
+                    },
+                    {
+                      "when": "1659",
+                      "text": "Massachusetts Bay sets fines for celebrating; it lifts the ban only in 1681"
+                    },
+                    {
+                      "when": "1660",
+                      "text": "The monarchy returns, and England's ban is revoked"
+                    },
+                    {
+                      "when": "1690",
+                      "text": "Scotland's Kirk reinstates its ban"
+                    }
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Christmas is banned: more detail",
+                  "items": [
+                    {
+                      "when": "1561",
+                      "text": "Scotland's reformed Kirk calls Christmas popish and bans the holidays"
+                    },
+                    {
+                      "when": "1617",
+                      "text": "James VI, now also James I of England, tries to enforce the twelve days by law, with only partial success"
+                    },
+                    {
+                      "when": "1638",
+                      "text": "With James dead, the monarchy loses control in Scotland, and the General Assembly bans Christmas outright"
+                    },
+                    {
+                      "when": "1642",
+                      "text": "England's Parliament bans seasonal plays: at first the attack is on the secular side"
+                    },
+                    {
+                      "when": "1643",
+                      "title": "England too",
+                      "text": "The Long Parliament, now allied with Scotland's government, forbids every observance, religious or secular",
+                      "key": true
+                    },
+                    {
+                      "when": "1655",
+                      "text": "Church of England ministers are barred from teaching and preaching"
+                    },
+                    {
+                      "when": "1659",
+                      "text": "Massachusetts Bay sets fines of five shillings for celebrating"
+                    },
+                    {
+                      "when": "1660",
+                      "text": "The monarchy returns, and all of Parliament's laws passed after 1637 are revoked"
+                    },
+                    {
+                      "when": "1681",
+                      "text": "Massachusetts Bay at last obeys London's order to lift its ban"
+                    },
+                    {
+                      "when": "1690",
+                      "text": "Scotland's Kirk reinstates its ban"
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Christmas in two colonies",
+                  "columns": [
+                    "Virginia",
+                    "Massachusetts"
+                  ],
+                  "rows": [
+                    [
+                      "Settlers are mostly Church of England",
+                      "Dissidents lead, but other settlers outnumber them"
+                    ],
+                    [
+                      "Christmas is kept as at home",
+                      "Christmas is contested ground"
+                    ],
+                    [
+                      "1608: Captain John Smith is merry among the Algonquian",
+                      "1620: settlers work all day, to survive"
+                    ],
+                    [
+                      "Food, warmth and good company",
+                      "Next year, Governor Bradford stops games in the streets"
+                    ]
+                  ],
+                  "key": "Settlers bring the customs of home with them"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Banned, but still kept",
+                  "columns": [
+                    "The ban",
+                    "What happened"
+                  ],
+                  "rows": [
+                    [
+                      "Scotland bans carols, football and guising",
+                      "So many orders suggest that the customs persist"
+                    ],
+                    [
+                      "Shops must stay open",
+                      "Apprentices force their masters to close"
+                    ],
+                    [
+                      "London's mayor comes to remove greenery",
+                      "An angry crowd spooks his horse, which bolts"
+                    ],
+                    [
+                      "Churches are forced to close",
+                      "Evelyn, a diarist, worships at home or in private"
+                    ],
+                    [
+                      "Massachusetts sets fines for celebrating",
+                      "No one is charged in 22 years"
+                    ]
+                  ],
+                  "key": "Banning celebrations does not end them"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why record old customs?",
+                  "start": "Christmas customs become royalist symbols",
+                  "groups": [
+                    {
+                      "items": [
+                        "Herrick, a poet-vicar, backs Charles I",
+                        "Like James I, he praises rural customs",
+                        "So he shows what defeat would destroy"
+                      ]
+                    }
+                  ],
+                  "key": "Our first record of some customs is also political"
+                },
+                {
+                  "type": "chart",
+                  "chart": "matrix",
+                  "label": "Do other sources back Herrick?",
+                  "columns": [
+                    "In Herrick",
+                    "In others"
+                  ],
+                  "rows": [
+                    {
+                      "label": "Wassailing the houses",
+                      "cells": [
+                        true,
+                        true
+                      ]
+                    },
+                    {
+                      "label": "Wassailing the orchards",
+                      "cells": [
+                        true,
+                        true
+                      ]
+                    },
+                    {
+                      "label": "The Christmas log",
+                      "cells": [
+                        true,
+                        true
+                      ]
+                    },
+                    {
+                      "label": "Mistletoe at Christmas",
+                      "cells": [
+                        true,
+                        true
+                      ]
+                    },
+                    {
+                      "label": "Guarding the Christmas pie",
+                      "cells": [
+                        true,
+                        false
+                      ],
+                      "focus": true
+                    }
+                  ],
+                  "key": "The guarded pie may be a political allegory"
+                },
+                {
+                  "type": "chart",
+                  "chart": "branches",
+                  "label": "Who stands for Christmas?",
+                  "start": "Promoters present Christmas as a person",
+                  "options": [
+                    {
+                      "title": "Old Christmas",
+                      "text": "England's Sir Christmas again; brings no gifts"
+                    },
+                    {
+                      "title": "Weihnachtsmann",
+                      "text": "The Christmas Man, first seen in Alsace"
+                    },
+                    {
+                      "title": "Christkind",
+                      "text": "Came next: Luther's Christ child, in Protestant regions"
+                    },
+                    {
+                      "title": "St Nicholas",
+                      "text": "Most widespread: leaves presents; Zwarte Piet punishes",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Where the gifts go now",
+                  "start": "How does giving change?",
+                  "groups": [
+                    {
+                      "label": "Upwards",
+                      "items": [
+                        "Loyalty gifts die away with feudalism",
+                        "Rumour: Charles II's go to a mistress"
+                      ]
+                    },
+                    {
+                      "label": "Between equals",
+                      "items": [
+                        "Gifts increase",
+                        "Books, jewellery, wine and food",
+                        "An old friend sends Pepys a turkey"
+                      ]
+                    },
+                    {
+                      "label": "Downwards",
+                      "items": [
+                        "The ban banishes Christmas boxes",
+                        "They return with the monarchy",
+                        "Givers still grumble"
+                      ]
+                    }
+                  ],
+                  "key": "Gifts of duty shrink; gifts between equals grow"
+                },
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "Carols by country",
+                  "centre": "Carols known by the seventeenth century's end",
+                  "branches": [
+                    {
+                      "title": "British Isles",
+                      "note": "first collection, 1521",
+                      "leaves": [
+                        "Deck the Halls",
+                        "The First Nowell",
+                        "The Coventry Carol"
+                      ]
+                    },
+                    {
+                      "title": "Germany",
+                      "note": "one is by Luther",
+                      "leaves": [
+                        "Vom Himmel hoch",
+                        "O Tannenbaum, in part"
+                      ]
+                    },
+                    {
+                      "title": "Turku",
+                      "note": "in today's Finland, 1582",
+                      "leaves": [
+                        "Piae Cantiones: 73 Latin songs",
+                        "From six countries"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Sweden",
+                      "note": "in the local language",
+                      "leaves": [
+                        "Nu är det Jul igen"
+                      ]
+                    },
+                    {
+                      "title": "Poland",
+                      "note": "in the local language",
+                      "leaves": [
+                        "Lulajże Jezuniu"
+                      ]
+                    },
+                    {
+                      "title": "New France",
+                      "note": "first indigenous-language carol",
+                      "leaves": [
+                        "Jesous Ahatonhia, in Huron"
+                      ]
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Shows shrink, small gatherings thrive",
+                  "columns": [
+                    "Earlier",
+                    "Later in the century"
+                  ],
+                  "rows": [
+                    [
+                      "Inns of Court: £2,000 paid to be Lord of Misrule",
+                      "Fifty years on, senior members must bribe a junior"
+                    ],
+                    [
+                      "Great houses have a central great hall",
+                      "Tenants eat in kitchens, equals in the parlour"
+                    ],
+                    [
+                      "Gentlemen feast their tenants",
+                      "Some go to London to save the cost"
+                    ],
+                    [
+                      "Twelfth Night is a courtly entertainment",
+                      "It is mostly a party at home"
+                    ]
+                  ],
+                  "key": "Formal shows decline; the sociable Christmas thrives"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The Twelfth Night game",
+                  "start": "A bean and a pea choose king and queen",
+                  "groups": [
+                    {
+                      "items": [
+                        "Tokens now give each guest a character",
+                        "Tokens grow, and cakes get dearer",
+                        "So slips in a hat replace them",
+                        "Shops and street-sellers sell printed characters"
+                      ]
+                    }
+                  ],
+                  "key": "Every guest has a part to play"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "Today's Christmas is a hybrid wrapped in legends. The church set it on an existing festival, feasting came first, and great feasts served power."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Reformers banned Christmas, but shut churches and shops sent people to taverns, so the day became more secular. It returned as a sociable season."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "By the seventeenth century Christmas is a season of domesticity, warmth, carols, food and drink. Flanders says it is on the move again."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "Christmas on the move",
+                      "text": "What will this more domestic Christmas turn into, now that it is changing again?"
+                    },
+                    {
+                      "name": "Trees in Britain",
+                      "text": "How did German trees reach Britain, if the legend that Prince Albert brought them is untrue?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch4",
