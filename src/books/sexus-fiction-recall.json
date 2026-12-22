@@ -2655,7 +2655,294 @@
           "id": "ch10",
           "number": "10",
           "title": "Chapter 10",
-          "length": 14766
+          "length": 14766,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why does Curley call Henry at Maude's home, and what does Henry do first?",
+                  "a": "Mona has had a close call. Henry finds it cruel to run off without some tenderness, but he stays for his own pleasure and sleeps with Maude."
+                },
+                {
+                  "q": "Why is Henry hardly shocked by the news about Mona?",
+                  "a": "He has expected an outburst for weeks. He believes that she tried something desperate, but is sure that her instincts held her back."
+                },
+                {
+                  "q": "From Chapter 8: What does Monahan, a detective, give Henry, and what does he tell him about Mona?",
+                  "a": "He gives him $100. He tells him to get her out of the dance hall and to find out what keeps her there."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "On a visit Henry sleeps with Maude. Curley calls: Mona has had a close call. Henry delays, and on the way home a flood of inspiration makes him want to create.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry can now partly control his inspiration, but at home he must face what has happened to Mona."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Curley"
+                },
+                {
+                  "name": "Melanie",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Maude"
+                },
+                {
+                  "name": "Mr T",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Maude"
+              ],
+              "scenes": [
+                {
+                  "text": "{One Saturday}, at [Maude's home], she reminds Henry that she is not his wife any more. To his touch she says neither yes nor no, then turns to him. Melanie's knock interrupts them.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "Melanie"
+                  ]
+                },
+                {
+                  "text": "{During the visit}, at [the telephone], Curley tells Henry to hurry home. Mona has had a close call, but will be all right. He does not say what happened.",
+                  "with": [
+                    "Henry",
+                    "Melanie"
+                  ],
+                  "off": [
+                    "Curley"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After the call} Henry stays and sleeps with Maude. In [the bathroom], afraid of a pregnancy, she begs him to be careful. He promises; they have sex again. She hopes Mona is all right.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{On the way home}, in [the subway], Henry believes that Mona tried something desperate, but is sure that she is not in danger. He is afraid that her story will make him laugh.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{During his marriage}, Henry recalls, he used to talk with Melanie over beer in [the kitchen]. She took his side against Maude, because he was kind to her.",
+                  "with": [
+                    "Henry",
+                    "Melanie"
+                  ]
+                },
+                {
+                  "text": "{One morning in those days}, at [the table], Mr T says that he met a girl at a dance hall. Henry's rude joke shocks Maude, who needs the lodger's money.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "Mr T"
+                  ]
+                },
+                {
+                  "text": "{On an earlier ride}, Henry recalls, Broadway suddenly had meaning. He stood helpless at [Lorimer Street station]. The theatre seemed dead to him, so he ran out.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Still on the way to the Bronx}, in [the subway], he feels a new flood of inspiration and can partly control it. He keeps a few words as clues, and wants to create.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The visit and the call",
+                  "text": "Henry sleeps with Maude, but would never live with her again. Curley calls: Mona has had a close call. Henry stays a while first."
+                },
+                {
+                  "title": "Slave and master",
+                  "text": "In love, Henry thinks, the man who must conquer is a slave. The man who surrenders completely is usually the stronger."
+                },
+                {
+                  "title": "Awareness",
+                  "text": "The first flood of inspiration left Henry helpless. Now he has some control, keeps a few words as clues, and wants to begin to create."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "On Saturdays Henry has a long lunch with friends and goes to Brooklyn to see Maude and the child. They behave like old friends. The divorce has only begun, and he thinks that she hopes for a mistake by Mona. He is sorry for her, but would never go back. She talks of an old pain, and he remembers Dr Hilary, her suitor, and the stepfather she loved, of whom he was jealous. He also remembers how, years ago, he touched her in public places, though she was furious and afraid. To take her in those days, he says, he had to violate her.",
+                "She reminds him that she is not his wife any more. When he touches her, her nod means neither yes nor no; later she turns to him. Melanie knocks: there is a call. Curley says that Mona has had a close call and that he must hurry. Maude is disappointed. Henry finds it cruel to run off without some tenderness, but he stays for his own pleasure, and they have sex. In the bathroom she begs him not to delay her washing, because she fears a pregnancy. She begs him to be careful, and he promises. They have sex once more, and he keeps the promise. She asks him to tell Mona that she hopes she is all right.",
+                "In the subway he wonders what Mona has done. He does not doubt that she has tried something desperate, but feels certain that she is not in danger. He thinks about love and surrender. He remembers Melanie, and Mr T, their Japanese lodger in those days, of whom he speaks with racial contempt. He tries to be sad about Mona, but feels carefree, and imagines that Maude has lost her grudge and would now share him. The visit has given him new energy, and his mind sparks. He recalls the first time he recognised a flood of inspiration, near Lorimer Street. This time he knows what is happening. He cannot keep it all, so he chooses clues: beauty, insanity, varieties of flesh. He wants to explore them in writing, even if it takes years. He thinks of women he has followed or watched, and of the secret of attraction. He is still on his way."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; visits Maude, delays after the call, and thinks about love and writing on the way home"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Receives Henry like an old friend, sleeps with him, fears a pregnancy and sends Mona a good wish"
+                },
+                {
+                  "name": "Melanie",
+                  "text": "Knocks to say that there is a telephone call; in memory, talks with Henry in the kitchen"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Calls from Dr Onirifick's house and tells Henry to hurry home (by telephone)"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Has had a close call; Curley does not say what happened (spoken of only)"
+                },
+                {
+                  "name": "The child",
+                  "text": "Not seen during the visit; a strong bond between Henry and Maude (spoken of only)"
+                },
+                {
+                  "name": "Dr Hilary",
+                  "text": "Once Maude's suitor, by then married; examined her after a fall, as she told Henry (in memory)"
+                },
+                {
+                  "name": "Maude's stepfather",
+                  "text": "She loved him and has lost him; Henry was violently jealous of him (in memory)"
+                },
+                {
+                  "name": "Mr T",
+                  "text": "The lodger; collects English words in a notebook and shows Henry the girls he brings home (in memory)"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Lunches with Henry on Saturdays; once told him about brothels in Japan"
+                },
+                {
+                  "name": "Hymie Laubscher, Romero and O'Rourke",
+                  "text": "Henry's companions at the Saturday lunches"
+                },
+                {
+                  "name": "George Miltiades",
+                  "text": "A Greek poet and scholar who works as a messenger; sometimes joins the lunches"
+                },
+                {
+                  "name": "Irma and Dolores",
+                  "text": "Once secretaries in the employment bureau, now buyers in a big store; O'Mara invites them to lunch"
+                },
+                {
+                  "name": "Monica",
+                  "text": "A waitress in a Greek restaurant, to whom Henry might turn if he lost Mona (spoken of only)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Touchstones",
+                  "text": "A few words that help Henry to find an inspiration again when it has passed"
+                },
+                {
+                  "name": "The vein",
+                  "text": "The source of an inspiration. To find it again matters more, he thinks, than how much gold he takes"
+                },
+                {
+                  "name": "The rusty nail",
+                  "text": "Henry's picture of Broadway in the first flood: a plain thing that has its place and its meaning"
+                },
+                {
+                  "name": "The actor",
+                  "text": "Once Henry decides to play a part, he becomes another person and overdoes it"
+                },
+                {
+                  "name": "The coward",
+                  "text": "A man who admits his fear to everyone often finds, when the test comes, that he has none"
+                },
+                {
+                  "name": "The fed lion",
+                  "text": "From a book: a beast attacks only when it is hungry. Henry thinks of Maude's good wish for Mona"
+                },
+                {
+                  "name": "The law of attraction",
+                  "text": "A woman's beauty turns about a single quality, often a defect, Henry thinks. Why it attracts stays a secret"
+                },
+                {
+                  "name": "Cockroach Hall",
+                  "text": "The household's name for Dr Onirifick's house in the Bronx"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A Saturday, after a visit to Maude in Brooklyn. Henry is in the subway, on the long way home to the Bronx."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone with his thoughts. Curley, his helper, called from the house in the Bronx, where Henry lives with Mona."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to begin the work of creation. Maude, his wife, hopes that he will come back, he thinks, but he will not."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Curley called him home because Mona had a close call. On the way, inspiration that he can partly control made him want to create."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona",
+                  "text": "What has happened to Mona, and how will Henry find her?"
+                },
+                {
+                  "name": "Writing",
+                  "text": "Will Henry remember this inspiration and begin to write?"
+                },
+                {
+                  "name": "The divorce",
+                  "text": "Will the divorce go on, now that Henry and Maude are lovers again?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch11",
