@@ -4558,7 +4558,735 @@
           "id": "ch8",
           "number": "08",
           "title": "Chapter 8",
-          "length": 4518
+          "length": 4518,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapters 1–2",
+                      "text": "Feasting survived church rules; rulers used shows to govern; the golden age of open house is a legend"
+                    },
+                    {
+                      "name": "Chapters 3–4",
+                      "text": "A ban made Christmas more secular; people held street carnivals; the comfortable classes longed for an imaginary past"
+                    },
+                    {
+                      "name": "Chapter 5",
+                      "text": "Old customs found new life as the middle classes changed Christmas; Moravians built the Putz, Pennsylvania's nativity scene"
+                    },
+                    {
+                      "name": "Chapter 6",
+                      "text": "New York made Santa, print spread the tree, and children at home became the centre"
+                    },
+                    {
+                      "name": "Chapter 7",
+                      "text": "Dickens made Christmas modern, shops sold presents as a show, and wrapping made bought gifts personal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Commerce did not replace old traditions; it gave them new forms. Pennsylvania's Putz, a home-made nativity scene, grew into whole landscapes. Families bought a tree, which worked like a shop display, so ornaments for sale followed, mostly German. Electric lights replaced dangerous candles, as prices fell and insurers refused candle-lit houses. Trees also moved into hospitals and parks.",
+                    "The middle classes praised the old revels but wanted a peaceful home. Philadelphia's rowdy parades became an official show, and theatre and fearsome spirits were remade for children. Adults also had less holiday, because factories ran all year. The peace at home rested on servants: Hannah Cullwick, a London maid, worked until four in the morning."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Modern life and commerce hit Christmas hard, but they did not replace its traditions; they made new ways to enjoy them. The Putz, Pennsylvania's nativity scene, was at its height. Much of it was made at home or gathered outdoors, yet it could also show a factory, a working farm or a train.",
+                    "The Christmas tree was now bought. It displayed presents and sweets that were taken down and handed over, as goods are in a shop, so ornaments for sale were a natural next step. German regions made them, and the glass town of Lauscha supplied the USA. Woolworth, a Pennsylvania shopkeeper, doubted that they would sell in 1880; ten years later he ordered nearly a quarter of a million. Meanwhile, magazines praised old-fashioned Christmases and promoted new decorations. Candles were a great danger on a drying tree. Electric lights began as an expensive gimmick, but batteries, lower prices and insurers who refused candle-lit houses made them practical. Trees also left the home, first to share its comfort with people in hospitals and orphanages, later as signs of a nation or of modern America.",
+                    "The street changed too. Working men marched noisily through Philadelphia, and newspapers scolded them, though the middle classes perhaps joined in. Leading businessmen ran parades of their own, and by 1901 the city controlled who marched, where and in what costume. The middle classes wanted the old revels only in their imagination. What they wanted in life was a domestic day, so part of adult entertainment was remade for children. Theatres staged pantomimes, and the fearsome spirits of Norway and Sweden became gentle bringers of gifts.",
+                    "Adults also had less holiday, because industry needed workers all year. Days off were often unpaid, so few wanted more. Many people worked on Christmas Day itself. Servants had huge workloads: railways brought more guests, who needed meals, fires and water. The diary of Hannah Cullwick, a London maid, shows the labour behind the fun. In the USA, Thanksgiving, once a regional day of prayer, also became a day for the family."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Old customs take new forms",
+                      "text": "Commerce does not replace traditions. The tree is bought and works like a shop display, so ornaments for sale follow. Electric lights replace dangerous candles."
+                    },
+                    {
+                      "title": "The middle classes tame the revels",
+                      "text": "They praise the wild old Christmas but want a domestic one. Street parades come under official control, and adult fun is remade for children."
+                    },
+                    {
+                      "title": "Someone must do the work",
+                      "text": "Industry leaves adults less holiday, and the peaceful middle-class Christmas depends on the heavy work of servants."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Commerce did not end the old customs: they were bought, tamed and often remade for children."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "Modern life gives old customs new forms",
+                  "branches": [
+                    {
+                      "title": "The Putz",
+                      "note": "at its height",
+                      "leaves": [
+                        "Home-made nativity scenes",
+                        "A train through a mountain"
+                      ]
+                    },
+                    {
+                      "title": "The changing tree",
+                      "note": "bought, lit, then public",
+                      "leaves": [
+                        "Ornaments: Lauscha, Woolworth",
+                        "Electric lights: Edison, 1882",
+                        "Public trees: Madison Square Park"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "The tamed street",
+                      "note": "a show under control",
+                      "leaves": [
+                        "The fantasticals",
+                        "Philadelphia's parades, 1901"
+                      ]
+                    },
+                    {
+                      "title": "A day for children",
+                      "note": "adult fun remade",
+                      "leaves": [
+                        "Pantomime",
+                        "Elves: julenisser, jultomten",
+                        "A cause: adults' shorter holiday"
+                      ]
+                    },
+                    {
+                      "title": "The servants' Christmas",
+                      "note": "work behind the peace",
+                      "leaves": [
+                        "Hannah Cullwick, London maid",
+                        "Prussia's law exempts servants"
+                      ]
+                    },
+                    {
+                      "title": "Thanksgiving",
+                      "note": "becomes a family day",
+                      "leaves": [
+                        "Texas, 1848",
+                        "Sarah Josepha Hale's campaign"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Do modern life and commerce end old traditions?",
+                  "groups": [
+                    {
+                      "label": "The tree",
+                      "items": [
+                        "The tree is bought, like other goods",
+                        "It shows goods, as shops do",
+                        "So bought ornaments follow"
+                      ]
+                    },
+                    {
+                      "label": "The street",
+                      "items": [
+                        "Working men's parades are rowdy",
+                        "The powerful run parades of their own",
+                        "Like the tree, parades become a product"
+                      ]
+                    },
+                    {
+                      "label": "The home",
+                      "items": [
+                        "The middle classes want a domestic day",
+                        "So adult fun is remade for children",
+                        "Servants' work makes that day possible"
+                      ]
+                    }
+                  ],
+                  "key": "No: old traditions take new forms"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "What does a Putz show?",
+                  "columns": [
+                    "The nativity",
+                    "The world around"
+                  ],
+                  "rows": [
+                    [
+                      "The holy family, posed on branches",
+                      "The neighbourhood as it was three centuries earlier"
+                    ],
+                    [
+                      "Angels, shepherds and the Flight into Egypt",
+                      "A Mennonite family walking past an industrial plant"
+                    ],
+                    [
+                      "Often a narrator explains the story",
+                      "A farm with a working threshing machine"
+                    ],
+                    [
+                      "Historians call this central",
+                      "A paper village, with a train in a tunnel"
+                    ]
+                  ],
+                  "key": "In practice a Putz can show much more"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "How to make a Putz",
+                  "start": "Autumn: the family collects moss and keeps it damp",
+                  "groups": [
+                    {
+                      "label": "At Christmas",
+                      "items": [
+                        "Rocks, moss and upturned tree stumps make a landscape",
+                        "Children are kept out of the room",
+                        "On Christmas Eve they see it at last",
+                        "Families go from house to house to look"
+                      ]
+                    }
+                  ],
+                  "key": "A home-made custom that neighbours share",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The tree as a shop",
+                  "columns": [
+                    "The tree",
+                    "The shop"
+                  ],
+                  "rows": [
+                    [
+                      "Presents and sweets hang on the branches",
+                      "Goods lie in a cabinet"
+                    ],
+                    [
+                      "They are taken down and given out",
+                      "They are taken out and handed to customers"
+                    ],
+                    [
+                      "In the USA, often set by a street window",
+                      "Displays fill the shop window"
+                    ]
+                  ],
+                  "key": "So ornaments for sale are a natural next step"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "German ornaments reach America",
+                  "items": [
+                    {
+                      "when": "Early 18th century",
+                      "text": "Tin is almost gone in the Erzgebirge mountains, so miners make gifts for Christmas markets"
+                    },
+                    {
+                      "when": "By the 1860s",
+                      "text": "Factories make glass globes, once blown and silvered by hand"
+                    },
+                    {
+                      "when": "1880",
+                      "text": "Woolworth, a Pennsylvania shopkeeper, doubts that German ornaments will sell; they are said to go in two days"
+                    },
+                    {
+                      "when": "1890",
+                      "text": "With 13 shops, he orders nearly a quarter of a million from Lauscha, a German glass town",
+                      "key": true
+                    },
+                    {
+                      "when": "After World War I",
+                      "text": "Lauscha quickly wins back its place as main supplier to the USA"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Who makes which ornament?",
+                  "columns": [
+                    "Place",
+                    "Speciality"
+                  ],
+                  "rows": [
+                    [
+                      "Erzgebirge mountains",
+                      "Carved wooden nutcrackers, toys and decorations"
+                    ],
+                    [
+                      "Nuremberg",
+                      "Punched tin, foil icicles and the first tree-top angels"
+                    ],
+                    [
+                      "Sebnitz",
+                      "Metallic sleighs, cradles and cottages covered in cotton wool"
+                    ],
+                    [
+                      "Mannheim",
+                      "Celluloid toys and dolls, which burn easily"
+                    ],
+                    [
+                      "Thuringia",
+                      "Stuffed angels or fairies with printed faces"
+                    ],
+                    [
+                      "Lauscha, in Thuringia",
+                      "Blown glass; main supplier to the USA"
+                    ],
+                    [
+                      "Czech glassblowers",
+                      "Ropes of glass beads, which do not burn"
+                    ]
+                  ],
+                  "key": "No other glass area can break the hold of Lauscha",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Praised past, new goods",
+                  "columns": [
+                    "What is praised",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "Pictures show home-made ornaments",
+                      "Real trees may have looked different"
+                    ],
+                    [
+                      "In 1860 a paper praises an old-fashioned charity tree",
+                      "So other trees were probably more modern"
+                    ],
+                    [
+                      "Everyone is supposed to want old-fashioned Christmases",
+                      "Magazines promote new decorations"
+                    ],
+                    [
+                      "Books celebrate the revels of the past",
+                      "Their readers want a domestic day"
+                    ]
+                  ],
+                  "key": "The middle classes want the old revels only in imagination"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Candles or bulbs?",
+                  "columns": [
+                    "Candles",
+                    "Electric lights"
+                  ],
+                  "rows": [
+                    [
+                      "Tied to a drying branch, they tilt and drip",
+                      "No flame, grease or smoke, say the sellers"
+                    ],
+                    [
+                      "Many families light them only once",
+                      "They burn for as long as people like"
+                    ],
+                    [
+                      "Water and a sponge are kept ready",
+                      "One switch turns them all on"
+                    ],
+                    [
+                      "Many insurers refuse houses that use them",
+                      "At first they are dear and need wiring"
+                    ]
+                  ],
+                  "key": "Insurers make the change practical as well as desirable"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Electric lights reach the tree",
+                  "items": [
+                    {
+                      "when": "1882",
+                      "text": "An employee of Edison, whose company runs the first power station, lights a tree with 80 bulbs"
+                    },
+                    {
+                      "when": "1891",
+                      "text": "A New York children's ward has a lit tree; the White House follows four years later"
+                    },
+                    {
+                      "when": "Turn of the century",
+                      "text": "A string of 28 lamps costs $12, far more than a cheap kitchen range"
+                    },
+                    {
+                      "when": "1903",
+                      "text": "Austrian lights run on batteries, so houses without electricity can use them"
+                    },
+                    {
+                      "when": "By World War I",
+                      "text": "The price falls to $1.75: still dear, but no longer out of the question",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Trees leave the home",
+                  "start": "The tree belongs to the middle-class home",
+                  "groups": [
+                    {
+                      "label": "Shared comfort",
+                      "items": [
+                        "Hospitals, orphanages and church halls get trees",
+                        "People without such homes share the benefits"
+                      ]
+                    },
+                    {
+                      "label": "Germany",
+                      "items": [
+                        "In 1870–71 army bases have trees",
+                        "After unification they stand for the nation",
+                        "They also stand for industry's goods"
+                      ]
+                    },
+                    {
+                      "label": "America",
+                      "items": [
+                        "1912: Madison Square Park, 1,200 lights",
+                        "It is promoted as modern and American"
+                      ]
+                    }
+                  ],
+                  "key": "The tree stands for more than the home"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two kinds of parade",
+                  "columns": [
+                    "Working men's marches",
+                    "Approved parades"
+                  ],
+                  "rows": [
+                    [
+                      "Often men of the same trade",
+                      "Groups for temperance, or firemen"
+                    ],
+                    [
+                      "Run by the workers themselves",
+                      "Run by leading businessmen and merchants"
+                    ],
+                    [
+                      "Pots, kettles and mock military names",
+                      "Meant to raise the organisers' own standing"
+                    ],
+                    [
+                      "Newspapers scold them",
+                      "Gradually they seem official"
+                    ]
+                  ],
+                  "key": "Both do much the same, but one side has power"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The street is tamed",
+                  "items": [
+                    {
+                      "when": "By the 1830s",
+                      "text": "In Philadelphia rural belsnickling has become noisy marches by costumed men, the fantasticals"
+                    },
+                    {
+                      "when": "1840",
+                      "text": "A volunteer militia parade is praised, while a troop with black participants is assaulted"
+                    },
+                    {
+                      "when": "From the 1850s",
+                      "text": "The fantasticals copy and mock militia parades"
+                    },
+                    {
+                      "when": "January 1st 1901",
+                      "text": "By now the city controls money, route, costumes and music: a commercial show for the middle classes",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Adult fun remade for children",
+                  "columns": [
+                    "Before",
+                    "After"
+                  ],
+                  "rows": [
+                    [
+                      "Many theatres are barely places for middle-class women or children",
+                      "Winter shows and pantomimes, based on fairy tales"
+                    ],
+                    [
+                      "Norway: haugkallar, spirits near burial mounds",
+                      "Nisser in barns, then julenisser, elves with presents"
+                    ],
+                    [
+                      "Sweden: tomten, gremlins with claws, must be appeased",
+                      "Jultomten bring gifts in little hats and clogs"
+                    ]
+                  ],
+                  "key": "Like St Nicholas, fearsome figures become gentle"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why Christmas turns to children",
+                  "start": "Christmas was once more for adults",
+                  "groups": [
+                    {
+                      "label": "Taste",
+                      "items": [
+                        "The middle classes want domestic happiness",
+                        "So they adapt adult fun for children"
+                      ]
+                    },
+                    {
+                      "label": "Goods",
+                      "items": [
+                        "Industry makes former luxuries affordable",
+                        "Many of these goods are for children"
+                      ]
+                    },
+                    {
+                      "label": "Time",
+                      "items": [
+                        "Industry needs workers all year",
+                        "So adults have less holiday"
+                      ]
+                    }
+                  ],
+                  "key": "The day now belongs to children"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Christmas as a working day",
+                  "columns": [
+                    "Where",
+                    "What goes on"
+                  ],
+                  "rows": [
+                    [
+                      "Rhode Island, 1851",
+                      "Factories run and shops stay open"
+                    ],
+                    [
+                      "At sea",
+                      "Whaling does not stop, as in the novel Moby-Dick"
+                    ],
+                    [
+                      "A Sussex village",
+                      "The rector marries and buries people"
+                    ],
+                    [
+                      "The British post, 1840s",
+                      "A half-holiday, with fewer deliveries"
+                    ],
+                    [
+                      "Offices like Scrooge's",
+                      "Days off are unpaid, so few clerks want more"
+                    ]
+                  ],
+                  "key": "Twelve days last only for those without paid work"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why servants work so hard",
+                  "start": "The middle classes want a peaceful Christmas at home",
+                  "groups": [
+                    {
+                      "label": "More guests",
+                      "items": [
+                        "Railways let more people visit",
+                        "So gatherings are large, though families shrink"
+                      ]
+                    },
+                    {
+                      "label": "More work",
+                      "items": [
+                        "Up to 24 people need four meals",
+                        "Fires, lamps, water and chamber pots"
+                      ]
+                    }
+                  ],
+                  "key": "The home's peace depends on servants' work"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "A guest and a maid",
+                  "columns": [
+                    "Jane Carlyle, guest, 1843",
+                    "Hannah Cullwick, maid, 1863"
+                  ],
+                  "rows": [
+                    [
+                      "Dickens performs magic tricks for the party",
+                      "She watches the acting from a doorway"
+                    ],
+                    [
+                      "Champagne, crackers and speeches",
+                      "Roasting, fires, boots and dishes"
+                    ],
+                    [
+                      "She is whirled into a wild dance",
+                      "No fun downstairs, she writes"
+                    ],
+                    [
+                      "At midnight some go on to Dickens's house",
+                      "Bed at four; up at eight on Christmas Day"
+                    ]
+                  ],
+                  "key": "The fun upstairs is work downstairs"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Prussia's Christmas law",
+                  "start": "In the 1850s Prussia bans work at Christmas",
+                  "groups": [
+                    {
+                      "label": "Middle-class homes",
+                      "items": [
+                        "The law exempts domestic servants",
+                        "Many other employers ignore it",
+                        "So the middle-class Christmas goes on undisturbed"
+                      ]
+                    },
+                    {
+                      "label": "Workers' pleasures",
+                      "items": [
+                        "Workers go to dance houses, bars and cabarets",
+                        "These are the places that risk prosecution"
+                      ]
+                    }
+                  ],
+                  "key": "In practice the law threatens the places where workers enjoy themselves",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Thanksgiving becomes a family day",
+                  "items": [
+                    {
+                      "when": "After the Revolution",
+                      "text": "The USA drops the holidays of the British calendar and plans no national ones instead"
+                    },
+                    {
+                      "when": "By the 1830s",
+                      "text": "Most people keep four days; Thanksgiving is regional and religious, often seen as New England's"
+                    },
+                    {
+                      "when": "1848",
+                      "text": "Texas is the first to make it a state holiday; more southern states follow"
+                    },
+                    {
+                      "when": "After the southern states",
+                      "text": "A campaign by Sarah Josepha Hale, a magazine editor, prompts New England to declare it a holiday"
+                    },
+                    {
+                      "when": "With the Civil War",
+                      "text": "Helped by Hale's campaign too, it becomes a day for family and home",
+                      "key": true
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "A hybrid wrapped in legends: feasting came first, a ban made it more secular, New York made Santa, Dickens and shops made it modern."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Commerce gave old customs new forms. The middle classes wanted a domestic day, so adult fun was remade for children; servants' work made it possible."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "In the USA Thanksgiving, once a regional day of prayer, has also become a day for family and home."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    },
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    },
+                    {
+                      "name": "Ornaments in America",
+                      "text": "When did ornaments for sale first reach the USA?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch9",
