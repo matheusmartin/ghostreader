@@ -1769,7 +1769,7 @@
                     "Henry quits, and Mona keeps him",
                     "Henry puts his own way before jobs",
                     "Henry's book exists only in talk",
-                    "Henry asks what he has to give"
+                    "Henry doubts he ever thought of giving"
                   ]
                 }
               ],
@@ -2096,7 +2096,333 @@
           "id": "ch7",
           "number": "07",
           "title": "Chapter 7",
-          "length": 15570
+          "length": 15570,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Penniless, Henry and Mona lose two homes and move in with Stanley, where Henry finds his way back to childhood."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "Two homes lost",
+                  "text": "Rent they owe costs them the love nest; a worthless cheque, the journey South. They wreck a hostile landlady's room and join Stanley."
+                },
+                {
+                  "title": "Stanley's flat",
+                  "text": "Stanley says that men of the 14th Ward, Henry too, are doomed. He gives the couple his mattress, but soon resents Mona's luxuries."
+                },
+                {
+                  "title": "The way back",
+                  "text": "Old letters show Henry the seeds of his imagination; by a canal, as in a page of Hamsun, an angelic eye transforms squalor."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry become a writer in his life with Mona?",
+              "groups": [
+                {
+                  "items": [
+                    "Henry puts his own way before jobs",
+                    "Henry's book exists only in talk",
+                    "Henry doubts he ever thought of giving",
+                    "Column lost; Henry keeps a secret"
+                  ]
+                }
+              ],
+              "key": "Henry writes nothing, but finds his boyhood again"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Luther Goering",
+                  "tag": "New"
+                },
+                {
+                  "name": "Sophie",
+                  "tag": "New"
+                },
+                {
+                  "name": "Stanley",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mr Taliaferro"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Rothermel",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{One evening}, on [the subway] and in the street, Henry asks Luther Goering, an insurance salesman, for $5. Luther preaches that God provides, and lends nothing.",
+                  "with": [
+                    "Luther Goering",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Back home that evening} in [the love nest], Henry rereads his pages, and stories write themselves in his head. Mr Taliaferro, the landlord, gently asks them to leave: the rent is five months behind.",
+                  "with": [
+                    "Mr Taliaferro",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{As summer begins}, in [the walled garden] of a furnished room, Stanley, an old friend, brings food and talk of the 14th Ward. Mona slowly warms to him.",
+                  "with": [
+                    "Stanley",
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{On the day they leave}, with the Milwaukee millionaire's cheque worthless and a hostile landlady to repay, Henry, Stanley and his boys wreck [the furnished room]. Stanley takes the couple in.",
+                  "with": [
+                    "Sophie",
+                    "Stanley",
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{In the days after}, at [Stanley's flat], Mona's delicacies dazzle Sophie, his wife, and the boys. Stanley resents it, because he cannot give them such things later.",
+                  "with": [
+                    "Sophie",
+                    "Stanley",
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Awake at night} in [Stanley's flat], Henry imagines Mona's day: Rothermel, a one-legged lawyer, loves her and pays, and she spends much of it on a secret friend.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona",
+                    "Rothermel"
+                  ]
+                },
+                {
+                  "text": "{One evening}, after a Western film, Stanley tells yarns in [his flat] and brings out the letters Henry sent him in their teens. Henry finds the seeds of his imagination in them.",
+                  "with": [
+                    "Stanley",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On his walks} by [a stinking canal], Henry is ten again: an angelic eye sees every part and the perfect whole. In a recurring dream Stanley leads him through their childhood streets.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Stanley"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Henry has written nothing since Cromwell's evening; old pages stir him, but debt costs them the love nest",
+                "In a furnished room Stanley, an old friend, tells Henry that men of the 14th Ward are doomed",
+                "The Milwaukee millionaire's cheque proves worthless, so they stay; they wreck the landlady's room and join Stanley",
+                "Luxuries dazzle Sophie, but Stanley resents them; Henry imagines Rothermel, a lawyer who loves and pays Mona",
+                "By a canal, in Hamsun and in a dream led by Stanley, Henry finds the enchantment of childhood"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The dream leaves Henry and Mona low. Mona takes a job at The Blue Parrot. Luther Goering, a salesman, preaches at Henry and lends nothing. At home Henry rereads his manuscripts, and stories write themselves in his head. Mr Taliaferro, the landlord, interrupts him: the rent is five months behind, and they must go. Henry is moved by his kindness, and relieved.",
+                "They take a cluttered furnished room with a walled garden. Stanley, an old friend, visits with his boys and with food. Maude's household has given Henry up, he reports. Henry begs to be let in to see his child's toys, but Stanley tells him to forget them, and foretells that he will fail. Henry blames Mona's double life for his silence; she wants a change of scene. Tony Maurer gets her a cheque for $750 from his friend, the Milwaukee millionaire. While it is at the bank, Mona quarrels with the landlady, who gives them a week's notice. The cheque is no good. Stanley offers his parlour, and in revenge they and his boys wreck the room.",
+                "At the flat Mona brings food every day, often delicacies. Sophie is enchanted, but Stanley resents it, and grows glum. Neither guest looks for work. Awake at night, Henry imagines Mona with Rothermel, whose life is empty since he lost his leg in the war, and the gifts that she buys a secret friend with his money.",
+                "One evening Stanley brings out Henry's old letters. Speaking Polish, Stanley seems another man. By a filthy canal, as in a page of Hamsun, he sees with an angelic eye: every part, and the perfect whole. In a dream he walks a street he has never seen, until Stanley calls him away; he wakes new, open to a stranger who may change his course."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Loses two homes, wrecks a room, lives on Stanley's floor, and writes nothing"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; works at The Blue Parrot, brings the cheque and the food, and wants a change of scene"
+                },
+                {
+                  "name": "Luther Goering",
+                  "text": "Insurance salesman who thanks God for his success, and refuses Henry $5"
+                },
+                {
+                  "name": "Mr Taliaferro",
+                  "text": "Landlord of the love nest; asks them to leave and forgives the back rent"
+                },
+                {
+                  "name": "The landlady",
+                  "text": "From Nova Scotia; abuses a Syrian neighbour and gives the couple notice; no name given"
+                },
+                {
+                  "name": "The Syrian neighbours",
+                  "text": "Friendly people who at first took Mona for one of them"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "text": "Told of: cartoonist, once a German cavalry officer; arranges the cheque for Mona"
+                },
+                {
+                  "name": "The Milwaukee millionaire",
+                  "text": "Told of, as a man already known: Maurer's friend, whose cheque is worthless; he disappears"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend who brings food, plans the wrecking and gives up his mattress"
+                },
+                {
+                  "name": "Sophie",
+                  "text": "Stanley's wife; laughs at the prank, does all the cooking and adores Mona"
+                },
+                {
+                  "name": "Stanley's boys",
+                  "text": "Aged five and seven; wreck the room with joy; the elder is also called Stanley"
+                },
+                {
+                  "name": "Rothermel",
+                  "text": "As Henry imagines him: drunk, bitter, generous and in love with Mona"
+                },
+                {
+                  "name": "Mona's secret friend",
+                  "text": "As Henry imagines it: a pale, timid person who seldom goes out and gets her gifts"
+                },
+                {
+                  "name": "Johnny Paul",
+                  "text": "Remembered: the noblest of the boys, not seen since they were nine or ten"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Told of: mother of Henry's child; gives piano lessons, and is at odds with Melanie"
+                },
+                {
+                  "name": "The child",
+                  "text": "Told of: Henry's daughter; Stanley's elder boy is fond of her"
+                },
+                {
+                  "name": "Melanie",
+                  "text": "Told of: walks with a cane to her hospital job; the only one who speaks well of Henry"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Told of: writes from near Asheville that life in the South is easy"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The receiving station",
+                  "text": "Henry in reverie: stories write themselves, and he only passes them on"
+                },
+                {
+                  "name": "Double life",
+                  "text": "What Henry blames in Mona for his silence as a writer"
+                },
+                {
+                  "name": "The 14th Ward",
+                  "text": "From Chapter 6: Henry's first neighbourhood; to Stanley, a place of gifted men who were doomed"
+                },
+                {
+                  "name": "Droll",
+                  "text": "Stanley's favourite word: high praise for something unique"
+                },
+                {
+                  "name": "Polonesia",
+                  "text": "Henry's name for the Polish spirit: an inland sea that only the language feeds"
+                },
+                {
+                  "name": "The one man",
+                  "text": "The trunk of the tree, from whom Henry feels descended, rather than from ancestors"
+                },
+                {
+                  "name": "The angelic eye",
+                  "text": "Sees every part and the perfect whole, and turns squalor into enchantment"
+                },
+                {
+                  "name": "The dream street",
+                  "text": "A street never seen in life, by which Henry returns to a timeless past"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date, in summer. Henry and Mona sleep on a mattress in the parlour of Stanley's dark three-room flat."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, who no longer writes; Mona, his wife; Stanley, an old friend; Sophie, Stanley's wife; and their two boys."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants a change of scene, so that Henry may write. Neither means to look for work. Stanley wants a good life for his boys."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Stanley came to resent Mona's luxuries. He showed Henry his old letters, and walks and dreams took Henry back to their childhood."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Stanley's patience",
+                  "text": "How long will he keep two guests who do not look for work?"
+                },
+                {
+                  "name": "The writing",
+                  "text": "Will Henry write again, and what is really stopping him?"
+                },
+                {
+                  "name": "The South",
+                  "text": "Can they find the money to leave New York and join O'Mara, their friend?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch8",
