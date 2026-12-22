@@ -4381,7 +4381,641 @@
           "id": "ch10",
           "number": "10",
           "title": "Chapter 10",
-          "length": 7783
+          "length": 7783,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona, Val's wife, and Stasia, her close friend, sail for Paris without telling him. He finds them money, moves in with his parents, and in one night outlines the book of his life with Mona.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val is left without Mona, and now has a book in outline that he hopes will win her back."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "The gardener",
+                  "tag": "New"
+                },
+                {
+                  "name": "The Dutch sisters"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Tony Marella"
+                },
+                {
+                  "name": "Paddy Mahoney",
+                  "tag": "New"
+                },
+                {
+                  "name": "Val's parents"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "Tony's job has come, so Val tells Mona and Stasia to sail first and let him follow. {Every night now} they bring home good news of the passage money.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "Tony has Val start as a grave-digger, for a week before the office. {On Thursday}, at the bottom of [a grave], Val feels as if it were his own funeral.",
+                  "with": [
+                    "Val",
+                    "Tony Marella"
+                  ]
+                },
+                {
+                  "text": "{On Friday evening}, at [home], Mona tells Val that she loves him and asks for violets. They sleep together, and Stasia kisses him good night.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On Saturday, after dark}, Val brings the violets [home] and finds a note: the two sailed that morning. He sobs and smashes things. The Dutch sisters from upstairs comfort him.",
+                  "with": [
+                    "The Dutch sisters",
+                    "Val"
+                  ],
+                  "off": [
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On Wednesday}, at [the office], a cable asks for $50 before landing. Tony tells Val not to send it, but after lunch he lends him the money.",
+                  "with": [
+                    "Val",
+                    "Tony Marella"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{As the days pass}, Val moves in with his parents, and tells them that it was all planned. At [work] he enjoys the gardener's company, talks with Paddy, a bookkeeper, and hears Tony's troubles.",
+                  "with": [
+                    "Val",
+                    "Tony Marella",
+                    "Paddy Mahoney",
+                    "The gardener",
+                    "Val's parents"
+                  ]
+                },
+                {
+                  "text": "{The day Lindbergh lands}, Val learns that Mona is off to Vienna. In despair he types at [the office] until long after midnight, and outlines the book of their life.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{The next evening}, at [his parents' home], Val writes Mona a long letter about the book. He cannot post it, because she gave no address.",
+                  "with": [
+                    "Val",
+                    "Val's parents"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The grave and empty home",
+              "start": "Val starts work as a grave-digger",
+              "groups": [
+                {
+                  "label": "On the first day",
+                  "items": [
+                    "He enjoys work with his hands",
+                    "He finds a new approach to death"
+                  ]
+                },
+                {
+                  "label": "At the bottom of the grave",
+                  "items": [
+                    "He is the digger and the dug",
+                    "It feels like his own funeral"
+                  ]
+                }
+              ],
+              "key": "The same sinking feeling returns in the empty home"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The signs before the note",
+              "columns": [
+                "What he sees",
+                "What he makes of it"
+              ],
+              "rows": [
+                [
+                  "Smiles, as if at an impatient child",
+                  "It disturbs him, but he cannot say why"
+                ],
+                [
+                  "They come home in berets",
+                  "Do they think that they are in Paris already?"
+                ],
+                [
+                  "Stasia kisses his forehead",
+                  "She must be lonely"
+                ],
+                [
+                  "Strawberries and cream for breakfast",
+                  "Has his pay gone to their heads?"
+                ],
+                [
+                  "Mona waves him off from the street",
+                  "All is as it should be"
+                ]
+              ],
+              "key": "The note: they sailed that very morning"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Never a penny",
+              "start": "Val swears that he will never send them a penny",
+              "groups": [
+                {
+                  "label": "The first cable",
+                  "items": [
+                    "They need $50 before landing",
+                    "Tony first says not to send it",
+                    "After lunch, Tony lends the sum"
+                  ]
+                },
+                {
+                  "label": "The second cable",
+                  "items": [
+                    "They need money for food and lodging",
+                    "Val's uncle pays",
+                    "Val does not tell Tony"
+                  ]
+                }
+              ],
+              "key": "For all his curses, he finds the money both times"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "What Val tells his parents",
+              "columns": [
+                "What he says",
+                "What lies behind it"
+              ],
+              "rows": [
+                [
+                  "It was planned; he is to follow later",
+                  "They sailed without telling him"
+                ],
+                [
+                  "The two are doing just fine",
+                  "Mona gives no hint of how they manage"
+                ],
+                [
+                  "Stasia has a scholarship at the Beaux Arts",
+                  "He says it to keep his parents quiet"
+                ]
+              ],
+              "key": "They see through the plan, but spare him"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The gardener's world and Tony's",
+              "columns": [
+                "The gardener",
+                "Tony, in politics"
+              ],
+              "rows": [
+                [
+                  "Flowers, soil, weather and bugs",
+                  "Politicians and their cronies"
+                ],
+                [
+                  "Beauty, peace and order",
+                  "Cunning and deceit"
+                ],
+                [
+                  "No jealousy, no cheating, no lying",
+                  "Everyone wants a hold on the others"
+                ],
+                [
+                  "The lilac is no better than the rose",
+                  "He is beholden to everyone"
+                ]
+              ],
+              "key": "Val envies the gardener"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Tony then and now",
+              "columns": [
+                "In the athletic club",
+                "In politics"
+              ],
+              "rows": [
+                [
+                  "He was its president, with no politics",
+                  "He calls himself part of the machine"
+                ],
+                [
+                  "The shining light of the neighbourhood",
+                  "Mostly a yes-man, biding his time"
+                ],
+                [
+                  "He ran a marathon",
+                  "He is up most nights, and drinks"
+                ],
+                [
+                  "The shoemaker's son who had risen",
+                  "He is deeper in debt each day"
+                ]
+              ],
+              "key": "So Tony says; he still dreams, but doubts he could change things"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "A night at the typewriter",
+              "start": "Lindbergh triumphs; Mona goes to Vienna",
+              "groups": [
+                {
+                  "label": "What weighs on Val",
+                  "items": [
+                    "Dull office work, no pocket money",
+                    "Meagre replies to his long letters",
+                    "Would she be glad to see him?"
+                  ]
+                },
+                {
+                  "label": "What he writes",
+                  "items": [
+                    "All since the evening they met",
+                    "Page after page, without effort",
+                    "He laughs and weeps as he writes"
+                  ]
+                }
+              ],
+              "key": "It would fill several volumes, and the size staggers him"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "What is the book for?",
+              "start": "Why does Val plan it?",
+              "options": [
+                {
+                  "title": "Their love is ended",
+                  "text": "The thought appals him, and he refuses it"
+                },
+                {
+                  "title": "Only to tell his misfortunes",
+                  "text": "So he tells himself next"
+                },
+                {
+                  "title": "To open Mona's eyes",
+                  "text": "Written for her, to begin a new life",
+                  "key": true
+                },
+                {
+                  "title": "His doubt",
+                  "text": "Can a closed heart open? He silences this"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Can words reach Mona?",
+              "start": "Could a book reach Mona?",
+              "groups": [
+                {
+                  "label": "Why he has hope",
+                  "items": [
+                    "A letter of his once reached her",
+                    "Hamsun's character wrote to his Victoria",
+                    "Time cannot dim Abelard's and Heloise's letters"
+                  ]
+                }
+              ],
+              "key": "No address: he cannot even post his letter about it"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Val"
+              ],
+              "nodes": [
+                {
+                  "name": "The Austrian",
+                  "note": "new; a writer"
+                },
+                {
+                  "name": "Stasia",
+                  "note": "North Africa"
+                },
+                {
+                  "name": "Mona",
+                  "note": "to Vienna"
+                },
+                {
+                  "name": "The Dutch sisters",
+                  "note": "upstairs"
+                },
+                {
+                  "name": "Val's parents"
+                },
+                {
+                  "name": "The gardener",
+                  "note": "new"
+                },
+                {
+                  "name": "Paddy Mahoney",
+                  "note": "new"
+                },
+                {
+                  "name": "Tony Marella",
+                  "note": "his chief"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Stasia",
+                  "to": "The Austrian",
+                  "label": "Goes off with",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Stasia",
+                  "label": "Sailed with",
+                  "arrow": true
+                },
+                {
+                  "from": "Val",
+                  "to": "Mona",
+                  "label": "Loves, cannot reach",
+                  "arrow": true
+                },
+                {
+                  "from": "The Dutch sisters",
+                  "to": "Val",
+                  "label": "Comfort him",
+                  "arrow": true
+                },
+                {
+                  "from": "Val's parents",
+                  "to": "Val",
+                  "label": "Take him in",
+                  "arrow": true
+                },
+                {
+                  "from": "Val",
+                  "to": "The gardener",
+                  "label": "Envies",
+                  "arrow": true
+                },
+                {
+                  "from": "Paddy Mahoney",
+                  "to": "Val",
+                  "label": "Admires his writing",
+                  "arrow": true
+                },
+                {
+                  "from": "Tony Marella",
+                  "to": "Val",
+                  "label": "Lends him money",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "They sail without him",
+                  "text": "Val had told Mona and Stasia to go first. But they sail for Paris in secret, leaving only a note, so he feels treated as a child."
+                },
+                {
+                  "title": "Never a penny",
+                  "text": "Val swears to send nothing, yet gets $50 from Tony, his old schoolmate and chief, and a second sum from an uncle. He moves in with his parents."
+                },
+                {
+                  "title": "The book for Mona",
+                  "text": "Mona goes on to Vienna. In despair Val outlines the book of their life, and hopes that it will win her back. He cannot post his letter about it."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Paddy Mahoney",
+                  "text": "Bookkeeper at the office, argumentative. He and Val talk of the old neighbourhood, and he admires Val's gift for writing.",
+                  "tag": "New"
+                },
+                {
+                  "title": "The gardener",
+                  "text": "Head gardener of the park, not named. He is to teach Val about its plants, for a booklet, and Val finds his company refreshing.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Tony Marella",
+                  "text": "Val's old schoolmate, last seen in Chapter 7 with the promise of a job. Now his chief and helper, yet in debt himself."
+                },
+                {
+                  "title": "Stasia",
+                  "text": "Mona's close friend. She sailed with Mona, but is now somewhere in North Africa with an Austrian writer who thinks her a genius."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Val takes Tony's job and tells the women to sail first, thinking that nobody will leave for months",
+                "They sail in secret, so he feels treated as a child, and swears to send them nothing",
+                "They cable for $50, and Tony, who first says no, lends it",
+                "In debt, and hating the home, he moves in with his parents; an uncle pays the second cable",
+                "Mona goes on to Vienna; in despair he outlines a book that he hopes will win her"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Tony Marella, Val's old schoolmate, writes that the job is ready. Val, the narrator, sees that the three will never arrive in Paris together, so he tells Mona, his wife, and Stasia, her close friend, to sail first. He thinks that nobody will leave for months. They are relieved. Stasia practises French on him. He digs graves for a week. On Thursday, at the bottom of one, he has a sense of foreboding. At home the two are strangely gay. On Friday Mona says that she loves him, and asks for stockings, a brassière and violets. They sleep together, while Stasia twice interrupts. On Saturday Mona waves him off.",
+                "He comes back with the gifts to an empty home and a note. He sobs, and curses the two. The two Dutch sisters from upstairs give him schnapps, put him to bed, and say that Mona loves him and will come back. On Sunday he walks, but the ache only grows. At the office a cable asks for $50, and Tony lends it. The pain eases. Val moves in with his parents. When a second cable comes, an uncle pays. He enjoys the company of the gardener and of Paddy Mahoney, a bookkeeper. Tony, sick of the methods of his cronies, tells him his troubles, and says that Mona will be back.",
+                "On the day of Lindbergh's flight, Mona writes that she is on her way to Vienna with friends. Stasia is in North Africa with an Austrian writer. In despair Val types until long after midnight, and outlines the story of his life with Mona. He fears that it means the end of their love, but hopes that the book will win her back. The next evening he writes to tell her so, and finds that he has no address."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; digs graves, works in an office, is left behind, and outlines a book. Tony calls him Henry"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; sails in secret, cables for money, writes little, and goes on to Vienna"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; learns French, sails with Mona, and goes off to North Africa"
+                },
+                {
+                  "name": "Tony Marella",
+                  "text": "Val's old schoolmate and chief, secretary to the Commissioner; lends him $50, and writes the Commissioner's speeches"
+                },
+                {
+                  "name": "The two Dutch sisters",
+                  "text": "Not named; they own the building, had long known what was going on, and comfort Val with schnapps"
+                },
+                {
+                  "name": "Paddy Mahoney",
+                  "text": "Bookkeeper, an Irish Catholic; has the traits that Val dislikes, yet Val takes to him at once"
+                },
+                {
+                  "name": "The gardener",
+                  "text": "Not named; talks to Val of soil, insects and grafting"
+                },
+                {
+                  "name": "Val's father and mother",
+                  "text": "Take him in, puzzled by Mona's conduct; they do not believe that it was planned, but do not say so"
+                },
+                {
+                  "name": "Val's uncle",
+                  "text": "Only mentioned; a ticket speculator, who pays when the second cable comes"
+                },
+                {
+                  "name": "The Austrian writer",
+                  "text": "Only in Mona's letters; thinks Stasia a genius"
+                },
+                {
+                  "name": "The Commissioner",
+                  "text": "Only talked of; has no time to write his speeches, and thinks well of Val, Tony says"
+                },
+                {
+                  "name": "The foreman and his men",
+                  "text": "Not named; they give Val only the lightest work at first"
+                },
+                {
+                  "name": "Martin",
+                  "text": "Old man who stands on the corner every night; once a drinker, Paddy says, who drove rats from hotels with ferrets"
+                },
+                {
+                  "name": "Father Flanagan or Callaghan",
+                  "text": "Only in talk with Paddy; a priest who drank and abused choir boys, yet helped anyone in trouble"
+                },
+                {
+                  "name": "Una Gifford",
+                  "text": "Only mentioned; Val's walk used to lead past her home"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Only mentioned; Mona would rather have Val stay with him than with his parents"
+                },
+                {
+                  "name": "Lindbergh",
+                  "text": "Only in the news; his flight over the Atlantic makes Val feel his own frustration more"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The Domesday Book",
+                  "text": "Val's name for the book that he must write one day: the story of his life with Mona"
+                },
+                {
+                  "name": "The Street of Early Sorrows",
+                  "text": "Val's name for his parents' street, where he lives again, with the desk he had as a boy"
+                },
+                {
+                  "name": "The Book of Job",
+                  "text": "Val's favourite part of the Bible in these weeks; it suits his bitterness, and makes his worries look small"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "More than a month after the note, on the evening after his night at the typewriter. Val creeps into bed at his parents' home."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, and his parents, who took him in. Mona, his wife, is off to Vienna; Stasia, her friend, is in North Africa."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants Mona's love back, and hopes that a book written for her will win it. He says that he will wait for her."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val wrote Mona a long letter about the book, but he cannot post it, because she gave him no address in Vienna."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Val and Mona",
+                  "text": "Will Mona come back to Val, and who is with her on the way to Vienna?"
+                },
+                {
+                  "name": "The book",
+                  "text": "Will Val find the courage to write the book that he has outlined?"
+                },
+                {
+                  "name": "Europe",
+                  "text": "Will Val follow, now that he doubts that Mona would be glad?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch11",
