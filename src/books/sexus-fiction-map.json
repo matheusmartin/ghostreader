@@ -4062,7 +4062,569 @@
           "id": "ch9",
           "number": "09",
           "title": "Chapter 9",
-          "length": 12070
+          "length": 12070,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona says her family want more money, and she begs Henry to write. That night, after Kronski has insulted him, he races through the Bronx, asking which is his true self.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry knows that he wants to create, but the life he leads and his own fear hold him back."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Ghompal"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Dr Onirifick's father",
+                  "tag": "New"
+                },
+                {
+                  "name": "Sheldon",
+                  "tag": "New"
+                },
+                {
+                  "name": "Tawde",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{The next evening}, in [their room], Mona tells Henry that her family want more money. He gives her $100, but she tells him to spend it on himself or his child.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Before work} Mona begs Henry to start writing that night. Walking to [the station], he says he needs a complete break from his job and time to think.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Back at the house}, the money is gone. In [the cellar], Dr Onirifick's father calls his son's work murder and Ghompal, who brings him milk, his true son.",
+                  "with": [
+                    "Henry",
+                    "Dr Onirifick's father",
+                    "Ghompal"
+                  ]
+                },
+                {
+                  "text": "{That evening}, in [the living room], Ghompal hands Henry the $100. Kronski thinks it is a loan and insults them both, then is sorry about Ghompal. He sees only misery in India.",
+                  "with": [
+                    "Henry",
+                    "Ghompal",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{On an earlier night}, as Henry recalls, in [Tompkins Square], Sheldon told him how soldiers killed his family. Over coffee he insisted on lending Henry $50.",
+                  "with": [
+                    "Henry",
+                    "Sheldon"
+                  ]
+                },
+                {
+                  "text": "{When the others have gone to bed}, Henry copies Sheldon's grimace in [the mirror]. He remembers George Marshall, a school friend like a twin, who gave him up as different.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Another night}, Henry recalls, on [a stoop], his friend Tawde urged him to be his true self. In despair he went to a waitress; running from her, he first asked which self was true.",
+                  "with": [
+                    "Henry",
+                    "Tawde"
+                  ]
+                },
+                {
+                  "text": "{That night} Henry races through [the Bronx], asking which self is the true one. He longs to create, but is afraid to begin.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Dr Onirifick's father",
+                  "text": "An old man in the bright cellar, where the laundry dries. He prays for his son, whose work he condemns, and loves Ghompal.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Sheldon",
+                  "text": "A man from Cracow who escaped after a pogrom. Henry finds him mad but cunning. He lends Henry money, and neither expects it to be repaid.",
+                  "tag": "New"
+                },
+                {
+                  "title": "George Marshall",
+                  "text": "Henry's friend from school, who passed as his twin. His remark, on a night at the theatre, made them enemies.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Tawde",
+                  "text": "A Hindu friend who thinks Henry good at heart, and cannot see why he is unhappy when he does so much good.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "The family, says Mona",
+              "centre": [
+                "Mona"
+              ],
+              "nodes": [
+                {
+                  "name": "Mother"
+                },
+                {
+                  "name": "Father"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Sister",
+                  "note": "Married"
+                },
+                {
+                  "name": "Brothers",
+                  "note": "Rarely work"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Mother",
+                  "to": "Father",
+                  "label": "Drained him",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Father",
+                  "label": "Cares about him",
+                  "arrow": true
+                },
+                {
+                  "from": "Father",
+                  "to": "Henry",
+                  "label": "Both dreamers"
+                },
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Wants him free",
+                  "arrow": true
+                },
+                {
+                  "from": "Sister",
+                  "to": "Mona",
+                  "label": "Thinks her a disgrace",
+                  "arrow": true
+                },
+                {
+                  "from": "Brothers",
+                  "to": "Mona",
+                  "label": "Live off her",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two sons: a father's view",
+              "columns": [
+                "Dr Onirifick",
+                "Ghompal"
+              ],
+              "rows": [
+                [
+                  "Works upstairs, in darkness",
+                  "Kneels in the bright cellar with slippers"
+                ],
+                [
+                  "Never told Henry about his father",
+                  "Holds the milk to the old man's lips"
+                ],
+                [
+                  "Too proud, and works for the devil",
+                  "One of the sons of light"
+                ]
+              ],
+              "key": "The old man calls Ghompal his true son"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two pictures of India",
+              "columns": [
+                "Kronski's",
+                "Henry's"
+              ],
+              "rows": [
+                [
+                  "Disease, poverty and superstition",
+                  "Music, learning, religion and flowers"
+                ],
+                [
+                  "Its people are all victims",
+                  "Its people keep their faith and gentleness"
+                ],
+                [
+                  "He never names a city",
+                  "The names alone put him in a trance"
+                ]
+              ],
+              "key": "Kronski shows only the negative half, Henry thinks"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two kinds of lender",
+              "columns": [
+                "Sheldon",
+                "Henry's fellow managers"
+              ],
+              "rows": [
+                [
+                  "Cannot believe that Henry has no money",
+                  "Stare at his shabby clothes"
+                ],
+                [
+                  "Will not lend $5, but insists on $50",
+                  "Hesitate over small sums"
+                ],
+                [
+                  "Offers the same again the next day",
+                  "Lend after an amusing story"
+                ]
+              ],
+              "key": "Henry does not expect to repay either"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The true self",
+              "start": "Henry copies Sheldon's grimace in the mirror",
+              "groups": [
+                {
+                  "label": "George Marshall",
+                  "items": [
+                    "He passes as Henry's twin",
+                    "A remark of his ends the bond",
+                    "Henry sees a stranger in the mirror"
+                  ]
+                },
+                {
+                  "label": "Tawde",
+                  "items": [
+                    "He finds Henry good at heart",
+                    "Yet Henry makes others unhappy",
+                    "He urges him to be himself"
+                  ]
+                },
+                {
+                  "label": "A waitress",
+                  "items": [
+                    "She begs him not to come up",
+                    "She is afraid, and reproaches him",
+                    "Running from her, he first asks"
+                  ]
+                }
+              ],
+              "key": "Henry asks which self is the true one"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Work and creation",
+              "columns": [
+                "Work",
+                "Creation"
+              ],
+              "rows": [
+                [
+                  "For dull people",
+                  "Play, with no purpose but itself"
+                ],
+                [
+                  "Made Henry a drudge like the others",
+                  "The only activity of those who seek truth"
+                ],
+                [
+                  "The world takes its tribute from him",
+                  "They give freely"
+                ]
+              ],
+              "key": "He must be himself to give anything of value"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The hero and the artist",
+              "start": "Both believe that they have solutions",
+              "groups": [
+                {
+                  "label": "The hero",
+                  "items": [
+                    "Attacks every problem directly",
+                    "Gets caught in the web",
+                    "Causes tragedy and confusion"
+                  ]
+                },
+                {
+                  "label": "The artist",
+                  "items": [
+                    "Seeks more life, not success",
+                    "Becomes part of the mystery",
+                    "Accepts the order of the world"
+                  ]
+                }
+              ],
+              "key": "Through art one makes contact with reality"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Why he cannot begin",
+              "start": "Mona begs Henry to write that night",
+              "groups": [
+                {
+                  "label": "His life",
+                  "items": [
+                    "The job has made him a machine",
+                    "People who need him hold him fast",
+                    "The house is like an asylum"
+                  ]
+                },
+                {
+                  "label": "In himself",
+                  "items": [
+                    "Pure invention means going on alone",
+                    "Nonsense frightens him",
+                    "His literary experiments lie in ruins"
+                  ]
+                }
+              ],
+              "key": "He wants to build, but has no plan"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The family's demands",
+                  "text": "A message from home made Mona leave work early. Her family live on her money and want more, she says. She begs Henry to ask nothing she cannot answer."
+                },
+                {
+                  "title": "Mona's appeal",
+                  "text": "Mona, sure that Henry is a writer, begs him to start at once. He wants to, but needs a complete break from his job first."
+                },
+                {
+                  "title": "The true self",
+                  "text": "At night Henry asks which self is true. Creation is play, he thinks, not work. Only as himself can he give anything of value, but he is afraid."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Mona says her family want more of her money, and she begs Henry to write",
+                "Dr Onirifick's father condemns his son's work and calls Ghompal, who serves him, his true son",
+                "Ghompal hands Henry the missing money; Kronski takes it for a loan and denies him a good heart",
+                "Memories of George Marshall, Tawde and a waitress make Henry ask which is his true self",
+                "Work is for dull people, creation is play, he thinks, but he is afraid and has no plan"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Mona left the dance hall because of a message from home. Her account is hard to follow: the brothers are lazy, the sister does nothing and judges her, and all of them want money. Only her sick father matters to her. Henry gives her Monahan's $100. She laughs and weeps, and tells him to keep it. She begs him to write. On the way to the station he says that he hates his job and must have time to think.",
+                "He remembers the money and runs home, sure that Kronski would take it. It is gone. He has not told Mona about Monahan, whom he distrusts. In the cellar he finds Dr Onirifick's father, who prays for his son and treats Ghompal with tenderness. Ghompal hands Henry the money. Kronski suspects a loan, is rude to both, but is sorry about Ghompal, whom he respects. News that Ghose has died in India sets him talking of its misery.",
+                "Henry thinks of the Hindu messengers he admires and of Sheldon, who lends him money. Such thoughts make him burst to write, but he sees his own temples in ruins before they are built. At the mirror he copies Sheldon's grimace, which brings back George Marshall, Tawde and a waitress, and he runs through the Bronx asking which is his true self. Whoever throttles his impulses, he thinks, loses his inmost self and never knows what he wants to do. Those who need him hold him in a net. As a young man in his father's office he came to the edge of pure invention and was afraid. Mona is as closed to him as a statue. He would like to create a legend with a key to her soul. An artist, he concludes, must accept the world's order, not impose one."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; wants to write, runs home for the money, walks the Bronx at night in thought"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; supports her family, she says; begs him to write; goes to work"
+                },
+                {
+                  "name": "Mona's father",
+                  "text": "Ill and helpless; a storyteller who once lived in Vienna; Mona loves him (spoken of only)"
+                },
+                {
+                  "name": "Mona's mother",
+                  "text": "Always wants her own way and drained the father, says Mona. In Chapter 3 she spoke of a step-mother (spoken of only)"
+                },
+                {
+                  "name": "Mona's sister",
+                  "text": "A wife and mother; more beautiful than Mona, but selfish, Mona says (spoken of only)"
+                },
+                {
+                  "name": "Mona's brothers",
+                  "text": "Three; lazy, and spoiled by Mona, she says (spoken of only)"
+                },
+                {
+                  "name": "Dr Onirifick's father",
+                  "text": "Sits in the cellar, says that his son will be punished, and strokes Ghompal's head"
+                },
+                {
+                  "name": "Ghompal",
+                  "text": "Serves the old man with dignity; hands Henry the money, defends him and tells a story about a glowworm"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Reads one of the books Henry owns; takes the money for a loan; insults both men, and is sorry about Ghompal"
+                },
+                {
+                  "name": "Ghose",
+                  "text": "Went back to India with money that Henry raised, and died of dysentery (spoken of only)"
+                },
+                {
+                  "name": "A young Parsi",
+                  "text": "Tried a life of luxury, found it empty and chose to go back to his people (in memory)"
+                },
+                {
+                  "name": "Sheldon",
+                  "text": "Tells of the pogrom, warns an invisible listener and lends Henry money (in memory)"
+                },
+                {
+                  "name": "A learned messenger",
+                  "text": "Once a professor in Bologna; reads Dante while he waits, and wishes to remain unknown (spoken of only)"
+                },
+                {
+                  "name": "George Marshall",
+                  "text": "School friend; clowned with Henry, later gave him up as different (in memory)"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "At the theatre with Henry and George Marshall on the night of the remark (in memory)"
+                },
+                {
+                  "name": "Tawde",
+                  "text": "Held Henry's hand and asked him to be true to himself (in memory)"
+                },
+                {
+                  "name": "A waitress",
+                  "text": "Henry's lover then. He went to her late, though she begged him not to come up. They had sex in the hallway; she was afraid, and reproached him (in memory)"
+                },
+                {
+                  "name": "Monahan",
+                  "text": "The detective; Henry distrusts his intentions (spoken of only)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Surface seriousness",
+                  "text": "What Henry dislikes in Kronski and others, who worry about the world. The truly serious person is cheerful, he says"
+                },
+                {
+                  "name": "The empty temples",
+                  "text": "Eight thousand abandoned temples in Burma. Henry sees his own in ruins before he has begun to build"
+                },
+                {
+                  "name": "Nonsense",
+                  "text": "What fits no narrow frame and belongs to other worlds. It has an affinity with profundity, Henry thinks"
+                },
+                {
+                  "name": "The prayer wheels",
+                  "text": "A monk sets them turning as he walks: Henry's picture of a writer at work"
+                },
+                {
+                  "name": "The I of his I",
+                  "text": "Novalis's idea of a self that possesses itself. Until a man becomes it, Henry says, the world looks like a battlefield"
+                },
+                {
+                  "name": "The Xerxes Society",
+                  "text": "A club of twelve that Henry and George Marshall formed after school"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Late at night, the day after Mona left work early. Henry is walking fast through the streets of the Bronx."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone. Mona has gone to work at the dance hall. Kronski, a friend, and Ghompal, who serves in the house, have gone to bed."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to be free of her family's demands and wants Henry to write. Henry wants a complete break from his job."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Memories of old friends made Henry ask which self is true. He longs to write, as Mona asks, but is afraid and has no plan."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Writing",
+                  "text": "Will Henry begin to write, as Mona asks, and will he leave his job?"
+                },
+                {
+                  "name": "Mona's secret",
+                  "text": "Is her story about her family true, and how does she get the money?"
+                },
+                {
+                  "name": "The detective's warning",
+                  "text": "Henry distrusts Monahan, the detective who warned him, and has not told Mona. Will he?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch10",
