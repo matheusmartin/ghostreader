@@ -4,24 +4,26 @@ A progressive web app that helps you read a book with charts, infographics and s
 A chapter is a series of screens, and you move through them with your finger. Every book also has
 a downloadable A4 PDF with more detail, made from the same book file.
 
-Every book has one of three types, named after what a reader comes back for:
+Every book has one of four types, named after what a reader comes back for:
 
 | Type | You come back for | Examples |
 |---|---|---|
 | **Fiction** | What happened, in an invented story | *Pride and Prejudice*, *1984*, *The Great Gatsby*, *The Lord of the Rings* |
 | **True story** | What happened, and to whom | *The Diary of a Young Girl*, *Long Walk to Freedom*, *Educated*, *Steve Jobs* |
 | **Ideas** | What the author claims, and why | *Nexus*, *Sapiens*, *Thinking, Fast and Slow*, *A Brief History of Time* |
+| **How-to** | What to do, and when | *Atomic Habits*, *The 7 Habits of Highly Effective People*, *Getting Things Done* |
 
 What each type shows, more examples and how to choose:
 [docs/content-format.md](docs/content-format.md#book-types). A guide holds only the book's own parts
 and chapters, in the book's order: no overview or key concepts chapter of its own.
 
-A **True story** or **Ideas** guide is one file, and every chapter has the same five sections:
+A **True story**, **Ideas** or **How-to** guide is one file, and every chapter has the same five sections:
 **Before this chapter** (the earlier parts and chapters, one line each), **Recap** (the chapter in
 short prose), **In short** (its main points and the takeaway), **Key moments** (the chapter as
 diagrams) and **Where it stands**. In a True story, the diagrams show who is where, how people
 relate and when things happen. In Ideas, they show a mind map of the concepts and the book's
-examples, the argument as a flow, concept maps with arrows, x/y charts and more. The chapter opener lists the five
+examples, the argument as a flow, concept maps with arrows, x/y charts and more. In How-to, they
+show the steps of the method and when to use it. The chapter opener lists the five
 sections, so you can jump to the one you need.
 
 **Fiction** comes in four styles: **Map** (diagrams first), **Recap**
@@ -32,8 +34,8 @@ menu. Research and recipes: `.claude/skills/ghostreader-book/references/styles.m
 **Coming back after a pause.** Open the last chapter you read and swipe through it.
 Every chapter ends with **Where it stands** (Fiction and True story: when and where, who is there, what they
 want, what just happened; Ideas: the book's question, what is established so far, what this
-chapter adds, where it stops) and **Still open** (the questions the book has raised and not yet
-answered). Then go back to the book. No screen tells you about a chapter after it.
+chapter adds, where it stops; How-to: the goal, the steps so far, what this chapter adds, what to
+try) and **Still open** (the questions the book has raised and not yet answered). Then go back to the book. No screen tells you about a chapter after it.
 
 ## How it works
 
@@ -138,7 +140,7 @@ Chapter 6" with the book file attached. The **ghostreader-book** skill
    and intersubjective reality) and examples, then for what each passage does and how the book
    links its ideas, by what the text means, not by key words. Each group of links that is hard to
    hold in words becomes a diagram in the chapter that introduces it.
-3. Writes the book file from the fact sheets. True story and Ideas: `src/books/<guide>.json`, the five
+3. Writes the book file from the fact sheets. True story, Ideas and How-to: `src/books/<guide>.json`, the five
    sections. Fiction: the Map file `src/books/<guide>-map.json`, diagrams first, with PDF-only
    detail and the resume screens; then the texts of the other styles, from which
    `scripts/build_styles.py` builds the Recap, Recall and Layers files.

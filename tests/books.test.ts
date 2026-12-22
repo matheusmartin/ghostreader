@@ -26,7 +26,7 @@ describe('bundled books', () => {
     });
   }
 
-  it('writes Fiction in all four styles, and True story and Ideas as one file', () => {
+  it('writes Fiction in all four styles, and the other types as one file', () => {
     const books = Object.values(files) as Book[];
     const guides = new Map<string, string[]>();
     for (const b of books) {
@@ -60,10 +60,10 @@ describe('validateBook', () => {
     expect(errors).toEqual(['parts[0].chapters[0].screens[0]: "type" must be one of summary, points, steps, list, quiz, text, scenes, chart, figure']);
   });
 
-  it('has three types only: the old names are errors', () => {
+  it('has four types only: the old names are errors', () => {
     const base = { format: 1, id: 'x', title: 'X', author: 'Y', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'text', paragraphs: ['Text.'] }] }] }] };
-    for (const type of ['fiction', 'true-story', 'ideas']) expect(validateBook({ ...base, type }).errors).toEqual([]);
-    for (const type of ['reading', 'done', 'non-fiction']) expect(validateBook({ ...base, type }).errors).toEqual(['"type" must be one of fiction, true-story, ideas']);
+    for (const type of ['fiction', 'true-story', 'ideas', 'how-to']) expect(validateBook({ ...base, type }).errors).toEqual([]);
+    for (const type of ['reading', 'done', 'non-fiction']) expect(validateBook({ ...base, type }).errors).toEqual(['"type" must be one of fiction, true-story, ideas, how-to']);
   });
 
   it('reports every problem with its path', () => {
@@ -87,7 +87,7 @@ describe('validateBook', () => {
     });
     expect(book).toBeNull();
     expect(errors).toEqual([
-      '"type" must be one of fiction, true-story, ideas',
+      '"type" must be one of fiction, true-story, ideas, how-to',
       'parts[0]: "theme" is no longer used (one colour for the whole book): remove it',
       'parts[0].chapters[0].screens[0]: missing "text"',
       'parts[0].chapters[0].screens[1]: "chart" must be one of bars, compare, flow, timeline, network, threads, cycle, matrix, branches, layers, mindmap, xy',
@@ -110,7 +110,7 @@ describe('style', () => {
 describe('guide', () => {
   const base = { format: 1, type: 'fiction', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
   it('allows a style and guide on Fiction only', () => {
-    for (const type of ['true-story', 'ideas']) {
+    for (const type of ['true-story', 'ideas', 'how-to']) {
       expect(validateBook({ ...base, type, id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual(['only Fiction has styles: remove "style" and "guide"']);
     }
   });

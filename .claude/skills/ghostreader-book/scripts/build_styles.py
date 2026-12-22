@@ -252,7 +252,7 @@ def main():
     with open(args.styles_file) as f:
         notes = json.load(f)
     if map_book.get('type') != 'fiction':
-        fail('only Fiction ("type": "fiction") has styles; True story and Ideas are one file with five sections per chapter (references/guides.md)')
+        fail('only Fiction ("type": "fiction") has styles; the other types are one file with five sections per chapter (references/guides.md)')
     if map_book.get('style') != 'map':
         fail('the first file must be the Map file ("style": "map")')
     out_dir = os.path.dirname(os.path.abspath(args.map_file))

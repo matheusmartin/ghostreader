@@ -342,7 +342,7 @@ export function validateBook(raw: unknown): ValidationResult {
   if (typeof raw.id === 'string' && !ID.test(raw.id)) err('', '"id" may use only letters, digits and hyphens');
   if (!BOOK_TYPES.includes(raw.type as never)) err('', `"type" must be one of ${BOOK_TYPES.join(', ')}`);
   if (raw.style !== undefined && !STYLES.includes(raw.style as never)) err('', `"style" must be one of ${STYLES.join(', ')}`);
-  if ((raw.type === 'true-story' || raw.type === 'ideas') && (raw.style !== undefined || raw.guide !== undefined)) err('', 'only Fiction has styles: remove "style" and "guide"');
+  if (BOOK_TYPES.includes(raw.type as never) && raw.type !== 'fiction' && (raw.style !== undefined || raw.guide !== undefined)) err('', 'only Fiction has styles: remove "style" and "guide"');
   if (raw.guide !== undefined) {
     if (typeof raw.guide !== 'string' || !ID.test(raw.guide)) err('', '"guide" may use only letters, digits and hyphens');
     else if (raw.style === undefined) err('', 'a file with "guide" needs "style"');

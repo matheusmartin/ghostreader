@@ -1,8 +1,8 @@
 # Book types
 
-These are the recipes of the three book types (`docs/content-format.md`, Book types). For Fiction, the recipe is the Map style, the
+These are the recipes of the four book types (`docs/content-format.md`, Book types). For Fiction, the recipe is the Map style, the
 file every Fiction guide starts with; Recap, Recall and Layers are built from it
-(`references/styles.md`). True story and Ideas have no styles: their recipe below is the whole file.
+(`references/styles.md`). The other types have no styles: their recipe below is the whole file.
 
 Every guide has the same frame: the book's own parts and chapters, in the book's order, under the
 book's names, and nothing else. A book without parts has one part without a label; a prologue or
@@ -106,7 +106,7 @@ the nearest scene. Order `people` so that people who meet are next to each other
 each scene's people with one line). One-scene extras stay in the scene text, not in `people`.
 Short-story collections: one chapter per story. Plays: one chapter per act.
 
-## True story and Ideas: the five sections
+## True story, Ideas and How-to: the five sections
 
 **Purpose:** a summary to come back to, during the book or after it: the same five sections in
 every chapter, in the book's order. The whole book, or up to the limit (`upTo`). **One file, no styles:**
@@ -124,13 +124,13 @@ them; the first chapter has no "Before this chapter"):
 
 | Section | Screens | Content and limits |
 |---|---|---|
-| **Before this chapter** | `list` "Before this chapter" | The frame, then the recent past: one row per finished part (name: the part's label and title, "Part I · Human Networks", or "Prologue"), then one row per earlier chapter of this part (name: "Chapter 3"). Text ≤ 18 words, what happened there, as a cause (True story), or the point it established (Ideas). ≤ 8 rows; the last row is the chapter just before |
+| **Before this chapter** | `list` "Before this chapter" | The frame, then the recent past: one row per finished part (name: the part's label and title, "Part I · Human Networks", or "Prologue"), then one row per earlier chapter of this part (name: "Chapter 3"). Text ≤ 18 words, what happened there, as a cause (True story), the point it established (Ideas), or what it taught (How-to). ≤ 8 rows; the last row is the chapter just before |
 | **Recap** | `text` "Recap" | The chapter retold as causes, two short paragraphs, ≤ 120 words, at most six names, each with a role. For the PDF, a fuller `text` "Recap" (200–400 words) marked `only: "pdf"`, with the short one marked `only: "app"` |
-| **In short** | `points` "In short" | 2–3 bullets of the chapter's main events (True story) or claims (Ideas) and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
-| **Key moments** | diagrams only | True story: see below. Ideas: the chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
-| **Where it stands** | `points` "Where it stands" + `list` "Still open" | True story: the four Fiction items (below). Ideas: The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
+| **In short** | `points` "In short" | 2–3 bullets of the chapter's main events (True story), claims (Ideas) or advice (How-to) and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
+| **Key moments** | diagrams only | True story and How-to: see below. Ideas: the chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
+| **Where it stands** | `points` "Where it stands" + `list` "Still open" | True story: the four Fiction items (below). How-to: its own four items (below). Ideas: The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
 
-No quiz and no "Terms" list: in Ideas, concepts live in the mind map and the diagrams of their groups,
+No quiz and no "Terms" list: in Ideas and How-to, concepts live in the mind map and the diagrams of their groups,
 definitions in a branch note or a chart's labels. Every must-carry item (`SKILL.md` step 5) appears in In short,
 the Recap or a Key moments diagram; the blind recall test checks it.
 
@@ -158,9 +158,32 @@ above.
 
 ### Ideas
 
-**Books:** science, history with a thesis, economics, philosophy, essays, and how-to books. The
+**Books:** science, history with a thesis, economics, philosophy, essays. The
 reader comes back for the claims, so Key moments draws the argument and "Where it stands" gives its
 state. The table above is the whole recipe.
+
+### How-to
+
+**Books:** self-help, methods, practical skills. The reader comes back for what to do and when, so
+Key moments draws the method and "Where it stands" ends with something to try. The rest is the
+table above.
+
+| Part | Content and limits |
+|---|---|
+| Key moments, first | "The steps": a `flow` from the problem the chapter solves (`start`), through its steps in order, to the result (`key`); or a `cycle` when the method repeats (cue, routine, reward). `npm run validate` asks for one of the two. Steps that are separate rules with no order: one flow group per rule, with its example |
+| Key moments, second | "When to use it": `branches` from a situation to the advice for it, when the book gives conditions. When it gives none, another diagram that passes the usefulness test |
+| Key moments, more | `compare` the usual way with the book's way, with the reason as a row; a `mindmap` of the chapter's rules and the book's examples; a `flow` of why the method works (`references/visuals.md`) |
+| Where it stands | **The goal** (what the book will help the reader do, in the same words in every chapter) · **Steps so far** (one short clause per earlier part, then the earlier chapters of this part) · **This chapter adds** (its advice, with the because or so) · **What to try** (one action the chapter itself recommends); each ≤ 25 words, from the ledger. Example (*Atomic Habits*): "What to try: Attach a new habit to one you already have." |
+| Still open | 1–3 problems the method has not solved yet, or what the book says a later chapter will teach; ≤ 16 words each |
+
+- **The book's advice only.** Every step, condition and action has an anchor. Add no tip, warning
+  or exercise of the guide's own, and keep the limits the book states ("only when the task is
+  small").
+- **Whose advice.** Say who recommends it where it could read as a fact ("Clear advises"),
+  above all on health, money and law.
+- **A chapter that only explains or motivates** still shows its reasoning as a flow, and "What to
+  try" gives the question or exercise the chapter ends on. When the chapter asks for nothing yet,
+  say so: "Nothing yet: the first step comes in the chapters on method."
 
 ## Limits the validator applies
 
@@ -189,7 +212,7 @@ They come from `src/model/lint.ts`; a recipe above may be stricter.
 | bars | 8 · 16 bars; real numbers only |
 | mindmap | 6 · 8 branches; titles 4 words; notes 5 words; 3 · 4 leaves of 5 words; centre 8 words |
 | xy | 8 · 12 points; labels 4 words; notes 4 words; axis names 4 words; axis ends 3 words; quadrant names 3 words; 3 · 5 arrows, labels 3 words |
-| True story, Ideas | the five sections in order; Key moments: diagrams only, at least two on the phone, and in a True story a `scenes` chart or a `timeline`; In short ends with "Takeaway" |
+| True story, Ideas, How-to | the five sections in order; Key moments: diagrams only, at least two on the phone, and in a True story a `scenes` chart or a `timeline`, in How-to a `flow` or a `cycle`; In short ends with "Takeaway" |
 | Where it stands | `points`, exactly the four titles of the type, in order; the chapter's last screen or the one before "Still open" |
 | Still open | `list`, 1–3 rows; the chapter's last screen |
 | any prose | no "and then", no sentence or item that starts with "Then" (timeline times and `{when}` marks excepted) |

@@ -1,12 +1,12 @@
 # Styles
 
-**Fiction only.** True story and Ideas have no styles: each is one file whose
+**Fiction only.** True story, Ideas and How-to have no styles: each is one file whose
 chapters have five sections (`references/guides.md`). The resume screens ("Where it
 stands", "Still open") and the research below apply to every type.
 
 The app's main job is to help a reader **go back to a book after a long pause**: remember what
 happened or what was argued, remember the concepts, and continue with the same line of thought. A
-style is a way to summarise for that job. The type (Fiction, True story, Ideas) says
+style is a way to summarise for that job. The type (Fiction, True story, Ideas, How-to) says
 what the book is; the style says how the guide summarises it. Every style keeps the same rules:
 book content only, the book's own parts and chapters only (no overview or other guide-made
 chapter), anchors, the concept inventory, the limits of `src/model/lint.ts`, and the checks.
@@ -36,8 +36,8 @@ Every written chapter, in every style, ends with these two screens (the Map file
 
 | Screen | Content |
 |---|---|
-| `points` "Where it stands" | Exactly four items, with these titles in this order (the validator checks them). Fiction and True story: **When and where** (story time and place at the chapter's end) · **Who is there** (the people present at the end, each with a role: "Mr Collins, the cousin who will inherit Longbourn") · **What they want** (goals the book states, as known now) · **What just happened** (the chapter's last turn, as cause and effect). Ideas: **The question** (the book's question, in the same words in every chapter) · **Established so far** (one short clause per earlier part, then the earlier chapters of this part) · **This chapter adds** (the chapter's claim, with its because or so) · **Where it stops** (the chapter's last step, or the bridge the author gives to what comes next). Each text ≤ 25 words |
-| `list` "Still open" | 1–3 rows: questions the book itself has raised by the end of this chapter and not yet answered. `name` ≤ 5 words, `text` the question ≤ 16 words. Fiction and True story: the stakes the people face ("Will Jane see Bingley again?"), never a hint of what happens. Ideas: open questions, and what the author says a later chapter will show ("Can computer networks correct their own errors?"). Leave the screen out only when nothing is open (often the last chapter) |
+| `points` "Where it stands" | Exactly four items, with these titles in this order (the validator checks them). Fiction and True story: **When and where** (story time and place at the chapter's end) · **Who is there** (the people present at the end, each with a role: "Mr Collins, the cousin who will inherit Longbourn") · **What they want** (goals the book states, as known now) · **What just happened** (the chapter's last turn, as cause and effect). Ideas: **The question** (the book's question, in the same words in every chapter) · **Established so far** (one short clause per earlier part, then the earlier chapters of this part) · **This chapter adds** (the chapter's claim, with its because or so) · **Where it stops** (the chapter's last step, or the bridge the author gives to what comes next). How-to: **The goal** · **Steps so far** · **This chapter adds** · **What to try** (`references/guides.md`, How-to). Each text ≤ 25 words |
+| `list` "Still open" | 1–3 rows: questions the book itself has raised by the end of this chapter and not yet answered. `name` ≤ 5 words, `text` the question ≤ 16 words. Fiction and True story: the stakes the people face ("Will Jane see Bingley again?"), never a hint of what happens. Ideas and How-to: open questions, and what the author says a later chapter will show ("Can computer networks correct their own errors?"). Leave the screen out only when nothing is open (often the last chapter) |
 
 Both screens show in the app and in the PDF (no `only`) and stand after the PDF-only blocks, so
 they are the chapter's last block in the PDF too. They come from the ledger (`SKILL.md` step 5):

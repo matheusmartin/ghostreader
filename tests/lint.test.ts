@@ -96,7 +96,7 @@ describe('lintBook', () => {
     });
   });
 
-  describe('five sections (True story, Ideas)', () => {
+  describe('five sections (True story, Ideas, How-to)', () => {
     const stands: Screen = { type: 'points', label: 'Where it stands', items: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'].map((title) => ({ title, text: 'Text.' })) };
     const chart: Screen = { type: 'chart', chart: 'cycle', nodes: [{ title: 'A' }, { title: 'B' }, { title: 'C' }] };
     const sections = (withBefore: boolean) => [
@@ -129,6 +129,18 @@ describe('lintBook', () => {
       expect(problems).toEqual([
         'parts[0].chapters[0].sections[1]: "In short" ends with an item titled "Takeaway"',
         'parts[0].chapters[0].sections[2]: "Key moments" holds diagrams (charts, figures, scenes) only',
+      ]);
+    });
+
+    it('wants the How-to items and the steps as a flow or a cycle', () => {
+      const s = sections(false);
+      s[3].screens = [{ type: 'points', label: 'Where it stands', items: ['The goal', 'Steps so far', 'This chapter adds', 'What to try'].map((title) => ({ title, text: 'Text.' })) }];
+      expect(lintBook(summary([{ id: 'a', sections: s }], 'how-to'))).toEqual([]);
+      s[2].screens = [{ type: 'figure', alt: 'A', svg: '<svg></svg>' }, { type: 'figure', alt: 'B', svg: '<svg></svg>' }];
+      s[3].screens = [stands];
+      expect(lintBook(summary([{ id: 'a', sections: s }], 'how-to'))).toEqual([
+        'parts[0].chapters[0]: "Where it stands" needs the items "The goal", "Steps so far", "This chapter adds", "What to try", in this order (has "The question", "Established so far", "This chapter adds", "Where it stops")',
+        'parts[0].chapters[0].sections[2]: "Key moments" of a How-to book needs the steps as a flow or a cycle on the phone',
       ]);
     });
 

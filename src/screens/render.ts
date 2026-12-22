@@ -22,6 +22,7 @@ export const TYPE_NAMES: Record<BookType, string> = {
   fiction: 'Fiction',
   'true-story': 'True story',
   ideas: 'Ideas',
+  'how-to': 'How-to',
 };
 
 export const STYLE_NAMES: Record<Style, string> = {

@@ -51,7 +51,7 @@ Keep a diagram only when all four hold:
 A group that fails goes into words: the Recap, In short or a key point. No number of diagrams, and
 no number of any chart kind, is set: a chapter gets one diagram for each group of relations that
 passes. (In Ideas, Key moments always open with the mind map and the argument; in a True story,
-with the scenes chart or a timeline. The validator asks for at least two diagrams.) Diagrams that do not serve the point cost the reader attention and
+with the scenes chart or a timeline; in How-to, with the steps as a flow or a cycle. The validator asks for at least two diagrams.) Diagrams that do not serve the point cost the reader attention and
 lower learning (Mayer, coherence principle).
 
 ## Which chart for which shape
@@ -84,7 +84,7 @@ as a `network`.
 
 ## Key moments (Ideas)
 
-For a True story, see `references/guides.md`, True story.
+For True story and How-to, see their recipes in `references/guides.md`.
 
 The section where the chapter's structure is drawn. Diagrams only: no text, points, list or quiz
 screen.
@@ -182,7 +182,7 @@ top left: the first half across the top, the second half back along the bottom. 
 it `appears` and its `major` developments (also in `appears`). Names ≤ 3 words that never say how
 a thread ends. Give each a `text`: the app adds the thread list after the chart.
 
-## Charts for ideas
+## Charts for Ideas and How-to
 
 - **Network (concept map)**: link labels are the link words of the fact sheet's relations;
   `arrow: true` on every relation with a direction (causes, needs, limits, corrects); a node from an

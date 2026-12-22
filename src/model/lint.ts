@@ -11,9 +11,10 @@
 //   resume      in every guide, every written chapter ends with "Where it stands" (four fixed
 //               parts) and, optionally, "Still open": the screens a reader returns to
 //   causes      events are linked by cause ("because", "so"), not by time alone ("and then")
-//   sections    in True story and Ideas, chapters have five sections, in order: Before this chapter
+//   sections    in every type but Fiction, chapters have five sections, in order: Before this chapter
 //               (not in the first chapter), Recap, In short, Key moments (diagrams only; in True
-//               story, with a scenes chart or a timeline), Where it stands
+//               story, with a scenes chart or a timeline; in How-to, with a flow or a cycle), Where
+//               it stands
 //
 // `npm run validate` fails on any problem in a bundled book.
 
@@ -62,9 +63,10 @@ export const STANDS_TITLES: Record<BookType, readonly string[]> = {
   fiction: STORY_STANDS,
   'true-story': STORY_STANDS,
   ideas: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
+  'how-to': ['The goal', 'Steps so far', 'This chapter adds', 'What to try'],
 };
 const STILL_OPEN_ROWS = 3;
-/** The sections of every True story and Ideas chapter, in this order (skill: references/guides.md). */
+/** The sections of every True story, Ideas and How-to chapter, in this order (skill: references/guides.md). */
 export const FIVE_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'] as const;
 const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
 /** "and then", or a sentence or item that starts with "Then": order without a cause. */
@@ -131,7 +133,7 @@ export function lintBook(book: Book): string[] {
   }));
   return out;
 
-  /** A True story or Ideas chapter: the five sections in order, each with the screens it is made of. */
+  /** A True story, Ideas or How-to chapter: the five sections in order, each with the screens it is made of. */
   function fiveSections(ch: Chapter, cp: string, first: boolean) {
     const written = (ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf');
     if (!written) return;
@@ -165,6 +167,9 @@ export function lintBook(book: Book): string[] {
           if (app.length < 2) say(sp, `"Key moments" needs at least two diagrams on the phone (has ${app.length})`);
           if (book.type === 'true-story' && !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))) {
             say(sp, '"Key moments" of a True story needs a scenes chart or a timeline on the phone');
+          }
+          if (book.type === 'how-to' && !app.some((s) => s.type === 'chart' && (s.chart === 'flow' || s.chart === 'cycle'))) {
+            say(sp, '"Key moments" of a How-to book needs the steps as a flow or a cycle on the phone');
           }
           break;
       }

@@ -190,7 +190,8 @@ statements in AI summaries of novels are of this kind (`references/verify.md`).
 
 ## Record it (step 5)
 
-The fact sheet of an Ideas chapter has these sections (the anchors are examples):
+The fact sheet of an Ideas or How-to chapter has these sections (the anchors are examples; How-to adds
+"Method", `SKILL.md` step 5):
 
 ```
 ## Outline (each passage: point · job)

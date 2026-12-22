@@ -1,5 +1,5 @@
 // Network: who or what connects to whom. Fiction and True story: the cast map (main character in the centre,
-// the cast on a ring around, relations as labelled links). Ideas: a concept map.
+// the cast on a ring around, relations as labelled links). Ideas and How-to: a concept map.
 //
 // Layout: one or two centre nodes in the middle; the other nodes on an ellipse, in the order
 // given, clockwise from the left of the top arc. On a phone the ring leaves out the far left and

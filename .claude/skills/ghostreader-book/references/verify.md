@@ -80,12 +80,12 @@ events; give those the closest look.
 ## 5 · Blind recall
 
 The direct test of the app's goal: can a reader who has only the guide answer what a returning
-reader needs? For True story and Ideas, the one file at the last chapter of each part and at the end;
+reader needs? For True story, Ideas and How-to, the one file at the last chapter of each part and at the end;
 for Fiction, the Map file at the last chapter of each part and every other style at the
 last written chapter:
 
 ```bash
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --upto <chapter-id>            # True story, Ideas
+python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --upto <chapter-id>            # True story, Ideas, How-to
 python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --style map --upto <chapter-id>  # Fiction
 ```
 

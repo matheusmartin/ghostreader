@@ -15,10 +15,11 @@
 /**
  * What a reader comes back to the book for (docs/content-format.md, Book types).
  * fiction: an invented story; four files, one per style · true-story: what happened, and to whom;
- * one file, five sections per chapter · ideas: what the author claims; one file, the same five sections.
+ * one file, five sections per chapter · ideas: what the author claims, and how-to: what to do; one
+ * file each, the same five sections.
  */
-export type BookType = 'fiction' | 'true-story' | 'ideas';
-export const BOOK_TYPES: readonly BookType[] = ['fiction', 'true-story', 'ideas'];
+export type BookType = 'fiction' | 'true-story' | 'ideas' | 'how-to';
+export const BOOK_TYPES: readonly BookType[] = ['fiction', 'true-story', 'ideas', 'how-to'];
 
 /**
  * How the guide summarises, for a reader who comes back to a book after a pause (skill:
@@ -230,7 +231,7 @@ export interface TimelineChart extends ChartBase {
 }
 
 /**
- * Who or what connects to whom: a cast map (Fiction, True story) or a concept map (Ideas).
+ * Who or what connects to whom: a cast map (Fiction, True story) or a concept map (Ideas, How-to).
  * `centre` (1–2 names) sits in the middle; the first one is the key element. `nodes` sit on a
  * ring around it, in order (keep a group together). Links join any two names.
  */
