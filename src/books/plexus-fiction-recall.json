@@ -700,7 +700,337 @@
           "id": "ch3",
           "number": "03",
           "title": "Chapter 3",
-          "length": 21075
+          "length": 21075,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What are the Mezzotints, and what does Mona's selling of them really bring in?",
+                  "a": "Henry's printed prose poems, which Mona signs. Admirers' gifts outdo sales. She believes her own stories about these men, and disbelief makes her more secure."
+                },
+                {
+                  "q": "What haunts O'Mara, and what does Henry advise him at dinner?",
+                  "a": "The orphan asylum, where his mother never came. He dreams it off. Henry tells him to look for fathers among the living, and first be a good son."
+                },
+                {
+                  "q": "From Chapter 1: What does the synagogue song reveal about Mona, and what does Ruth show Henry?",
+                  "a": "She is Jewish, but refuses to discuss it. Ruth shows him that she gave up her people and the name Mara, whose bitter meaning she never knew."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "O'Mara, an old friend, shares his money, and Mona sells Henry's prose poems as hers. Offered work three times in one day, Henry wants only to learn to write in his own way.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry puts learning to write before success and a wage, so the couple still live on Mona's admirers."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Osiecki",
+                  "tag": "New"
+                },
+                {
+                  "name": "O'Mara",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Ned",
+                  "tag": "New"
+                },
+                {
+                  "name": "McFarland",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{One lean morning}, the good months over, O'Mara, an old friend, puts his few hundred dollars on the table in [the flat] for all, and moves in. Mona resents his advice.",
+                  "with": [
+                    "O'Mara",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Every night} in [the Village], Mona sells Henry's printed prose poems, the Mezzotints, under her own name. Admirers' gifts bring in far more than sales.",
+                  "with": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One night} Osiecki, an architect sure that his boss has lice planted on him, calls at [the flat] and offers a loan. Later O'Mara blames the orphan asylum for all his ills.",
+                  "with": [
+                    "Osiecki",
+                    "O'Mara",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{In his sleep} Henry rides with the cyclists of his youth, who meet at [Bedford Rest], and hears that he will be champion. He wakes happy, but Mona is troubled.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The next afternoon} Henry helps Ned, a friend in advertising, at [his office]. McFarland, the publisher, hears him tell of his old job and orders his life story, with travel to follow.",
+                  "with": [
+                    "Henry",
+                    "Ned",
+                    "McFarland"
+                  ]
+                },
+                {
+                  "text": "{That evening} Mona weeps in [the flat]: her mother, who needs $3,000 to save the house, insults her and does not believe she is married. MacGregor, an old friend, invites them to dinner.",
+                  "with": [
+                    "O'Mara",
+                    "Mona",
+                    "Henry",
+                    "MacGregor"
+                  ]
+                },
+                {
+                  "text": "{At dinner} in [Flatbush], MacGregor and O'Mara offer jobs. Henry wants none, only his own way, and doubts he can write the serial yet. Mona is overjoyed.",
+                  "with": [
+                    "O'Mara",
+                    "Mona",
+                    "Henry",
+                    "MacGregor"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On the way home}, in [his car], MacGregor tells Henry that he is stale from office work, reads little and has lost his ambition. He envies Henry, and keeps the typist's job open.",
+                  "with": [
+                    "Henry",
+                    "MacGregor"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Gifts beat sales",
+                  "text": "No editor will take Henry's prose poems, so he prints them as the Mezzotints. Mona sells them as hers, but admirers' gifts bring more."
+                },
+                {
+                  "title": "Dreaming it off",
+                  "text": "O'Mara blames the orphan asylum, and tries to dream pain off. That night only Henry dreams; he advises O'Mara to find fathers among the living."
+                },
+                {
+                  "title": "His own way",
+                  "text": "McFarland, a publisher, orders a serial, told as Henry talks; Henry doubts he can write it yet. He wants no job, only his own way."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The good months end. The rent is overdue and every manuscript comes back. Henry is only to write and leave the rest to Mona. O'Mara, an old friend, puts his money on the table and moves in.",
+                "No editor will take Henry's prose poems, so he prints one a week, the Mezzotints. Mona signs them and sells them in the Village at night. Admirers give her so much that the men stop seeking subscribers. They befriend Osiecki, an architect who thinks that his boss plants lice on him.",
+                "One night Osiecki calls and offers a loan. O'Mara's comic tale of a madman proves to be about his brother, jailed for life for a killing. He blames the orphan asylum, where his mother never came. He hopes to dream it off, but lies awake. Henry dreams that he is a champion cyclist.",
+                "Next day he writes copy for Ned, a friend in advertising, who presents him under a false story. McFarland, the publisher, hears Henry describe his old job and orders a serial of his life, told in the same way. Henry admits the truth, and they stay friends. At home he forgets Ned's unfinished copy. Mona returns in tears from her mother, who insulted her and must find $3,000 or lose the house.",
+                "MacGregor, a friend not seen for over a year, takes them to dinner. He offers a typist's job. O'Mara, sleepless and worried about Mona's ways, went out early and found publicity work. Mona opposes both. Henry tells O'Mara to seek fathers among the living. He cannot write yet, so he doubts he can do the serial, though O'Mara sees a chance of fame. He wants no job, only his own way, and Mona is overjoyed. Driving home, MacGregor says that he asks himself daily whether to go on living."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Prints his prose poems, dreams of cycling, and wants no job, only his own way"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; sells the Mezzotints as her own, lives on admirers' gifts, weeps over her mother"
+                },
+                {
+                  "name": "O'Mara (Ted)",
+                  "text": "Old friend since they were 17 or 18; shares his money, sells Henry's work, misses a father"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Old friend in a law office; treats them to dinner and offers Henry a typist's job"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Architect and neighbour; believes that his boss has lice planted, and offers a loan"
+                },
+                {
+                  "name": "Andrews and O'Shaughnessy",
+                  "text": "Architects and Osiecki's close friends; they worry about him and defend his boss"
+                },
+                {
+                  "name": "Osiecki's girl",
+                  "text": "Only talked of; both friends mistrust her"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Friend in advertising; presents Henry to McFarland under a false story, which Henry later corrects"
+                },
+                {
+                  "name": "McFarland",
+                  "text": "Publisher of 75, starting a magazine in many languages; orders the serial of Henry's life"
+                },
+                {
+                  "name": "Mona's mother",
+                  "text": "Only told of; may lose her house, and does not believe that Mona is married"
+                },
+                {
+                  "name": "Alan Cromwell",
+                  "text": "Admirer who says he is a banker from Washington; gives Mona $50 at each parting"
+                },
+                {
+                  "name": "Moreau and Neuberger",
+                  "text": "Admirers: a professor from the Sorbonne and a Texas oil man"
+                },
+                {
+                  "name": "The landlord",
+                  "text": "A tactful Virginian upstairs, who never presses for the rent"
+                },
+                {
+                  "name": "The lumber man",
+                  "text": "Of Jersey City; buys a year's subscription and offers Henry publicity work"
+                },
+                {
+                  "name": "Alec Walker",
+                  "text": "Told of: O'Mara's former boss, pious and gentle; stole from his brother for Woodruff"
+                },
+                {
+                  "name": "Bill Woodruff",
+                  "text": "Told of: Henry's old friend; gambled away Walker's money, and never knew of the theft"
+                },
+                {
+                  "name": "Ida Verlaine",
+                  "text": "Told of: Woodruff married her, against Walker's wishes; now an actress"
+                },
+                {
+                  "name": "O'Rourke",
+                  "text": "Told of: O'Mara calls him a real father to them both"
+                },
+                {
+                  "name": "O'Mara's family",
+                  "text": "Told of: a hated stepfather, a weak mother, a sister, and a brother jailed for life"
+                },
+                {
+                  "name": "Pop Brown and Joe Folger",
+                  "text": "In the dream: the oldest of the cyclists, and a six-day racer"
+                },
+                {
+                  "name": "Hymie and Stasu",
+                  "text": "In the dream: the old office's switchboard operator, and a friend back from the army"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "In the dream: praises him and lets him take the bicycle to bed"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The kitty",
+                  "text": "O'Mara's few hundred dollars, put on the table for all three to use"
+                },
+                {
+                  "name": "The Mezzotints",
+                  "text": "Henry's prose poems of up to 250 words, printed weekly on coloured paper; Mona signs and sells them"
+                },
+                {
+                  "name": "Make-believe",
+                  "text": "Mona's realm: she believes her own stories, and disbelief makes her more secure"
+                },
+                {
+                  "name": "Dreaming it off",
+                  "text": "O'Mara's habit from the orphan asylum: fix a thing as you want it, and dream it true"
+                },
+                {
+                  "name": "Living fathers",
+                  "text": "Henry's advice to O'Mara: better fathers are all around; first be a good son"
+                },
+                {
+                  "name": "His own way",
+                  "text": "Henry wants no job and no quick success: he will learn to write, however long it takes"
+                },
+                {
+                  "name": "The true voice",
+                  "text": "From Chapter 2: McFarland wants a serial told just as Henry talks"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date: at night, after dinner in Flatbush. MacGregor's car stops outside the Brooklyn flat."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, who is learning to write, and MacGregor, his friend from the law office, at the wheel. The text names nobody else in the car."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to write in his own way, without a job, and Mona wants that too. O'Mara looks for a father; MacGregor wants Henry's company."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry, offered three kinds of work, wants no job. He doubts he can write the serial for McFarland, the publisher, because he cannot write yet."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The serial",
+                  "text": "Will Henry write the story of his life for McFarland?"
+                },
+                {
+                  "name": "Mona's family",
+                  "text": "Where can $3,000 be found to save her mother's house?"
+                },
+                {
+                  "name": "Money",
+                  "text": "How long can admirers' gifts keep the three, and pay the alimony?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch4",
