@@ -1072,7 +1072,261 @@
           "id": "ch5",
           "number": "05",
           "title": "Chapter 5",
-          "length": 3995
+          "length": 3995,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Val keep Mona and become a writer? Mona is his wife, and his books are unwritten. He is jealous of Stasia, her close friend, who lives with them. In Chapter 4 he decided that Mona was guilty, and saw her note to a lover in Stasia's casket."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "An ambulance comes for Stasia, who lives with Val, the narrator, and Mona, his wife. Val sends it away. In a restaurant he shows the women the letter from Stasia's casket, so they attack him. Alone together, he and Mona vow love for ever. But she admits to worse than he imagined, and at home violets say that love must be shared.",
+                "Before Christmas the women let Ricardo, Mona's suitor, visit. He says that he will marry her. They treat him as a simpleton, but Val sees real love in him. He reminds Val of his old job, when Val's words had weight. Now they have none, so he asks why he has not learned to surrender as Ricardo does."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The ambulance",
+                  "text": "It comes for Stasia, but Val sends it away. He guesses that Curley called it"
+                },
+                {
+                  "name": "The letter",
+                  "text": "Val shows it in a restaurant, so the women attack him and all three must leave"
+                },
+                {
+                  "name": "Chin Lee's",
+                  "text": "In the booth of their first night, Val and Mona, his wife, promise to love for ever"
+                },
+                {
+                  "name": "The coffee house",
+                  "text": "For fear of losing his love, Mona says, she did worse than he imagined. He begs to leave"
+                },
+                {
+                  "name": "The violets",
+                  "text": "Stasia has cleaned the home. To Val, the flowers say that love must be shared"
+                },
+                {
+                  "name": "Ricardo's visit",
+                  "text": "Mona's suitor mends a skirt and says that he will marry her one day"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Ricardo",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "An ambulance comes to [the home] to fetch someone crazy. Val, alone there, sends it away. He guesses that Curley called it to rid him of Stasia.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{One evening}, in [a Greek restaurant], Val, Mona and Stasia quarrel over a play. He produces the letter from Stasia's casket, so they attack him, and all three must leave.",
+                  "with": [
+                    "Stasia",
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{A few days later} Mona wavers over an evening without Stasia, after Val mocks her looks and her puppet. Stasia pushes them both out of [the home].",
+                  "with": [
+                    "Stasia",
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{That evening}, in the booth of their first night at [Chin Lee's], Mona recalls every detail. She and Val promise to love each other for ever.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Later}, in [a coffee house], Mona admits that, for fear of losing his love, she did worse than he imagined. They vow again, but he has heard too much and begs to leave.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{On their return} [the home] gleams and the table is laid for three. A huge bouquet of violets seems to tell them that love must be shared.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Shortly before Christmas} Ricardo, let in at last, sits mending a skirt in [the home]. He says that he will marry Mona, and Val sees real love in him.",
+                  "with": [
+                    "Stasia",
+                    "Val",
+                    "Mona",
+                    "Ricardo"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Ricardo",
+                  "text": "Mona's patient suitor, who, she once said, spoke of killing. The women take him for a simpleton; Val sees love that needs no word."
+                },
+                {
+                  "title": "The Comforter",
+                  "text": "Ricardo reminds Val of his days as an employment manager, when the wretched begged for help. As low as they were, he was fit to answer."
+                },
+                {
+                  "title": "The hero of love",
+                  "text": "Val and Ricardo both love Mona. To Val, two such men cannot betray each other. Only the woman's own fear and self-doubt endanger such love."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "An ambulance comes to the home. Val, the narrator, sends it away, and guesses that Curley called it to rid him of Stasia, who lives with him and his wife, Mona.",
+                "In a Greek restaurant the women praise a play, The Captive. Val judges it differently, so they quarrel. He produces the letter from Stasia's casket, and they attack him so loudly that all three must leave.",
+                "The next day Mona asks for an evening without Stasia. Val mocks her looks and refuses to take her puppet, Count Bruga, along. She wavers, but Stasia pushes them out. At Chin Lee's, near Times Square, in the booth of their first night, they promise to love for ever. In a coffee house Mona admits to worse things than he imagined, done, she says, for fear of losing his love. He begs her to forget the past, but has heard too much. At home the table is laid for three, and violets seem to say that love must be shared.",
+                "Shortly before Christmas the women let Ricardo, Mona's suitor, visit. They call Val their writer friend. Ricardo mends a skirt and says that he will marry Mona. He calls Val lucky to have the two women as friends. Mona once told Val that Ricardo spoke of killing. Val thinks him capable of it, and would call it justice, yet he finds love itself in him. The women treat him as a simpleton, though they are drawn to him, and he sees through their game. He reminds Val of a role he once played: as an employment manager he was begged for help by the wretched, and his words had weight. Now nothing he says counts, and he asks why he has not learned to surrender as Ricardo does."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; shows the letter, vows love to Mona, and admires Ricardo"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; attacks him over the letter, vows love, and admits to worse than he imagined"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; sends the pair out for the evening and cleans the home"
+                },
+                {
+                  "name": "Ricardo",
+                  "text": "Mona's suitor; visits before Christmas and says that he will marry her"
+                },
+                {
+                  "name": "The two Dutch sisters",
+                  "text": "Not named; they own the building and look in for a minute or two"
+                },
+                {
+                  "name": "The ambulance driver",
+                  "text": "Not named; seems disappointed when Val sends him away"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Not present; Val guesses that he called the ambulance"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Only mentioned; the man with whom Val has had bouts"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The gut table",
+                  "text": "The household's name for its table, because of the outbursts of feeling around it"
+                },
+                {
+                  "name": "Dream and reality",
+                  "text": "To Val the dream of love at Chin Lee's is the true reality; the two may be interchangeable"
+                },
+                {
+                  "name": "Comforter",
+                  "text": "Val's word for the part he played for the wretched people who came to his office"
+                },
+                {
+                  "name": "The hero of love",
+                  "text": "A man of total surrender, whom a friend who loves the same woman cannot betray"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Shortly before Christmas, at the table in the home that Val, Mona and Stasia share."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator; Mona, his wife; Stasia, her close friend; and Ricardo, Mona's suitor, who sits mending a skirt."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Ricardo wants to marry Mona and take her out of this life. Val asks why he has not learned to surrender as Ricardo does."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "The women let Ricardo visit and treat him as a simpleton. He sees through it, and Val finds in him the love their talk lacks."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Ricardo's promise",
+                  "text": "Will Ricardo marry Mona and take her out of this life?"
+                },
+                {
+                  "name": "Mona's admissions",
+                  "text": "What are the worse things that Mona says she has done?"
+                },
+                {
+                  "name": "Val's struggle",
+                  "text": "Will Val surrender, or go on holding out?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch6",
