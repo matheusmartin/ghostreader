@@ -345,7 +345,365 @@
           "id": "ch2",
           "number": "02",
           "title": "Chapter 2",
-          "length": 15381
+          "length": 15381,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Henry, a telegraph company man, wants to leave his old life and become a writer. In Chapter 1 he fell in love with Mara, a dance-hall girl he does not trust. Her question made him write about his childhood, although Maude, his wife, makes home gloomy."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Mara, the dance-hall girl Henry loves, admires his manuscript, but he still lacks an outsider who believes in him wholly. Ulric, his painter friend, first hardly listens. Sylvia, a stranger, tells Henry that he thinks only of himself and uses women, and should go on writing. Later Ulric says he believes in Henry, who seems afraid to reveal himself.",
+                "Henry repays his friends from his bonus and decides to lie to Maude, his wife, about it. He pities Carruthers, Mara's older admirer, for his jealousy. But when Mara misses the theatre, Henry is jealous for the first time in his life. That night she asks for $50 and will not say why, so his father borrows it."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The manuscript",
+                  "text": "On the way to the beach Mara reads Henry's work with love and admiration"
+                },
+                {
+                  "name": "The stranger's guest",
+                  "text": "Sylvia warns Henry that he will use the women he loves, and tells him to write"
+                },
+                {
+                  "name": "Ulric's belief",
+                  "text": "Ulric, the painter, says Henry has a great gift but does not write as he talks"
+                },
+                {
+                  "name": "The feast",
+                  "text": "Henry spends his bonus on his friends, and his wild speech frightens him"
+                },
+                {
+                  "name": "The warning",
+                  "text": "Carruthers, Mara's older admirer, says that nobody can believe a word she says"
+                },
+                {
+                  "name": "The song",
+                  "text": "Mara misses the theatre, and a song about a rose makes Henry jealous"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Sylvia",
+                  "tag": "New"
+                },
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Carruthers",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mara"
+              ],
+              "scenes": [
+                {
+                  "text": "{Two or three days later}, on [the train to the beach], Mara reads Henry's manuscript. He sees love and admiration on her face, the reward he wants as a writer.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{The next day}, at [Ulric's studio], Henry bursts in to say that he is madly in love, but Ulric goes on painting, so Henry leaves, annoyed.",
+                  "with": [
+                    "Henry",
+                    "Ulric"
+                  ]
+                },
+                {
+                  "text": "{That night} a stranger takes Henry to [his apartment]. Sylvia, a visitor there, tells Henry that he thinks only of himself and should go on writing.",
+                  "with": [
+                    "Sylvia",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{A few days later}, in [the park], Ulric says that he believes in Henry's gift, but that Henry seems afraid to reveal himself when he writes.",
+                  "with": [
+                    "Henry",
+                    "Ulric"
+                  ]
+                },
+                {
+                  "text": "{On bonus day} Henry pays his friends back at a feast in [the Crow's Nest]. His wild speech wins an ovation but frightens him, so he slips away.",
+                  "with": [
+                    "Ulric",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later that night}, at [the dance hall], Mara says Carruthers, her older admirer, is jealous. Henry pities him. Carruthers tells Henry not to believe her.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Carruthers"
+                  ]
+                },
+                {
+                  "text": "{The next evening} Mara does not come to [the theatre]. A love song makes Henry jealous and afraid of losing her, so he runs to find her.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{The day after}, at [Times Square], Henry gives Mara $50 that she needs at once. His father borrowed it for him. She runs off with it.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Mara's stories",
+                  "text": "What she says of her home, her family and Carruthers, her older admirer, does not fit, but Henry stops asking."
+                },
+                {
+                  "title": "Two selves",
+                  "text": "Henry has a workaday self and a real self full of ideas. Sylvia and Ulric both say that he does not show it."
+                },
+                {
+                  "title": "Friends and the believer",
+                  "text": "A friend trusts only what he knows of you. Henry needs an outsider who believes in him wholly; Mara is too close."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Henry and Mara ride to the beach at sunset, and he reads love and admiration on her face as she reads his manuscript. He thinks a writer needs one person who believes in him wholly; friends do not, and Mara is too close. The next day, full of ideas, he tells Ulric that he is in love, but Ulric goes on painting. Later a party fills the studio. Henry quarrels with Southern guests about Walt Whitman and forces himself on Irene, a visitor, although she begs him to stop. He leaves to eat.",
+                "Outside a saloon a stranger invites him home, takes him for a writer and leaves him alone with Sylvia. She says that he is protected, thinks only of himself and will use the women he loves, but that art can turn his frustration to use. He goes away with $20. Days later he reads Ulric a story written blindly. Ulric says he has always believed in him.",
+                "The bonus comes, about $350. Henry decides to lie to Maude about it, repays friends at the Crow's Nest and makes a wild speech. At the dance hall he pities Carruthers, Mara's admirer. The next evening she misses the theatre, and a song about a rose fills Henry with jealousy. He finds her at the dance hall and insists on taking her home. They sleep together, and she asks for $50 by noon. His father borrows it for him. She takes it, promises to meet him the next day and runs off. A clerk whose cousin he once helped offers him money too."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; in love, in debt and jealous for the first time"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; misses a date and asks him for $50"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; says he has always believed in Henry"
+                },
+                {
+                  "name": "Irene",
+                  "text": "Visitor at Ulric's, with a paralysed husband; Henry forces himself on her although she begs him to stop. Ulric says she returned to him that night"
+                },
+                {
+                  "name": "The host",
+                  "text": "Unnamed stranger, once a painter; takes Henry for an artist and gives him $20"
+                },
+                {
+                  "name": "Sylvia",
+                  "text": "The host's friend; tells Henry who he is and what he may become"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend, an intern; gets drunk at the feast and calls Henry's mood euphoria"
+                },
+                {
+                  "name": "McGovern",
+                  "text": "Old doorman at the telegraph company; gets $50 of what Henry owes him"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend whom Henry has made his assistant; repaid at the feast"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Friend repaid as a good investment; detests Curley"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Henry's helper; repaid at the feast"
+                },
+                {
+                  "name": "Zabrowskie",
+                  "text": "Telegraph operator; repaid, then lends ten dollars back"
+                },
+                {
+                  "name": "Costigan",
+                  "text": "Telegraph clerk; repaid at the feast, out when Henry next wants money"
+                },
+                {
+                  "name": "Hymie Laubscher",
+                  "text": "Switchboard operator; repaid at the feast"
+                },
+                {
+                  "name": "Steve Romero",
+                  "text": "Man from the main office; on the list of friends to repay"
+                },
+                {
+                  "name": "Maxie Schnadig",
+                  "text": "Old friend; on the list of friends to repay"
+                },
+                {
+                  "name": "Lundberg",
+                  "text": "Swedish friend; says that Larry Hunt is in town"
+                },
+                {
+                  "name": "Larry Hunt",
+                  "text": "Composer who once fell in love with Maude; cannot be reached by telephone"
+                },
+                {
+                  "name": "Arturo",
+                  "text": "Italian musician; moved to tears by Henry's speech"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "Mara's older admirer; says nobody can believe a word of hers"
+                },
+                {
+                  "name": "Florrie and Hannah",
+                  "text": "Girls at the dance hall; Mara calls them her best friends"
+                },
+                {
+                  "name": "Nick",
+                  "text": "Greek manager of the dance hall; lets Mara leave early"
+                },
+                {
+                  "name": "Jerry",
+                  "text": "Former boxer who studies law; takes Mara to dinner"
+                },
+                {
+                  "name": "Lola",
+                  "text": "Mara's friend, whom Henry may meet at Ulric's; Mara says she keeps her part-black ancestry quiet"
+                },
+                {
+                  "name": "Dr Tao",
+                  "text": "Runs the Pagoda Tea Room, where Mara wants to meet Henry"
+                },
+                {
+                  "name": "Thomas Burke",
+                  "text": "Singer whose song at the theatre makes Henry jealous"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Tailor; borrows $50 for Henry from another tailor. He is the lender Henry never fails to pay back"
+                },
+                {
+                  "name": "The clerk",
+                  "text": "Works in Costigan's office; offers Henry money because Henry helped his cousin"
+                },
+                {
+                  "name": "Gerhardt Fuchs",
+                  "text": "Messenger who leads a magicians' association; gives Henry two tickets for a ball"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Two selves",
+                  "text": "The workaday self with a name and a job, and the real self, full of ideas, that may take its place"
+                },
+                {
+                  "name": "The believer",
+                  "text": "The one person whose complete faith a new writer needs; the narrator also says disciple"
+                },
+                {
+                  "name": "Protected",
+                  "text": "Sylvia's word for Henry: someone, usually a stranger, always helps him when all seems lost"
+                },
+                {
+                  "name": "Joy and sorrow",
+                  "text": "Others share sorrow easily, but joy makes them uncomfortable, so Henry is alone with it"
+                },
+                {
+                  "name": "Love without a claim",
+                  "text": "Henry's view on the balcony: the wrong is to let someone think they are the only one"
+                },
+                {
+                  "name": "Borrower and lender",
+                  "text": "The same man on different days; a kindness is repaid by kindness to others"
+                },
+                {
+                  "name": "Free Fantasia",
+                  "text": "A story Henry writes blindly, with no plan; Ulric admires it but cannot follow it"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The day after the missed theatre, some time after half past twelve; Henry is on a street in New York."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, the telegraph company man who wants to write, alone after a chat with Fuchs, a messenger who does magic."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to keep Mara, the dance-hall girl, and take her out of the hall. She must have money and will not say why."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mara needed $50 at once, so Henry got it through his father. She took it, promised to meet him the next day and ran off."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mara's $50",
+                  "text": "What does Mara need the money for, and for whom?"
+                },
+                {
+                  "name": "Mara's home",
+                  "text": "Does Mara really live in the house she calls home, and who are her family?"
+                },
+                {
+                  "name": "Henry's writing",
+                  "text": "Can Henry reveal himself on paper as freely as he talks?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch3",
