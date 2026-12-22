@@ -2728,7 +2728,252 @@
           "id": "ch11",
           "number": "11",
           "title": "Chapter 11",
-          "length": 4674
+          "length": 4674,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "No other woman can replace Mona, but in a dream Val gets back the heart that fear had shrunk."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "From despair to the dance hall",
+                  "text": "A comic letter about trees lifts Val's despair. In this lighter mood he goes dancing to forget, and sees the old pattern: it led to Mona, and to misery."
+                },
+                {
+                  "title": "Nobody replaces Mona",
+                  "text": "The country girl, an easy-going hostess, becomes his lover, but would soon bore him. In another hall he feels lonelier than ever, flees, and falls asleep in Central Park."
+                },
+                {
+                  "title": "The heart given back",
+                  "text": "In his dream his heart is gone: nothing hurts, but life means nothing. It had never broken; fear had shrunk it. The Angel revives it, and his fear goes."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Val keep Mona and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Val seeks work and is offered some",
+                    "Stasia plans to leave, with Val's help",
+                    "Mona's family contradicts her stories",
+                    "Mona and Stasia sail without Val"
+                  ]
+                }
+              ],
+              "key": "In a dream Val's shrunken heart is freed from fear"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Girl in yellow",
+                  "tag": "New"
+                },
+                {
+                  "name": "The country girl",
+                  "tag": "New"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "The Angel",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "The Angel"
+              ],
+              "scenes": [
+                {
+                  "text": "{The next day}, at [the office], Val finds a letter in the waste basket. A stranger begs for trees to be pruned. Val can laugh again, at himself too, and his despair lifts.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On Saturday}, Val seeks a few hours of forgetting at [Itchigumi], a dance hall. He dances close with a Cuban girl in yellow, until she pulls away, afraid for her dress.",
+                  "with": [
+                    "Val",
+                    "Girl in yellow"
+                  ]
+                },
+                {
+                  "text": "{On the third Saturday} he meets a country girl [there]. They become lovers, and she is easy company. But he would soon be bored, and no other woman can replace Mona.",
+                  "with": [
+                    "Val",
+                    "The country girl"
+                  ]
+                },
+                {
+                  "text": "{On a later Saturday}, in [another dance hall], all is perfect, yet Val has never felt lonelier. The love songs sicken him, and he flees.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{That afternoon}, his money gone, he lies on the grass in [Central Park]. A young woman sits down near him, lost in thought, and he falls asleep.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{In his dream} he moves without effort, and a being goes with him. He finds that he is covered in wounds, and faints. She bathes them.",
+                  "with": [
+                    "Val",
+                    "The Angel"
+                  ]
+                },
+                {
+                  "text": "{Still in the dream}, he finds a hole where his heart was, and sees that fear had shrunk it. The Angel breathes life into it and gives it back.",
+                  "with": [
+                    "Val",
+                    "The Angel"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After that} he rises and walks into [the world], which has not changed. He is no longer afraid, and calls on all to take heart. The text does not say that he wakes.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "A comic letter makes Val laugh at himself, so his despair lifts",
+                "To forget, he goes to a dance hall, in a mood like the one that led to Mona",
+                "The country girl is easy company, but only Mona's elusive kind can hold him",
+                "Another hall leaves him lonelier than ever, so he flees, and falls asleep in Central Park",
+                "In a dream he sees that fear shrank his heart; the Angel revives it, and his fear goes"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The day after his letter to Mona, Val, the narrator, finds another in the office waste basket. The Commissioner has thrown it away. In shaky handwriting a stranger begs, over and over, for the trees of Queens to be pruned, to give more light, air, beauty and safety. Val laughs, at himself too, and his fog of despair lifts.",
+                "On Saturday, in this lighter mood, he goes to Itchigumi, a dance hall near Times Square, for a few hours of forgetting. At the door he sees that in a similar mood he once climbed the stairs of another hall, and found Mona. To him the place is a market of desire, and most faces look empty. A young Cuban in yellow is warm to him. On the third Saturday he meets a country girl who asks only for a little drink. They become lovers. He knows that she would soon bore him. Mona's body changed with her moods, and no other will ever fully satisfy him.",
+                "In another hall all is perfect, but loneliness and nausea overcome him. He flees to Central Park, his money gone, and falls asleep on the grass. In a dream he runs and flies without effort, and speaks with animals, trees and rocks. He finds himself covered in wounds, and the Angel bathes them. Still in the dream, he finds that his heart is gone. He sees that it had never been broken: he had tried to protect it, and fear had shrunk it. Now nothing can hurt him, but life is empty. The Angel breathes on the heart and gives it back. He rises without fear, feels that he belongs in the world, death and corruption included, and calls on all to take heart. The text does not say that he wakes."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; seeks to forget in dance halls, and dreams that his heart is given back"
+                },
+                {
+                  "name": "The letter writer",
+                  "text": "Not named; writes at length to the Commissioner about the trees of Queens"
+                },
+                {
+                  "name": "The Commissioner",
+                  "text": "Only talked of; threw the letter away in disgust"
+                },
+                {
+                  "name": "The girl in yellow",
+                  "text": "Not named; Cuban, looks 18; dances with Val on his first Saturday at Itchigumi"
+                },
+                {
+                  "name": "The country girl",
+                  "text": "Not named; hostess who lives in a boarding house; goes with Val to films and cheap dance halls"
+                },
+                {
+                  "name": "The woman in the park",
+                  "text": "Not named; sits on a knoll near Val, unaware of him, before he falls asleep"
+                },
+                {
+                  "name": "The Angel",
+                  "text": "Only in the dream; Val also calls her his Comforter, the word he used of himself in Chapter 5"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; only remembered: in the old dance hall, and in the Bronx, where they lived with a doctor's family"
+                },
+                {
+                  "name": "The Greek at the ticket booth",
+                  "text": "Only remembered; took the money at the old dance hall, and told Val that Mona would come soon"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Itchigumi",
+                  "text": "A dance hall near Times Square, where men buy tickets to dance with hostesses"
+                },
+                {
+                  "name": "Two kinds of music",
+                  "text": "Dance-hall love songs sicken Val; the African records he once owned seem to him refreshing, pure and innocent"
+                },
+                {
+                  "name": "The elusive",
+                  "text": "What Val craves in a woman; the more he possesses Mona, the more he is possessed"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A Saturday afternoon, weeks after the letter about trees. Val fell asleep in Central Park and dreamed; the text does not say that he wakes."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, whom the Angel healed in his dream. Of Mona, his wife, there is no news."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val craves no woman but one like Mona. In the dream he no longer wants to escape the world, and longs to give his heart."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "In his dream Val saw that fear shrank his heart. The Angel revived it, so he lost his fear and told all to take heart."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The dream",
+                  "text": "Will Val's new courage last when he is awake?"
+                },
+                {
+                  "name": "Val and Mona",
+                  "text": "Will Mona come back to Val, for whom no other woman will do?"
+                },
+                {
+                  "name": "The book",
+                  "text": "Will Val write the book that he outlined for Mona?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch12",
