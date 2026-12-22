@@ -25,7 +25,7 @@ npm run dev
 
 The server is also on your local network, so you can open the app on your phone.
 
-The PDFs, the screen check and the icons use Playwright's Chromium. `npm install` installs Playwright,
+The PDFs, the screen check, the icons and the README's pictures use Playwright's Chromium. `npm install` installs Playwright,
 but not the browser. If a command finds no Chromium, run:
 
 ```bash
@@ -47,6 +47,7 @@ npx playwright install chromium
 | `npm run build:pdf` | Only the PDFs (after a build). For one book: `npm run build:pdf -- <id>` |
 | `npm run preview` | Serve the production build, service worker included |
 | `npm run build:icons` | Draw the app icon and write every icon file in `public/icons/` |
+| `npm run build:screenshots` | Make the README's pictures in `docs/images/`. For some of them: `npm run build:screenshots -- menu theme` |
 
 To build without PDFs:
 
@@ -137,6 +138,7 @@ scripts/
   build-pdfs.js        dist/ → dist/pdf/<book>.pdf with Chromium
   check-screens.js     every screen of every book at three sizes
   build-icons.js       one drawing → public/icons/ (SVG and PNG)
+  build-screenshots.js the README's pictures → docs/images/ (PNG and GIF)
 tests/                 unit tests (Vitest)
 .claude/skills/ghostreader-book/   the skill that writes the books
 ```
@@ -179,9 +181,16 @@ for t in fiction true-story ideas how-to; do for r in main chapter check; do pyt
 
 ### Update the README's pictures
 
-The pictures are in `docs/images/`. Take new ones when a screen in them changes. All show a
-360 × 660 window: the PNG files at double resolution, the GIF files at single resolution. `pdf.png` is
-pages 1, 6 and 7 of the Nexus PDF.
+The pictures are in `docs/images/`. `scripts/build-screenshots.js` makes them from the app. Make new ones when
+a screen in them changes. For example, after a change to the menu:
+
+```bash
+npm run build:screenshots -- menu theme reading
+```
+
+To add a picture, add an entry to `STILLS` (one screen) or `GIFS` (a series of actions) in the script. The
+`pdf` picture needs `npm run build` first, and `poppler-utils`. [CLAUDE.md](../CLAUDE.md) has the rules for
+the README and for when to update each document.
 
 ## Deploy
 
