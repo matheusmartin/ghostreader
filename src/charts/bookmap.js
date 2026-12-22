@@ -4,15 +4,25 @@
 
 import { h } from '../lib/dom.js';
 
+/** @import { Plan, PlanChapter } from '../model/plan.js' */
+
 /**
  * @typedef {object} BookMapOptions
  * @property {PlanChapter | null} [current]
  * @property {(ch: PlanChapter) => void} [onPick]
  */
 
-/** "05" → "5"; "P", "B", "A1" stay. */
-export const chipNumber = (n) => (/^\d+$/.test(n) ? String(Number(n)) : n);
+/**
+ * "05" → "5"; "P", "B", "A1" stay.
+ * @param {string} n
+ */
+const chipNumber = (n) => (/^\d+$/.test(n) ? String(Number(n)) : n);
 
+/**
+ * @param {Plan} plan
+ * @param {BookMapOptions} [opts={}]
+ * @returns {HTMLElement}
+ */
 export function bookMap(plan, opts = {}) {
   const all = plan.parts.flatMap((p) => p.chapters);
   const sized = all.length > 0 && all.every((c) => c.length !== undefined);
@@ -29,7 +39,7 @@ export function bookMap(plan, opts = {}) {
             const cls = `bm-chip${written ? '' : ' later'}${ch === opts.current ? ' key' : ''}`;
             const label = written ? `${ch.number} ${ch.title}` : `${ch.number}, not in this guide yet`;
             const chip = written && opts.onPick
-              ? h('button', { class: cls, type: 'button', 'aria-label': label, onclick: () => opts.onPick?.(ch) }, chipNumber(ch.number))
+              ? h('button', { class: cls, type: 'button', 'aria-label': label, onclick: () => opts.onPick(ch) }, chipNumber(ch.number))
               : h('span', { class: cls, 'aria-label': label, role: 'img' }, chipNumber(ch.number));
             if (sized) chip.style.flex = `0 1 ${((ch.length ?? 0) / longest) * 100}%`;
             return chip;

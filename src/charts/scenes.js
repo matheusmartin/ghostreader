@@ -16,11 +16,13 @@ import { smartQuotes } from '../lib/dom.js';
 import { tagPill } from './network.js';
 import { root, s, textWidth } from './svg.js';
 
+/** @import { ScenesScreen, ThreadsChart } from '../model/format.js' */
+
 const NAME_FS = 12;
 const TAG_FS = 7.5;
 
 /** Width at and above which the scene text goes into the chart, next to its band. */
-export const SCENE_TEXT_WIDTH = 560;
+const SCENE_TEXT_WIDTH = 560;
 
 const SCENE_FS = 12;
 const SCENE_LH = 16;
@@ -30,6 +32,7 @@ const BAND_H = 34;
 const NAME_GAP = 22;
 
 /** @typedef {[text: string, cls: '' | 'ta' | 'tb']} Run */
+
 /** @typedef {'in' | 'off' | 'gone'} LineState */
 
 /**
@@ -63,7 +66,11 @@ const NAME_GAP = 22;
  * @property {PersonLine[]} people
  */
 
-/** {when} (accent, bold) and [where] (bold) as runs of one sentence. */
+/**
+ * {when} (accent, bold) and [where] (bold) as runs of one sentence.
+ * @param {string} text
+ * @returns {Run[]}
+ */
 export function styledRuns(text) {
   return smartQuotes(text)
     .split(/(\{[^{}]+\}|\[[^[\]]+\])/)
@@ -71,7 +78,13 @@ export function styledRuns(text) {
     .map((m) => (m.startsWith('{') && m.endsWith('}') ? [m.slice(1, -1), 'ta'] : m.startsWith('[') && m.endsWith(']') ? [m.slice(1, -1), 'tb'] : [m, '']));
 }
 
-/** Wraps styled runs into lines no wider than `max`. Punctuation right after a run stays with it. */
+/**
+ * Wraps styled runs into lines no wider than `max`. Punctuation right after a run stays with it.
+ * @param {Run[]} runs
+ * @param {number} max
+ * @param {number} size
+ * @returns {Run[][]}
+ */
 export function wrapRuns(runs, max, size) {
   const words = [];
   let space = true;
@@ -119,7 +132,13 @@ export function wrapRuns(runs, max, size) {
 
 const tagW = (t) => (t ? textWidth(t.toUpperCase(), TAG_FS, true) + 14 : 0);
 
-/** The storyline layout, without the DOM (so it can be tested). */
+/**
+ * The storyline layout, without the DOM (so it can be tested).
+ * @param {ScenesScreen} c
+ * @param {number} width
+ * @param {boolean} [withText] Default: true from SCENE_TEXT_WIDTH up.
+ * @returns {SceneLayout}
+ */
 export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
   const W = width;
   const names = c.people.map((p) => p.name);
@@ -273,7 +292,11 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
  * @property {number} y1
  */
 
-/** The box of a name: `x` is its centre, `y` its baseline. */
+/**
+ * The box of a name: `x` is its centre, `y` its baseline.
+ * @param {{ x: number; y: number; w: number }} l
+ * @returns {LabelBox}
+ */
 export const labelBox = (l) => ({ x0: l.x - l.w / 2, y0: l.y - 10, x1: l.x + l.w / 2, y1: l.y + 3 });
 
 const overlap = (a, b, pad) => !(a.x1 + pad <= b.x0 || b.x1 + pad <= a.x0 || a.y1 + pad <= b.y0 || b.y1 + pad <= a.y0);
@@ -295,6 +318,12 @@ function lineSamples(points) {
   return out;
 }
 
+/**
+ * @param {ScenesScreen} c
+ * @param {number} width
+ * @param {boolean} [withText] Default: true from SCENE_TEXT_WIDTH up.
+ * @returns {SVGSVGElement}
+ */
 export function sceneChart(c, width, withText = width >= SCENE_TEXT_WIDTH) {
   const L = sceneLayout(c, width, withText);
   const parts = [];
@@ -344,6 +373,11 @@ export function sceneChart(c, width, withText = width >= SCENE_TEXT_WIDTH) {
 
 const r1 = (v) => Math.round(v * 10) / 10;
 
+/**
+ * @param {ThreadsChart} c
+ * @param {number} width
+ * @returns {SVGSVGElement}
+ */
 export function threadChart(c, width) {
   const W = width;
   const n = c.columns.length;

@@ -2,6 +2,7 @@
 // iPhone Safari has no Fullscreen API for pages (installed to the home screen, the app is
 // already full screen), and wake lock needs a secure context.
 
+/** @returns {boolean} */
 export function isInstalled() {
   return (
     matchMedia('(display-mode: standalone)').matches ||
@@ -11,15 +12,20 @@ export function isInstalled() {
   );
 }
 
+/** @returns {boolean} */
 export function canFullscreen() {
   return document.fullscreenEnabled === true && typeof document.documentElement.requestFullscreen === 'function';
 }
 
+/** @returns {boolean} */
 export function isFullscreen() {
   return document.fullscreenElement !== null && document.fullscreenElement !== undefined;
 }
 
-/** Call from a user gesture (tap or click), or the browser refuses. */
+/**
+ * Call from a user gesture (tap or click), or the browser refuses.
+ * @returns {Promise<void>}
+ */
 export async function enterFullscreen() {
   if (isInstalled() || isFullscreen() || !canFullscreen()) return;
   try {
@@ -29,12 +35,16 @@ export async function enterFullscreen() {
   }
 }
 
+/** @returns {Promise<void>} */
 export async function toggleFullscreen() {
   if (isFullscreen()) await document.exitFullscreen().catch(() => {});
   else if (canFullscreen()) await document.documentElement.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
 }
 
-/** Keeps the screen on while reading. Returns the function that lets it sleep again. */
+/**
+ * Keeps the screen on while reading. Returns the function that lets it sleep again.
+ * @returns {() => void}
+ */
 export function keepAwake() {
   if (!('wakeLock' in navigator)) return () => {};
   let lock = null;

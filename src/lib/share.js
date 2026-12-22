@@ -5,6 +5,11 @@
 
 /** @typedef {'shared' | 'copied' | 'cancelled' | 'failed'} ShareResult */
 
+/**
+ * @param {string} url
+ * @param {string} title
+ * @returns {Promise<ShareResult>}
+ */
 export async function shareLink(url, title) {
   if (typeof navigator.share === 'function') {
     try {
@@ -32,7 +37,7 @@ function copyWithSelection(text) {
   field.style.opacity = '0';
   document.body.append(field);
   field.select();
-  let ok = false;
+  let ok;
   try {
     ok = document.execCommand('copy');
   } catch {

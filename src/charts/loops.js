@@ -2,9 +2,16 @@
 
 import { clamp, inside, lines, overlaps, root, s, wrap } from './svg.js';
 
+/** @import { CycleChart, LayersChart } from '../model/format.js' */
+
 const TITLE_FS = 12;
 const NOTE_FS = 10.5;
 
+/**
+ * @param {CycleChart} c
+ * @param {number} width
+ * @returns {SVGSVGElement}
+ */
 export function cycle(c, width) {
   const W = width;
   const phone = width < 480;
@@ -82,6 +89,11 @@ export function cycle(c, width) {
   return root('cycle', W, H, label, arrows, nodes, middle);
 }
 
+/**
+ * @param {LayersChart} c
+ * @param {number} width
+ * @returns {SVGSVGElement}
+ */
 export function layers(c, width) {
   const W = width;
   const phone = width < 480;

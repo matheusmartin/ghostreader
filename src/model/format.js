@@ -1,6 +1,6 @@
 // The book format: what a content author (person or Claude) writes in src/books/<id>.json.
 // A book file holds the book's own content only: no reader highlights, notes or other personal data.
-// docs/content-format.md describes every field with examples.
+// docs/content-format.md describes every field with examples; model/validate.js checks a file.
 //
 // Hierarchy:  Book → Part → Chapter → Section (optional) → Screen
 //   Part     a part or volume of the book ("Part I · Human Networks"); a book without parts has one.
@@ -96,7 +96,8 @@ export const STYLES = ['map', 'recap', 'recall', 'layers'];
 
 /** @typedef {SummaryScreen | PointsScreen | StepsScreen | ListScreen | QuizScreen | TextScreen | ScenesScreen | ChartScreen | FigureScreen} Screen */
 
-/** @typedef {Screen['type']} ScreenType */
+/** Every screen `type`. */
+export const SCREEN_TYPES = ['summary', 'points', 'steps', 'list', 'quiz', 'text', 'scenes', 'chart', 'figure'];
 
 /**
  * The point first: In short, Thesis, Story so far, with an optional takeaway.
@@ -341,7 +342,9 @@ export const STYLES = ['map', 'recap', 'recall', 'layers'];
  */
 
 /** @typedef {MindmapChart | XYChart | BarsChart | CompareChart | FlowChart | TimelineChart | NetworkChart | ThreadsChart | CycleChart | MatrixChart | BranchesChart | LayersChart} ChartScreen */
-/** @typedef {ChartScreen['chart']} ChartKind */
+
+/** Every `chart` of a chart screen. */
+export const CHART_KINDS = ['bars', 'compare', 'flow', 'timeline', 'network', 'threads', 'cycle', 'matrix', 'branches', 'layers', 'mindmap', 'xy'];
 
 /**
  * A hand-made diagram as inline SVG, in the app's diagram language

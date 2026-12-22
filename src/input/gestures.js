@@ -35,7 +35,7 @@ export const SLOP = 10;
 export const COMMIT_DISTANCE = 0.22;
 /** …or is a flick: this fast (px/ms) and at least FLICK_MIN px long. */
 export const FLICK_VELOCITY = 0.45;
-export const FLICK_MIN = 24;
+const FLICK_MIN = 24;
 const TAP_TIME = 450;
 /**
  * A still touch this long (ms) is a long press. Phones use about 500 ms; a little more avoids
@@ -45,19 +45,36 @@ export const HOLD_TIME = 600;
 /** After a long press the finger lifts over whatever opened; ignore the click that follows (ms). */
 const CLICK_AFTER_HOLD = 700;
 
-/** The axis of a drag once the finger has left the slop circle, else null. */
+/**
+ * The axis of a drag once the finger has left the slop circle, else null.
+ * @param {number} dx
+ * @param {number} dy
+ * @param {number} [slop=SLOP]
+ * @returns {Axis | null}
+ */
 export function lockAxis(dx, dy, slop = SLOP) {
   if (Math.hypot(dx, dy) < slop) return null;
   return Math.abs(dx) > Math.abs(dy) ? 'x' : 'y';
 }
 
-/** Whether a released drag moves to the neighbour screen. */
+/**
+ * Whether a released drag moves to the neighbour screen.
+ * @param {number} delta
+ * @param {number} velocity
+ * @param {number} size
+ * @returns {boolean}
+ */
 export function shouldCommit(delta, velocity, size) {
   if (Math.abs(delta) >= size * COMMIT_DISTANCE) return true;
   // A flick counts only when it goes the same way as the drag.
   return Math.abs(velocity) >= FLICK_VELOCITY && Math.abs(delta) >= FLICK_MIN && Math.sign(velocity) === Math.sign(delta);
 }
 
+/**
+ * @param {HTMLElement} el
+ * @param {SwipeHandlers} h
+ * @returns {() => void}
+ */
 export function attachSwipe(el, h) {
   let id = null;
   let x0 = 0, y0 = 0, t0 = 0;
@@ -137,6 +154,8 @@ export function attachSwipe(el, h) {
  * screen (library, reader, PDF view) and over buttons and links. The touch is cancelled when the
  * finger moves past SLOP, a second finger comes down, the page scrolls or the browser takes the
  * touch (pointercancel). After a long press, the click that the lifted finger makes is ignored.
+ * @param {HoldHandlers} h
+ * @returns {() => void}
  */
 export function attachHold(h) {
   let id = null;
@@ -173,7 +192,7 @@ export function attachHold(h) {
     y0 = e.clientY;
     const target = e.target instanceof Element ? e.target : null;
     h.pressStart(x0, y0);
-    timer = window.setTimeout(() => {
+    timer = setTimeout(() => {
       timer = 0;
       held = true;
       h.pressEnd();
@@ -232,10 +251,10 @@ function swallowNextClick() {
   const swallow = (e) => {
     e.preventDefault();
     e.stopPropagation();
-    window.removeEventListener('click', swallow, opts);
+    removeEventListener('click', swallow, opts);
   };
-  window.addEventListener('click', swallow, opts);
-  window.setTimeout(() => window.removeEventListener('click', swallow, opts), CLICK_AFTER_HOLD);
+  addEventListener('click', swallow, opts);
+  setTimeout(() => removeEventListener('click', swallow, opts), CLICK_AFTER_HOLD);
 }
 
 /** Speed over the last ~100 ms of the drag. */

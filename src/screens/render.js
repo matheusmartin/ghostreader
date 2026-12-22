@@ -9,6 +9,11 @@ import { sceneChart } from '../charts/scenes.js';
 import { bookMap } from '../charts/bookmap.js';
 
 /**
+ * @import { Book, ScenesScreen, Screen } from '../model/format.js'
+ * @import { Plan, PlanScreen } from '../model/plan.js'
+ */
+
+/**
  * @typedef {object} ScreenContext
  * @property {Plan} plan
  * @property {(index: number) => void} jump Go to a screen of the plan.
@@ -29,7 +34,11 @@ export const STYLE_NAMES = {
   layers: 'Layers',
 };
 
-/** "Fiction · Recap · to Chapter 3": the book type, its style when set, and the limit. */
+/**
+ * "Fiction · Recap · to Chapter 3": the book type, its style when set, and the limit.
+ * @param {Book} b
+ * @returns {string}
+ */
 export function guideLabel(b) {
   return [TYPE_NAMES[b.type], b.style ? STYLE_NAMES[b.style] : '', b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
 }
@@ -39,6 +48,11 @@ const add = (el, ...kids) => append(el, kids);
 const label = (text, tag = 'h2') => h(tag, { class: 'label' }, text);
 const tag = (text, kind = '') => h('span', { class: `tag ${kind}`.trim() }, text);
 
+/**
+ * @param {PlanScreen} ps
+ * @param {ScreenContext} ctx
+ * @returns {HTMLElement}
+ */
 export function renderScreen(ps, ctx) {
   const c = ps.content;
   const body = h('div', { class: 'screen-body' });
@@ -123,7 +137,13 @@ function sceneList(body, v) {
   add(body, label('What happens'), sceneItems(v.source, v.from, v.to));
 }
 
-export function sceneItems(src, from, to) {
+/**
+ * @param {ScenesScreen} src
+ * @param {number} from
+ * @param {number} to
+ * @returns {HTMLElement}
+ */
+function sceneItems(src, from, to) {
   return h('ol', { class: 'scene-list', start: from + 1 },
     src.scenes.slice(from, to).map((sc, k) =>
       h('li', { class: `scene${sc.key ? ' key-scene' : ''}` },
@@ -137,7 +157,12 @@ export function sceneItems(src, from, to) {
 /** What the marks of the scene chart mean: on a phone (numbered bands) and in the PDF (scene text). */
 export const SCENE_CAPTION = 'Scenes from top to bottom. Lines meet when people share a scene · dotted: from a distance · faint: away';
 
-/** "Who is where": the scene chart of a scenes block. */
+/**
+ * "Who is where": the scene chart of a scenes block.
+ * @param {ScenesScreen} src
+ * @param {number} [width=PHONE_WIDTH]
+ * @returns {HTMLElement}
+ */
 export function sceneFigure(src, width = PHONE_WIDTH) {
   return h('div', { class: 'figure svg-figure' }, sceneChart(src, width));
 }
@@ -149,7 +174,12 @@ export function sceneFigure(src, width = PHONE_WIDTH) {
  * @property {number} [width] Design width of SVG charts: 340 on a phone, 640 in the PDF.
  */
 
-/** Renders one authored screen into `body`. The print view uses it for most blocks too. */
+/**
+ * Renders one authored screen into `body`. The print view uses it for most blocks too.
+ * @param {HTMLElement} body
+ * @param {Screen} s
+ * @param {BlockOptions} [opts={}]
+ */
 export function renderBlock(body, s, opts = {}) {
   const width = opts.width ?? PHONE_WIDTH;
   switch (s.type) {
@@ -255,6 +285,9 @@ export function renderBlock(body, s, opts = {}) {
       );
       break;
     }
+
+    default:
+      throw new Error(`No renderer for screen "${s.type}"`);
   }
 }
 
@@ -262,7 +295,10 @@ export function renderBlock(body, s, opts = {}) {
 
 const MIN_FIT = 0.72;
 
-/** Shrinks the type of a screen that is too full, down to 72 %. Run after the screen is in the page. */
+/**
+ * Shrinks the type of a screen that is too full, down to 72 %. Run after the screen is in the page.
+ * @param {HTMLElement} screen
+ */
 export function fitScreen(screen) {
   const body = screen.querySelector('.screen-body');
   if (!body) return;

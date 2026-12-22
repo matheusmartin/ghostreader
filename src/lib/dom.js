@@ -3,11 +3,15 @@
 
 /** @typedef {Node | string | number | null | undefined | false} Child */
 
-export function h(
-  tag,
-  attrs = null,
-  ...children
-) {
+/**
+ * Makes an element. A function attribute is an event listener (`onclick`); `true` sets an empty
+ * attribute; null, undefined and false leave it out.
+ * @param {string} tag
+ * @param {Record<string, string | number | boolean | null | undefined | Function> | null} [attrs=null]
+ * @param {...(Child | Child[])} children
+ * @returns {HTMLElement}
+ */
+export function h(tag, attrs = null, ...children) {
   const el = document.createElement(tag);
   for (const [k, v] of Object.entries(attrs ?? {})) {
     if (v === null || v === undefined || v === false) continue;
@@ -19,6 +23,10 @@ export function h(
   return el;
 }
 
+/**
+ * @param {Element} el
+ * @param {(Child | Child[])[]} children
+ */
 export function append(el, children) {
   for (const c of children.flat()) {
     if (c === null || c === undefined || c === false) continue;
@@ -27,9 +35,15 @@ export function append(el, children) {
 }
 
 const ESC = { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' };
-export const escapeHtml = (s) => s.replace(/[&<>"']/g, (c) => ESC[c]);
+const escapeHtml = (s) => s.replace(/[&<>"']/g, (c) => ESC[c]);
 
-/** Content text with typographic quotes and **bold** marks. */
+/**
+ * Content text with typographic quotes and **bold** marks.
+ * @param {string} text
+ * @param {'p' | 'span' | 'div'} [tag='span']
+ * @param {string} [className]
+ * @returns {HTMLElement}
+ */
 export function rich(text, tag = 'span', className) {
   const el = document.createElement(tag);
   if (className) el.className = className;
@@ -40,6 +54,10 @@ export function rich(text, tag = 'span', className) {
 /**
  * Scene text: {when} in the accent colour and bold, [where] in bold, and **bold**.
  * "{That night} Maude waits in [the kitchen]." The marks are part of the sentence.
+ * @param {string} text
+ * @param {'p' | 'span'} [tag='p']
+ * @param {string} [className]
+ * @returns {HTMLElement}
  */
 export function sceneText(text, tag = 'p', className) {
   const el = document.createElement(tag);
@@ -51,14 +69,15 @@ export function sceneText(text, tag = 'p', className) {
   return el;
 }
 
-/** Scene text without its marks, for screen readers and word counts. */
-export const plainScene = (text) => text.replace(/[{}[\]]|\*\*/g, '');
-
-/** Typographic quotes and apostrophes, as The Economist style sets them. */
+/**
+ * Typographic quotes and apostrophes, as The Economist style sets them.
+ * @param {string} s
+ * @returns {string}
+ */
 export function smartQuotes(s) {
   return s
-    .replace(/(^|[\s(\[{—–-])"/g, '$1“')
+    .replace(/(^|[\s([{—–-])"/g, '$1“')
     .replace(/"/g, '”')
-    .replace(/(^|[\s(\[{—–-])'/g, '$1‘')
+    .replace(/(^|[\s([{—–-])'/g, '$1‘')
     .replace(/'/g, '’');
 }

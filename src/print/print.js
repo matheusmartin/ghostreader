@@ -5,7 +5,7 @@
 //               marked only: "pdf" (detail the phone screens leave out), in a wider layout
 //   answers     the answers of every "Test yourself", by chapter
 //
-// scripts/build-pdfs.mjs opens #/print/<book> in Chromium and saves it as dist/pdf/<book>.pdf.
+// scripts/build-pdfs.js opens #/print/<book> in Chromium and saves it as dist/pdf/<book>.pdf.
 // In a browser, the toolbar's button opens the print dialog ("Save as PDF").
 
 import { h, rich } from '../lib/dom.js';
@@ -15,17 +15,26 @@ import { buildPlan, chapterBlocks, hasBlocks, threadList } from '../model/plan.j
 import { guideLabel, renderBlock, SCENE_CAPTION, sceneFigure } from '../screens/render.js';
 import { closeMenu, HOLD_HELP, useMenu } from '../ui/menu.js';
 
+/** @import { Book, QuizScreen } from '../model/format.js' */
+
 /**
  * @typedef {object} Answers
  * @property {string} chapter
  * @property {QuizScreen[]} quizzes
  */
 
+/**
+ * @param {HTMLElement} root
+ * @param {Book} book
+ * @param {{ back: () => void }} opts
+ * @returns {{ destroy: () => void }}
+ */
 export function renderPrint(root, book, opts) {
   const plan = buildPlan(book);
   const chapters = new Map();
   for (const part of book.parts) for (const ch of part.chapters) chapters.set(ch.id, ch);
 
+  /** @type {Answers[]} */
   const answers = [];
   const pages = [cover(book, printPlan(plan, chapters))];
   for (const part of plan.parts) {
@@ -186,7 +195,7 @@ function block(s, quizzes) {
         el.append(
           s.label ? h('span', { class: 'label' }, s.label) : '',
           h('div', { class: 'figure svg-figure' }, renderChart(s, PRINT_WIDTH)),
-          h('p', { class: 'cap' }, s.caption ?? DEFAULT_CAPTION.threads ?? ''),
+          h('p', { class: 'cap' }, s.caption ?? DEFAULT_CAPTION.threads),
         );
         if (list) renderBlock(el, list);
         break;

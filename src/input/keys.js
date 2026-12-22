@@ -11,12 +11,20 @@ const KEYS = {
   Escape: 'menu', Enter: 'menu',
 };
 
+/**
+ * @param {KeyboardEvent} e
+ * @returns {Move | null}
+ */
 export function moveForKey(e) {
   if (e.altKey || e.ctrlKey || e.metaKey) return null;
   if (e.key === ' ' && e.shiftKey) return 'prev';
   return KEYS[e.key] ?? null;
 }
 
+/**
+ * @param {(m: Move) => void} onMove
+ * @returns {() => void}
+ */
 export function attachKeys(onMove) {
   const key = (e) => {
     const t = e.target;
@@ -35,6 +43,9 @@ export function attachKeys(onMove) {
 /**
  * Mouse wheel and trackpad: one move per gesture. After a move, the wheel must stay still
  * for a moment before the next one, so trackpad momentum does not skip screens.
+ * @param {HTMLElement} el
+ * @param {(m: Move) => void} onMove
+ * @returns {() => void}
  */
 export function attachWheel(el, onMove) {
   let sumX = 0, sumY = 0;

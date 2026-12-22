@@ -17,17 +17,17 @@ import { moveForKey } from '../input/keys.js';
 import { applyUpdate, installPrompt, onUpdateReady } from '../pwa.js';
 import { schemePicker } from './scheme-picker.js';
 
-/** @typedef {HTMLElement | null} Part */
+/** @typedef {HTMLElement | null} MenuPart */
 
 /**
  * @typedef {object} MenuPage
  * @property {string} label
  * @property {string} title
  * @property {string} [sub]
- * @property {() => Part[]} [actions]
+ * @property {() => MenuPart[]} [actions]
  *   Each part is built when the menu opens, so it shows the state at that time.
- * @property {() => Part[]} [top]
- * @property {() => Part[]} [bottom]
+ * @property {() => MenuPart[]} [top]
+ * @property {() => MenuPart[]} [bottom]
  * @property {boolean} [theme] False: no theme picker.
  * @property {[string, string][]} [help] Gesture → what it does.
  * @property {() => void} [closed] The menu closed.
@@ -110,7 +110,11 @@ export function startMenu() {
   installPrompt.subscribe(refreshActions);
 }
 
-/** Gives this screen's part of the menu. Returns the function that takes it back (and closes the menu). */
+/**
+ * Gives this screen's part of the menu. Returns the function that takes it back (and closes the menu).
+ * @param {MenuPage} p
+ * @returns {() => void}
+ */
 export function useMenu(p) {
   closeMenu();
   page = p;
@@ -121,6 +125,7 @@ export function useMenu(p) {
   };
 }
 
+/** @returns {boolean} */
 export function isMenuOpen() {
   return el !== null && !el.hidden;
 }
@@ -146,7 +151,7 @@ export function closeMenu() {
   page.closed?.();
 }
 
-export function toggleMenu() {
+function toggleMenu() {
   if (isMenuOpen()) closeMenu();
   else openMenu();
 }

@@ -4,7 +4,9 @@
 // groups them. The other types are one file, with no styles.
 
 import { validateBook } from '../model/validate.js';
-import { STYLES } from '../model/types.js';
+import { STYLES } from '../model/format.js';
+
+/** @import { Book, Style } from '../model/format.js' */
 
 const files = import.meta.glob('../books/*.json', { import: 'default' });
 
@@ -15,10 +17,15 @@ const loaders = new Map(Object.entries(files).map(([path, load]) => [idOf(path),
 
 const cache = new Map();
 
-export function bookIds() {
+/** @returns {string[]} */
+function bookIds() {
   return [...loaders.keys()].sort();
 }
 
+/**
+ * @param {string} id
+ * @returns {Promise<LoadedBook | null>}
+ */
 export function loadBook(id) {
   const load = loaders.get(id);
   if (!load) return Promise.resolve(null);
@@ -38,6 +45,7 @@ export function loadBook(id) {
   return p;
 }
 
+/** @returns {Promise<LoadedBook[]>} */
 export async function loadAllBooks() {
   const all = await Promise.all(bookIds().map(loadBook));
   return all.filter((b) => b !== null);
@@ -51,6 +59,10 @@ export async function loadAllBooks() {
  * @property {LoadedBook} [broken] A file that did not validate: shown as its own broken tile.
  */
 
+/**
+ * @param {LoadedBook[]} books
+ * @returns {GuideEntry[]}
+ */
 export function groupGuides(books) {
   const entries = new Map();
   for (const b of books) {
@@ -66,14 +78,23 @@ export function groupGuides(books) {
   return [...entries.values()];
 }
 
-/** The file of the same guide in another style, if there is one. */
+/**
+ * The file of the same guide in another style, if there is one.
+ * @param {Book} book
+ * @param {Style} style
+ * @returns {string | null}
+ */
 export function siblingId(book, style) {
   if (!book.guide) return null;
   const id = `${book.guide}-${style}`;
   return loaders.has(id) ? id : null;
 }
 
-/** The styles a book's guide has, in the standard order. */
+/**
+ * The styles a book's guide has, in the standard order.
+ * @param {Book} book
+ * @returns {Style[]}
+ */
 export function guideStyles(book) {
   return book.guide ? STYLES.filter((s) => loaders.has(`${book.guide}-${s}`)) : [];
 }
@@ -82,6 +103,8 @@ export function guideStyles(book) {
  * The file to open for an id in a link. A guide with styles: a link that names the guide itself
  * opens its Map file. The other types have no styles: a link to one of its old style files
  * ("nexus-summary-recap") opens the book.
+ * @param {string} id
+ * @returns {string | null}
  */
 export function resolveBookId(id) {
   if (loaders.has(id)) return id;

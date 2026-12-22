@@ -5,6 +5,8 @@
 import { h } from '../lib/dom.js';
 import { STYLE_NAMES } from '../screens/render.js';
 
+/** @import { Style } from '../model/format.js' */
+
 /** What each style does, in one line. */
 export const STYLE_HINTS = {
   map: 'Diagrams first: each idea as a chart',
@@ -13,6 +15,12 @@ export const STYLE_HINTS = {
   layers: 'One line, three points, then the detail',
 };
 
+/**
+ * @param {Style[]} styles
+ * @param {Style} current
+ * @param {(s: Style) => void} pick
+ * @returns {HTMLElement}
+ */
 export function stylePicker(styles, current, pick) {
   const hint = h('p', { class: 'style-hint' });
   const buttons = styles.map((s) =>

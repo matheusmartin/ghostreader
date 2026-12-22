@@ -57,18 +57,25 @@ export const SCHEMES = [
   { id: 'zenburnesque', name: 'Zenburnesque' },
 ];
 
-/** @typedef {(typeof SCHEMES)[number]['id']} SchemeChoice */
-/** @typedef {Exclude<SchemeChoice, 'auto'>} Scheme */
+/** @typedef {string} SchemeChoice The id of an entry of SCHEMES: a theme, or 'auto'. */
+
+let current = 'auto';
 
 const KEY = 'ghostreader:scheme';
 const IDS = SCHEMES.map((s) => s.id);
 const darkQuery = () => matchMedia('(prefers-color-scheme: dark)');
 
+/**
+ * @param {SchemeChoice} choice
+ * @param {boolean} deviceDark
+ * @returns {string} The id of a theme, never 'auto'.
+ */
 export function resolveScheme(choice, deviceDark) {
   if (choice === 'auto') return deviceDark ? 'dusk' : 'paper';
   return choice;
 }
 
+/** @returns {SchemeChoice} */
 export function getSchemeChoice() {
   try {
     const v = localStorage.getItem(KEY);
@@ -78,6 +85,7 @@ export function getSchemeChoice() {
   }
 }
 
+/** @param {SchemeChoice} choice */
 export function setSchemeChoice(choice) {
   try {
     localStorage.setItem(KEY, choice);
@@ -88,9 +96,7 @@ export function setSchemeChoice(choice) {
   applyScheme();
 }
 
-let current = 'auto';
-
-export function applyScheme() {
+function applyScheme() {
   const root = document.documentElement;
   root.dataset.scheme = resolveScheme(current, darkQuery().matches);
   // Browser and system bars take the theme's page colour.

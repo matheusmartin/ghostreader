@@ -4,6 +4,10 @@
 
 const PREFIX = 'ghostreader:';
 
+/**
+ * @param {string} name
+ * @returns {boolean}
+ */
 export function getFlag(name) {
   try {
     return localStorage.getItem(PREFIX + name) === '1';
@@ -12,6 +16,7 @@ export function getFlag(name) {
   }
 }
 
+/** @param {string} name */
 export function setFlag(name) {
   try {
     localStorage.setItem(PREFIX + name, '1');
@@ -20,6 +25,10 @@ export function setFlag(name) {
   }
 }
 
+/**
+ * @param {string} name
+ * @returns {string | null}
+ */
 export function getSetting(name) {
   try {
     return localStorage.getItem(PREFIX + name);
@@ -28,6 +37,10 @@ export function getSetting(name) {
   }
 }
 
+/**
+ * @param {string} name
+ * @param {string} value
+ */
 export function setSetting(name, value) {
   try {
     localStorage.setItem(PREFIX + name, value);

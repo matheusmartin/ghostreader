@@ -62,7 +62,7 @@ const svg = (body, comment = '') =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">\n${comment}  ${body}\n</svg>\n`;
 
 const ICON = svg(tile(112) + chips(),
-  '  <!-- A book map: one row per part, one chip per chapter. Made by scripts/build-icons.mjs. -->\n');
+  '  <!-- A book map: one row per part, one chip per chapter. Made by scripts/build-icons.js. -->\n');
 const FULL = svg(tile(0) + chips());
 const MASKABLE = svg(tile(0) + chips({ scale: 0.9 }));
 const MONO = svg(chips({ mono: true, scale: 0.9 }));

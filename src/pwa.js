@@ -4,6 +4,7 @@
 
 import { registerSW } from 'virtual:pwa-register';
 
+/** A value that tells its subscribers when it changes. */
 function signal() {
   let value = null;
   const listeners = new Set();
@@ -34,12 +35,7 @@ export function applyUpdate() {
   void updater.get()?.(true);
 }
 
-/**
- * @typedef {object} BeforeInstallPromptEvent
- * @property {() => Promise<void>} prompt
- * @property {Promise<{ outcome: 'accepted' | 'dismissed' }>} userChoice
- */
-
+/** The browser's `beforeinstallprompt` event, kept until the reader taps "Install app". */
 const deferred = signal();
 
 export const installPrompt = {

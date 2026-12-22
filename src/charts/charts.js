@@ -10,11 +10,16 @@ import { mindmap, xy } from './maps.js';
 import { network } from './network.js';
 import { threadChart } from './scenes.js';
 
+/** @import { ChartScreen } from '../model/format.js' */
+
 export const PHONE_WIDTH = 340;
 export const PRINT_WIDTH = 640;
 
 const SVG_KINDS = ['network', 'threads', 'cycle', 'layers', 'mindmap', 'xy'];
-/** SVG charts take the free height of a screen and keep their proportions. */
+/**
+ * SVG charts take the free height of a screen and keep their proportions.
+ * @param {string} kind A chart kind (CHART_KINDS in model/format.js).
+ */
 export const isSvgChart = (kind) => SVG_KINDS.includes(kind);
 
 /** Caption used when the author gives none: data charts say what their marks mean. */
@@ -22,6 +27,11 @@ export const DEFAULT_CAPTION = {
   threads: 'Small dot: the thread appears · large dot: a major development',
 };
 
+/**
+ * @param {ChartScreen} c
+ * @param {number} [width=PHONE_WIDTH]
+ * @returns {Element}
+ */
 export function renderChart(c, width = PHONE_WIDTH) {
   switch (c.chart) {
     case 'bars': return bars(c);
@@ -36,6 +46,7 @@ export function renderChart(c, width = PHONE_WIDTH) {
     case 'layers': return layers(c, width);
     case 'mindmap': return mindmap(c, width);
     case 'xy': return xy(c, width);
+    default: throw new Error(`No renderer for chart "${c.chart}"`);
   }
 }
 

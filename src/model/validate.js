@@ -1,8 +1,10 @@
-// Checks a book file against the format in types.js. Returns every problem found, with its path,
+// Checks a book file against the format in format.js. Returns every problem found, with its path,
 // so an author can fix a whole file in one pass. `npm run validate` runs it on every bundled book,
 // together with the content checks of lint.js.
 
-import { BOOK_TYPES, STYLES } from './types.js';
+import { BOOK_TYPES, CHART_KINDS, SCREEN_TYPES, STYLES } from './format.js';
+
+/** @import { Book } from './format.js' */
 
 /**
  * @typedef {object} ValidationResult
@@ -10,11 +12,13 @@ import { BOOK_TYPES, STYLES } from './types.js';
  * @property {string[]} errors
  */
 
-export const SCREEN_TYPES = ['summary', 'points', 'steps', 'list', 'quiz', 'text', 'scenes', 'chart', 'figure'];
-export const CHART_KINDS = ['bars', 'compare', 'flow', 'timeline', 'network', 'threads', 'cycle', 'matrix', 'branches', 'layers', 'mindmap', 'xy'];
 const ID = /^[a-z0-9][a-z0-9-]*$/i;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
+/**
+ * @param {unknown} raw
+ * @returns {ValidationResult}
+ */
 export function validateBook(raw) {
   const errors = [];
   const err = (path, msg) => errors.push(path ? `${path}: ${msg}` : msg);
@@ -244,6 +248,8 @@ export function validateBook(raw) {
         }, 0);
         break;
       }
+      default:
+        throw new Error(`No format check for chart "${s.chart}"`);
     }
   };
 
@@ -331,6 +337,8 @@ export function validateBook(raw) {
         str(s, 'caption', p, false);
         chart(s, p);
         break;
+      default:
+        throw new Error(`No format check for screen "${s.type}"`);
     }
   };
 

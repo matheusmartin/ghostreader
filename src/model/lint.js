@@ -18,14 +18,13 @@
 //
 // `npm run validate` fails on any problem in a bundled book.
 
+/** @import { Book } from './format.js' */
+
 /** Numbers of the overview chapters earlier skill versions added (Where you stopped, The book in
  * one page, Key concepts, Who's who, Story threads, map). A guide has only the book's chapters. */
 const GUIDE_MADE = new Set(['S', 'B', 'K', 'W', 'T', 'M']);
 
-/**
- * [app, pdf] limits.
- * @typedef {readonly [number, number]} Lim
- */
+/** Most words or items: one number, or [on a phone screen, in a PDF-only block]. */
 const L = {
   label: 5,
   caption: 16,
@@ -54,10 +53,10 @@ const NAME_CHARS = 22;
 
 /** The resume screens at the end of every written chapter of a guide (skill: references/styles.md).
  * "Where it stands" has these four parts, in this order. */
-export const WHERE_IT_STANDS = 'Where it stands';
-export const STILL_OPEN = 'Still open';
+const WHERE_IT_STANDS = 'Where it stands';
+const STILL_OPEN = 'Still open';
 const STORY_STANDS = ['When and where', 'Who is there', 'What they want', 'What just happened'];
-export const STANDS_TITLES = {
+const STANDS_TITLES = {
   fiction: STORY_STANDS,
   'true-story': STORY_STANDS,
   ideas: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
@@ -65,7 +64,7 @@ export const STANDS_TITLES = {
 };
 const STILL_OPEN_ROWS = 3;
 /** The sections of every True story, Ideas and How-to chapter, in this order (skill: references/guides.md). */
-export const FIVE_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'];
+const FIVE_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'];
 const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
 /** "and then", or a sentence or item that starts with "Then": order without a cause. */
 const THEN = /\band then\b|(?:^|[.!?;:]\s+)then\b/i;
@@ -92,6 +91,10 @@ const NOT_PROSE = new Set(['type', 'chart', 'only', 'style', 'tag', 'svg', 'from
 
 const words = (s) => s.replace(/[{}[\]*]/g, '').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 
+/**
+ * @param {Book} book
+ * @returns {string[]}
+ */
 export function lintBook(book) {
   const out = [];
   const say = (path, msg) => out.push(path ? `${path}: ${msg}` : msg);
@@ -180,9 +183,9 @@ export function lintBook(book) {
     const titles = STANDS_TITLES[book.type];
     const n = screens.length;
     const last = screens[n - 1];
-    const open = 'label' in last && last.label === STILL_OPEN ? last : undefined;
+    const open = last.label === STILL_OPEN ? last : undefined;
     const stands = screens[open ? n - 2 : n - 1];
-    if (!stands || !('label' in stands) || stands.label !== WHERE_IT_STANDS) {
+    if (stands?.label !== WHERE_IT_STANDS) {
       say(cp, `the last screens must be "${WHERE_IT_STANDS}" (points: ${titles.map((t) => `"${t}"`).join(', ')}), then optionally "${STILL_OPEN}"`);
     } else if (stands.type !== 'points' || stands.only) {
       say(cp, `"${WHERE_IT_STANDS}" must be a points screen in both the app and the PDF (no "only")`);
@@ -195,7 +198,7 @@ export function lintBook(book) {
       else if (open.rows.length < 1 || open.rows.length > STILL_OPEN_ROWS) say(cp, `"${STILL_OPEN}" needs 1–${STILL_OPEN_ROWS} rows (has ${open.rows.length})`);
     }
     screens.forEach((s, i) => {
-      if (i < n - 2 && 'label' in s && (s.label === WHERE_IT_STANDS || s.label === STILL_OPEN)) say(cp, `"${s.label}" must be at the end of the chapter`);
+      if (i < n - 2 && (s.label === WHERE_IT_STANDS || s.label === STILL_OPEN)) say(cp, `"${s.label}" must be at the end of the chapter`);
     });
   }
 
@@ -225,8 +228,8 @@ export function lintBook(book) {
   function screen(s, p, target) {
     const t = target === 'app' ? 0 : 1;
     const max = (l) => l[t];
-    if ('label' in s && typeof s.label === 'string') lab(p, 'label', s.label);
-    if ('caption' in s && typeof s.caption === 'string') limit(p, 'caption', s.caption, L.caption);
+    lab(p, 'label', s.label);
+    limit(p, 'caption', s.caption, L.caption);
     switch (s.type) {
       case 'summary':
         limit(p, 'text', s.text, max(L.summary));
@@ -362,8 +365,12 @@ export function lintBook(book) {
             count(p, 'arrows', s.arrows?.length ?? 0, max(L.xyArrows));
             s.arrows?.forEach((a, i) => limit(`${p}.arrows[${i}]`, 'label', a.label, max(L.xyArrow)));
             break;
+          default:
+            throw new Error(`No limits for chart "${s.chart}"`);
         }
         break;
+      default:
+        throw new Error(`No limits for screen "${s.type}"`);
     }
   }
 

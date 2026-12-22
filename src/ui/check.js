@@ -1,10 +1,12 @@
 // #/check/<book>: renders every screen of a book at this window's size, fits it, and reports the
 // screens that are still too full, SVG charts drawn too small to read, charts whose layout has
-// overlapping labels, and HTML chart parts whose text does not fit their box. scripts/check-screens.mjs
+// overlapping labels, and HTML chart parts whose text does not fit their box. scripts/check-screens.js
 // opens it at several phone sizes and prints the report.
 
 import { h } from '../lib/dom.js';
 import { fitScreen, renderScreen } from '../screens/render.js';
+
+/** @import { Plan } from '../model/plan.js' */
 
 /**
  * @typedef {object} CheckResult
@@ -27,8 +29,10 @@ const CHART_PARTS = '.figure, .bookmap';
  * HTML elements in the charts of `screen` whose content is wider than their box (scrollWidth >
  * clientWidth), with text in them. Only the innermost such element is given, because its overflow
  * also makes its parents overflow. 1 px is allowed for sub-pixel rounding, as in fitScreen.
+ * @param {HTMLElement} screen
+ * @returns {string[]}
  */
-export function clippedChartText(screen) {
+function clippedChartText(screen) {
   const over = [...screen.querySelectorAll(CHART_PARTS)]
     .flatMap((chart) => [chart, ...chart.querySelectorAll('*')])
     .filter((el) => el instanceof HTMLElement)
@@ -42,11 +46,17 @@ export function clippedChartText(screen) {
     });
 }
 
+/**
+ * @param {HTMLElement} root
+ * @param {Plan} plan
+ * @returns {{ destroy: () => void }}
+ */
 export function renderCheck(root, plan) {
   const stage = h('main', { class: 'stage' });
   const el = h('div', { class: 'reader' }, stage);
   root.append(el);
   const ctx = { plan, jump: () => {}, exit: () => {} };
+  /** @type {CheckResult[]} */
   const results = [];
   for (const ps of plan.screens) {
     const screen = renderScreen(ps, ctx);

@@ -38,7 +38,6 @@ describe('long press (the menu, on every screen)', () => {
     win = new EventTarget();
     vi.stubGlobal('addEventListener', win.addEventListener.bind(win));
     vi.stubGlobal('removeEventListener', win.removeEventListener.bind(win));
-    vi.stubGlobal('window', { setTimeout, clearTimeout, addEventListener: win.addEventListener.bind(win), removeEventListener: win.removeEventListener.bind(win) });
     vi.stubGlobal('Element', class {});
     calls = [];
     enabled = true;

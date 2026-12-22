@@ -4,6 +4,11 @@
 
 import { clamp, lines, overlaps, root, s, textWidth, wrap } from './svg.js';
 
+/**
+ * @import { Box } from './svg.js'
+ * @import { MindmapChart, XYChart } from '../model/format.js'
+ */
+
 const TITLE_FS = 12;
 const LEAF_FS = 11;
 const NOTE_FS = 10;
@@ -24,6 +29,9 @@ const NOTE_FS = 10;
 /**
  * The topic in the middle; concepts on either side in boxes, linked to it; the book's examples
  * hang under their concept, unboxed, on a dotted rule (concepts are boxed, examples are not).
+ * @param {MindmapChart} c
+ * @param {number} width
+ * @returns {SVGSVGElement}
  */
 export function mindmap(c, width) {
   const W = width;
@@ -33,6 +41,7 @@ export function mindmap(c, width) {
   const colW = (W - centreW - 2 * gap) / 2;
   const inner = colW - 14;
 
+  /** @type {Branch[]} */
   const branches = c.branches.map((b) => {
     const title = wrap(b.title, inner, TITLE_FS, true).slice(0, 3);
     const note = b.note ? wrap(b.note, inner, NOTE_FS).slice(0, 2) : [];
@@ -116,6 +125,9 @@ export function mindmap(c, width) {
  * the positions are 0–4 on the book's own scale (none, little, some, much, most); in "data" mode
  * they are the book's numbers and the axes show their range. One `key` item in the accent colour;
  * `arrows` show a move from one item to another (a change the book describes).
+ * @param {XYChart} c
+ * @param {number} width
+ * @returns {SVGSVGElement}
  */
 export function xy(c, width) {
   const W = width;
@@ -270,7 +282,6 @@ export function xy(c, width) {
       }
       if (!best || score < best.score) best = { d: `M ${sx} ${sy} Q ${cx} ${cy} ${ex} ${ey}`, lx: mx, ly: my - 4, score };
     }
-    if (!best) continue;
     if (best.score > 0) overlap++;
     moves.push(s('path', { class: 'ara', d: best.d }));
     if (a.label) moves.push(s('text', { class: 't4 c', x: best.lx, y: best.ly }, a.label));

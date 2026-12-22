@@ -5,7 +5,7 @@
 import { h } from '../lib/dom.js';
 import { groupGuides, loadAllBooks } from '../data/books.js';
 import { getSetting, setSetting } from '../lib/storage.js';
-import { STYLES } from '../model/types.js';
+import { STYLES } from '../model/format.js';
 import { TYPE_NAMES, STYLE_NAMES } from '../screens/render.js';
 import { pdfLink } from '../lib/pdf.js';
 import { onUpdateReady } from '../pwa.js';
@@ -17,6 +17,11 @@ import { STYLE_HINTS, stylePicker } from './style-picker.js';
  * @property {(bookId: string) => void} open
  */
 
+/**
+ * @param {HTMLElement} root
+ * @param {LibraryOptions} opts
+ * @returns {{ destroy: () => void }}
+ */
 export function renderLibrary(root, opts) {
   const grid = h('div', { class: 'lib-grid', 'aria-busy': 'true' });
   // The one pointer to the menu. When a new version waits, it says so: the update is in the menu.

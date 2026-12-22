@@ -8,8 +8,10 @@
 
 import { clamp, edgePoint, overlaps, outOf, root, s, textWidth } from './svg.js';
 
+/** @import { NetworkChart } from '../model/format.js' */
+
 /**
- * @typedef {object} Node
+ * @typedef {object} NetworkNode
  * @property {string} name
  * @property {string} [note]
  * @property {string} [tag]
@@ -27,6 +29,11 @@ const FS = 12;
 const TAG_FS = 7.5;
 const LABEL_FS = 10.5;
 
+/**
+ * @param {NetworkChart} c
+ * @param {number} width
+ * @returns {SVGSVGElement}
+ */
 export function network(c, width) {
   const phone = width < 480;
   const W = width;
@@ -36,6 +43,7 @@ export function network(c, width) {
   const noteH = 12;
 
   const tagW = (t) => (t ? textWidth(t.toUpperCase(), TAG_FS, true) + 10 : 0);
+  /** @returns {NetworkNode} */
   const mk = (name, centre, key, note, tag) => {
     const fs = centre ? 14 : FS;
     const w = Math.min(W * 0.46, textWidth(name, fs, true) + 22 + (tag ? tagW(tag) + 4 : 0));
@@ -124,7 +132,7 @@ export function network(c, width) {
   for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) if (overlaps(box(all[i]), box(all[j]), 2)) overlap++;
 
   // Links.
-    const links = [];
+  const links = [];
   for (const l of c.links) {
     const a = byName.get(l.from);
     const b = byName.get(l.to);
@@ -213,7 +221,13 @@ export function network(c, width) {
   return el;
 }
 
-/** The small dark "NEW" pill after a name. */
+/**
+ * The small dark "NEW" pill after a name.
+ * @param {string} tag
+ * @param {number} x
+ * @param {number} yMid
+ * @returns {SVGGElement}
+ */
 export function tagPill(tag, x, yMid) {
   const t = tag.toUpperCase();
   const w = textWidth(t, TAG_FS, true) + 10;

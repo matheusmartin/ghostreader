@@ -2,8 +2,8 @@
 // Builds one A4 PDF per book: dist/pdf/<book>.pdf. Run after `vite build` (npm run build does).
 // It serves dist/, opens #/print/<book> in Chromium (Playwright) and saves each page as a PDF.
 //
-//   node scripts/build-pdfs.mjs            every book in src/books
-//   node scripts/build-pdfs.mjs nexus-summary
+//   node scripts/build-pdfs.js            every book in src/books
+//   node scripts/build-pdfs.js nexus-summary
 //   SKIP_PDF=1 npm run build               build the app without PDFs (no Chromium needed)
 //
 // Exit codes: 0 = done, 1 = a book failed, 2 = setup error (no dist/, no Chromium).

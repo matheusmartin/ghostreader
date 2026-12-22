@@ -13,12 +13,22 @@ import { closeMenu, HOLD_HELP } from './menu.js';
 import { stylePicker } from './style-picker.js';
 
 /**
+ * @import { Plan, PlanScreen } from '../model/plan.js'
+ * @import { MenuPage } from './menu.js'
+ */
+
+/**
  * @typedef {object} BookMenuActions
  * @property {() => PlanScreen} at The screen the reader shows now.
  * @property {(index: number) => void} jump
  * @property {() => void} library
  */
 
+/**
+ * @param {Plan} plan
+ * @param {BookMenuActions} actions
+ * @returns {MenuPage}
+ */
 export function bookMenu(plan, actions) {
   const b = plan.book;
   let shareTimer = 0;
@@ -35,7 +45,7 @@ export function bookMenu(plan, actions) {
     const flash = (text) => {
       button.textContent = text;
       clearTimeout(shareTimer);
-      shareTimer = window.setTimeout(() => { button.textContent = label; }, 2400);
+      shareTimer = setTimeout(() => { button.textContent = label; }, 2400);
     };
     button.addEventListener('click', async () => {
       const ch = actions.at().chapter;

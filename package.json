@@ -4,17 +4,24 @@
   "version": "0.3.0",
   "description": "Progressive web app that helps you read a book with charts, infographics and summaries.",
   "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build && node scripts/build-pdfs.mjs",
-    "build:pdf": "node scripts/build-pdfs.mjs",
-    "build:icons": "node scripts/build-icons.mjs",
-    "check:screens": "node scripts/check-screens.mjs",
+    "build": "npm run check && vite build && node scripts/build-pdfs.js",
+    "build:pdf": "node scripts/build-pdfs.js",
+    "build:icons": "node scripts/build-icons.js",
+    "check:screens": "node scripts/check-screens.js",
     "preview": "vite preview --host",
+    "check": "eslint .",
     "test": "vitest run",
     "validate": "vitest run tests/books.test.js"
   },
   "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.17.0",
+    "globals": "17.15.1",
     "playwright": "1.63.0",
     "vite": "8.3.5",
     "vite-plugin-pwa": "2.0.0",

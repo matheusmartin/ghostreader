@@ -3,6 +3,7 @@
 import { h } from '../lib/dom.js';
 import { SCHEMES, getSchemeChoice, setSchemeChoice } from '../lib/scheme.js';
 
+/** @returns {HTMLElement} */
 export function schemePicker() {
   const buttons = new Map();
   const sync = () => {

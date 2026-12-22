@@ -3,6 +3,10 @@
 
 const DROP = new Set(['script', 'foreignobject', 'iframe', 'object', 'embed', 'style', 'link', 'image', 'audio', 'video', 'animate', 'animatemotion', 'animatetransform', 'set', 'a']);
 
+/**
+ * @param {string} source
+ * @returns {SVGSVGElement | null}
+ */
 export function sanitizeSvg(source) {
   const doc = new DOMParser().parseFromString(source, 'image/svg+xml');
   const svg = doc.documentElement;

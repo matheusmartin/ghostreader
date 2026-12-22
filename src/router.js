@@ -3,10 +3,14 @@
 //   #/read/<book>               a book, at its cover
 //   #/read/<book>/<chapter>/<n> a book, at screen n of a chapter (n starts at 1)
 //   #/print/<book>              the book on A4 pages: the PDF
-//   #/check/<book>              every screen of a book, fitted at this window's size (scripts/check-screens.mjs)
+//   #/check/<book>              every screen of a book, fitted at this window's size (scripts/check-screens.js)
 
 /** @typedef {{ name: 'library' } | { name: 'read'; bookId: string; chapterId?: string; n?: number } | { name: 'print'; bookId: string } | { name: 'check'; bookId: string }} Route */
 
+/**
+ * @param {string} hash
+ * @returns {Route}
+ */
 export function parseRoute(hash) {
   const parts = hash.replace(/^#\/?/, '').split('/').filter(Boolean).map(decodeURIComponent);
   if (parts[0] === 'read' && parts[1]) {
@@ -22,8 +26,15 @@ export function parseRoute(hash) {
   return { name: 'library' };
 }
 
+/** @param {string} bookId */
 export const printHash = (bookId) => `#/print/${encodeURIComponent(bookId)}`;
 
+/**
+ * @param {string} bookId
+ * @param {string} [chapterId]
+ * @param {number} [n]
+ * @returns {string}
+ */
 export function readHash(bookId, chapterId, n) {
   const base = `#/read/${encodeURIComponent(bookId)}`;
   if (chapterId === undefined) return base;

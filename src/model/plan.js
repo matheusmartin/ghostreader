@@ -11,6 +11,8 @@
 //   threads chart   → one chart per 18 chapters, then the thread list when threads have a text
 // Screens and sections marked `only: "pdf"` are left out.
 
+/** @import { Book, Chapter, ListScreen, ScenesScreen, Screen, Section, ThreadsChart } from './format.js' */
+
 /**
  * A part of a scenes block, shown as a numbered list: scenes[from] to scenes[to - 1].
  * @typedef {object} SceneListScreen
@@ -19,13 +21,21 @@
  * @property {number} from
  * @property {number} to
  */
+
 /** @typedef {{ type: 'cover' } | { type: 'opener' } | { type: 'end' } | SceneListScreen} AutoScreen */
+
 /** @typedef {Screen | AutoScreen} AnyScreen */
 
 /** @typedef {'app' | 'pdf'} Target */
+
 const shows = (only, target) => only === undefined || only === target;
 
-/** The authored screens of a chapter for one target, by section (`null`: the chapter has no sections). */
+/**
+ * The authored screens of a chapter for one target, by section (`null`: the chapter has no sections).
+ * @param {Chapter} ch
+ * @param {Target} target
+ * @returns {{ section: Section | null; screens: Screen[] }[]}
+ */
 export function chapterBlocks(ch, target) {
   if (ch.screens) return [{ section: null, screens: ch.screens.filter((s) => shows(s.only, target)) }];
   return (ch.sections ?? [])
@@ -34,6 +44,10 @@ export function chapterBlocks(ch, target) {
     .filter((b) => b.screens.length > 0);
 }
 
+/**
+ * @param {Chapter} ch
+ * @param {Target} target
+ */
 export const hasBlocks = (ch, target) => chapterBlocks(ch, target).some((b) => b.screens.length > 0);
 
 /** Most words of scene text on one list screen, and most scenes. */
@@ -44,7 +58,11 @@ export const THREAD_COLUMNS = 18;
 
 const words = (s) => s.replace(/[{}[\]*]/g, '').split(/\s+/).filter(Boolean).length;
 
-/** Splits n items into balanced runs so no run exceeds the limits. Returns [from, to) pairs. */
+/**
+ * Splits n items into balanced runs so no run exceeds the limits. Returns [from, to) pairs.
+ * @param {{ text: string }[]} scenes
+ * @returns {[number, number][]}
+ */
 export function sceneRuns(scenes) {
   const total = scenes.reduce((sum, s) => sum + words(s.text), 0);
   const parts = Math.max(Math.ceil(total / SCENE_WORDS), Math.ceil(scenes.length / SCENES_PER_SCREEN), 1);
@@ -69,7 +87,11 @@ export function sceneRuns(scenes) {
   return runs;
 }
 
-/** A thread chart with more columns than a phone can show becomes several charts. */
+/**
+ * A thread chart with more columns than a phone can show becomes several charts.
+ * @param {ThreadsChart} c
+ * @returns {ThreadsChart[]}
+ */
 export function threadRanges(c) {
   const n = c.columns.length;
   if (n <= THREAD_COLUMNS) return [c];
@@ -89,7 +111,11 @@ export function threadRanges(c) {
   return out;
 }
 
-/** The thread list that follows a thread chart, when the threads have a text. */
+/**
+ * The thread list that follows a thread chart, when the threads have a text.
+ * @param {ThreadsChart} c
+ * @returns {ListScreen | null}
+ */
 export function threadList(c) {
   const rows = c.threads.filter((t) => t.text).map((t) => ({ name: t.name, text: t.text }));
   return rows.length > 0 ? { type: 'list', label: c.label ?? 'Story threads', rows } : null;
@@ -146,6 +172,10 @@ export function threadList(c) {
  * @property {PlanScreen[]} screens
  */
 
+/**
+ * @param {Book} book
+ * @returns {Plan}
+ */
 export function buildPlan(book) {
   const screens = [];
   const chapters = [];
@@ -219,34 +249,64 @@ function expand(s) {
 
 // ---- navigation ----------------------------------------------------------------------------
 
+/**
+ * @param {Plan} plan
+ * @param {number} i
+ * @returns {number | null}
+ */
 export function nextScreen(plan, i) {
   return i + 1 < plan.screens.length ? i + 1 : null;
 }
 
+/**
+ * @param {Plan} _plan
+ * @param {number} i
+ * @returns {number | null}
+ */
 export function prevScreen(_plan, i) {
   return i > 0 ? i - 1 : null;
 }
 
-/** First screen of the next chapter (the end screen after the last chapter). */
+/**
+ * First screen of the next chapter (the end screen after the last chapter).
+ * @param {Plan} plan
+ * @param {number} i
+ * @returns {number | null}
+ */
 export function nextChapter(plan, i) {
   const ch = plan.chapters[plan.screens[i].chapter.order + 1];
   return ch ? ch.first : null;
 }
 
-/** First screen of the previous chapter (the cover before the first chapter). */
+/**
+ * First screen of the previous chapter (the cover before the first chapter).
+ * @param {Plan} plan
+ * @param {number} i
+ * @returns {number | null}
+ */
 export function prevChapter(plan, i) {
   const ch = plan.chapters[plan.screens[i].chapter.order - 1];
   return ch ? ch.first : null;
 }
 
-/** Index of screen `n` of a chapter, clamped to the chapter; null if the chapter is unknown or empty. */
+/**
+ * Index of screen `n` of a chapter, clamped to the chapter; null if the chapter is unknown or empty.
+ * @param {Plan} plan
+ * @param {string} chapterId
+ * @param {number} [n=0]
+ * @returns {number | null}
+ */
 export function locate(plan, chapterId, n = 0) {
   const ch = plan.chapters.find((c) => c.id === chapterId);
   if (!ch || ch.count === 0) return null;
   return ch.first + Math.min(Math.max(0, Math.floor(n)), ch.count - 1);
 }
 
-/** Chapters with content, without the cover and end: what the progress strip and contents show. */
+/**
+ * Chapters with content, without the cover and end: what the progress strip and contents show.
+ * @param {Plan} plan
+ * @returns {PlanChapter[]}
+ */
 export function contentChapters(plan) {
   return plan.chapters.filter((c) => c.kind === 'chapter');
 }

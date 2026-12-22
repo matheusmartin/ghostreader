@@ -27,7 +27,7 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      # Chromium prints the PDFs (scripts/build-pdfs.mjs); --with-deps also installs Liberation Sans,
+      # Chromium prints the PDFs (scripts/build-pdfs.js); --with-deps also installs Liberation Sans,
       # which has Helvetica's widths, so charts fit as measured.
       - run: npx playwright install --with-deps chromium
       - run: npm test
