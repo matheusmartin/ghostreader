@@ -252,7 +252,260 @@
           "id": "ch2",
           "number": "02",
           "title": "Chapter 2",
-          "length": 7067
+          "length": 7067,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Val keep Mona and become a writer? Mona is his wife, and his books are unwritten. In Chapter 1 he admitted he is jealous of Stasia, her close friend, and attacked Mona's stories, so Stasia wept. Mona comforted her, and she stayed the night."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Val, the narrator, looks back to days when he took suit samples to his father's customers. He called on John Stymer, a lawyer, because he was hungry for talk. One icy day Stymer said that Val wrote all the time, unaware of it.",
+                "They drove to see Belle, Stymer's young lover, but she was out, so they stayed the night. Stymer said he would kill his wife, because she bored him, and go abroad. He wanted Val with him, but Val refused, because he had his own plans. Only afterwards did Stymer say Val would write his books, since he could not. Stymer's idea of the mind as man's refuge plagued him until Stymer died of a brain haemorrhage."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The icy visit",
+                  "text": "Val calls on John Stymer, a lawyer, for conversation, because he expects no order"
+                },
+                {
+                  "name": "Lunch",
+                  "text": "Stymer tells Val, who has not begun to write, that he writes all the time"
+                },
+                {
+                  "name": "The drive",
+                  "text": "Stymer says he never became a writer, because he had never lived"
+                },
+                {
+                  "name": "The offer",
+                  "text": "Stymer means to kill his wife and wants Val abroad; Val refuses, and afterwards hears of the books"
+                },
+                {
+                  "name": "Talk until dawn",
+                  "text": "Stymer says man shelters in the mind and is his own criminal; Val thinks of this for weeks"
+                },
+                {
+                  "name": "The death",
+                  "text": "Stymer dies of a brain haemorrhage, so Val stops worrying about the mind as a refuge"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "John Stymer",
+                  "tag": "New"
+                },
+                {
+                  "name": "Belle",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "John Stymer"
+              ],
+              "scenes": [
+                {
+                  "text": "{One icy winter morning} Val takes suit samples to [the office] of John Stymer, a lawyer. He expects no order: he is hungry for conversation.",
+                  "with": [
+                    "Val",
+                    "John Stymer"
+                  ]
+                },
+                {
+                  "text": "{At lunch}, in [an Italian restaurant], Stymer says he hates himself and lives only in his mind. He tells Val that he writes all the time, unaware of it.",
+                  "with": [
+                    "Val",
+                    "John Stymer"
+                  ]
+                },
+                {
+                  "text": "{Into the dark} they drive to [Long Island] to see Belle, Stymer's young lover. He says he never became a writer because he has never lived.",
+                  "with": [
+                    "Val",
+                    "John Stymer"
+                  ]
+                },
+                {
+                  "text": "{That night} [Belle's house] is dark. Her note says she tired of waiting, so the two men stay.",
+                  "with": [
+                    "Val",
+                    "John Stymer"
+                  ],
+                  "off": [
+                    "Belle"
+                  ]
+                },
+                {
+                  "text": "{At bedtime}, in [an upstairs room], Stymer says he will kill his wife and go abroad. He wants Val with him, but Val refuses. Only afterwards does he say Val would write his books.",
+                  "with": [
+                    "Val",
+                    "John Stymer"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Until near dawn} Stymer talks on: the soul is gone, man shelters in the mind, and man is his own criminal.",
+                  "with": [
+                    "Val",
+                    "John Stymer"
+                  ]
+                },
+                {
+                  "text": "{When Val wakes} Stymer is gone. His note orders a suit and says to forget the talk, but for weeks Val thinks of little but man as his own criminal.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "John Stymer"
+                  ]
+                },
+                {
+                  "text": "{A few months later} Val learns that Stymer has died of a brain haemorrhage, so he stops worrying about the mind as a refuge.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "John Stymer",
+                  "text": "The lawyer from Val's past who had ideas for books but could not write. He died a few months after their night of talk."
+                },
+                {
+                  "title": "The mind as a refuge",
+                  "text": "Stymer's idea that the soul is gone, so man shelters in the mind. To live there means self-destruction."
+                },
+                {
+                  "title": "Man his own criminal",
+                  "text": "Stymer's phrase: a sense of guilt created sin, so everyone acts as a criminal to others."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Val, the narrator, looks back to the days when he took suit samples to his father's customers. In bitter cold he called on John Stymer, a lawyer who seldom bought anything, because he wanted conversation.",
+                "One such day Stymer makes him wait, then orders a suit he does not need and takes Val to lunch. He says he hates himself and is all mind, even with his young lover, Belle. He tells Val, who has not begun to write, that he is writing all the time. He says that he is interested in Val, while Val is interested only in what he says.",
+                "They drive to Belle's house on Long Island, but the car keeps failing and it is dark when they arrive. On the way Stymer says he never wrote because he had never lived. Belle has left a note and gone, so the men stay.",
+                "In their beds Stymer says he has decided to kill his wife, who bores him, and that he dictated Belle's note. He asks Val to live abroad with him. Val, who mentions a wife of his own but not her name, refuses: he has his own plans, the scheme is vague and he would not want Stymer around for long. Out of curiosity he asks what Stymer wants of him: Val would write his books. Stymer talks until near dawn about Dostoievsky, the mind as a refuge and man as his own criminal. Talking softens him, so he almost feels he could write the books himself.",
+                "When Val wakes, Stymer has gone and left money and a note that tells him to forget it all. Val cannot. A few months later he hears that Stymer has died of a brain haemorrhage, and he stops worrying about the mind as a refuge."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; calls on his father's customers, hears Stymer out for a night and refuses his offer"
+                },
+                {
+                  "name": "John Stymer",
+                  "text": "Lawyer; plans to kill his wife, wants Val to write his books, and dies a few months later"
+                },
+                {
+                  "name": "Belle",
+                  "text": "Stymer's young lover; leaves a note that Stymer dictated, and is out when the men arrive"
+                },
+                {
+                  "name": "Stymer's wife",
+                  "text": "Not named or seen; has bored her husband for 20 years and knows about Belle"
+                },
+                {
+                  "name": "Val's father",
+                  "text": "Sells suits; assumes that Stymer will need a full dress suit one day"
+                },
+                {
+                  "name": "Val's wife in this memory",
+                  "text": "Not named, and the chapter does not say whether she is Mona; Val has little use for her"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The mind as a refuge",
+                  "text": "Where the life force shelters, in Stymer's view, now that the soul is gone"
+                },
+                {
+                  "name": "Man his own criminal",
+                  "text": "Stymer's phrase for a race tainted by its own sense of guilt"
+                },
+                {
+                  "name": "The phantom world",
+                  "text": "Death, disease, sin and fear, in Stymer's view: people have lost faith in life, so they struggle to avoid dying, and that brings death about"
+                },
+                {
+                  "name": "Self-made prisoners",
+                  "text": "Most people, in Stymer's view: they lock themselves in, and very few break out"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A memory from Val's days among his father's customers. It ends a few months after the winter night on Long Island."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone with his thoughts. Stymer, the lawyer, is dead. Mona, Val's wife, and Stasia, her close friend, do not appear."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val would like to write, and has plans of his own. Stymer wanted a new life abroad, and Val to write his books."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Stymer died of a brain haemorrhage, so Val stopped worrying about the mind as a refuge."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Val's books",
+                  "text": "Will Val write the books that Mona already praises?"
+                },
+                {
+                  "name": "Stasia's release",
+                  "text": "Whose story is true, Mona's or Kronski's?"
+                },
+                {
+                  "name": "Mona's love",
+                  "text": "Does Mona love Val, Stasia or both?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch3",
