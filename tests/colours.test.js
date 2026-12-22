@@ -1,12 +1,12 @@
-// Reads src/styles/tokens.css and checks the contrast rules of the colour system in every page
+// Reads src/styles/themes.css and checks the contrast rules of the colour system in every page
 // colour, so an edit to a token cannot quietly break them. WCAG 2 ratios: 4.5:1 for text,
 // 3:1 for shapes and data marks.
 
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { SCHEMES as PICKER } from '../src/lib/scheme.js';
+import { SCHEMES as PICKER, REPLACED, readScheme } from '../src/lib/scheme.js';
 
-const css = readFileSync(new URL('../src/styles/tokens.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+const css = readFileSync(new URL('../src/styles/themes.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 
 const blocks = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(([, sel, body]) => ({
   selectors: sel.split(',').map((s) => s.trim()),
@@ -31,8 +31,8 @@ const ratio = (a, b) => {
 const mix = (a, b, p) =>
   '#' + hex(a).map((v, i) => Math.round(v * p + hex(b)[i] * (1 - p)).toString(16).padStart(2, '0')).join('');
 
-// Every theme the picker offers (Auto is Paper or Dusk).
-const SCHEMES = PICKER.map((s) => s.id).filter((id) => id !== 'auto');
+// Every theme of the theme screen.
+const SCHEMES = PICKER.map((s) => s.id);
 
 it('index.html applies every theme before the first paint', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
@@ -40,10 +40,25 @@ it('index.html applies every theme before the first paint', () => {
   expect(ok?.slice().sort()).toEqual([...SCHEMES].sort());
 });
 
+it('every theme of the menu has its colours, and no colours are left over', () => {
+  const inCss = [...css.matchAll(/\[data-scheme="([\w-]+)"\]/g)].map((m) => m[1]);
+  expect(inCss.sort()).toEqual([...SCHEMES].sort());
+});
+
+it('a saved theme that is gone moves to its replacement, in the app and before the first paint', () => {
+  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const early = Object.fromEntries([...(html.match(/var replaced = \{([^}]*)\}/)?.[1] ?? '').matchAll(/'([\w-]+)': '([\w-]+)'/g)].map((m) => [m[1], m[2]]));
+  expect(early).toEqual(REPLACED);
+  for (const [from, to] of Object.entries(REPLACED)) {
+    expect(SCHEMES).not.toContain(from);
+    expect(SCHEMES).toContain(to);
+    expect(readScheme(from)).toEqual({ day: to, night: to });
+  }
+});
+
 for (const id of SCHEMES) {
   const sel = `[data-scheme="${id}"]`;
-  const t = { ...tokens(':root'), ...(id === 'paper' ? tokens(':root') : {}), ...tokens(sel) };
-  const dark = t['color-scheme'] === 'dark';
+  const t = tokens(sel);
 
   describe(`theme ${id}`, () => {
     it('text colours reach 4.5:1 on the page and on cards', () => {
@@ -51,6 +66,7 @@ for (const id of SCHEMES) {
         expect(ratio(t[k], t['--paper']), `${k} on paper`).toBeGreaterThanOrEqual(4.5);
         expect(ratio(t[k], t['--card']), `${k} on card`).toBeGreaterThanOrEqual(4.5);
       }
+      expect(ratio(t['--body'], t['--paper']), 'body text on page').toBeGreaterThanOrEqual(7);
     });
 
     it('grey data marks reach 3:1', () => {
@@ -62,14 +78,15 @@ for (const id of SCHEMES) {
     });
 
     it('accent: shape 3:1, accent text 4.5:1 on page and tint, text on fill 4.5:1', () => {
-      const raw = { ...tokens(':root'), ...tokens(sel) };
-      const fill = dark ? raw['--fill-d'] : raw['--fill-l'];
-      const text = dark ? raw['--text-d'] : raw['--text-l'];
+      const fill = t['--acc'];
+      const text = t['--acc-text'];
       const tint = mix(fill, t['--paper'], parseFloat(t['--tint-mix']) / 100);
       expect(ratio(fill, t['--paper']), 'shape on page').toBeGreaterThanOrEqual(3);
       expect(ratio(text, t['--paper']), 'accent text on page').toBeGreaterThanOrEqual(4.5);
       expect(ratio(text, tint), 'accent text on tint').toBeGreaterThanOrEqual(4.5);
       expect(ratio(t['--body'], tint), 'body text on tint').toBeGreaterThanOrEqual(4.5);
+      expect(ratio(t['--muted'], tint), 'secondary text on tint').toBeGreaterThanOrEqual(4.5);
+      expect(ratio(t['--acc-fg'], t['--paper']), 'large accent text on page').toBeGreaterThanOrEqual(3);
       expect(ratio(t['--on-acc'], fill), 'text on accent fill').toBeGreaterThanOrEqual(4.5);
     });
   });

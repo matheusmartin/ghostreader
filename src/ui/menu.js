@@ -3,9 +3,9 @@
 //
 //   head        what this screen is (the library, a book, a book's PDF)
 //   actions     the screen's own buttons, then the app's: full screen, install, update
-//   top         the screen's sections above the theme (a book: style)
-//   theme       every screen but the PDF view, which is always Paper
-//   bottom      the screen's sections below the theme (a book: contents)
+//   theme       one row that opens the theme screen; not in the PDF view, which is always Paper
+//   top         the screen's first sections (a book: style)
+//   bottom      the screen's other sections (a book: contents)
 //   help        the gestures
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
@@ -15,7 +15,7 @@ import { canFullscreen, isFullscreen, isInstalled, toggleFullscreen } from '../l
 import { attachHold, HOLD_TIME } from '../input/gestures.js';
 import { moveForKey } from '../input/keys.js';
 import { applyUpdate, installPrompt, onUpdateReady } from '../pwa.js';
-import { schemePicker } from './scheme-picker.js';
+import { themeScreen, themeSummary } from './theme-screen.js';
 
 /** @typedef {HTMLElement | null} MenuPart */
 
@@ -28,7 +28,7 @@ import { schemePicker } from './scheme-picker.js';
  *   Each part is built when the menu opens, so it shows the state at that time.
  * @property {() => MenuPart[]} [top]
  * @property {() => MenuPart[]} [bottom]
- * @property {boolean} [theme] False: no theme picker.
+ * @property {boolean} [theme] False: no theme row.
  * @property {[string, string][]} [help] Gesture → what it does.
  * @property {() => void} [closed] The menu closed.
  */
@@ -52,6 +52,8 @@ let el = null;
 let sheet;
 let ring;
 let fsButton = null;
+/** The theme screen, while it is open over the menu. */
+let themes = null;
 /** Until this time (ms) the menu ignores clicks: see open(). */
 let guardUntil = 0;
 
@@ -139,12 +141,13 @@ export function openMenu() {
   void el.offsetHeight; // start the slide-in from the closed state
   el.classList.add('open');
   sheet.scrollTop = 0;
-  // The current chapter, if any; 'nearest' keeps the top of the menu (actions, theme) in view when it can.
+  // The current chapter, if any; 'nearest' keeps the top of the menu (actions) in view when it can.
   sheet.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
 }
 
 export function closeMenu() {
   if (!el || !isMenuOpen()) return;
+  closeThemes();
   el.classList.remove('open');
   el.hidden = true;
   document.documentElement.classList.remove('menu-open');
@@ -170,13 +173,37 @@ function build() {
       h('button', { type: 'button', class: 'btn icon', 'aria-label': 'Close menu', onclick: () => closeMenu() }, 'Close'),
     ),
     h('div', { class: 'menu-actions' }, actions()),
+    p.theme === false ? null : themeRow(),
     p.top?.() ?? [],
-    p.theme === false ? null : schemePicker(),
     p.bottom?.() ?? [],
     p.help?.length
       ? h('dl', { class: 'menu-help' }, p.help.flatMap(([dt, dd]) => [h('dt', null, dt), h('dd', null, dd)]))
       : null,
   ]);
+}
+
+function themeRow() {
+  const now = h('span', { class: 'theme-now' }, themeSummary());
+  const row = h('button', { type: 'button', class: 'theme-row', onclick: () => {
+    themes = themeScreen(() => {
+      closeThemes();
+      now.textContent = themeSummary();
+      row.focus({ preventScroll: true });
+    });
+    sheet.inert = true;
+    el.append(themes.el);
+    themes.opened();
+  } }, h('b', null, 'Theme'), now);
+  row.insertAdjacentHTML('beforeend', '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>');
+  return row;
+}
+
+function closeThemes() {
+  if (!themes) return;
+  themes.el.remove();
+  themes.destroy();
+  themes = null;
+  sheet.inert = false;
 }
 
 /** The screen's buttons, then the app's. */
