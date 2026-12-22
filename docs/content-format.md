@@ -13,17 +13,12 @@ screens each book type uses and how to choose a chart.
 A book has one type. It is named after what a reader needs back after a pause, not after the
 book's subject: a crime novel and a romance are both Fiction.
 
-| Name in the app | `type` | You come back for | Well-known examples |
-|---|---|---|---|
-| **Fiction** | `fiction` | What happened, in an invented story: novels, plays, short stories | *Pride and Prejudice* (Jane Austen) · *1984* (George Orwell) · *The Great Gatsby* (F. Scott Fitzgerald) · *To Kill a Mockingbird* (Harper Lee) · *Crime and Punishment* (Fyodor Dostoevsky) · *One Hundred Years of Solitude* (Gabriel García Márquez) · *The Lord of the Rings* (J. R. R. Tolkien) · *Harry Potter and the Philosopher's Stone* (J. K. Rowling) · *Hamlet* (William Shakespeare) |
-| **True story** | `true-story` | What happened, and to whom: memoir, biography, diary, narrative history, reportage | *The Diary of a Young Girl* (Anne Frank) · *Long Walk to Freedom* (Nelson Mandela) · *Becoming* (Michelle Obama) · *Educated* (Tara Westover) · *Born a Crime* (Trevor Noah) · *Steve Jobs* (Walter Isaacson) · *Into Thin Air* (Jon Krakauer) · *Band of Brothers* (Stephen E. Ambrose) · *The Immortal Life of Henrietta Lacks* (Rebecca Skloot) |
-| **Ideas** | `ideas` | What the author claims, and why: science, history with a thesis, economics, philosophy, essays | *Nexus* and *Sapiens* (Yuval Noah Harari) · *Thinking, Fast and Slow* (Daniel Kahneman) · *A Brief History of Time* (Stephen Hawking) · *On the Origin of Species* (Charles Darwin) · *The Selfish Gene* (Richard Dawkins) · *Guns, Germs, and Steel* (Jared Diamond) · *The Wealth of Nations* (Adam Smith) · *Freakonomics* (Steven D. Levitt and Stephen J. Dubner) |
-| **How-to** | `how-to` | What to do, and when: self-help, methods, practical skills | *Atomic Habits* (James Clear) · *How to Win Friends and Influence People* (Dale Carnegie) · *The 7 Habits of Highly Effective People* (Stephen R. Covey) · *Getting Things Done* (David Allen) · *The Life-Changing Magic of Tidying Up* (Marie Kondo) · *Getting to Yes* (Roger Fisher and William Ury) · *The Lean Startup* (Eric Ries) · *Deep Work* (Cal Newport) · *On Writing Well* (William Zinsser) |
-
-### What each type shows
-
 | | **Fiction** | **True story** | **Ideas** | **How-to** |
 |---|---|---|---|---|
+| **`type`** | `fiction` | `true-story` | `ideas` | `how-to` |
+| **You come back for** | What happened, in an invented story | What happened, and to whom | What the author claims, and why | What to do, and when |
+| **Kinds of book** | Novels, plays, short stories | Memoir, biography, diary, narrative history, reportage | Science, history with a thesis, economics, philosophy, essays | Self-help, methods, practical skills |
+| **Examples** | *Pride and Prejudice*, *1984*, *The Lord of the Rings* | *The Diary of a Young Girl*, *Long Walk to Freedom*, *Steve Jobs* | *Sapiens*, *Thinking, Fast and Slow*, *A Brief History of Time* | *Atomic Habits*, *Getting Things Done*, *How to Win Friends and Influence People* |
 | **Files** | Four, one per style: Map, Recap, Recall, Layers | One | One | One |
 | **Before this chapter** | Recap style only | What happened in each part or chapter | What each part or chapter established | What each part or chapter taught |
 | **Recap** | Recap style only | The events, linked by cause | The claims, linked by cause | The method, and why it works |
@@ -41,10 +36,10 @@ Choose by what most of the book asks the reader to remember. Do not ask only whe
 
 | Book | Type | Why |
 |---|---|---|
-| *Sapiens* (Yuval Noah Harari) | Ideas | It tells history, but the reader comes back for its claims |
-| *In Cold Blood* (Truman Capote) | True story | It reads like a novel, but it reports a real crime |
-| *War and Peace* (Leo Tolstoy) | Fiction | The war is real, but the main characters are invented |
-| *The Power of Habit* (Charles Duhigg) | Ideas | It has advice, but most of it explains why habits work; *Atomic Habits* mostly says what to do, so it is How-to |
+| *Sapiens* | Ideas | It tells history, but the reader comes back for its claims |
+| *In Cold Blood* | True story | It reads like a novel, but it reports a real crime |
+| *War and Peace* | Fiction | The war is real, but the main characters are invented |
+| *The Power of Habit* | Ideas | It has advice, but most of it explains why habits work; *Atomic Habits* mostly says what to do, so it is How-to |
 
 Poetry and reference books (dictionaries, cookbooks, travel guides) have no type: in poetry the
 exact words matter, and a guide does not quote; a reference book has no thread to resume.

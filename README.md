@@ -13,7 +13,7 @@ Every book has one of four types, named after what a reader comes back for:
 | **Ideas** | What the author claims, and why | *Nexus*, *Sapiens*, *Thinking, Fast and Slow*, *A Brief History of Time* |
 | **How-to** | What to do, and when | *Atomic Habits*, *The 7 Habits of Highly Effective People*, *Getting Things Done* |
 
-What each type shows, more examples and how to choose:
+What each type shows and how to choose:
 [docs/content-format.md](docs/content-format.md#book-types). A guide holds only the book's own parts
 and chapters, in the book's order: no overview or key concepts chapter of its own.
 
