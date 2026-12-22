@@ -943,7 +943,274 @@
           "id": "ch4",
           "number": "04",
           "title": "Chapter 4",
-          "length": 6512
+          "length": 6512,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What does Stanley, Henry's old friend, offer him, and what does he refuse to tell?",
+                  "a": "To free him from Maude, his wife, for good, because Stanley is trapped himself and would like to do it. He will not say how or when."
+                },
+                {
+                  "q": "Why does Henry expect to lose his job, and what new life does he imagine?",
+                  "a": "Spivak, the company spy, blames him for a strike. He dreams of leaving the cold North for the South with Mara, and writes to her that all is solved."
+                },
+                {
+                  "q": "From Chapter 2: Why does Henry, who pitied Carruthers for his jealousy, become jealous himself at the theatre?",
+                  "a": "Mara does not come, and a song about a rose reminds him that her rose came from Carruthers, so he fears he will lose her."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Stanley, an old friend, offers to free Henry from his marriage, and Henry agrees. Days later Maude, his wife, finds him writing to Mara, the dance-hall girl, so he admits that he loves someone else.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry has told Maude that he loves someone else, but she begs him not to leave yet."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Curley"
+                },
+                {
+                  "name": "Stanley"
+                },
+                {
+                  "name": "Maude"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Lola",
+                  "tag": "New"
+                },
+                {
+                  "name": "Ulric"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Maude"
+              ],
+              "scenes": [
+                {
+                  "text": "{The evening after the Bronx}, Stanley, a friend who mocks Henry's hopes, drops in at [Henry's home]. So does Curley, his helper. Maude detests Stanley and wants the men out.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "Stanley",
+                    "Curley"
+                  ]
+                },
+                {
+                  "text": "{That same night}, in [the park], Stanley offers to free Henry from Maude for good. He will not say how. Curley distrusts him, but Henry agrees because he sees no other way.",
+                  "with": [
+                    "Henry",
+                    "Stanley",
+                    "Curley"
+                  ]
+                },
+                {
+                  "text": "{A few days later}, at [Ulric's studio], Mara brings her friend Lola, and the four sleep together. Hymie, from work, telephones: the messengers are on strike and Spivak blames Henry.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Lola",
+                    "Ulric"
+                  ]
+                },
+                {
+                  "text": "{Two nights later}, on [the couch], Henry touches Maude, who walks off insulted. He expects to be fired, waits for Stanley to act and dreams of a new life with Mara.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ],
+                  "off": [
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{The same night}, in [the kitchen], Maude finds him writing to Mara. Still in his dream, he sees no reason to lie: he loves someone else and has made up his mind.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ],
+                  "off": [
+                    "Mara"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After the quarrel} Maude weeps, embraces him and begs him not to leave yet. He carries her up to [bed] and they sleep together, but for him it is a farewell.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Stanley's favour",
+                  "text": "Stanley, an old friend who feels trapped himself, offers to free Henry from his marriage by surprise. He will not say how or when. Henry agrees, seeing no other way."
+                },
+                {
+                  "title": "The strike and the dream",
+                  "text": "Spivak, the company spy, blames Henry for a strike, so he expects dismissal. He dreams of leaving the cold, buying-and-selling North for the South with Mara, the dance-hall girl."
+                },
+                {
+                  "title": "The truth for Maude",
+                  "text": "He tells Maude, his wife, he loves another. She says he never respected her, ignores their child and will leave her the work, but begs him not to go yet."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The evening after the night in the Bronx, Stanley drops in at Henry's home to make sure that he is getting nowhere. Henry recalls visits to Stanley's rich Polish relatives, whom he found false, though their language enchanted him. Curley comes too. Maude wants the men out, so they go to the park. There Stanley offers to free him from Maude for good, but will not say how or when. Henry will forget his daughter in time, Stanley says, and should go to Texas and start again. Stanley is trapped and would like to do this himself. Curley asks to come along, and Stanley calls him useless. Henry agrees. Curley will not lend Stanley a quarter and does not trust the plan, but Henry feels relieved.",
+                "A few days later Mara brings Lola Jackson to Ulric's studio, and the four sleep together. Hymie telephones: the messengers have declared a strike, and Spivak says that Henry should have known. Ulric's brother Ned walks in with a woman. Henry means to go soon, with Mara.",
+                "Two nights later Maude walks off insulted when Henry touches her. Expecting to be free soon, he thinks of sleeping with her a last time. He hates Spivak and expects to be fired. He imagines the South, where a kind stranger gives him and Mara a home, and writes to her that all is solved. Maude finds him, and he tells her that he loves a girl from a dance hall. She lists his wrongs; he asks for forgiveness, but has made up his mind. She weeps, embraces him and begs him not to leave yet. He carries her up to bed and they sleep together. He thinks of it as a farewell, and plans to hide the letter. The dream of the South returns, now dark."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; accepts Stanley's offer and tells Maude that he loves someone else"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; finds him writing to another woman, and begs him not to leave yet"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend, once in the cavalry; promises to free Henry from Maude by surprise"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Henry's young helper; wants to go with him and does not trust Stanley"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; at Ulric's studio with Lola, and in Henry's dream of the South"
+                },
+                {
+                  "name": "Lola Jackson",
+                  "text": "Mara's friend; comes to Ulric's studio, where Henry meets her"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; meets Mara for the first time and congratulates Henry"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Ulric's brother; walks in on the party with a woman, both a little drunk"
+                },
+                {
+                  "name": "Hymie Laubscher",
+                  "text": "Switchboard operator; warns Henry by telephone of the strike and of Spivak"
+                },
+                {
+                  "name": "Spivak",
+                  "text": "Efficiency expert who spies on Henry; hires taxicabs because of the strike (spoken of only)"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "His child with Maude; Stanley says that he will forget her (spoken of only)"
+                },
+                {
+                  "name": "Curley's father",
+                  "text": "Hated by his son, whom Stanley reminds of him (spoken of only)"
+                },
+                {
+                  "name": "Costigan",
+                  "text": "Telegraph clerk; Henry uses his name to turn a random call into a work call (spoken of only)"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "The intern; Henry hopes that he could raise another $300 (spoken of only)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The North and the South",
+                  "text": "The cold world of buying and selling that Henry knows, and the slow, generous one he imagines"
+                },
+                {
+                  "name": "Stanley's favour",
+                  "text": "Freedom from Maude that will come by surprise, whether Henry likes it or not"
+                },
+                {
+                  "name": "The automaton and the ledger",
+                  "text": "Henry's picture of how an affair ends: the account is closed while you sleep, with no grand last word"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "At night, two days after the evening at Ulric's studio. Henry is at home, in bed upstairs."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Maude, Henry's wife, lies beside him. His letter to Mara, the dance-hall girl, is not finished; he means to hide it early."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants a new life with Mara, far from the telegraph company. Maude wants him not to leave yet."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Maude found him writing, so he admitted that he loves someone else. She wept and embraced him, and they slept together; he thinks of it as a farewell."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Stanley's plan",
+                  "text": "What will Stanley do to free Henry from Maude, and when?"
+                },
+                {
+                  "name": "Henry's marriage",
+                  "text": "Will Henry leave Maude and his daughter, now that she knows?"
+                },
+                {
+                  "name": "The telegraph job",
+                  "text": "Will the strike give Spivak, the company spy, a reason to have Henry fired?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch5",
