@@ -3206,7 +3206,785 @@
           "id": "ch6",
           "number": "06",
           "title": "Chapter 6",
-          "length": 18791
+          "length": 18791,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Disguised as a surgeon, Henry meets Mona's admirer Cromwell, whose forgotten briefcase shows that he is no plain banker. The column is refused, and Henry dreams that he finds Mona with a lover.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "The writing job they hoped for is lost, and Henry keeps Cromwell's secret even from Mona."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Otto Kunst",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry's mother"
+                },
+                {
+                  "name": "Sadie",
+                  "tag": "New"
+                },
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Cromwell"
+                },
+                {
+                  "name": "Sheldon"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Before Cromwell comes to town}, Mona is a hostess at [Remo's], a night club, where young Corsi wants to marry her. She quits after a dancer she likes kills herself.",
+                  "with": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One Saturday}, with $40 borrowed to show Mona that he can raise money too, Henry asks Otto Kunst, a boyhood chum, for $10 at [a car showroom]. Otto refuses, so Henry drops him.",
+                  "with": [
+                    "Henry",
+                    "Otto Kunst"
+                  ]
+                },
+                {
+                  "text": "{In his boyhood}, in [the street of early sorrows], Henry brings two shunned friends, Sadie and her brother, to his party. His mother slaps him, but he makes the others accept them.",
+                  "with": [
+                    "Sadie",
+                    "Henry's mother",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later in his boyhood}, at [the school gate], Sadie takes the wages Henry has earned in secret for her poor family. She is shocked that he believes in nothing.",
+                  "with": [
+                    "Sadie",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One evening} in [the love nest], in a disguise Kronski planned, Henry plays Dr Marx, a surgeon, with Kronski's wife as his own. They get Cromwell dead drunk and put him in a cab.",
+                  "with": [
+                    "Henry",
+                    "Cromwell",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{Later that night} Henry reads the papers in Cromwell's forgotten briefcase and learns his real job. He telephones Washington for him, and lays the case on his chest as he sleeps at [the Commodore Hotel].",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Cromwell"
+                  ]
+                },
+                {
+                  "text": "{A few nights later}, at [Papa Moskowitz's], a grateful Cromwell says that the column is refused. He and Henry keep up their false roles, and Henry keeps his secret from Mona.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Cromwell"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That night} Henry dreams that Cromwell makes him shoot Sheldon. In the dream George Marshall, an old friend, sends him to Japan; he finds Mona with a lover, and Sheldon comes back and shoots him.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona",
+                    "Cromwell",
+                    "Sheldon"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Alan Cromwell",
+                  "text": "Mona's admirer, now met: handsome, trusting and kind. He calls himself a banker; Henry learns his real job, but the chapter does not name it."
+                },
+                {
+                  "title": "Otto Kunst",
+                  "text": "Henry's closest boyhood chum, now a sales manager. He never asks favours or gives any, and has grown as mean as his father.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Sadie",
+                  "text": "A devout Catholic girl of Henry's boyhood. She kisses him for standing up for her, and wants to teach him to pray.",
+                  "tag": "New"
+                },
+                {
+                  "title": "George Marshall",
+                  "text": "Henry's old friend and double, who led their old club, the Xerxes Society, dissolved years ago. Here he appears only in the dream.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Corsi",
+                  "tag": "New",
+                  "note": "Village club owner"
+                },
+                {
+                  "name": "Mona",
+                  "note": "His wife"
+                },
+                {
+                  "name": "Cromwell",
+                  "note": "Admirer"
+                },
+                {
+                  "name": "Kronski",
+                  "note": "Friend"
+                },
+                {
+                  "name": "Otto Kunst",
+                  "tag": "New",
+                  "note": "Boyhood chum"
+                },
+                {
+                  "name": "Zabrowskie",
+                  "tag": "New",
+                  "note": "Old friend"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Corsi",
+                  "to": "Mona",
+                  "label": "Wants to marry her",
+                  "arrow": true
+                },
+                {
+                  "from": "Cromwell",
+                  "to": "Mona",
+                  "label": "Finds her adorable",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Hides their marriage",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Cromwell",
+                  "label": "Likes and shields him",
+                  "arrow": true
+                },
+                {
+                  "from": "Kronski",
+                  "to": "Henry",
+                  "label": "Plans his disguise",
+                  "arrow": true
+                },
+                {
+                  "from": "Otto Kunst",
+                  "to": "Henry",
+                  "label": "Refuses a loan",
+                  "arrow": true
+                },
+                {
+                  "from": "Zabrowskie",
+                  "to": "Henry",
+                  "label": "Lends gladly",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How Mona's job ends",
+              "start": "Henry and Corsi both want her to leave Remo's",
+              "groups": [
+                {
+                  "items": [
+                    "Corsi makes her drunk, to disgust her",
+                    "She stays, for a dancer in trouble",
+                    "The dancer loses her child",
+                    "The dancer kills herself"
+                  ]
+                }
+              ],
+              "key": "Mona cannot bear the place, so Henry goes borrowing"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Who lends, and how",
+              "centre": "Henry asks for money",
+              "branches": [
+                {
+                  "title": "His cousin",
+                  "note": "$10, grudgingly",
+                  "leaves": [
+                    "Disapproves of all lending"
+                  ]
+                },
+                {
+                  "title": "The Syrian",
+                  "note": "$10",
+                  "leaves": [
+                    "Won by talk of sport",
+                    "Invites the couple to dinner"
+                  ]
+                },
+                {
+                  "title": "Zabrowskie",
+                  "note": "$20, happily",
+                  "leaves": [
+                    "Adds cigars and a hat",
+                    "Offers the columnist more"
+                  ]
+                },
+                {
+                  "title": "Otto Kunst",
+                  "note": "Three cents, not $10",
+                  "key": true,
+                  "leaves": [
+                    "Gives and asks no favours",
+                    "Has grown like his father",
+                    "Henry drops him"
+                  ]
+                },
+                {
+                  "title": "Driggs",
+                  "note": "$1, asked for a nickel",
+                  "leaves": [
+                    "Helps after Cromwell's evening"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Henry's two neighbourhoods",
+              "columns": [
+                "The 14th Ward",
+                "The street of early sorrows"
+              ],
+              "rows": [
+                [
+                  "Everyone is a character",
+                  "Everyone is normal and matter of fact"
+                ],
+                [
+                  "He mixes with petty crooks, drunks and would-be boxers",
+                  "Only the farmhouse families and one newcomer are different"
+                ],
+                [
+                  "Its slang makes the newcomer his ally at once",
+                  "Its children shun the newcomer and his sister Sadie"
+                ]
+              ],
+              "key": "Henry makes the new street accept friends from the old"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Helping Sadie's family",
+              "start": "They are poor, and his mother will not help",
+              "groups": [
+                {
+                  "items": [
+                    "He steals food and pennies for them",
+                    "Sadie's mother says stealing is a sin",
+                    "He earns money secretly, delivering coffee",
+                    "Sadie's brother refuses; Sadie tells their mother"
+                  ]
+                }
+              ],
+              "key": "Their mother takes it, until her son has full-time work"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two children on belief",
+              "columns": [
+                "Sadie",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "First believe; do not ask",
+                  "Will believe if the priest answers him"
+                ],
+                [
+                  "Everybody sins, so everybody must pray",
+                  "Has no sins: he deceives only his mother"
+                ],
+                [
+                  "God punishes those who talk as he does",
+                  "Nobody prays at home, and God has not punished them"
+                ]
+              ],
+              "key": "Faith may keep them poor, Henry thinks, and shuns mass"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Who plays whom",
+              "columns": [
+                "In life",
+                "That evening"
+              ],
+              "rows": [
+                [
+                  "Henry, Mona's husband",
+                  "Dr Harry Marx, a surgeon"
+                ],
+                [
+                  "Kronski, their friend",
+                  "A surgeon who shares Marx's office"
+                ],
+                [
+                  "Kronski's wife",
+                  "Dr Marx's wife"
+                ],
+                [
+                  "Mona, who lives with Henry",
+                  "A gifted writer who lives alone"
+                ],
+                [
+                  "Cromwell, whose papers Henry calls dynamite",
+                  "A plain banker"
+                ]
+              ],
+              "key": "Cromwell, the man they fool, plays a part too"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What the masquerade brings",
+              "start": "Kronski's idea: Mona agrees from guilt at neglecting him, Henry thinks",
+              "groups": [
+                {
+                  "label": "What Mona wants",
+                  "items": [
+                    "To show that she lives alone",
+                    "To see if he talks more frankly"
+                  ]
+                },
+                {
+                  "label": "What happens",
+                  "items": [
+                    "Kronski's gory surgery tales take over",
+                    "Cromwell drinks until he passes out",
+                    "He leaves his briefcase; Henry reads it"
+                  ]
+                }
+              ],
+              "key": "Henry learns the truth, and dares not tell Mona"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How the column fails",
+              "start": "Henry writes columns before Cromwell agrees",
+              "groups": [
+                {
+                  "items": [
+                    "Cromwell asks both doctors to judge them",
+                    "Everybody praises Mona's work, Cromwell says",
+                    "It is refused for the Hearst papers"
+                  ]
+                }
+              ],
+              "key": "Something better may come: mere politeness, Henry thinks"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Cromwell's story",
+              "columns": [
+                "What he says",
+                "What Henry knows"
+              ],
+              "rows": [
+                [
+                  "He is a plain banker",
+                  "He has another job, not named here"
+                ],
+                [
+                  "He leaves for Washington tomorrow",
+                  "He will not be there for months"
+                ],
+                [
+                  "He will go to California next month",
+                  "He will be in Bucharest in about a week"
+                ],
+                [
+                  "He speaks only English",
+                  "He speaks the language of Bucharest fluently"
+                ]
+              ],
+              "key": "Henry enjoys the act, and never gives him away"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What each man hints",
+              "start": "At Moskowitz's, neither says what he knows",
+              "groups": [
+                {
+                  "label": "Cromwell",
+                  "items": [
+                    "Kronski seems an odd sort of surgeon",
+                    "Henry seems more a literary man",
+                    "Henry's hands reveal more than surgery"
+                  ]
+                },
+                {
+                  "label": "Henry",
+                  "items": [
+                    "A Bucharest surgeon could help Cromwell's son",
+                    "Cromwell would spot anything counterfeit"
+                  ]
+                }
+              ],
+              "key": "Cromwell raises his glass with a slightly mocking glance"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Nobody is who he seems",
+              "columns": [
+                "In the dream Henry meets",
+                "Who proves to be"
+              ],
+              "rows": [
+                [
+                  "Spivak, whom he chases",
+                  "Sheldon"
+                ],
+                [
+                  "Cromwell, on the train",
+                  "George Marshall, his old friend and double"
+                ],
+                [
+                  "The President",
+                  "Charlie Reilly, the club's silent member"
+                ],
+                [
+                  "A visitor who speaks Polish",
+                  "Stasu, a friend from his boyhood"
+                ],
+                [
+                  "A dancer in Japan",
+                  "Helen, Charlie's wife"
+                ]
+              ],
+              "key": "Henry expects the Mikado to be an old friend too"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The dream's old club",
+              "start": "In life the Xerxes Society was dissolved years ago",
+              "groups": [
+                {
+                  "label": "The circle closes",
+                  "items": [
+                    "Marshall shows the club's button",
+                    "A Mezzotint says: end like the beginning",
+                    "A hidden pellet says: united in brotherhood",
+                    "Henry takes the last chair at table"
+                  ]
+                },
+                {
+                  "label": "The circle breaks",
+                  "items": [
+                    "Marshall finds the members unworthy",
+                    "He moves to dissolve the club",
+                    "Sheldon shoots them all"
+                  ]
+                }
+              ],
+              "key": "Henry falls last, and knows it is the end"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Mona in the dream",
+              "start": "Marshall says that Mona is in a criminal ring",
+              "groups": [
+                {
+                  "items": [
+                    "She hands Henry the club's secret message",
+                    "Her photograph backs a long-haired stranger's",
+                    "She and the stranger, lovers, play cards"
+                  ]
+                }
+              ],
+              "key": "Cromwell, says Marshall, has arranged it all"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The masquerade",
+                  "text": "Henry poses as a surgeon, Dr Marx. Cromwell gets drunk and leaves his briefcase, so Henry learns that he is no plain banker."
+                },
+                {
+                  "title": "The column refused",
+                  "text": "Cromwell says that everybody praised Mona's columns, but the big boss refused them. Henry keeps Cromwell's secret, even from Mona."
+                },
+                {
+                  "title": "The dream",
+                  "text": "Cromwell makes Henry shoot Sheldon. Marshall, head of his old club, sends him to Japan; he finds Mona with a lover, and Sheldon shoots him."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Mona's night-club job ends with a dancer's death, so Henry borrows $40 to match her at raising money",
+                "Otto Kunst, a boyhood chum, refuses him; Henry recalls how he stole and worked for Sadie's poor family",
+                "To fool Cromwell, Henry plays a surgeon; the drunken guest leaves his briefcase, and Henry reads it",
+                "Henry returns it, and Cromwell is grateful; Henry keeps the secret, but the column is refused",
+                "He dreams that Cromwell makes him shoot Sheldon, that Mona has a lover, and that Sheldon shoots him"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Henry writes daily columns in advance, in case Cromwell agrees. Mona works as a hostess at Remo's. Corsi, who owns a famous place in the Village, wants to marry her, and some women pursue her, which troubles Henry more. She stays for the sake of a dancer, who loses her child and kills herself.",
+                "To show Mona that he can raise money too, Henry borrows $40. Otto Kunst, now a sales manager, refuses him, so Henry strikes him off his list. He remembers the boys of that street, and Sadie and her brother, poor Catholics shunned by the others. He made his guests accept them, stole food for them and gave them wages from a secret coffee round.",
+                "Mona and Kronski arrange an evening for Cromwell at the flat. Henry plays Dr Harry Marx, a surgeon, with Kronski's wife as his wife. Cromwell passes out; they drag him through the streets to a cab. Henry reads the papers in his forgotten briefcase, the last telegram from the Treasury Department, telephones Washington for him and takes the case to his hotel.",
+                "A few nights later Cromwell thanks him with a knowing look. The column is refused. He calls himself a plain banker, though Henry knows that he will soon be in Bucharest.",
+                "That night Henry dreams. Cromwell makes him shoot Sheldon, then turns into George Marshall, who sends him to Japan. Henry brings back Helen, the wife of Charlie, the President. At the old club's table Marshall wants to dissolve the club. Mona sits in the kitchen with a lover. Sheldon returns, bleeding, attacks the two women and shoots the men of the club, Henry last."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Practises columns, borrows, plays a surgeon, returns the briefcase and has a disturbing dream"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; hostess at Remo's for a time; arranges the evening for Cromwell, and stays away from it"
+                },
+                {
+                  "name": "Mathias",
+                  "text": "Told of: the real-estate man is not quite ready to start Mona in his trade"
+                },
+                {
+                  "name": "Corsi",
+                  "text": "Told of: owns a famous place in the Village; dreams of taking Mona to Italy"
+                },
+                {
+                  "name": "The dancer",
+                  "text": "Told of: a Cherokee whom Mona likes; kills herself on the day she is to leave hospital"
+                },
+                {
+                  "name": "Henry's cousin",
+                  "text": "Lends $10 grudgingly; has sold Henry's old racing bicycle; no name given"
+                },
+                {
+                  "name": "The Syrian",
+                  "text": "Bought the bicycle; lends $10 after a talk about sport"
+                },
+                {
+                  "name": "Zabrowskie",
+                  "text": "Old friend at a telegraph office; gives $20, cigars and a hat, and offers more"
+                },
+                {
+                  "name": "Otto Kunst",
+                  "text": "Boyhood chum, now a car sales manager; refuses $10, but lends three cents; also in the dream"
+                },
+                {
+                  "name": "Ed Vossler",
+                  "text": "Remembered: hard-working boy of the farmhouse, beaten by his father"
+                },
+                {
+                  "name": "The Laskis",
+                  "text": "Remembered: blind Mr Laski; Tom, a gentle boxer; Eddie, a bully; Mollie, always at her window"
+                },
+                {
+                  "name": "Jimmy Newton",
+                  "text": "Remembered: silent, sad and sincere; his good morning was like a blessing"
+                },
+                {
+                  "name": "Sadie",
+                  "text": "Remembered: devout girl who thanks Henry with a kiss and argues with him about God"
+                },
+                {
+                  "name": "Sadie's brother",
+                  "text": "Remembered: newcomer from the 14th Ward and Henry's ally; refuses his wages"
+                },
+                {
+                  "name": "Sadie's mother",
+                  "text": "Remembered: sick widow who tells Henry not to steal to make others happy"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Remembered: slaps him at his party, and distrusts his Catholic friends"
+                },
+                {
+                  "name": "The coffee dealer",
+                  "text": "Remembered: neighbour who gives Henry his Saturday round and keeps it secret"
+                },
+                {
+                  "name": "Alan Cromwell",
+                  "text": "Mona's admirer; met drunk, then sober; brings the news that the column is refused"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend who plans the disguise, plays a surgeon and tells gory tales"
+                },
+                {
+                  "name": "Kronski's wife",
+                  "text": "Quiet woman who poses as Henry's wife; no name given"
+                },
+                {
+                  "name": "Driggs",
+                  "text": "Old friend at the Grand Central telegraph office; lends Henry a dollar"
+                },
+                {
+                  "name": "Papa Moskowitz",
+                  "text": "Asks Henry who Cromwell is; Henry says that he does not know"
+                },
+                {
+                  "name": "Spivak and Sheldon",
+                  "text": "In the dream: Henry chases the first and catches the second, whom he shoots"
+                },
+                {
+                  "name": "George Marshall",
+                  "text": "In the dream: old friend and double; runs the mission and the club"
+                },
+                {
+                  "name": "Charlie and Helen Reilly",
+                  "text": "In the dream: he is the President; she is the wife he left"
+                },
+                {
+                  "name": "Stasu",
+                  "text": "In the dream: boyhood friend who flies with Henry and calls him a failure"
+                },
+                {
+                  "name": "The club",
+                  "text": "In the dream: MacGregor, Woodruff, Al Burger, Becker, George Gifford, Steve Hill, Grimmy and Frank Carroll are there too"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Dr Harry Marx",
+                  "text": "Henry's false name before Cromwell: a surgeon, married to Kronski's wife"
+                },
+                {
+                  "name": "The Xerxes Society",
+                  "text": "Henry's old club, also called the Deep-thinkers, dissolved years ago; it had a secret handclasp"
+                },
+                {
+                  "name": "Fratres Semper",
+                  "text": "The club's motto, engraved on the button that every member wears"
+                },
+                {
+                  "name": "The end like the beginning",
+                  "text": "The club's message in the dream: the brothers form a closed circle"
+                },
+                {
+                  "name": "The 14th Ward",
+                  "text": "Henry's first neighbourhood, where everyone was a character"
+                },
+                {
+                  "name": "The street of early sorrows",
+                  "text": "Where Henry moved as a boy: everyone there was normal and matter of fact"
+                },
+                {
+                  "name": "The column",
+                  "text": "From Chapter 5: the daily column that Cromwell wanted from Mona; now refused"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date: the night of the meeting at Papa Moskowitz's, a few nights after the masquerade. Henry is asleep; the place is not named."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, the would-be columnist, is dreaming. He had left Mona, his wife, at the table with Cromwell, her admirer."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to keep Cromwell's secret, even from Mona. Corsi, who owns a place in the Village, had wanted to marry her."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Cromwell said that the column was refused. That night Henry dreamt that Mona had a lover, and that Sheldon, once his employee, shot him."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Cromwell",
+                  "text": "Who is Mona's admirer really, and will he bring her something better?"
+                },
+                {
+                  "name": "Money",
+                  "text": "How will Henry and Mona live, now that the column is refused?"
+                },
+                {
+                  "name": "The secret",
+                  "text": "Will Henry tell Mona what he read in the briefcase?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch7",
