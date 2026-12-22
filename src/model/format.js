@@ -63,6 +63,7 @@ export const STYLES = ['map', 'recap', 'recall', 'layers'];
  * @property {string} [file] "EPUB", "PDF", "Project Gutenberg text"…
  * @property {string} [written] Date the guide was written or last regenerated (YYYY-MM-DD).
  * @property {string} [skill] Version of the ghostreader-book skill that wrote it.
+ * @property {'light' | 'standard' | 'full'} [effort] The skill's effort level for the guide.
  */
 
 /**

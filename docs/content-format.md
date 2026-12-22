@@ -103,7 +103,7 @@ with its number only (titles can spoil). Use this for guides that stop before th
 | `style` | no | Fiction only. How the file summarises: `map` (diagrams first), `recap` (the story so far, in words), `recall` (questions first) or `layers` (one line, three points, detail). Shown on the cover, in the menu and in the PDF name. The ghostreader-book skill has the recipe of each (`references/styles.md`). |
 | `guide` | no | Fiction only (the other types are one file, with no `style` or `guide`). The guide the file belongs to. Fiction has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-fiction-recap`); the library shows them as one tile with a button per style, and the menu switches style at the same chapter. `npm test` checks that every Fiction guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
 | `sample` | no | `true` marks demo content in the library. |
-| `source` | no | Where the content comes from, not shown to readers: `{ "kind": "book-file" \| "summaries", "file": "EPUB", "written": "2026-11-14", "skill": "1.0.0" }`. |
+| `source` | no | Where the content comes from, not shown to readers: `{ "kind": "book-file" \| "summaries", "file": "EPUB", "written": "2026-11-14", "skill": "1.0.0", "effort": "full" }`. `effort` is the skill's level: `light`, `standard` or `full`. |
 
 ## Part
 

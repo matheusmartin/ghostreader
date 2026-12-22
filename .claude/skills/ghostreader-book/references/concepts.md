@@ -11,6 +11,8 @@ meaning, not for key words. Record each with its anchor, then show them as diagr
 
 ## Read twice (step 5)
 
+(With one read, effort `light`: do both jobs section by section, `references/effort.md`.)
+
 1. **First read: what is there.** Read the chapter in full. Write its claims, concepts and
    examples (and, for Fiction and True story, its scenes and people).
 2. **Second read: how it fits.** Read it again with that list beside you. For each passage, decide
@@ -228,7 +230,7 @@ The fact sheet of an Ideas or How-to chapter has these sections (the anchors are
 - An indirect distinction is a concept line marked `shown` (or `joined`), with the anchors of the
   passages that build it.
 
-Then, in the plan (step 4, kept as a list in `work/<id>/concepts.md`), gather every concept from
+Then, in `work/<guide>/concepts.md` (started with the plan, each chapter adds its own), gather every concept from
 every fact sheet into one **concept inventory**, in book order, with the chapter that introduces
 each and its weight. A **core** concept always appears in a diagram of the chapter that introduces
 it, and later chapters may name it again.

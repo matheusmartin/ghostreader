@@ -130,14 +130,17 @@ Settings → Pages → Build and deployment and set Source to **GitHub Actions**
 ## Add a book
 
 Ask Claude Code in this repository, for example "Add Pride and Prejudice up to
-Chapter 6" with the book file attached. The **ghostreader-book** skill
-(`.claude/skills/ghostreader-book/`) does the work:
+Chapter 6" with the book file attached. Only the title or the file is
+required. Add an effort level to choose detail against cost: `light`, `standard` or `full` (the
+default), for example "Add Sapiens, light"; every level checks every claim. The **ghostreader-book** skill
+(`.claude/skills/ghostreader-book/`) does the work. The main session keeps only the plan; each chapter gets its own agent to write it
+and a fresh one to check it, so no session holds the whole book:
 
 1. Extracts the book's text from an EPUB, PDF, TXT, Markdown or HTML file into `work/<id>/`
    (`scripts/extract_book.py`). `work/` is in `.gitignore`: book text is never committed.
 2. Writes a fact sheet per chapter, every fact with its place in the text, the facts a returning
    reader must get back ("must carry"), and a ledger of the state at each chapter's end. It reads
-   each chapter twice: first for its claims, concepts (for example Nexus's objective, subjective
+   each chapter twice (once at effort `light`): first for its claims, concepts (for example Nexus's objective, subjective
    and intersubjective reality) and examples, then for what each passage does and how the book
    links its ideas, by what the text means, not by key words. Each group of links that is hard to
    hold in words becomes a diagram in the chapter that introduces it.
