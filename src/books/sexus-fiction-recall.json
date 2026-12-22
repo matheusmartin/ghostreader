@@ -2054,7 +2054,296 @@
           "id": "ch8",
           "number": "08",
           "title": "Chapter 8",
-          "length": 12473
+          "length": 12473,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What new names do Mara and Henry have in the Bronx, and where do the names come from?",
+                  "a": "Under the influence of Kronski, a friend, Mara becomes Mona. She calls Henry Val, from Valentine, but nobody else does."
+                },
+                {
+                  "q": "Why does Kronski malign Dr Onirifick, the friend who put him through college?",
+                  "a": "Henry thinks that Kronski wants the doctor to fall, so that he can rescue him and be recognised for it."
+                },
+                {
+                  "q": "From Chapter 6: How does Ulric answer MacGregor, who says an artist can keep his ideas to himself?",
+                  "a": "An artist must give his ideas back to the world, and nobody creates alone. MacGregor gives way and admits that he thinks Henry an artist."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry and Mara, who now calls herself Mona, begin a new life in a doctor's house in the Bronx. A detective gives Henry $100 and tells him to get her out of the dance hall.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry has the woman he wanted, but a detective tells him to find out what keeps her at the dance hall."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Monahan",
+                  "tag": "New"
+                },
+                {
+                  "name": "Woodruff",
+                  "tag": "New"
+                },
+                {
+                  "name": "Ida",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{One snowy night} Henry and Mara, soon to be Mona, move into [Dr Onirifick's house] in the Bronx. They are eager for a new life, but feel guilty about the old one.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{During their stay} at [the house], Kronski clowns for his wife, baits Curley and tells ugly stories about Dr Onirifick, the friend who put him through college.",
+                  "with": [
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{Coming home one evening} through [the Bronx], Henry sees a stranger who reminds him of Miriam, the girl he adored at 12. He also recalls Una, whom he loved at 15.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One evening} in [their room], Mona says she would never have left his child. Lonely after work, she asks him to meet her at night, so he agrees.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Another evening}, in [the side streets], Florrie and Hannah leave Henry with Monahan, a detective. He gives Henry $100 and tells him to get Mona out of the dance hall.",
+                  "with": [
+                    "Henry",
+                    "Monahan"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After the meal}, on his way towards [Broadway], Henry sees a picture of Ida Verlaine outside a theatre, and at once runs into Woodruff, an old friend who once loved her.",
+                  "with": [
+                    "Henry",
+                    "Woodruff"
+                  ]
+                },
+                {
+                  "text": "{Years before}, as Henry recalls, he came and went freely at [Woodruff's home]. Woodruff trusted him, but Henry and Ida, Woodruff's wife, became lovers.",
+                  "with": [
+                    "Henry",
+                    "Woodruff",
+                    "Ida"
+                  ]
+                },
+                {
+                  "text": "{Later that night} Henry waits at [the dance hall] for half an hour or more. Mona has gone home early with a headache, he learns.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "A new life",
+                  "text": "Henry and Mara, who now calls herself Mona and him Val, live in one room at Dr Onirifick's in the Bronx, eager for a new life but guilty."
+                },
+                {
+                  "title": "Two lives",
+                  "text": "Mona, unlike the girls he adored as a boy, escapes Henry's grasp. Lonely after work, she asks him to meet her, so he leads two lives."
+                },
+                {
+                  "title": "The detective's warning",
+                  "text": "Monahan, a detective, gives Henry $100 and tells him to get Mona out of the dance hall. That night she has gone home early."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "On a snowy night Henry and Mara move into one room of Dr Onirifick's house. It has a billiard table, a piano, mostly bare windows and armies of cockroaches, and the family walks in to stare. Under Kronski's influence Mara becomes Mona. Kronski clowns for his wife, baits Curley and maligns the doctor, whom Henry upsets by mentioning a book about the persecution of the Jews.",
+                "Walking home, Henry feels like a poet among people who live for a job. He remembers Miriam, whose existence was enough for him, and Una, whom he never dared to ask. Mona has remade herself for him, yet escapes him.",
+                "She grows thin and will not discuss it. When she asks about his Saturday visit to Brooklyn, she says she would never have given up the child. He says he regrets nothing. She sheds a tear and asks him to meet her after work. He does so as often as he can, though he gets to sleep at almost five and is up by seven.",
+                "One evening Florrie and Hannah, hiding in a doorway, have a drink with him, but leave as soon as Monahan sits down. The detective likes Henry but will not let him go. Pressed to speak frankly, Henry insults him, sees his money and changes his tone. Monahan squeezes his hand hard to show his strength, feeds him and warns him about the dance hall. Henry wonders if a raid is coming, and takes $100 from him. Happy for no reason, he sees Ida's picture, meets Woodruff and recalls the affair. Ida later left Woodruff for another friend. Henry forgets the money and thinks of looking her up. Mona, he learns, has gone home."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; lives with Mona, works by day, meets her at night, takes Monahan's money"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Mara until now; still at the dance hall; clings to Henry and worries about his child"
+                },
+                {
+                  "name": "Dr Onirifick",
+                  "text": "Their host; mild with Henry, except when a book about the Jews upsets him"
+                },
+                {
+                  "name": "Dr Onirifick's family",
+                  "text": "Walk in and watch in silence; the youngest child has set fire to the house twice"
+                },
+                {
+                  "name": "Ghompal",
+                  "text": "Former messenger, dismissed because of his race; Kronski got him his place here; does chores of every kind; writes a history of the world, Kronski says"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend; clown, bully and meddler, in Henry's portrait of him"
+                },
+                {
+                  "name": "Kronski's second wife",
+                  "text": "Plays an untuned piano calmly; Henry thinks her spiteful"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Henry's helper; says nothing when Kronski insults him, but is ready to strike"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "In Brooklyn, where Henry goes every week (spoken of only)"
+                },
+                {
+                  "name": "Miriam Painter",
+                  "text": "A girl of 15 or 16 whom Henry adored when he was 12 (in memory)"
+                },
+                {
+                  "name": "Una Gifford",
+                  "text": "A schoolgirl of his own age, whom he loved at 15 but never asked (in memory)"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Mona's friend; has a new lover; hurries away with Hannah when Monahan sits down"
+                },
+                {
+                  "name": "Hannah Bell",
+                  "text": "Mona's friend; hides in a doorway with Florrie, and leaves with her"
+                },
+                {
+                  "name": "Monahan",
+                  "text": "Detective; likes Henry from the start, laughs at his insults, warns him and gives him $100"
+                },
+                {
+                  "name": "O'Rourke",
+                  "text": "The company's detective, Henry's friend; his brother is Monahan's boss (spoken of only)"
+                },
+                {
+                  "name": "Bill Woodruff",
+                  "text": "Old friend; loved Ida, lost her and his job at a bank, and was badly hurt by a car"
+                },
+                {
+                  "name": "Ida Verlaine",
+                  "text": "Woodruff's wife at the time, and Henry's lover; now on the stage (in memory)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "Cockroach Hall",
+                  "text": "What Henry and those around him call Dr Onirifick's house"
+                },
+                {
+                  "name": "Val",
+                  "text": "Mona's name for Henry, from Valentine. He was ashamed of it until she used it"
+                },
+                {
+                  "name": "The goal of life",
+                  "text": "To live it: what Henry learned from Hilaire Belloc's book about his walk from Paris to Rome"
+                },
+                {
+                  "name": "Two kinds of strength",
+                  "text": "Monahan's view: he has only brute strength, but Henry has a brain and a sharp tongue"
+                },
+                {
+                  "name": "Euphoria",
+                  "text": "Kronski's word. For Henry it means being happy for no reason, whatever anyone says or does"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Late one night, some time after the move to the Bronx. Henry is at the dance hall where Mona works."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone. Mona, as Mara now calls herself, has gone home early with a headache, he is told."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants Henry to meet her after work. Henry wants to be a writer. Monahan, a detective, wants Mona out of the dance hall."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Monahan, who likes Henry, gave him $100 and a warning. Memories of Ida, once a friend's wife and Henry's lover, made him forget the money."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's job",
+                  "text": "What keeps her at the dance hall, and what does Monahan, whom her friends avoided, know?"
+                },
+                {
+                  "name": "Mona's health",
+                  "text": "Mona grows thin and has a headache. Is she ill, although she denies it?"
+                },
+                {
+                  "name": "Ida",
+                  "text": "Will Henry look up Ida, his old lover, as he expects to?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch9",
