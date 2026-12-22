@@ -2464,7 +2464,743 @@
           "id": "ch5",
           "number": "05",
           "title": "Chapter 5",
-          "length": 15406
+          "length": 15406,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry and Mona sell candy on credit, but slide into debt. A visit to his poor cousin Gene, once like a twin to him, makes Henry fear the same fate and question his pride.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry calls himself a writer, but doubts that he ever asked what he had to give the world."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Candy-store owner",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Creighton",
+                  "tag": "New"
+                },
+                {
+                  "name": "O'Mara"
+                },
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "Gene",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{On a sunny day in early spring} the couple take drinks they cannot pay for at [a candy store]. The kind owner wants to help, so he gives them imported candy to sell on credit.",
+                  "with": [
+                    "Candy-store owner",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On his first night as a peddler}, at [the Café Royal], a party mocks Henry, as he once mocked an old peddler there. He shouts; they apologise, learn that he writes, and buy.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Some weeks later} Mona, who sells far more, finds Henry and O'Mara at a failing mail-order scheme. Her admirer Cromwell, she says, would pay her $100 a week for a daily column.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "O'Mara"
+                  ]
+                },
+                {
+                  "text": "{One evening} six messenger boys bring back every box Henry sent to his old firm's offices, because Spivak, its man, had all refuse. Mona hopes it cures him of schemes.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later that evening} at [an Italian restaurant], Ulric urges a larger life on Henry. Back at the flat he sees the crowded work table, and admires a man who loves his work.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Ulric"
+                  ]
+                },
+                {
+                  "text": "{A few nights later}, in [an Allen Street cellar], the owner gives them a watch and a pen, and plans to set them up in business. They cannot bear to disappoint him.",
+                  "with": [
+                    "Candy-store owner",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later}, with the trade failing, Henry seeks out Creighton, an old night messenger, at [the 23rd Street office]. He lends $150; soon the newspaper says he died in a fire he set.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Creighton"
+                  ]
+                },
+                {
+                  "text": "{One day} Henry visits his cousin Gene, a poor widower, in [a shack] on Long Island. Sleepless that night in the flat, he sees in his lost twin a premonition of his own fate.",
+                  "with": [
+                    "Henry",
+                    "Gene"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Gene",
+                  "text": "Henry's cousin, a widower in his thirties with two sons and little work. As boys they were like twins. He blames nobody for his poverty.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Candy-store owner",
+                  "text": "He came from Cracow with a few dollars, peddled candy and opened his store. He trusts the couple and wants to save money for them.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Creighton",
+                  "text": "An old night messenger who once came to the couple's rescue. He offers his savings, before Henry can send him to borrow from the dentist.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Alan Cromwell",
+                  "text": "Mona's admirer, supposedly a banker. He wants her to write a column, suspects nothing of Henry, she says, and has yet to decide."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Mathias",
+                  "note": "Sells houses"
+                },
+                {
+                  "name": "Mona",
+                  "note": "His wife"
+                },
+                {
+                  "name": "Cromwell",
+                  "note": "Banker"
+                },
+                {
+                  "name": "Ulric",
+                  "note": "Painter"
+                },
+                {
+                  "name": "Gene",
+                  "note": "Cousin",
+                  "tag": "New"
+                },
+                {
+                  "name": "Uncle Dave",
+                  "note": "Ticket speculator"
+                },
+                {
+                  "name": "Candy-store owner",
+                  "tag": "New"
+                },
+                {
+                  "name": "Spivak",
+                  "note": "Old firm"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Mathias",
+                  "to": "Mona",
+                  "label": "Offers work",
+                  "arrow": true
+                },
+                {
+                  "from": "Cromwell",
+                  "to": "Mona",
+                  "label": "Offers a column",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Wants him writing",
+                  "arrow": true
+                },
+                {
+                  "from": "Ulric",
+                  "to": "Henry",
+                  "label": "Admires the writer",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Gene",
+                  "label": "Lost twin",
+                  "arrow": true
+                },
+                {
+                  "from": "Uncle Dave",
+                  "to": "Henry",
+                  "label": "Lends freely",
+                  "arrow": true
+                },
+                {
+                  "from": "Candy-store owner",
+                  "to": "Henry",
+                  "label": "Plans his future",
+                  "arrow": true
+                },
+                {
+                  "from": "Spivak",
+                  "to": "Henry",
+                  "label": "Blocks his sale",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "From credit to debt",
+              "start": "The owner once peddled candy, so he trusts them to",
+              "groups": [
+                {
+                  "label": "What sells",
+                  "items": [
+                    "One or two office men, from pity",
+                    "Café guests feel sorry for Henry",
+                    "Moskowitz's friends empty Mona's whole valise"
+                  ]
+                },
+                {
+                  "label": "What fails",
+                  "items": [
+                    "Mail order brings almost no sales",
+                    "Spivak has every office refuse",
+                    "Broadway brings insults, and danger for Mona"
+                  ]
+                }
+              ],
+              "key": "With no savings, they owe the owner money"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two nights at one café",
+              "columns": [
+                "In Chapter 4",
+                "Now"
+              ],
+              "rows": [
+                [
+                  "Henry mocks an old peddler",
+                  "Henry is the peddler, and is mocked"
+                ],
+                [
+                  "His friends look on with stern disapproval",
+                  "Spielberg, the host, keeps his party laughing"
+                ],
+                [
+                  "The peddler weeps",
+                  "Henry shouts, and waiters seize him"
+                ],
+                [
+                  "O'Mara gives the peddler money",
+                  "Spielberg apologises, and the party buys"
+                ]
+              ],
+              "key": "Henry sees the irony: now he is the helpless one"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "An artist peddler's appeal",
+              "start": "Spielberg asks Henry what he really does",
+              "groups": [
+                {
+                  "items": [
+                    "Their forebears were peddlers and scholars",
+                    "The word artist is magic to them",
+                    "Spielberg himself once hoped to write"
+                  ]
+                }
+              ],
+              "key": "An artist who peddles is in their tradition"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "Plans others make for them",
+              "start": "Who could support the couple?",
+              "options": [
+                {
+                  "title": "Cromwell's column",
+                  "text": "$100 weekly to Mona; Henry would secretly write"
+                },
+                {
+                  "title": "Mathias's houses",
+                  "text": "Mona would sell them, but lets it drift"
+                },
+                {
+                  "title": "The owner's business",
+                  "text": "They agree, though his plan makes writing wait",
+                  "key": true
+                },
+                {
+                  "title": "McFarland's magazine",
+                  "text": "Still wants Henry; Mona changes the subject"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "How Ulric sees Henry",
+              "columns": [
+                "In the restaurant",
+                "At the work table"
+              ],
+              "rows": [
+                [
+                  "Leads a life of chaos and adventure",
+                  "Has a mind that seethes with ideas"
+                ],
+                [
+                  "Gives his time to odd people for nothing",
+                  "Has written much since they last met"
+                ],
+                [
+                  "Needs money, travel and bigger exploits",
+                  "Knows how to work, and loves it"
+                ],
+                [
+                  "Henry says no friend helps in a pinch",
+                  "Henry finds one friend truly interested"
+                ]
+              ],
+              "key": "Ulric hopes Henry will recover the unitive life, steeped in art"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "What the couple owe",
+              "centre": "Debts, large and small",
+              "branches": [
+                {
+                  "title": "Small loans",
+                  "note": "Matter most: lenders had little",
+                  "key": true,
+                  "leaves": [
+                    "Savardekar: $3.50",
+                    "Ali Khan: $4.75",
+                    "Al Jolson: $16"
+                  ]
+                },
+                {
+                  "title": "Uncle Dave",
+                  "note": "Several hundred dollars",
+                  "leaves": [
+                    "Lends without a question",
+                    "Thrilled that Henry writes"
+                  ]
+                },
+                {
+                  "title": "Creighton",
+                  "note": "$150, never to be repaid",
+                  "leaves": [
+                    "Lent from his savings"
+                  ]
+                },
+                {
+                  "title": "The candy trade",
+                  "leaves": [
+                    "The owner: money",
+                    "Maude: home-made candy"
+                  ]
+                },
+                {
+                  "title": "Mona's admirers",
+                  "note": "Sum unknown to Henry"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Gene's life",
+              "start": "Gene, a factory worker, marries and has sons",
+              "groups": [
+                {
+                  "label": "What went wrong",
+                  "items": [
+                    "His wife dies; his savings are gone",
+                    "The factory lays him off",
+                    "With two boys, he must stay home"
+                  ]
+                },
+                {
+                  "label": "What he prizes",
+                  "items": [
+                    "The garbage scow, his one adventure",
+                    "One Conrad sea novel, read ten times",
+                    "His sons, whom he wants at college"
+                  ]
+                }
+              ],
+              "key": "They once lived on weeds, yet he blames nobody"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two cousins",
+              "columns": [
+                "Henry",
+                "Gene"
+              ],
+              "rows": [
+                [
+                  "Would beg before he ate weeds",
+                  "Hates to ask, but begged for his sons"
+                ],
+                [
+                  "Has knocked about in the world",
+                  "Got out into it once, on the scow"
+                ],
+                [
+                  "Offers to send new writers",
+                  "Prefers to reread the same books"
+                ],
+                [
+                  "Lacks nothing in the love nest",
+                  "Lives in a shack, short of bread"
+                ],
+                [
+                  "Refuses to admit defeat",
+                  "Takes his hardship as his destiny"
+                ]
+              ],
+              "key": "They were once like twins, with everything in common"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Where a person can live",
+              "start": "Henry rides home from Gene's, sad and beaten",
+              "groups": [
+                {
+                  "label": "The city",
+                  "items": [
+                    "The passers-by do not look lost",
+                    "The love nest makes him feel secure"
+                  ]
+                },
+                {
+                  "label": "The suburbs",
+                  "items": [
+                    "Moving there always admits defeat",
+                    "Comforts and dull routine fill life"
+                  ]
+                },
+                {
+                  "label": "Gene's no man's land",
+                  "items": [
+                    "It has fresh air and no comforts",
+                    "The city may swallow or strand it"
+                  ]
+                }
+              ],
+              "key": "Henry dreads ever having to live like Gene"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What Henry sees that night",
+              "start": "Henry cannot sleep for thinking of Gene",
+              "groups": [
+                {
+                  "label": "The lost twin",
+                  "items": [
+                    "Gene was the touchstone he steered by",
+                    "The good in him came from Gene",
+                    "The bad grew after they parted"
+                  ]
+                },
+                {
+                  "label": "Pride",
+                  "items": [
+                    "He refused to go down in defeat",
+                    "He doubts he ever thought of giving",
+                    "His boasts of writing seem a farce",
+                    "He regrets telling Gene that he writes"
+                  ]
+                }
+              ],
+              "key": "If fate is so unkind to Gene, what awaits Henry?"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Peddlers on credit",
+                  "text": "A kind store owner gives the broke couple candy to sell. Mocked as a peddler, Henry recalls his own cruelty. Selling leaves them in debt."
+                },
+                {
+                  "title": "The column",
+                  "text": "Cromwell, Mona's admirer, would pay her $100 a week for a daily column. He doesn't know that Henry would write it, and hasn't decided."
+                },
+                {
+                  "title": "The lost twin",
+                  "text": "Henry sees his possible fate in Gene, his poor cousin. Pride led him astray, and he doubts that he ever asked what to give."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Henry and Mona are broke, so a kind candy-store owner gives them candy to sell on credit",
+                "Mona outsells Henry and wants him to write; her admirer Cromwell would pay her for a daily column",
+                "Henry sends messenger boys to his old firm, but Spivak has every office refuse the candy",
+                "The owner plans their future, so they cannot tell him the truth; sales collapse and debts grow",
+                "Gene, once Henry's twin, lives in want, so Henry fears for himself and doubts his pride"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Broke, Henry and Mona take drinks they cannot pay for. The store owner, once a peddler, gives them candy on credit. At the Café Royal a merry party eats Henry's candy and mocks him, as he once mocked an old peddler there. He shouts until Spielberg, the host, apologises, and they feed him. When they learn that he writes, they buy.",
+                "Mona sells a whole valise in one night and wants Henry to stay home and write. A mail-order scheme with O'Mara fails. Mona says that Cromwell would pay her $100 a week for a daily column; he does not know that Henry would write it. Henry sends six boys to his old firm's offices, but Spivak has them all refuse.",
+                "Ulric dines with them near City Hall and tells Henry that he needs a larger life. At the flat he marvels at Henry's work table. Later the store owner gives them a watch and a pen, and plans their future in business, with writing left for later; they agree rather than disappoint him.",
+                "O'Mara goes South and sales collapse. On Broadway they meet insults, and a manager tries to assault Mona. They owe the owner and Maude money. Creighton, an old messenger, lends $150; next day the newspaper reports that he set fire to his house and died in it.",
+                "Henry goes over his debts, of which small loans from poor people matter most to him, and thinks of Uncle Dave, who lends freely, and so of his cousin Gene. Gene lives in a shack with two hungry boys. Henry shares their soup. Home again, he cannot sleep: Gene was his twin and touchstone, and may show what awaits him. He wishes he had not said that he is a writer."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Peddles candy, tries schemes, borrows, and is shaken by his visit to Gene"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; outsells him, brings two men's offers, and says that she has raised her mother's mortgage money"
+                },
+                {
+                  "name": "Candy-store owner",
+                  "text": "Once a peddler; gives them credit, gifts and plans; no name given"
+                },
+                {
+                  "name": "Spielberg",
+                  "text": "Host at the Café Royal; mocks Henry, then apologises and offers help with editors"
+                },
+                {
+                  "name": "Moskowitz",
+                  "text": "Told of: buys candy and introduces Mona to friends who buy it too"
+                },
+                {
+                  "name": "Alan Cromwell",
+                  "text": "Told of: Mona's admirer; would pay her for a daily column, not knowing that Henry would write it"
+                },
+                {
+                  "name": "Mathias",
+                  "text": "Told of: wants to teach Mona to drive and to sell houses"
+                },
+                {
+                  "name": "Sheldon",
+                  "text": "Once worked for Henry; carries the valises, pays for midnight suppers, then vanishes"
+                },
+                {
+                  "name": "Manuel Siegfried",
+                  "text": "Told of: artist and admirer of Mona, who lends the couple art books"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend who lives with them; joins the mail-order scheme, then leaves for the South"
+                },
+                {
+                  "name": "Spivak",
+                  "text": "The old firm's man; has every office refuse the candy; revenge, Henry thinks"
+                },
+                {
+                  "name": "Hymie, Steve Romero and Costigan",
+                  "text": "Friends in the old firm; they send word that Spivak forbade the candy"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; urges a larger life, and admires Henry as a writer; Mona offers to pose for him"
+                },
+                {
+                  "name": "McFarland and Ned",
+                  "text": "Told of: the publisher still asks for Henry; Ned, Henry's friend, works for him"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Told of: the architect is in Canada; two friends look after his girl"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Told of: not seen lately; Mona calls him a real friend whom Henry treats badly"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Told of: mother of Henry's child; made candy for them, and is owed for it"
+                },
+                {
+                  "name": "The doctor",
+                  "text": "Called for Henry's hiccups; plays chess and offers to lend money; no name given"
+                },
+                {
+                  "name": "Creighton",
+                  "text": "Old night messenger; lends $150, and dies in a fire that he set"
+                },
+                {
+                  "name": "Savardekar",
+                  "text": "Remembered: frail former night messenger who lent $3.50"
+                },
+                {
+                  "name": "Ali Khan",
+                  "text": "Remembered: writes Henry grand letters; is owed $4.75"
+                },
+                {
+                  "name": "Al Jolson",
+                  "text": "Remembered: a messenger with that nickname, who writes songs and loves to lend Henry a dollar"
+                },
+                {
+                  "name": "Uncle Dave",
+                  "text": "Remembered: Dave Leonard, ticket speculator, who lends freely and longs to see Henry in print"
+                },
+                {
+                  "name": "Gene",
+                  "text": "Henry's cousin; widower who works two or three days a week in a pipe factory"
+                },
+                {
+                  "name": "Gene's sons",
+                  "text": "The elder dreams of the West; the younger, Arthur, wants to be a doctor"
+                },
+                {
+                  "name": "Al Burger",
+                  "text": "Remembered: old friend whose house on Sackett Street Henry passes that night"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The lost twin",
+                  "text": "Gene, once like a twin to Henry and his touchstone; by parting from him Henry went astray"
+                },
+                {
+                  "name": "Something to give",
+                  "text": "What Henry doubts he ever asked himself: he took from the world, but what had he to give?"
+                },
+                {
+                  "name": "The column",
+                  "text": "Cromwell offers Mona $100 a week to write it daily; he does not know that Henry would"
+                },
+                {
+                  "name": "The unitive life",
+                  "text": "A life steeped in art, woven into one whole; Ulric craves it and hopes Henry will recover it"
+                },
+                {
+                  "name": "In the tradition",
+                  "text": "To Spielberg's party, an artist who peddles belongs with their forebears, peddlers and scholars"
+                },
+                {
+                  "name": "Living catacombs",
+                  "text": "The suburbs as Henry sees them: moving there is always an admission of defeat"
+                },
+                {
+                  "name": "No man's land",
+                  "text": "Gene's district, neither city nor suburb, which the city may swallow or strand"
+                },
+                {
+                  "name": "The love nest",
+                  "text": "From Chapter 1: the flat in Brooklyn Heights, where Henry again feels secure"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date: a sleepless night in the Brooklyn flat, after Henry's visit to Gene. The candy trade had begun in early spring."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, who calls himself a writer, lies awake. Mona, his wife, is not mentioned. O'Mara, who lived with them, has gone South."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants never to live as Gene does. Mona wants Henry to write. The candy-store owner, their patron, wants to set them up in business."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry found Gene, his cousin and lost twin, living in want. So he fears the same fate, and sees that pride led him astray."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The column",
+                  "text": "Will Cromwell, Mona's admirer, really pay for a daily column?"
+                },
+                {
+                  "name": "The debts",
+                  "text": "How will Henry and Mona pay the candy-store owner and the others?"
+                },
+                {
+                  "name": "Gene",
+                  "text": "Will Henry go back to his cousin with a feast, as he promised?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch6",
