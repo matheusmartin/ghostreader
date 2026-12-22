@@ -1,4 +1,4 @@
-// `npm run validate` runs this file: every book in src/books must pass the format check.
+// `npm run validate` runs this file: every book in src/books, and the samples for the README's pictures, must pass the format check.
 
 import { describe, expect, it } from 'vitest';
 import { validateBook } from '../src/model/validate.js';
@@ -7,12 +7,14 @@ import { CHART_KINDS, SCREEN_TYPES } from '../src/model/format.js';
 
 const files = import.meta.glob('../src/books/*.json', { eager: true, import: 'default' });
 
+const samples = import.meta.glob('../scripts/samples/*.json', { eager: true, import: 'default' });
+
 describe('bundled books', () => {
   it('has at least one book', () => {
     expect(Object.keys(files).length).toBeGreaterThan(0);
   });
 
-  for (const [path, raw] of Object.entries(files)) {
+  for (const [path, raw] of Object.entries({ ...files, ...samples })) {
     const file = path.replace(/^.*\//, '');
     it(`${file} is a valid book`, () => {
       const { errors } = validateBook(raw);

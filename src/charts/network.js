@@ -5,8 +5,9 @@
 // given, clockwise from the left of the top arc. On a phone the ring leaves out the far left and
 // right, so every link is long enough to carry its label. Overlapping nodes are pushed apart along
 // the ring; labels go where they touch the fewest nodes, labels and lines.
+// A link starts and ends outside the name and the note under it, so it never crosses its own note.
 
-import { clamp, edgePoint, overlaps, outOf, root, s, textWidth } from './svg.js';
+import { clamp, overlaps, outOf, root, s, textWidth } from './svg.js';
 
 /** @import { NetworkChart } from '../model/format.js' */
 
@@ -28,6 +29,29 @@ import { clamp, edgePoint, overlaps, outOf, root, s, textWidth } from './svg.js'
 const FS = 12;
 const TAG_FS = 7.5;
 const LABEL_FS = 10.5;
+const NOTE_FS = 10;
+const NOTE_H = 12;
+
+/**
+ * Where a link towards (tx, ty) leaves a node: at the edge of the pill, or past the note under it.
+ * @param {Pick<NetworkNode, 'x' | 'y' | 'w' | 'h' | 'note'>} n
+ * @param {number} tx
+ * @param {number} ty
+ * @returns {[number, number]}
+ */
+export function linkEnd(n, tx, ty) {
+  const dx = tx - n.x;
+  const dy = ty - n.y;
+  if (dx === 0 && dy === 0) return [n.x, n.y];
+  /** How far along the line it leaves a box around (n.x, n.y): 0 = the middle, 1 = (tx, ty). */
+  const leaves = (halfW, up, down) => Math.min(
+    dx === 0 ? Infinity : halfW / Math.abs(dx),
+    dy === 0 ? Infinity : (dy < 0 ? up : down) / Math.abs(dy),
+  );
+  let t = leaves(n.w / 2, n.h / 2, n.h / 2);
+  if (n.note) t = Math.max(t, leaves(textWidth(n.note, NOTE_FS) / 2 + 3, n.h / 2, n.h / 2 + NOTE_H + 1));
+  return [n.x + dx * t, n.y + dy * t];
+}
 
 /**
  * @param {NetworkChart} c
@@ -40,7 +64,6 @@ export function network(c, width) {
   const H = phone ? Math.round(W * 1.45) : Math.round(W * 0.66);
   const pillH = phone ? 24 : 26;
   const centreH = phone ? 30 : 32;
-  const noteH = 12;
 
   const tagW = (t) => (t ? textWidth(t.toUpperCase(), TAG_FS, true) + 10 : 0);
   /** @returns {NetworkNode} */
@@ -64,7 +87,7 @@ export function network(c, width) {
   });
 
   // The ring: an ellipse almost as wide as the chart; a pill near the edge is moved inside.
-  const boxH = (n) => n.h + (n.note ? noteH : 0);
+  const boxH = (n) => n.h + (n.note ? NOTE_H : 0);
   const maxH = Math.max(pillH, ...ring.map(boxH));
   const rx = W / 2 - (phone ? 14 : 70);
   const ry = H / 2 - maxH / 2 - 2;
@@ -77,7 +100,7 @@ export function network(c, width) {
   const put = (n, a) => {
     n.angle = a;
     n.x = clamp(cx + rx * n.reach * Math.cos(a), n.w / 2 + 2, W - n.w / 2 - 2);
-    n.y = cy + ry * n.reach * Math.sin(a) - (n.note ? noteH / 2 : 0);
+    n.y = cy + ry * n.reach * Math.sin(a) - (n.note ? NOTE_H / 2 : 0);
   };
   const box = (n) => ({ x: n.x - n.w / 2, y: n.y - n.h / 2, w: n.w, h: boxH(n) });
   const pill = (n) => ({ x: n.x - n.w / 2, y: n.y - n.h / 2, w: n.w, h: n.h });
@@ -146,16 +169,16 @@ export function network(c, width) {
       const bulge = clamp(Math.hypot(b.x - a.x, b.y - a.y) * 0.18, 8, 26);
       const qx = mx + ((cx - mx) / toC) * bulge;
       const qy = my + ((cy - my) / toC) * bulge;
-      const [x1, y1] = edgePoint(pill(a), qx, qy);
-      const [x2, y2] = edgePoint(pill(b), qx, qy);
+      const [x1, y1] = linkEnd(a, qx, qy);
+      const [x2, y2] = linkEnd(b, qx, qy);
       const at = (t) => [
         (1 - t) ** 2 * x1 + 2 * (1 - t) * t * qx + t ** 2 * x2,
         (1 - t) ** 2 * y1 + 2 * (1 - t) * t * qy + t ** 2 * y2,
       ];
       links.push({ d: `M ${r(x1)} ${r(y1)} Q ${r(qx)} ${r(qy)} ${r(x2)} ${r(y2)}`, at, label: l.label, arrow: !!l.arrow, key: false, pts: sample(at) });
     } else {
-      const [x1, y1] = edgePoint(pill(a), b.x, b.y);
-      const [x2, y2] = edgePoint(pill(b), a.x, a.y);
+      const [x1, y1] = linkEnd(a, b.x, b.y);
+      const [x2, y2] = linkEnd(b, a.x, a.y);
       // Labels sit nearer the ring end, where spokes are further apart: measure from the centre.
       const fromCentre = a.centre && !b.centre ? 1 : !a.centre && b.centre ? -1 : 0;
       const base = (t) => [x1 + (x2 - x1) * t, y1 + (y2 - y1) * t];

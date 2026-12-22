@@ -44,7 +44,9 @@ Never make or edit one by hand.
 - **A new feature that a reader sees**: add an entry to `STILLS` or `GIFS` in the script, make the picture,
   and show it in "Use the app".
 - **A feature that is gone**: delete its entry, its picture and its place in the README.
-- **The first Fiction guide in the library**: add pictures of its styles; the README has only words for them.
+- **Fiction**: the pictures in "Follow a story" come from `scripts/samples/pride-and-prejudice.json`, which is not in
+  the library. When the library gets its first Fiction guide, make them from that guide, delete the sample, and
+  add pictures of its styles; the README has only words for the styles.
 - **The PDF looks different**: run `npm run build`, then `npm run build:screenshots -- pdf`.
 
 Look at every new picture before you commit it. Check that it shows what its heading and its `alt` text say,

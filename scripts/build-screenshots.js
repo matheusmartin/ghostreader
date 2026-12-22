@@ -8,6 +8,9 @@
 // script with its name, and show the file in README.md. `pdf` needs a build (npm run build) and
 // poppler-utils (pdftoppm).
 //
+// The library has no Fiction guide yet, so the Fiction pictures come from a small sample,
+// scripts/samples/<id>.json. Only this script serves it: the app's library never shows it.
+//
 // Exit codes: 0 = done, 1 = a picture failed, or README.md and docs/images/ do not match.
 
 import { execFileSync } from 'node:child_process';
@@ -20,23 +23,29 @@ import { createServer } from 'vite';
 import { buildPlan } from '../src/model/plan.js';
 
 const BOOK = 'nexus-summary';
+const SAMPLE = 'pride-and-prejudice';
 const SIZE = { width: 360, height: 660 };
 const BORDER = '#c9cacc';
 
 const root = resolve(import.meta.dirname, '..');
 const out = join(root, 'docs/images');
-const plan = buildPlan(JSON.parse(readFileSync(join(root, `src/books/${BOOK}.json`), 'utf8')));
+const planOf = (file) => buildPlan(JSON.parse(readFileSync(join(root, file), 'utf8')));
+const plans = {
+  [BOOK]: planOf(`src/books/${BOOK}.json`),
+  [SAMPLE]: planOf(`scripts/samples/${SAMPLE}.json`),
+};
 
 /** The address of the first screen of a chapter that passes the test. Screens are found by what they
  * are, not by number, so an edit of the book does not move the pictures to other screens. */
-function at(chapterId, test) {
-  const s = plan.screens.find((x) => x.chapter.id === chapterId && test(x));
+function at(chapterId, test, book = BOOK) {
+  const s = plans[book].screens.find((x) => x.chapter.id === chapterId && test(x));
   if (!s) throw new Error(`no such screen in ${chapterId}: change the entry in scripts/build-screenshots.js`);
-  return `#/read/${BOOK}/${chapterId}/${s.inChapter + 1}`;
+  return `#/read/${book}/${chapterId}/${s.inChapter + 1}`;
 }
 const opener = (ch) => at(ch, (s) => s.content.type === 'opener');
 const section = (ch, title) => at(ch, (s) => s.section?.title === title);
 const chart = (ch, kind) => at(ch, (s) => s.content.chart === kind);
+const sample = (ch, test) => at(ch, (s) => test(s.content), SAMPLE);
 
 /** One screen each: name → address. */
 const STILLS = {
@@ -52,6 +61,12 @@ const STILLS = {
   matrix: () => chart('ch2', 'matrix'),
   branches: () => chart('ch2', 'branches'),
   bars: () => chart('prologue', 'bars'),
+  // Fiction, from the sample.
+  scenes: () => sample('ch3', (c) => c.type === 'scenes'),
+  'what-happens': () => sample('ch3', (c) => c.type === 'scene-list' && c.from > 0),
+  relations: () => sample('ch3', (c) => c.chart === 'network'),
+  'story-so-far': () => sample('ch3', (c) => c.chart === 'flow'),
+  'story-map': () => sample('ch42', (c) => c.type === 'figure'),
 };
 
 /** Moving pictures: name → first address and the actions. `f` is the finger (see finger()). */
@@ -213,8 +228,9 @@ async function open(browser, base, hash, scale) {
   return page;
 }
 
-async function still(browser, base, name) {
-  const page = await open(browser, base, STILLS[name](), 2);
+async function still(browser, bases, name) {
+  const hash = STILLS[name]();
+  const page = await open(browser, hash.startsWith(`#/read/${SAMPLE}/`) ? bases.sample : bases.app, hash, 2);
   await framed(await page.screenshot(), 2).png({ palette: true, colours: 128, dither: 0 }).toFile(join(out, `${name}.png`));
   await page.context().close();
 }
@@ -255,9 +271,24 @@ if (unknown.length) {
   process.exit(1);
 }
 
-const server = await createServer({ root, logLevel: 'silent', server: { port: 5318, host: '127.0.0.1' } });
-await server.listen();
-const base = server.resolvedUrls.local[0];
+/** A dev server of the app. With `books`, the library is the files of that folder, not src/books. */
+async function serve(port, books) {
+  const swap = {
+    name: 'sample-books',
+    enforce: 'pre',
+    transform(code, id) {
+      if (!books || !id.endsWith('/src/data/books.js')) return null;
+      if (!code.includes("'../books/*.json'")) throw new Error('src/data/books.js finds its books in another way now: change serve()');
+      return code.replace("'../books/*.json'", `'${books}/*.json'`);
+    },
+  };
+  const server = await createServer({ root, logLevel: 'silent', plugins: [swap], server: { port, host: '127.0.0.1' } });
+  await server.listen();
+  return server;
+}
+
+const servers = [await serve(5318), await serve(5319, '/scripts/samples')];
+const [app, sampleApp] = servers.map((s) => s.resolvedUrls.local[0]);
 const browser = await chromium.launch();
 let failed = 0;
 
@@ -266,8 +297,8 @@ const worker = async () => {
   for (let name = queue.shift(); name; name = queue.shift()) {
     try {
       if (name === 'pdf') await pdf();
-      else if (STILLS[name]) await still(browser, base, name);
-      else await gif(browser, base, name);
+      else if (STILLS[name]) await still(browser, { app, sample: sampleApp }, name);
+      else await gif(browser, app, name);
       console.log(`${name}: done`);
     } catch (e) {
       failed++;
@@ -277,7 +308,7 @@ const worker = async () => {
 };
 await Promise.all(Array.from({ length: 4 }, worker));
 await browser.close();
-await server.close();
+await Promise.all(servers.map((s) => s.close()));
 
 // Every picture in the README exists, and every picture in the folder is in the README.
 const shown = new Set([...readFileSync(join(root, 'README.md'), 'utf8').matchAll(/docs\/images\/([\w.-]+)/g)].map((m) => m[1]));
