@@ -682,7 +682,262 @@
           "id": "ch3",
           "number": "03",
           "title": "Chapter 3",
-          "length": 8529
+          "length": 8529,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What does Kronski, the intern, advise Mara to do about Henry, and what does she answer?",
+                  "a": "To goad him, because he is not worthy of her and will devour her. She says that she loves him and believes in him."
+                },
+                {
+                  "q": "Why does Henry go home without Mara, and what does he imagine on the way?",
+                  "a": "Kronski offers her a loan of $300, so she agrees that Henry should go. He pictures the two as lovers but refuses to believe it."
+                },
+                {
+                  "q": "From Chapter 1: What makes Henry write about his childhood friends, Joey and Tony?",
+                  "a": "Mara is sure he could write a great book and asks why he does not try, so he thinks back to his childhood."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "After a quarrel, Mara tells Henry and Kronski, his intern friend, that she needs money to support her sick father. Kronski offers her a loan, so she stays with him and wants Henry to go.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry learns why Mara says she needs money, but Kronski, not Henry, offers it."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Maude"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mara"
+              ],
+              "scenes": [
+                {
+                  "text": "{On Saturday afternoon} Henry waits for Mara in [Dr Tao's garden]. She telephones from a hotel; he asks what man is with her, so the line goes dead.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{After a week without a word from her}, on [a street in the Village], Henry is on his way to Mara, whom he means to marry. Kronski, his intern friend, insists on coming.",
+                  "with": [
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{At dinner}, in [the restaurant], Kronski tells Mara to goad Henry, but she says she believes in him. She leaves in tears, so Kronski tells Henry to act for her.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{When she returns}, Mara says that she supports her family because her father is an invalid. He thinks she works in the theatre.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Kronski"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Later that night}, in [an empty home in the Bronx], Kronski talks of death in the dark. Mara pities him, which annoys Henry. Henry tells him to kill himself.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{After more threats and jokes} Mara wants help now. Kronski offers her a loan of $300 and tells Henry to go home, and she agrees.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{Late that night} Henry imagines Mara and Kronski as lovers but will not believe it. At [home] he has sex with Maude, who lies still and says nothing; he tells himself she pretends to sleep.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ],
+                  "off": [
+                    "Mara",
+                    "Kronski"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Mara's burden",
+                  "text": "Mara, the dance-hall girl, says she supports her family for her sick father, who thinks she works in theatre, and that she earns over $100 a week but needs more."
+                },
+                {
+                  "title": "Kronski's advice",
+                  "text": "Kronski, the intern, calls Henry unworthy and says Mara should goad him. She loves and believes in him. Kronski tells Henry to leave wife, child and job if she asks."
+                },
+                {
+                  "title": "Sent home alone",
+                  "text": "Kronski offers Mara $300, so she wants Henry gone. He pictures them as lovers. At home he has sex with Maude, his wife, who lies still and says nothing."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "On a Saturday afternoon Henry waits for Mara in Dr Tao's garden. She telephones: she and Florrie are in a hotel nearby with hangovers. She will not name it. Henry asks whether a man whose name begins with C is there, and the line goes dead. A week later she rings, depressed, and asks him to dinner. On the way he meets Kronski, who will not leave him. Henry says that he will marry this woman someday.",
+                "At the restaurant Kronski turns serious, sees that something is wrong and offers help. He calls Henry cruel and unworthy of Mara, and tells her to goad him; she says that she loves him and believes in him. She leaves the table in tears. Kronski tells Henry to act for her. He is sure that she is Jewish, as he is; Henry laughs. Back at the table, Mara says that she was born in Roumania and supports her invalid father, her step-mother and her brothers. Henry and Kronski tell her to leave with her father, but he would never leave his wife.",
+                "Kronski takes them to a friend's empty home in the Bronx. Henry detests the friend's painting. Kronski lies with his head in Mara's lap and talks of sorrow and death. Henry tells him to kill himself; Kronski jumps up, delighted, and they trade threats until Mara stops them. Kronski talks of waiting for the revolution, but she wants something done now. He suggests spying and rich husbands, offers a loan of $300 and tells Henry to go; she agrees. In the subway he pictures the two as lovers but refuses to believe it. At home he has sex with Maude, who lies still and says nothing. He tells himself that she pretends to sleep, but also calls her sound asleep, and he makes up a dream in which she enjoys it."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator, whom Kronski calls Mister Miller; means to marry Mara, but goes home without her"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; tells of her family and stays behind to hear about a loan"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend, an intern; attacks Henry, takes to Mara and offers her $300"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; he has sex with her while she lies still and silent, asleep or pretending"
+                },
+                {
+                  "name": "Dr Tao",
+                  "text": "Host in the tea garden; hands Henry a long poem that Henry dislikes"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Dance-hall girl with a hangover at the hotel; Henry blames her for the missed meeting"
+                },
+                {
+                  "name": "Mara's father",
+                  "text": "Invalid; thinks his daughter is in the theatre (spoken of only)"
+                },
+                {
+                  "name": "Mara's step-mother",
+                  "text": "From Vienna; once threatened to tell him about Mara's work (spoken of only)"
+                },
+                {
+                  "name": "Mara's brothers",
+                  "text": "Lazy, Mara says; she supports them (spoken of only)"
+                },
+                {
+                  "name": "Mara's own mother",
+                  "text": "Perhaps a Gypsy; the father is said to have left her before he married again (spoken of only)"
+                },
+                {
+                  "name": "Kronski's artist friend",
+                  "text": "Unnamed, consumptive; runs a farm for disabled children in Canada (spoken of only)"
+                },
+                {
+                  "name": "Kronski's second wife",
+                  "text": "From a sick family in the Bronx; Henry expects her to go mad (spoken of only)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The impersonal sorrow of the world",
+                  "text": "Kronski's chant in the dark for all unhappy people; death, always present, is the only bond"
+                },
+                {
+                  "name": "The modern hero",
+                  "text": "Henry's mocking name for a man like himself in the subway, whose thought leads nowhere"
+                },
+                {
+                  "name": "Kronski's two sides",
+                  "text": "The cheerful man who would put the world in order, and the sad man whose own life is in disorder"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Late at night, a week after the missed meeting in the tea garden. Henry has come by subway from the Bronx to his home."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Maude, Henry's wife, lies still and silent beside him; he is not clear whether she sleeps. Mara, the dance-hall girl, stayed with Kronski, the intern."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to marry Mara. She wants money to keep her sick father from need, and a life of her own."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Kronski offered Mara $300, so she wanted Henry to go. At home he had sex with Maude, who lay still and said nothing."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Kronski's $300",
+                  "text": "Henry doubts it. Does Kronski really have the money, and what does he want from Mara?"
+                },
+                {
+                  "name": "Mara's family",
+                  "text": "Is her account true? Was the woman she called a neighbour her step-mother?"
+                },
+                {
+                  "name": "Henry's marriage",
+                  "text": "Will Henry leave his wife, child and job for Mara?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch4",
