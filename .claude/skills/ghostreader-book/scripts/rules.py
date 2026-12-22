@@ -20,9 +20,10 @@ from pathlib import Path
 
 SKILL = Path(__file__).resolve().parent.parent
 ROOT = SKILL.parents[2]
-FILES = {'format': ROOT / 'docs/content-format.md', 'skill': SKILL / 'SKILL.md',
+FILES = {'format': ROOT / 'docs/content-format.md',
          **{n: SKILL / f'references/{n}.md' for n in
-            ('guides', 'styles', 'visuals', 'concepts', 'content-rules', 'writing-style', 'verify', 'chapter-agents', 'effort')}}
+            ('guides', 'styles', 'visuals', 'concepts', 'content-rules', 'writing-style', 'verify', 'chapter-agents', 'effort',
+             'writing-steps', 'common-mistakes')}}
 FIVE = 'True story, Ideas and How-to: the five sections'
 SCENES = 'scenes — who is where (Fiction, True story)'
 STYLE_ONLY = ['Must carry in every style', 'Research basis', 'No overview chapter', 'Map', 'Recap', 'Recall',
@@ -91,15 +92,6 @@ def only(name, keep):
     return '\n'.join(out)
 
 
-def step(start, end):
-    """A workflow step of SKILL.md: from its bold title to the next one named."""
-    text = FILES['skill'].read_text()
-    a, b = text.find(f'\n**{start} · '), text.find(f'\n**{end} · ')
-    if not 0 <= a < b:
-        fail(f'SKILL.md has no step {start} before step {end}')
-    return text[a:b].strip('\n')
-
-
 def pack(role, kind):
     fiction = kind == 'fiction'
     if role == 'main':
@@ -111,8 +103,8 @@ def pack(role, kind):
     if role == 'check':
         return [('effort', only('effort', ['How to apply the settings'])), ('verify', only('verify', ['3 and 4 · Claims and must carry (fresh eyes)']))]
     drop = DROP[kind]
-    return [('effort', without('effort')), ('skill', step('5', '7')),
-            ('skill', only('skill', ['Rules in short', 'Common mistakes'])),
+    return [('effort', without('effort')), ('writing-steps', without('writing-steps')),
+            ('common-mistakes', without('common-mistakes')),
             ('content-rules', without('content-rules')),
             ('concepts', without('concepts')),
             ('guides', without('guides', drop.get('guides', ()))),

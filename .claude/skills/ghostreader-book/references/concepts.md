@@ -193,7 +193,7 @@ statements in AI summaries of novels are of this kind (`references/verify.md`).
 ## Record it (step 5)
 
 The fact sheet of an Ideas or How-to chapter has these sections (the anchors are examples; How-to adds
-"Method", `SKILL.md` step 5):
+"Method", `references/writing-steps.md` step 5):
 
 ```
 ## Outline (each passage: point · job)
@@ -256,7 +256,6 @@ The diagrams come from the relations: `references/visuals.md`, "From relations t
   of every chapter and style; a later chart that shows it again uses the same chart kind and the
   same labels for its members (the three kinds of reality are always "Objective", "Subjective" and
   "Intersubjective", in the same order). A cue the reader learned must work again.
-- With a limit (`upTo`): only concepts introduced up to the limit.
 
 ## Check it (step 7)
 

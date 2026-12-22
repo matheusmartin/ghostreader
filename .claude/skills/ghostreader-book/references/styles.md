@@ -40,13 +40,13 @@ Every written chapter, in every style, ends with these two screens (the Map file
 | `list` "Still open" | 1–3 rows: questions the book itself has raised by the end of this chapter and not yet answered. `name` ≤ 5 words, `text` the question ≤ 16 words. Fiction and True story: the stakes the people face ("Will Jane see Bingley again?"), never a hint of what happens. Ideas and How-to: open questions, and what the author says a later chapter will show ("Can computer networks correct their own errors?"). Leave the screen out only when nothing is open (often the last chapter) |
 
 Both screens show in the app and in the PDF (no `only`) and stand after the PDF-only blocks, so
-they are the chapter's last block in the PDF too. They come from the ledger (`SKILL.md` step 5):
+they are the chapter's last block in the PDF too. They come from the ledger (`references/writing-steps.md` step 5):
 the state of each person or of the argument at the chapter's end, with anchors.
 
 ## Must carry in every style
 
 Each style shows only some of the Map chapter's screens: Recall and Layers show its main chart,
-not its other charts. So every must-carry item (`SKILL.md` step 5) must be on a screen **each**
+not its other charts. So every must-carry item (`references/writing-steps.md` step 5) must be on a screen **each**
 style shows, or in each style's own texts:
 
 | Screen | Map | Recap | Recall | Layers |
@@ -83,7 +83,7 @@ here only after the source is checked.
 No style adds a chapter of its own: every file has exactly the book's parts and chapters. What
 helps a reader resume sits inside the chapters: "Where it stands" and "Still open" at the end of
 each, Recap's "Before this chapter", Recall's "Try to remember", Layers' "The argument so far".
-With a limit (`upTo`), nothing in any chapter looks past the limit.
+Nothing in any chapter looks past that chapter.
 
 ## Map
 

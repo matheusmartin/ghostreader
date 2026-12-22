@@ -37,7 +37,7 @@ must be in the book's text up to and including that chapter. For each line it re
 
 - an outside fact (a name, place or number the book does not give) → remove it;
 - another form of a name (the guide writes "US", the book "America") → use the book's form;
-- a name the book gives only later → remove it (a spoiler with a limit; a wrong chapter without);
+- a name the book gives only later → remove it (a spoiler, or a wrong chapter);
 - a number written in words in the book ("ten thousand") → confirm it, then add the figure to
   `work/<guide>/names-ok.txt` (one per line). Add a word there only after you confirm it.
 
