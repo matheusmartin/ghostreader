@@ -1948,7 +1948,7 @@
                     },
                     {
                       "title": "Established so far",
-                      "text": "Today's Christmas is a hybrid wrapped in legends. The church set it on an existing festival, feasting came first, and great feasts served power."
+                      "text": "Today's Christmas is a hybrid wrapped in legends. The church set it on an existing festival, feasting came early, and great feasts served power."
                     },
                     {
                       "title": "This chapter adds",
@@ -2491,7 +2491,7 @@
                     },
                     {
                       "title": "Established so far",
-                      "text": "Today's Christmas is a hybrid wrapped in legends. Feasting came first, great feasts served power, and a ban made the day more secular."
+                      "text": "Today's Christmas is a hybrid wrapped in legends. Feasting came early, great feasts served power, and a ban made the day more secular."
                     },
                     {
                       "title": "This chapter adds",
@@ -3049,7 +3049,7 @@
                     },
                     {
                       "title": "Established so far",
-                      "text": "Today's Christmas is a hybrid wrapped in legends. Feasting came first, feasts served power, a ban made it more secular, and nostalgia invented its past."
+                      "text": "Today's Christmas is a hybrid wrapped in legends. Feasting came early, feasts served power, a ban made it more secular, and nostalgia invented its past."
                     },
                     {
                       "title": "This chapter adds",
@@ -3796,7 +3796,7 @@
                     },
                     {
                       "title": "Established so far",
-                      "text": "Christmas is a hybrid wrapped in legends. Feasting came first, a ban secularised it further, and the middle classes revived customs and gave more gifts."
+                      "text": "Christmas is a hybrid wrapped in legends. Feasting came early, a ban secularised it further, and the middle classes revived customs and gave more gifts."
                     },
                     {
                       "title": "This chapter adds",
@@ -4520,7 +4520,7 @@
                     },
                     {
                       "title": "Established so far",
-                      "text": "Christmas is a hybrid wrapped in legends. Feasting came first, a ban made it more secular, the middle classes revived customs, and New York made Santa."
+                      "text": "Christmas is a hybrid wrapped in legends. Feasting came early, a ban made it more secular, the middle classes revived customs, and New York made Santa."
                     },
                     {
                       "title": "This chapter adds",
@@ -4589,7 +4589,7 @@
                     },
                     {
                       "name": "Chapter 7",
-                      "text": "Dickens made Christmas modern, shops sold presents as a show, and wrapping made bought gifts personal"
+                      "text": "Dickens joined Christmas to the modern world, shops sold presents as shows; wrapping made bought gifts personal"
                     }
                   ]
                 }
@@ -5254,7 +5254,7 @@
                     },
                     {
                       "title": "Established so far",
-                      "text": "A hybrid wrapped in legends: feasting came first, a ban made it more secular, New York made Santa, Dickens and shops made it modern."
+                      "text": "A hybrid wrapped in legends: feasting came early, a ban made it more secular, New York made Santa, Dickens and shops joined it to modern life."
                     },
                     {
                       "title": "This chapter adds",
@@ -5292,7 +5292,697 @@
           "id": "ch9",
           "number": "09",
           "title": "Chapter 9",
-          "length": 3695
+          "length": 3695,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapters 1–2",
+                      "text": "Feasting survived church rules; rulers used shows to govern; the golden age of open house is a legend"
+                    },
+                    {
+                      "name": "Chapters 3–4",
+                      "text": "England and Scotland banned Christmas; celebrations continued; street carnivals followed; the comfortable classes longed for an imaginary past"
+                    },
+                    {
+                      "name": "Chapters 5–6",
+                      "text": "Some new customs gained ancient histories; print spread the tree; New York made Santa"
+                    },
+                    {
+                      "name": "Chapter 7",
+                      "text": "Dickens joined Christmas to the modern world, shops sold presents as shows; wrapping made bought gifts personal"
+                    },
+                    {
+                      "name": "Chapter 8",
+                      "text": "Commerce gave old customs new forms; adult fun was remade for children; servants made the peace possible"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "People imagine a pious 19th century, but only a third to half of England and Wales went to church on a given Sunday. Writers gave food and family far more space than religion. Shops grafted religion on to buying: Wanamaker's, a Philadelphia store, dressed up as a cathedral. The new Christmas cards showed holly and Santa, and rarely the nativity.",
+                    "Crackers and Advent calendars were new too, and soon for sale. Customs of the poor became products, admired as folk culture. Many customs were said to be ancient without evidence: Up-Helly Aa, a Shetland festival, began in the 1870s. In Scotland many Christmas customs moved to New Year, because it had no religious meaning and so was not banned."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "People like to picture the 19th century as an age of faith. The figures say otherwise. A census of 1851 counted filled seats in England and Wales, so anyone who went to two services was counted twice; only a third to half of the population can be said to have gone on a given Sunday. Even so, many nominal churchgoers sent their children to Sunday school. The clergy approved of trees and gift-bringers, because presents on Christmas Day drew attention away from New Year. Charity was common, and it moved closer to the family.",
+                    "The centre of Christmas stayed secular. One book gave fifteen pages to preparations such as food and drink, and ten lines to religion. Religion was grafted on to shopping, not the other way round: a New York store built a church out of handkerchiefs, and Wanamaker's in Philadelphia decorated its court as a cathedral. The Christmas card, new in 1843, tells the same story. In English-speaking markets cards showed holly, puddings, Santa and robins; religious pictures stayed rare. German cards at home did show the holy family, very often beside a tree or presents.",
+                    "Other new customs caught on at once. Tom Smith, a London confectioner, turned a sweet that went bang into the cracker. Johann Wichern, a Hamburg clergyman, had mission children light candles in Advent, and makers began to sell wreaths. Other customs moved slowly: in the USA it was often the descendants of emigrants who took up the old ways again, and in one Kansas town the chamber of commerce prompted Lucia Day to help the shops.",
+                    "Customs often began among the poor, became products, and were admired as true folk culture. The century's love of old customs made such practices plentiful. Some had a real tradition behind them, many had very little, and a few were made up. Stir-up Sunday got its present meaning, the time to prepare puddings, only in 1870, and Up-Helly Aa, called Viking, was started by a temperance society. In Scotland, the ban had only removed religion from the day in remote places. Nearer to government, customs moved to New Year, where new ones such as first footing grew up."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "The centre stays secular",
+                      "text": "Fewer people attend church than is believed. Print and cards favour food, family and Santa, and shops graft religion on to buying."
+                    },
+                    {
+                      "title": "New customs become goods",
+                      "text": "Cards, crackers and Advent calendars are new and soon sold. Customs of the poor become products too, admired as folk culture."
+                    },
+                    {
+                      "title": "Great age is often claimed",
+                      "text": "Many customs get ancient histories that the evidence does not support. In Scotland, Christmas customs move to New Year, which is not banned."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "The 19th-century Christmas was less religious, and many of its customs were less old, than people believe."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "Less pious than it seems, with younger customs",
+                  "branches": [
+                    {
+                      "title": "The secular centre",
+                      "note": "religion gets little room",
+                      "leaves": [
+                        "Census of 1851",
+                        "Shopping with religion: Wanamaker's",
+                        "Cards: holly, not nativity"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Instant traditions",
+                      "note": "new, and soon for sale",
+                      "leaves": [
+                        "Crackers: Tom Smith",
+                        "Advent wreath: Johann Wichern",
+                        "Advent calendars"
+                      ]
+                    },
+                    {
+                      "title": "Freshly rooted customs",
+                      "note": "restarted by descendants",
+                      "leaves": [
+                        "Santa Lucia: Lindeborg, Kansas"
+                      ]
+                    },
+                    {
+                      "title": "Folk customs for sale",
+                      "note": "admired as authentic",
+                      "leaves": [
+                        "The Christmas sheaf",
+                        "Books of country customs"
+                      ]
+                    },
+                    {
+                      "title": "New customs, ancient histories",
+                      "note": "claimed age, thin evidence",
+                      "leaves": [
+                        "Stir-up Sunday",
+                        "Sir Loin",
+                        "Up-Helly Aa"
+                      ]
+                    },
+                    {
+                      "title": "Scotland's New Year",
+                      "note": "customs move or begin there",
+                      "leaves": [
+                        "Hogmanay",
+                        "First footing"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "How religious, and how old, is the 19th-century Christmas?",
+                  "groups": [
+                    {
+                      "label": "How religious?",
+                      "items": [
+                        "Half or fewer go to church",
+                        "Writers favour food and home",
+                        "So the centre of Christmas stays secular",
+                        "Religion is grafted on to shopping"
+                      ]
+                    },
+                    {
+                      "label": "How old?",
+                      "items": [
+                        "New customs catch on and sell",
+                        "Customs of the poor become products too",
+                        "Many are said to be ancient",
+                        "The evidence often shows a recent start"
+                      ]
+                    }
+                  ],
+                  "key": "Less pious than believed, and many customs less old"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The pious century",
+                  "columns": [
+                    "What people believe",
+                    "What the evidence shows"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "People were churchgoing and pious",
+                      "A third to half attend church on a given Sunday"
+                    ],
+                    [
+                      "Tocqueville, a visitor in 1831, finds America deeply Christian",
+                      "Later figures only: 43% (1939), 40% (1998), like England's"
+                    ],
+                    [
+                      "Christmas was once mainly religious",
+                      "One book gives religion ten lines; English-language cards lack it"
+                    ]
+                  ],
+                  "key": "The centre of Christmas stays secular"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why the census overcounts",
+                  "start": "In 1851 a census counts church attendance in England and Wales",
+                  "groups": [
+                    {
+                      "label": "How it counts",
+                      "items": [
+                        "It counts filled seats, not people",
+                        "Anyone at two services counts twice",
+                        "So its figure of 60% is too high"
+                      ]
+                    }
+                  ],
+                  "key": "A third to half of the population is the safe figure",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why the clergy like presents",
+                  "start": "Even nominal churchgoers often send their children to Sunday school",
+                  "groups": [
+                    {
+                      "label": "Trees and gifts",
+                      "items": [
+                        "Presents come on Christmas Day",
+                        "They draw attention from secular New Year",
+                        "So the clergy approve of them"
+                      ]
+                    },
+                    {
+                      "label": "Services",
+                      "items": [
+                        "Evangelicals promote children's services",
+                        "In 1827 one minister draws over 4,000"
+                      ]
+                    }
+                  ],
+                  "key": "The clergy accept the child-centred Christmas"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Charity comes home",
+                  "items": [
+                    {
+                      "when": "From the 18th century",
+                      "text": "English prisoners get extra beef, beer and bread, usually in the name of a mayor or sheriff"
+                    },
+                    {
+                      "when": "Under the Poor Laws",
+                      "text": "Workhouses, places of last resort, still serve extra meat on Christmas Day"
+                    },
+                    {
+                      "when": "During the century",
+                      "text": "The Colmans, mustard makers, give each worker a joint of meat to suit the size of the family",
+                      "key": true
+                    },
+                    {
+                      "when": "Into the 20th century",
+                      "text": "Other factory owners hold parties for workers' children, or teas"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Religion grafted on to shopping",
+                  "start": "Goods are easier to buy, so Santa and gifts become the core",
+                  "groups": [
+                    {
+                      "label": "In pictures",
+                      "items": [
+                        "1870s: a shop's card shows children praying",
+                        "Presents are the answer to their prayer"
+                      ]
+                    },
+                    {
+                      "label": "In shops",
+                      "items": [
+                        "1898: a window church made of handkerchiefs",
+                        "After 1911: Wanamaker's court copies a cathedral"
+                      ]
+                    }
+                  ],
+                  "key": "Religion is added to shopping, not shopping to religion"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The Christmas card",
+                  "items": [
+                    {
+                      "when": "1843",
+                      "text": "Henry Cole, who worked on the penny post, commissions the first card in Britain: a family toast and charity"
+                    },
+                    {
+                      "when": "About 1850",
+                      "text": "The first American card, with Santa and presents, advertises a shop"
+                    },
+                    {
+                      "when": "1860s",
+                      "text": "A studio in Dundee sells cards with the sender's photograph"
+                    },
+                    {
+                      "when": "1875",
+                      "text": "Louis Prang, a German-born printer, makes the first American card with printed Christmas wishes",
+                      "key": true
+                    },
+                    {
+                      "when": "End of the century",
+                      "text": "Prang retires, and German printers begin to dominate the market"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "What do the cards show?",
+                  "columns": [
+                    "Often",
+                    "Religious pictures"
+                  ],
+                  "rows": [
+                    [
+                      "English-speaking markets: holly, pudding, Santa, robins, food",
+                      "An occasional church steeple in a snow scene"
+                    ],
+                    [
+                      "Everywhere: food, drink and family parties",
+                      "Rare, even when photography can copy nativity paintings"
+                    ],
+                    [
+                      "Germany: villages and alpine scenes",
+                      "The holy family or Christkind, often beside a tree"
+                    ]
+                  ],
+                  "key": "Cards show how little religion is in most people's minds"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "A card as a present",
+                  "start": "Prang's cards are large, and the dearer ones are lavish",
+                  "groups": [
+                    {
+                      "label": "More than a greeting",
+                      "items": [
+                        "Tassels, lace or feathers finish them",
+                        "Some hold literature or children's stories",
+                        "So they can serve as gifts",
+                        "Not only for relatives or dependants"
+                      ]
+                    }
+                  ],
+                  "key": "Gateway presents reach people who had no gifts before"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Instant traditions",
+                  "start": "Some customs are new, and catch on fast",
+                  "groups": [
+                    {
+                      "label": "Cracker",
+                      "items": [
+                        "Tom Smith wraps sweets that go bang",
+                        "A gift and joke replace the sweet",
+                        "1890s: one firm makes 13 million yearly"
+                      ]
+                    },
+                    {
+                      "label": "Advent wreath, Germany",
+                      "items": [
+                        "1833: Wichern adds candles to old greenery",
+                        "It spreads to homes",
+                        "Wreaths and candles are made for sale"
+                      ]
+                    },
+                    {
+                      "label": "Advent calendar",
+                      "items": [
+                        "At first it is made at home",
+                        "A Munich stationer sells one",
+                        "It starts December 1st, so stock keeps"
+                      ]
+                    }
+                  ],
+                  "key": "New customs soon become goods"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Santa Lucia comes indoors",
+                  "items": [
+                    {
+                      "when": "Third century",
+                      "text": "Lucia is blinded for her faith, and so becomes the patron saint of light"
+                    },
+                    {
+                      "when": "From the 18th century",
+                      "text": "Meant, like the Christ child, to replace wild men, she rides out with the star boys in many parts of Scandinavia"
+                    },
+                    {
+                      "when": "19th century",
+                      "text": "She becomes domestic: the youngest girl, in white with candles on her head, brings coffee and cakes at dawn",
+                      "key": true
+                    },
+                    {
+                      "when": "Later",
+                      "text": "Swedish offices, shops and districts choose their own Lucia"
+                    },
+                    {
+                      "when": "1950s",
+                      "text": "Some Norwegian communities in the USA adopt her day, December 13th"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why Lucia Day comes late",
+                  "start": "Many emigrants want to drop the ways of the Old World",
+                  "groups": [
+                    {
+                      "label": "Their descendants",
+                      "items": [
+                        "They want to relearn the old customs",
+                        "1896: a society promotes Swedish culture",
+                        "1962: Lindeborg's chamber of commerce prompts it",
+                        "Its aim is to help local shops"
+                      ]
+                    }
+                  ],
+                  "key": "In Lindeborg, Kansas, the custom is freshly rooted, not transplanted"
+                },
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "Christmas in the Nordic countries",
+                  "centre": "A public festival of food and drink",
+                  "branches": [
+                    {
+                      "title": "Main dishes",
+                      "note": "they vary by region",
+                      "leaves": [
+                        "Lutfisk on the coasts",
+                        "Fish soup elsewhere",
+                        "Pork in many areas"
+                      ]
+                    },
+                    {
+                      "title": "Baking",
+                      "note": "the mark of the holiday",
+                      "leaves": [
+                        "Piles of cakes and breads"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Norway's tables",
+                      "note": "before and on the day",
+                      "leaves": [
+                        "Julebord: before Christmas",
+                        "Koldtbord: Christmas morning"
+                      ]
+                    },
+                    {
+                      "title": "Straw",
+                      "note": "a sign of the season",
+                      "leaves": [
+                        "Floors to sleep on",
+                        "The Christmas goat",
+                        "Crowns and the sheaf"
+                      ]
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Folk customs for sale",
+                  "start": "Many holiday customs begin among the poor",
+                  "groups": [
+                    {
+                      "label": "Things",
+                      "items": [
+                        "The Christmas sheaf stands outside the house",
+                        "It is printed on cards and wrapping"
+                      ]
+                    },
+                    {
+                      "label": "Events and ideas",
+                      "items": [
+                        "They are harder to sell",
+                        "Yet interest in old customs is strong",
+                        "So books and magazines print them",
+                        "They are sold as simple country ways"
+                      ]
+                    }
+                  ],
+                  "key": "The products are admired as true folk culture"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "How old is the custom?",
+                  "columns": [
+                    "The claim",
+                    "The evidence"
+                  ],
+                  "rows": [
+                    [
+                      "Stir-up Sunday was always the day for puddings",
+                      "This meaning first appears in 1870"
+                    ],
+                    [
+                      "A merry king knighted the sirloin",
+                      "The word is Old French: over the loin"
+                    ],
+                    [
+                      "Burghead's burning barrels are very old",
+                      "The town dates only from the 19th century"
+                    ],
+                    [
+                      "Up-Helly Aa in Shetland is Viking",
+                      "A temperance society began it in the 1870s"
+                    ],
+                    [
+                      "Herefordshire's New Year fires are an old custom",
+                      "No record of them before the 1850s"
+                    ]
+                  ],
+                  "key": "The claimed age is greater than the evidence shows"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Stir-up Sunday finds its pudding",
+                  "items": [
+                    {
+                      "when": "Late 18th century",
+                      "text": "A clergyman notes the opening words of a church prayer for the last Sunday before Advent"
+                    },
+                    {
+                      "when": "1843",
+                      "text": "A collection of folklore prints them with a verse about pudding; its editor, also a clergyman, thinks this profane"
+                    },
+                    {
+                      "when": "After that",
+                      "text": "A few authors use the phrase for the date, or for the coming school holidays, without puddings"
+                    },
+                    {
+                      "when": "1870",
+                      "text": "Rhoda Broughton, a bestselling novelist, links the day with buying raisins and suet, as if everyone knew it",
+                      "key": true
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "More doubtful stories",
+                  "columns": [
+                    "The story",
+                    "What Flanders notes"
+                  ],
+                  "rows": [
+                    [
+                      "Hodening, a horse's jaw carried round a village, is Saxon",
+                      "William Hone, who reports it, says only that this is supposed"
+                    ],
+                    [
+                      "An important foreigner's cook forgets the pudding cloth",
+                      "The same joke is told of Chinese dignitaries and two French kings"
+                    ],
+                    [
+                      "A hogmanay verse recalls old King Harry",
+                      "This suggests that it was made in the 19th century"
+                    ]
+                  ],
+                  "key": "The stories are weaker than they sound",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Scotland moves to New Year",
+                  "start": "Since the 17th century Christmas is no official holiday in Scotland",
+                  "groups": [
+                    {
+                      "label": "Far from government",
+                      "items": [
+                        "Fewer people observe the ban",
+                        "The old feast goes on in Shetland",
+                        "The Kirk has removed only religion"
+                      ]
+                    },
+                    {
+                      "label": "Near government",
+                      "items": [
+                        "New Year has no religious meaning",
+                        "So it is not banned",
+                        "Christmas customs move there",
+                        "Children ask for hogmanay: food or cash"
+                      ]
+                    }
+                  ],
+                  "key": "The ban changes the feast, but does not end it"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "First footing",
+                  "start": "The first person in on New Year's Day sets the year's luck",
+                  "groups": [
+                    {
+                      "label": "Who brings luck?",
+                      "items": [
+                        "Dark-haired men in some places",
+                        "Blond men in others",
+                        "Women are generally thought unlucky",
+                        "In Yorkshire a girl is ordered out"
+                      ]
+                    },
+                    {
+                      "label": "How?",
+                      "items": [
+                        "Bring a gift",
+                        "Or speak a set phrase",
+                        "Or circle the room the right way"
+                      ]
+                    }
+                  ],
+                  "key": "The day is perhaps not happy for everyone"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "A hybrid wrapped in legends: a day of pleasure almost from the start, it outlived bans; New York made Santa; commerce gave customs new forms."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Christmas stayed secular at its centre. New customs soon became goods, poor people's customs were sold as folk culture, and many claimed an unproven age."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "In Scotland, many Christmas customs have moved to New Year. First footing spreads with Scottish settlers, but women are generally thought unlucky."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    },
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    },
+                    {
+                      "name": "The Christmas sheaf",
+                      "text": "Is it a pagan survival, or a gift of food for the birds?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch10",
