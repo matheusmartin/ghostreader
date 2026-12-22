@@ -1275,7 +1275,284 @@
           "id": "ch5",
           "number": "05",
           "title": "Chapter 5",
-          "length": 5641
+          "length": 5641,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Henry, a telegraph company man, wants to leave his old life and become a writer. He loves Mara, a dance-hall girl whose stories do not fit. In Chapter 4 Stanley, an old friend, promised to free him from Maude, his wife, and Henry told her he loves someone else."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Henry and Maude, his wife, never mention their quarrel again, but he will not stay for life. He is depressed, and Stanley, the friend who promised to free him, gives no sign. So Henry writes to Mara, the dance-hall girl, that he will kill himself unless they find a way out. She insists on meeting at once.",
+                "The place is the den of Carruthers, her older admirer, who has drawn Henry stabbed and says nobody else will have her. Henry falls asleep drunk, and her account of the evening leaves him suspicious. He insists on taking her home, so she admits that she has left it. Carruthers is sending her to his cabin for weeks. Henry lets her go, unsure."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The cruel question",
+                  "text": "Outside a theatre Henry asks Maude, his wife, whether she would like to meet Mara"
+                },
+                {
+                  "name": "The letter",
+                  "text": "Henry writes that he will kill himself without a way out, so Mara insists on meeting"
+                },
+                {
+                  "name": "The drawing",
+                  "text": "Mara tries to hide a sketch by Carruthers, her admirer: Henry with a dagger through the heart"
+                },
+                {
+                  "name": "The threat",
+                  "text": "Among jokes, Carruthers says that if he cannot have Mara, nobody else will"
+                },
+                {
+                  "name": "The bread knife",
+                  "text": "Henry wakes from a drunken sleep with a knife beside him and Mara on Carruthers's lap"
+                },
+                {
+                  "name": "The doorway",
+                  "text": "Mara admits that she has left home; on the walk back she tells Henry of Carruthers's cabin"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Maude"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Carruthers"
+                },
+                {
+                  "name": "Valerie",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mara"
+              ],
+              "scenes": [
+                {
+                  "text": "{The morning after the quarrel}, at [home], breakfast is as usual. Neither mentions it again. Henry does what Maude, his wife, asks, but will not spend his life with her.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{A week later}, outside [a theatre] opposite the dance hall, Henry asks Maude whether she would like to meet Mara. It hurts her, and he is sorry at once.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{After lunch on a hectic day}, Mara telephones [the office]. Henry has written that he will kill himself unless they find a way out, so she insists on meeting at once.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{That afternoon} they meet and sleep together at [the den] of Carruthers, her older admirer. He has drawn Henry with a dagger through the heart. Mara says she only looks after him.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{Soon afterwards} Carruthers walks into [the den] and pours drinks. He is friendly, but says that if he cannot have Mara, nobody else will. Henry stays to see it through.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Carruthers"
+                  ]
+                },
+                {
+                  "text": "{That evening} Henry, drunk and hungry, sleeps on [the floor]. Valerie, whom Carruthers once kept, comes, quarrels with Mara and leaves. A bread knife ends up beside Henry.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Carruthers",
+                    "Valerie"
+                  ]
+                },
+                {
+                  "text": "{At four in the morning}, in a doorway on [Sixth Avenue], Henry insists on taking Mara home, not back to the den, so she admits that she has left home for good.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On the walk back} to [the den] she says Carruthers is sending her and two friends to his cabin in the North woods for a few weeks. Henry goes home, unsure.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Carruthers",
+                  "text": "Mara's older admirer, a married man who drinks. She calls him harmless; Henry does not trust him; he says nobody else will have her."
+                },
+                {
+                  "title": "Mara's home",
+                  "text": "She says she left for good after a quarrel with her mother. She stays at Carruthers's den until she finds a place."
+                },
+                {
+                  "title": "The cabin",
+                  "text": "Carruthers is sending Mara and two friends to the North woods for a few weeks. He is not going; she asks Henry to join them."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The morning after the quarrel, life goes on as usual. Neither mentions it again. Henry does what Maude asks, but tells himself that he will not stay with her for life. A week later he takes her to a theatre opposite the dance hall and thinks only of Mara. As they leave, he asks whether Maude would like to meet her. It hurts her, and he is sorry at once. They sleep together that night, but such nights leave him depressed.",
+                "Stanley's plan shows no sign. Henry writes to Mara that they must find a way out soon or he will kill himself. She telephones on a hectic day and will not wait until evening. He leaves work for a den in the Village. It belongs to Carruthers, who is married. Mara tries to hide a drawing by Carruthers of Henry with a dagger through the heart. Carruthers was drunk, she says, and she looks after him. They sleep together, and Carruthers comes in. He offers drinks, mentions good news and drops it. If he cannot have her, he says, nobody else will.",
+                "Henry falls asleep on the floor. Later Mara tells him that she lay down with Carruthers to calm him, that Valerie quarrelled with her and left, and that the bread knife beside Henry was a joke. He suspects more. At four she admits that she has left home after a quarrel with her mother and stays at the den for now. Carruthers is sending her, Florrie and Hannah Bell to his cabin in the North woods, but is not going himself. He is afraid of Henry, she says. Henry would gladly poison him. She asks Henry to join them and promises to write every day. He walks home, wondering whether he is a fool to let her go."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; writes a desperate letter to Mara and spends a day and a night at the den"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; never mentions the quarrel, and is hurt outside the theatre"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; has left home and is going away for a few weeks"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "Mara's older admirer, married; owns the den, drinks, and will not let anybody else have her"
+                },
+                {
+                  "name": "Valerie",
+                  "text": "Young woman whom Carruthers once kept; quarrels with Mara, breaks a vase and leaves"
+                },
+                {
+                  "name": "Hymie Laubscher",
+                  "text": "Switchboard operator; telephones frantically as Henry leaves the office"
+                },
+                {
+                  "name": "Carruthers's wife",
+                  "text": "An invalid, Mara says; lives down the street from the den (spoken of only)"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Mara's friend from the dance hall; mocked by Carruthers; going to the cabin (spoken of only)"
+                },
+                {
+                  "name": "Hannah Bell",
+                  "text": "Mara's friend Hannah from the dance hall; going to the cabin (spoken of only)"
+                },
+                {
+                  "name": "Roberta",
+                  "text": "Woman Carruthers threw out and Mara nursed, he says (spoken of only)"
+                },
+                {
+                  "name": "Mara's mother",
+                  "text": "Quarrelled with Mara, who walked out (spoken of only)"
+                },
+                {
+                  "name": "Mara's father",
+                  "text": "Was not there at the quarrel; heartbroken, Mara supposes (spoken of only)"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend whose promise to free Henry shows no sign (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The den",
+                  "text": "Carruthers's small hide-out in the Village, where he meets Mara and her friends"
+                },
+                {
+                  "name": "The good news",
+                  "text": "The trip to the cabin: Carruthers announces good news and drops it, and Mara tells it at the end"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "After four in the morning in the Village, at the door of Carruthers's den. Henry walks home."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Mara, the dance-hall girl, has gone in. Carruthers, her older admirer, is asleep inside."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants a way out with Mara. She hates her life and wants to think it over alone. Carruthers wants nobody else to have her."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Both say that things cannot go on. Mara is going to Carruthers's cabin; Henry let her go, but wonders whether he is a fool."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mara and Carruthers",
+                  "text": "What is Mara to Carruthers, who is sending her to his cabin?"
+                },
+                {
+                  "name": "The weeks apart",
+                  "text": "Will Mara write every day, and will Henry join her?"
+                },
+                {
+                  "name": "The way out",
+                  "text": "Will Stanley act, or will Henry leave his wife and job himself?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch6",
