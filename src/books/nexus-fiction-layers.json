@@ -1594,7 +1594,282 @@
           "id": "ch7",
           "number": "07",
           "title": "Chapter 7",
-          "length": 5567
+          "length": 5567,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Val torments the women with a play, is pitied by a lift operator and offered a job by a schoolmate."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "The last act",
+                  "text": "Bitter that the women could go to Europe without him, Val dictates a play to show them how life as three will end. They accuse one another of betrayal."
+                },
+                {
+                  "title": "Mr Larrabee and Jim",
+                  "text": "Val, without a plan, asks to start near the top and wins over a secretary. Jim, the lift operator, is not fooled: he pities Val, who calls himself a faker."
+                },
+                {
+                  "title": "Tony's offer",
+                  "text": "Tony Marella, an old schoolmate, offers Val a job in the Park Department, in perhaps a month. He may begin as a grave-digger. Val says yes."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Val keep Mona and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Val can neither move Mona nor leave",
+                    "Val sees Mona's note to a lover",
+                    "Val sees real love in Ricardo",
+                    "Mona defends the writer to Val's mother"
+                  ]
+                }
+              ],
+              "key": "Val thinks himself a faker, but Tony offers a job"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Jim",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mr Larrabee",
+                  "tag": "New"
+                },
+                {
+                  "name": "Tony Marella"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Jim"
+              ],
+              "scenes": [
+                {
+                  "text": "{Nights}, around [the gut table], Val notes what Mona and Stasia say. He reads them remarks about themselves, mostly imaginary, to make them blurt out the truth.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Stasia"
+                  ]
+                },
+                {
+                  "text": "{Finally}, at [home], Val dictates the last act of his play, to show the women how life as three will end. Shaken, they accuse one another of betrayal, yet want more.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Stasia"
+                  ]
+                },
+                {
+                  "text": "{One bitterly cold morning} Val seeks a big job at a chain-store company. In [the lift] Jim, the operator, scowls, stops between floors and says that he talks too much.",
+                  "with": [
+                    "Val",
+                    "Jim"
+                  ]
+                },
+                {
+                  "text": "{Into the lunch hour}, at [Mr Larrabee's desk], Val tells the president's secretary his life, and admits that he has no plan. Mr Larrabee, won over, promises to think about his request.",
+                  "with": [
+                    "Val",
+                    "Mr Larrabee"
+                  ]
+                },
+                {
+                  "text": "{On the way out}, in [the entrance hall], Val asks Jim why he hates him. Jim says that he pities him, shows terrible scars and sends him home to set his mind straight.",
+                  "with": [
+                    "Val",
+                    "Jim"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Afterwards} Val, who now calls himself a faker, sits in [The Star], a burlesque house. He remembers Frank Schofield, who loved his talk, and wonders why.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{In a light snow} Val stops, as he always does, at a revolver in [a gun shop window]. Tony Marella, an old schoolmate, slaps him on the back.",
+                  "with": [
+                    "Val",
+                    "Tony Marella"
+                  ]
+                },
+                {
+                  "text": "{Over drinks} in [a bar], Tony offers Val a job in the Park Department, in perhaps a month. He may have to begin as a grave-digger.",
+                  "with": [
+                    "Val",
+                    "Tony Marella"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "The women could go to Europe without Val, so he turns bitter and torments them with a play",
+                "His guesses hit home, so they accuse one another of betrayal, yet want more",
+                "With no plan, he wins over Mr Larrabee, but only the absent president could create a place",
+                "Jim, the lift operator, pities him, so Val decides that all about him is false",
+                "At his lowest he meets Tony Marella, who offers him a job, perhaps as a grave-digger first"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The thought that Mona, his wife, and Stasia, her close friend, could go to Europe without him eats into Val. One day he looks for a job, the next he struggles with his play. At night he notes the women's talk and reads them remarks about themselves, mostly invented, to draw out the truth. He dictates the last act of the play, meaning to show them how life as three will end. All three act it out, and nobody takes notes. His guesses shake the women, who accuse one another of betrayal. When he breaks off, they bring him treats. He also claims to have found jobs, which angers them.",
+                "One cold morning he sets out to ask the president of a chain-store company for a big job. Jim, the lift operator, silences him with a threat. The president is in Africa, so Val sees his secretary, Mr Larrabee. He invents travels for Mr McAuliffe, a man from the next office, but tells Mr Larrabee the story of his life and admits that he has no plan. Mr Larrabee promises to think about his request, hopes to be his friend, which pleases Val more than a post would, and sees him to the lift.",
+                "Downstairs Val asks Jim why he hates him. Jim says that he pities him, shows his scars and threatens to strike him dead. Outside, Val agrees with him: he is a faker. In a burlesque house he recalls Frank Schofield, who was so fond of him, and wonders what his friends really thought. At a gun shop window Tony Marella greets him, takes him to a bar and offers him a job in the Park Department. Val refuses a loan but says yes to the job."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; torments the women with his play and looks for work. Tony calls him Henry, Mr Larrabee calls him Mr Miller"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; listens to the play, makes suggestions and quarrels with Stasia over it"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; means to take notes of the play. Val takes her briefcase, to look businesslike"
+                },
+                {
+                  "name": "Jim",
+                  "text": "Lift operator and war veteran; threatens Val, pities him and shows him his scars"
+                },
+                {
+                  "name": "Mr Larrabee",
+                  "text": "Secretary to the president of the chain-store company; hears Val's life story and hopes to be his friend"
+                },
+                {
+                  "name": "Mr McAuliffe",
+                  "text": "Man from the next office; dreams of Tahiti, and is thrilled by Val's invented travels"
+                },
+                {
+                  "name": "The girl at the office door",
+                  "text": "Not named; receives Val with a smile and telephones the secretary"
+                },
+                {
+                  "name": "Mr Higginbotham",
+                  "text": "Only mentioned; president of the Hobson and Holbein Chain Stores, hunting in Africa"
+                },
+                {
+                  "name": "Frank Schofield",
+                  "text": "Only remembered; a huge, kind man who asked Val to come and live with him"
+                },
+                {
+                  "name": "Al Burger",
+                  "text": "Only remembered; Val's old friend, and Frank's"
+                },
+                {
+                  "name": "Lester Faber",
+                  "text": "Only remembered; schoolmate who sneered at Val every day"
+                },
+                {
+                  "name": "Lester Prink",
+                  "text": "Only remembered; another schoolmate"
+                },
+                {
+                  "name": "Tony Marella",
+                  "text": "Old schoolmate; buys Val drinks and offers him a job in the Park Department"
+                },
+                {
+                  "name": "Val's father",
+                  "text": "Only mentioned; Tony sends him his greetings"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The last act",
+                  "text": "The part of his play that Val dictates first, to show the women how life as three will end"
+                },
+                {
+                  "name": "Beginning near the top",
+                  "text": "Val's wish in place of a start at the bottom, which he has explored and which leads nowhere"
+                },
+                {
+                  "name": "The gut table",
+                  "text": "The table at home where the three gather at night, and where Val notes the women's talk"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A snowy winter day, after the talk of Europe. Val is in the street, outside the bar where he drank with Tony."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone. Tony Marella, his old schoolmate, has just left in a cab. Mona and Stasia are not with him."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wavers between a job and the play. He wants the truth from Mona, his wife, and Stasia, her friend, and resents their Europe plan."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Jim, a lift operator, pitied Val, who then thought himself a faker. Tony offered him a job in the Park Department, so he feels lucky."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Tony's job",
+                  "text": "Will Tony send for Val, and will Val take the job?"
+                },
+                {
+                  "name": "Europe",
+                  "text": "Will Mona and Stasia go to Europe without Val?"
+                },
+                {
+                  "name": "Life as three",
+                  "text": "How will the life of Val, Mona and Stasia together end?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch8",
