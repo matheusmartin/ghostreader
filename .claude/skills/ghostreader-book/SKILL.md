@@ -293,7 +293,7 @@ npm run check:screens -- <guide>-map <guide>-recap <guide>-recall <guide>-layers
 npm run build
 ```
 
-- `validate`: the format (`src/model/validate.ts`) and the writing rules (`src/model/lint.ts`):
+- `validate`: the format (`src/model/validate.js`) and the writing rules (`src/model/lint.js`):
   word and item limits, sentence case, British spelling, Mr without a point, no quotations, no
   spoiler words, scene marks, ring links, the resume screens, no "and then". Every line names the
   field to fix.
@@ -419,4 +419,4 @@ again.
 | `references/writing-style.md` | step 6: The Economist style, short form |
 | `scripts/extract_book.py` | step 3 (`--help`) |
 | `scripts/map.py` | a map of real places (`--help`; data in `assets/geo/`, Natural Earth, public domain) |
-| `src/model/lint.ts` | the exact limits the validator applies |
+| `src/model/lint.js` | the exact limits the validator applies |

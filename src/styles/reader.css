@@ -148,7 +148,7 @@
 .hint-toast.gone { opacity: 0; }
 @keyframes hint-in { from { opacity: 0; transform: translate(-50%, 8px); } }
 
-/* ---- menu: one for the whole app (ui/menu.ts), over every screen --------------------------------- */
+/* ---- menu: one for the whole app (ui/menu.js), over every screen --------------------------------- */
 
 .menu { position: fixed; inset: 0; z-index: 20; }
 /* The screen under the open menu does not scroll. */
@@ -204,7 +204,7 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 .style-opt[aria-checked="true"] { background: var(--acc); border-color: var(--acc); color: var(--on-acc); }
 .style-hint { margin-top: 6px; font-size: .75rem; color: var(--muted); }
 
-/* Long press, on every screen: a ring fills under the finger, then the menu opens (ui/menu.ts, input/gestures.ts). */
+/* Long press, on every screen: a ring fills under the finger, then the menu opens (ui/menu.js, input/gestures.js). */
 .hold-ring {
   position: fixed;
   left: 0;

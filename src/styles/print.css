@@ -1,4 +1,4 @@
-/* The PDF (src/print/print.ts): A4 pages from the same book file. On screen, the route shows the
+/* The PDF (src/print/print.js): A4 pages from the same book file. On screen, the route shows the
    pages as sheets with a toolbar; in print, only the pages. Sizes are in pt and mm here; the blocks
    inside keep their em sizes, so they scale with .print's font size. */
 

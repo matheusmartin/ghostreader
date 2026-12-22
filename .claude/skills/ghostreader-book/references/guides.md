@@ -188,7 +188,7 @@ table above.
 ## Limits the validator applies
 
 `npm run validate` reports any app screen over these limits (PDF-only blocks: the second number).
-They come from `src/model/lint.ts`; a recipe above may be stricter.
+They come from `src/model/lint.js`; a recipe above may be stricter.
 
 | Block | App · PDF-only |
 |---|---|

@@ -1,5 +1,5 @@
 .library {
-  /* A long press opens the menu (ui/menu.ts), not text selection or the link menu. */
+  /* A long press opens the menu (ui/menu.js), not text selection or the link menu. */
   -webkit-user-select: none;
   user-select: none;
   -webkit-touch-callout: none;
