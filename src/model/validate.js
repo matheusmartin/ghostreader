@@ -366,6 +366,7 @@ export function validateBook(raw) {
       if (raw.source.kind !== 'book-file' && raw.source.kind !== 'summaries') err('source', '"kind" must be "book-file" or "summaries"');
       str(raw.source, 'file', 'source', false);
       str(raw.source, 'skill', 'source', false);
+      if (raw.source.effort !== undefined && !['light', 'standard', 'full'].includes(raw.source.effort)) err('source', '"effort" must be light, standard or full');
       if (raw.source.written !== undefined && !(typeof raw.source.written === 'string' && DATE.test(raw.source.written))) {
         err('source', '"written" must be a date, YYYY-MM-DD');
       }

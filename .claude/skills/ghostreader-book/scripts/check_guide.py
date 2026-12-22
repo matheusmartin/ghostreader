@@ -23,7 +23,8 @@ Commands (run from the repository root):
                        those chapters, without answers) and a -key.md with the answers. Needs --upto.
 
 facts, names and text take --only <chapter-id>: that chapter alone. facts --only also checks a
-chapter that has no screens yet.
+chapter that has no screens yet. facts --max-diagrams N reports a chapter with more diagrams than
+the effort level's limit (references/effort.md).
 
 Options: --work DIR (default work/<guide>), --books DIR (default src/books).
 Exit codes: 0 = clean, 1 = problems found (each line says what to fix), 2 = cannot run.
@@ -187,7 +188,10 @@ def cmd_facts(args, guide, work, say):
     facts = Path(work) / 'facts'
     chapter_sources = {}
     todo = selected(book, args.only)
-    for _, ch, _ in todo:
+    for _, ch, screens in todo:
+        diagrams = sum(s['type'] in ('chart', 'scenes', 'figure') for s in screens)
+        if args.max_diagrams and diagrams > args.max_diagrams:
+            say(f'{ch["id"]}: {diagrams} diagrams, at most {args.max_diagrams} at this effort: put the least important groups into words')
         path = facts / f'{ch["id"]}.md'
         if not path.exists():
             say(f'{ch["id"]}: no fact sheet {path}')
@@ -521,6 +525,7 @@ def main():
     ap.add_argument('--style', choices=STYLES)
     ap.add_argument('--upto', help='last chapter id (text, test)')
     ap.add_argument('--only', help='one chapter id: check or print that chapter alone (facts, names, text)')
+    ap.add_argument('--max-diagrams', type=int, help='facts: the most diagrams a chapter may have')
     ap.add_argument('--pdf', action='store_true', help='text: add the PDF-only blocks')
     args = ap.parse_args()
     if args.only and (args.upto or args.command == 'test'):

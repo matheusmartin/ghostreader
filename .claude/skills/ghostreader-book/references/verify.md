@@ -80,6 +80,8 @@ events; give those the closest look.
 
 ## 5 · Blind recall
 
+(Effort `light` and `standard`: only the test at the end, `references/effort.md`.)
+
 The direct test of the app's goal: can a reader who has only the guide answer what a returning
 reader needs? For True story, Ideas and How-to, the one file at the last chapter of each part and at the end;
 for Fiction, the Map file at the last chapter of each part and every other style at the

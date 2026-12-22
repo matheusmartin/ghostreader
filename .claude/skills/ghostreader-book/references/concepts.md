@@ -11,6 +11,8 @@ meaning, not for key words. Record each with its anchor, then show them as diagr
 
 ## Read twice (step 5)
 
+(With one read, effort `light`: do both jobs section by section, `references/effort.md`.)
+
 1. **First read: what is there.** Read the chapter in full. Write its claims, concepts and
    examples (and, for Fiction and True story, its scenes and people).
 2. **Second read: how it fits.** Read it again with that list beside you. For each passage, decide

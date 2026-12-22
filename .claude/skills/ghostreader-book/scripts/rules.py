@@ -22,7 +22,7 @@ SKILL = Path(__file__).resolve().parent.parent
 ROOT = SKILL.parents[2]
 FILES = {'format': ROOT / 'docs/content-format.md', 'skill': SKILL / 'SKILL.md',
          **{n: SKILL / f'references/{n}.md' for n in
-            ('guides', 'styles', 'visuals', 'concepts', 'content-rules', 'writing-style', 'verify', 'chapter-agents')}}
+            ('guides', 'styles', 'visuals', 'concepts', 'content-rules', 'writing-style', 'verify', 'chapter-agents', 'effort')}}
 FIVE = 'True story, Ideas and How-to: the five sections'
 SCENES = 'scenes — who is where (Fiction, True story)'
 STYLE_ONLY = ['Must carry in every style', 'Research basis', 'No overview chapter', 'Map', 'Recap', 'Recall',
@@ -103,15 +103,15 @@ def step(start, end):
 def pack(role, kind):
     fiction = kind == 'fiction'
     if role == 'main':
-        parts = [('chapter-agents', without('chapter-agents')), ('format', only('format', BOOK_LEVEL + ['Chapter'])),
+        parts = [('effort', without('effort')), ('chapter-agents', without('chapter-agents')), ('format', only('format', BOOK_LEVEL + ['Chapter'])),
                  ('content-rules', without('content-rules')), ('verify', without('verify'))]
         if fiction:
             parts.append(('styles', only('styles', ['Must carry in every style', 'The styles file'])))
         return parts
     if role == 'check':
-        return [('verify', only('verify', ['3 and 4 · Claims and must carry (fresh eyes)']))]
+        return [('effort', only('effort', ['How to apply the settings'])), ('verify', only('verify', ['3 and 4 · Claims and must carry (fresh eyes)']))]
     drop = DROP[kind]
-    return [('skill', step('5', '7')),
+    return [('effort', without('effort')), ('skill', step('5', '7')),
             ('skill', only('skill', ['Rules in short', 'Common mistakes'])),
             ('content-rules', without('content-rules')),
             ('concepts', without('concepts')),
