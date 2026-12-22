@@ -3817,7 +3817,565 @@
           "id": "ch9",
           "number": "09",
           "title": "Chapter 9",
-          "length": 6530
+          "length": 6530,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "The cheque bounces, and Stasia, Mona's close friend, stays for now. Seeking facts, Val asks the family of Mona, his wife. Papers show that the stepmother of her stories is her real mother.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val knows that Mona has no stepmother, but cannot join the girl she was and the woman he knows."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Mona's mother",
+                  "tag": "New"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona's brother",
+                  "tag": "New"
+                },
+                {
+                  "name": "Osiecki"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "Val hands Stasia the dentist's cheque. {A few days later} it has bounced, she has decided to stay for now, and Mona attacks him for trying to get rid of Stasia.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{One evening} Osiecki, who is mad in Val's eyes, taps at the window. It is his birthday, and Val, who refuses at first, gives in and goes with him to [the Village].",
+                  "with": [
+                    "Val",
+                    "Osiecki"
+                  ]
+                },
+                {
+                  "text": "{Later that night} a cab takes them to [a club in the West Thirties]. They feast on champagne and caviar until the bill comes, which they cannot pay.",
+                  "with": [
+                    "Val",
+                    "Osiecki"
+                  ]
+                },
+                {
+                  "text": "{At dawn}, on the way to [the subway], Osiecki explains that they paid nothing: he signed a cheque of a friend who, he says, had just died.",
+                  "with": [
+                    "Val",
+                    "Osiecki"
+                  ]
+                },
+                {
+                  "text": "{Now} the talk at [home] is all of Paris. New givers bring money, and the walls fill with skeletons and death masks.",
+                  "with": [
+                    "Stasia",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{One day}, at [home], Mona's younger brother tells Val that she always lied: her mother is no stepmother, her father beat her for lying, her sister never hated her, and she left home at 16.",
+                  "with": [
+                    "Val",
+                    "Mona's brother"
+                  ]
+                },
+                {
+                  "text": "{A few days later}, at [her family's home], Mona's mother shows papers: she is no stepmother. She weeps, and asks Val to bring Mona.",
+                  "with": [
+                    "Val",
+                    "Mona's brother",
+                    "Mona's mother"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Afterwards}, in [the streets nearby], Val tries to join the girl in the photograph and the Mona he once waited for outside a dance hall. He cannot.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The plan falls apart",
+              "start": "Val gives Stasia the cheque",
+              "groups": [
+                {
+                  "label": "What goes wrong",
+                  "items": [
+                    "He hides that he should ring first",
+                    "The cheque bounces",
+                    "Stasia decides to stay, for a while",
+                    "Mona says he broke his word"
+                  ]
+                }
+              ],
+              "key": "The secret bargain ties his tongue: telling would look worse"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Blue heaven, before and after",
+              "columns": [
+                "While champagne flows",
+                "When the bill comes"
+              ],
+              "rows": [
+                [
+                  "Stars on every wall and door",
+                  "The stars go out; plain reality is back"
+                ],
+                [
+                  "Two hostesses dance and order for all",
+                  "Both have left the table"
+                ],
+                [
+                  "A waiter comes before he is called",
+                  "A waiter clears even the tablecloth"
+                ],
+                [
+                  "This, Val thinks, is what money can buy",
+                  "Men who could not pay stand under guard"
+                ]
+              ],
+              "key": "It fades, to Val, like the end of a dream"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How Osiecki pays nothing",
+              "start": "The bill is almost $100; he has $12 or $13",
+              "groups": [
+                {
+                  "label": "What the manager doubts",
+                  "items": [
+                    "He laughs at a cheque",
+                    "Other guests' cheques were worthless",
+                    "He holds their watches and rings",
+                    "Osiecki offers to wait for the banks"
+                  ]
+                },
+                {
+                  "label": "What wins him, Osiecki thinks",
+                  "items": [
+                    "An architect's card and cheque book help",
+                    "He adds a generous tip"
+                  ]
+                }
+              ],
+              "key": "They go free; the architect, he says, is dead"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "The fever for Paris",
+              "centre": "Life at home now",
+              "branches": [
+                {
+                  "title": "Paris",
+                  "note": "Is to solve everything",
+                  "leaves": [
+                    "All they talk about"
+                  ],
+                  "key": true
+                },
+                {
+                  "title": "Work",
+                  "note": "Everyone must get busy",
+                  "leaves": [
+                    "Stasia: puppets, death masks",
+                    "Mona: to sell her blood"
+                  ]
+                },
+                {
+                  "title": "New givers",
+                  "note": "Each brings money or help",
+                  "leaves": [
+                    "A Cherokee, lavish when drunk",
+                    "Someone to pay the rent",
+                    "A surgeon; the ticket-chopper again"
+                  ]
+                },
+                {
+                  "title": "The walls",
+                  "note": "Painted again, in lurid colours",
+                  "leaves": [
+                    "Skeletons and tombstones",
+                    "Harlequins, Mexican gods"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Mona's family, two accounts",
+              "columns": [
+                "Mona, as Val reports",
+                "Her brother"
+              ],
+              "rows": [
+                [
+                  "She had a stepmother",
+                  "It is her real mother, and a kind one"
+                ],
+                [
+                  "She and her father were very close",
+                  "He beat her, chiefly for lying"
+                ],
+                [
+                  "Her sister hated her",
+                  "Her sister never hated her, and helped all"
+                ],
+                [
+                  "Val takes it that she went to college",
+                  "She left high school, and home at 16"
+                ]
+              ],
+              "key": "Papers settle one point: there was no stepmother"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "Why she lied and changed",
+              "start": "Mona lied, and changed: why?",
+              "options": [
+                {
+                  "title": "She felt above them",
+                  "text": "Her brother: they were too conventional for her"
+                },
+                {
+                  "title": "She thought herself an actress",
+                  "text": "Her brother: too theatrical, and no talent"
+                },
+                {
+                  "title": "Is she ashamed of me?",
+                  "text": "Her mother asks, and finds no answer"
+                },
+                {
+                  "title": "Ashamed of her origins?",
+                  "text": "Val, on her change: how tell her mother?"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Mona's change, two views",
+              "columns": [
+                "Mona's mother",
+                "Val"
+              ],
+              "rows": [
+                [
+                  "Mona was a good, obedient child",
+                  "Her childhood was nothing unusual"
+                ],
+                [
+                  "She changed suddenly, as if possessed",
+                  "Not so baffling: it happened to him too"
+                ],
+                [
+                  "The family tried everything",
+                  "The mother never tried to understand her"
+                ],
+                [
+                  "Everything is forgotten",
+                  "She wants Mona to beg forgiveness"
+                ]
+              ],
+              "key": "Val feels that she has no real love for Mona"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The girl and the woman",
+              "start": "At her mother's table, both faces of the coin seem to fit",
+              "groups": [
+                {
+                  "label": "The girl in the photograph",
+                  "items": [
+                    "Fifteen, an actress in Val's eyes",
+                    "Her gaze is pure and commanding"
+                  ]
+                },
+                {
+                  "label": "The Mona he knows",
+                  "items": [
+                    "He once waited outside a dance hall",
+                    "They once walked these streets"
+                  ]
+                }
+              ],
+              "key": "In the street he cannot join them; neither exists now"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Mona"
+              ],
+              "nodes": [
+                {
+                  "name": "Stasia"
+                },
+                {
+                  "name": "Mona's brother",
+                  "note": "new"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona's mother",
+                  "note": "new"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Mona",
+                  "to": "Stasia",
+                  "label": "Seems to idolise",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona's brother",
+                  "to": "Mona",
+                  "label": "Says: liar, but loyal",
+                  "arrow": true
+                },
+                {
+                  "from": "Val",
+                  "to": "Mona",
+                  "label": "Loves, faults and all",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Mona's mother",
+                  "label": "Calls her stepmother",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona's mother",
+                  "to": "Val",
+                  "label": "Asks for Mona",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Stasia stays for now",
+                  "text": "The dentist's cheque bounces. Mona attacks Val for trying to get rid of Stasia, and he cannot tell her of his secret bargain with her friend."
+                },
+                {
+                  "title": "Money by tricks",
+                  "text": "Osiecki escapes a club's bill with a dead friend's cheque book. At home new givers bring money, and all talk is of Paris."
+                },
+                {
+                  "title": "The facts about Mona",
+                  "text": "Her brother says, and her mother's papers show, that Mona has no stepmother. Val feels no real love for Mona in the mother, and cannot fit his two Monas together."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Mona's brother",
+                  "text": "The younger of two, not named; a lawyer-to-be. He says that Mona has always lied, but is loyal, and no lover of women.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mona's mother",
+                  "text": "Not named; careworn. Mona calls her a stepmother. She wants Mona to repeat that before her, yet says that all is forgotten.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Osiecki",
+                  "text": "Last seen in Chapter 4, drinking with Val in a speak-easy. To Val he is mad and cunning at once, and a wizard at tricks."
+                },
+                {
+                  "title": "Stasia",
+                  "text": "Mona's close friend, who meant to leave. She has decided against it, for a while, and her masks and skeletons cover the walls."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "The cheque bounces and Stasia stays, so Val's plan to be rid of her fails",
+                "Mona attacks him, and he must keep quiet, because the bargain with Stasia would look worse",
+                "Osiecki cheats a club; at home new givers pay, and all talk is of Paris",
+                "Sick of the make-believe, Val asks Mona's brother, who contradicts her stories",
+                "Her mother's papers show that she is no stepmother, but Val cannot fit his two Monas together"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Val, the narrator, gives Stasia, Mona's close friend, the cheque for her journey, but not the dentist's request that he ring first. It bounces, and Stasia decides to stay for a while. Mona, his wife, attacks him for trying to get rid of Stasia. He cannot speak of the bargain, which would make him more of a traitor. One evening Osiecki, whom he calls mad, comes to the window: it is his birthday. After two noisy bars, a cab takes them to a club full of stars, hostesses and champagne.",
+                "One hostess asks what they do for a living. The other leaves, the music dies, the first goes too, and the bill comes: almost $100. While Osiecki sees the manager, Val notices frightened guests under guard. At dawn Osiecki explains that he signed a cheque in the name of an architect, a friend who, he says, died two days before. At home the three now talk only of Paris, new givers bring money, and the walls are covered with skeletons and death masks.",
+                "Disgusted, Val rings Mona's younger brother, who is appalled by the home. Mona has always lied, he says: her mother is her real mother, her father beat her for lying, her sister never hated her, and she left home at 16. The family is Jewish, he says, and only Mona resented it. Asked about other men, Val does not tell him all. Val cannot throw Stasia out, because, he says, Mona would go too. The brother does not believe that she loves women. A few days later her mother shows Val papers and photographs, weeps, asks him to bring Mona, and says that all is forgotten. He finds this hollow. Walking away, he cannot join the girl of fifteen in the photograph and the Mona he once waited for outside a dance hall."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; sees the cheque bounce and his plan fail, goes out with Osiecki, and meets Mona's brother and mother"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; attacks him over Stasia, is to sell her blood, and is much talked of by her family"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; takes the cheque, stays for a while; is to make puppets and death masks; her work covers the walls"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "A madman to Val; celebrates his birthday, and cheats a night club out of its bill"
+                },
+                {
+                  "name": "Mona's brother",
+                  "text": "Shocked by the home; had long wanted to visit, he says, but Mona would not hear of it"
+                },
+                {
+                  "name": "Mona's mother",
+                  "text": "Shows certificates and photographs; weeps at being called a stepmother; Val suspects that she doubts the marriage"
+                },
+                {
+                  "name": "Mona's father",
+                  "text": "Only talked of; changed the family name on coming to America, and beat Mona for lying, her brother says"
+                },
+                {
+                  "name": "Mona's sister",
+                  "text": "Only talked of; married; conventional, her brother says, and to Val even more beautiful than Mona in the photographs"
+                },
+                {
+                  "name": "Mona's other brother",
+                  "text": "Only mentioned; the one from West Point"
+                },
+                {
+                  "name": "The two hostesses",
+                  "text": "Not named; they dance with the guests, order the food, and leave before the bill; one also performs"
+                },
+                {
+                  "name": "The manager",
+                  "text": "Not named; laughs at Osiecki's offer of a cheque, but takes it in the end"
+                },
+                {
+                  "name": "The architect",
+                  "text": "Only mentioned; Osiecki's friend, dead for two days, he says; Osiecki uses his cheque book for the bill"
+                },
+                {
+                  "name": "The new givers",
+                  "text": "A Cherokee, someone who promises the rent, a surgeon who is a judo expert, and, back again, the ticket-chopper"
+                },
+                {
+                  "name": "Doc Zabriskie",
+                  "text": "Only mentioned; the dentist whose cheque bounces, and whom Val has not the courage to face"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Blue heaven",
+                  "text": "Val's name for the club with its stars and soft light, and for what money can buy"
+                },
+                {
+                  "name": "Plain facts",
+                  "text": "What Val seeks from Mona's family, as a rest from the steady stream of fantasy at home"
+                },
+                {
+                  "name": "Two faces of the coin",
+                  "text": "The Mona whom Val knows and the one whom her family knew"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "An evening, no date given. Val wanders through the streets near the home of Mona's family, on his way to the train."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone. He has just left Mona's mother and her younger brother. Mona, his wife, is not with him."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val, Mona and Stasia, her close friend, set their hopes on Paris. Mona's mother wants Val to bring Mona to face her."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val asked Mona's family for facts, because he was sick of make-believe. Papers show that the woman she calls her stepmother is her real mother."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona and her mother",
+                  "text": "Will Val bring Mona to face her mother?"
+                },
+                {
+                  "name": "Stasia's departure",
+                  "text": "Stasia stays for a while: will she leave after all?"
+                },
+                {
+                  "name": "Paris",
+                  "text": "Can they get to Paris, and would it solve their problems?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch10",
