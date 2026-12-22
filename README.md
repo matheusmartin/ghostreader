@@ -102,7 +102,7 @@ npm run dev
 | Command | Does |
 |---|---|
 | `npm run dev` | Development server, also on the local network (open it on your phone) |
-| `npm run build` | Type check, production build in `dist/`, and one PDF per book in `dist/pdf/` |
+| `npm run build` | Production build in `dist/`, and one PDF per book in `dist/pdf/` |
 | `npm run build:pdf` | Only the PDFs (after a build); `node scripts/build-pdfs.mjs <id>` for one book |
 | `npm run preview` | Serve the production build (service worker included) |
 | `npm test` | Unit tests, including the colour contrast checks and every book's content checks |
@@ -163,36 +163,36 @@ EPUB, in the five sections. Fiction and True story use the same format: see the 
 
 ```
 src/
-  main.ts            routes: library (#/) and reader (#/read/<book>/<chapter>/<n>)
-  model/types.ts     the book format
-  model/validate.ts  checks a book file and lists every problem
-  model/plan.ts      book → flat list of screens with part, chapter and section; navigation
-  input/gestures.ts  swipe detection (pointer events): axis lock, drag, commit or spring back;
+  main.js            routes: library (#/) and reader (#/read/<book>/<chapter>/<n>)
+  model/types.js     the book format
+  model/validate.js  checks a book file and lists every problem
+  model/plan.js      book → flat list of screens with part, chapter and section; navigation
+  input/gestures.js  swipe detection (pointer events): axis lock, drag, commit or spring back;
                      long press, on the whole window
-  input/keys.ts      keyboard and wheel
-  ui/reader.ts       read mode: the stage, drag-to-slide transitions, moves
-  ui/hud.ts          the "where am I" indicator
-  ui/menu.ts         the one menu for the whole app: hold anywhere; theme, full screen, install, update
-  ui/book-menu.ts    the reader's part of the menu: library, style, contents, PDF, share
-  ui/style-picker.ts the style buttons in the menu (library and book)
-  ui/library.ts      main screen
-  model/lint.ts      writing rules for book files: limits, style, spelling, spoilers
-  screens/render.ts  one renderer per screen type; fit-to-screen
+  input/keys.js      keyboard and wheel
+  ui/reader.js       read mode: the stage, drag-to-slide transitions, moves
+  ui/hud.js          the "where am I" indicator
+  ui/menu.js         the one menu for the whole app: hold anywhere; theme, full screen, install, update
+  ui/book-menu.js    the reader's part of the menu: library, style, contents, PDF, share
+  ui/style-picker.js the style buttons in the menu (library and book)
+  ui/library.js      main screen
+  model/lint.js      writing rules for book files: limits, style, spelling, spoilers
+  screens/render.js  one renderer per screen type; fit-to-screen
   charts/            charts from data: bars, compare, flow, timeline, matrix, branches (HTML);
                      network, threads, scenes, cycle, layers (SVG, laid out at 340 or 640 wide);
                      the book map
-  print/print.ts     the PDF: the book on A4 pages (#/print/<book>)
-  ui/check.ts        the screen check (#/check/<book>), used by scripts/check-screens.mjs
+  print/print.js     the PDF: the book on A4 pages (#/print/<book>)
+  ui/check.js        the screen check (#/check/<book>), used by scripts/check-screens.mjs
   lib/               DOM helpers, SVG sanitiser, PDF link, full screen and wake lock, settings storage
   styles/            design tokens: themes and the accent (docs/design.md); print.css
-  lib/scheme.ts      theme choice; ui/scheme-picker.ts draws the picker
+  lib/scheme.js      theme choice; ui/scheme-picker.js draws the picker
 scripts/
   build-pdfs.mjs     dist/ → dist/pdf/<book>.pdf with Chromium
   check-screens.mjs  every screen of every book at three sizes
   build-icons.mjs    the app icon: one drawing → public/icons/ (SVG and PNGs)
 ```
 
-To add a screen type: add it to `Screen` in `model/types.ts`, check it in `model/validate.ts` and
-`model/lint.ts`, render it in `screens/render.ts` (and in `print/print.ts` if the PDF needs a
+To add a screen type: add it to `Screen` in `model/types.js`, check it in `model/validate.js` and
+`model/lint.js`, render it in `screens/render.js` (and in `print/print.js` if the PDF needs a
 different layout), style it in `styles/screens.css`, describe it in `docs/content-format.md`, and
 tell the skill when to use it (`references/visuals.md`).

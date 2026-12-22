@@ -9,7 +9,7 @@ happened or what was argued, remember the concepts, and continue with the same l
 style is a way to summarise for that job. The type (Fiction, True story, Ideas, How-to) says
 what the book is; the style says how the guide summarises it. Every style keeps the same rules:
 book content only, the book's own parts and chapters only (no overview or other guide-made
-chapter), anchors, the concept inventory, the limits of `src/model/lint.ts`, and the checks.
+chapter), anchors, the concept inventory, the limits of `src/model/lint.js`, and the checks.
 
 **Every Fiction guide is written in all four styles**, one file each, so the reader can choose and switch:
 `src/books/<guide>-map.json`, `-recap.json`, `-recall.json`, `-layers.json`, each with

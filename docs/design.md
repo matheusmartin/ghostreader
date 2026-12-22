@@ -1,6 +1,6 @@
 # Colour system
 
-All colours are tokens in `src/styles/tokens.css`. `tests/colours.test.ts` reads that file and
+All colours are tokens in `src/styles/tokens.css`. `tests/colours.test.js` reads that file and
 checks every contrast rule below in every theme, so `npm test` fails if an edit breaks one.
 
 ## Roles

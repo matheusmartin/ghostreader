@@ -34,7 +34,7 @@ import sys
 STYLES = ('recap', 'recall', 'layers')
 GUIDE_MADE = {'S', 'B', 'K', 'W', 'T', 'M'}  # overview chapters of earlier versions: not allowed
 END = ('Where it stands', 'Still open')  # the resume screens at the end of every chapter
-QUESTION_WORDS = 24  # src/model/lint.ts: a quiz question on a phone screen
+QUESTION_WORDS = 24  # src/model/lint.js: a quiz question on a phone screen
 FLOW_ITEMS = 4
 
 

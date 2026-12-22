@@ -1,4 +1,4 @@
-/* ---- charts drawn from data (src/charts/charts.ts) --------------------------------------------- */
+/* ---- charts drawn from data (src/charts/charts.js) --------------------------------------------- */
 
 /* Every row uses the columns of the chart (subgrid): all bars have the same scale, and the value
    column is as wide as the widest value. A long label wraps. */
