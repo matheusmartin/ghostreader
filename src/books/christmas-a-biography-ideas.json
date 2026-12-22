@@ -3083,7 +3083,748 @@
           "id": "ch6",
           "number": "06",
           "title": "Chapter 6",
-          "length": 6053
+          "length": 6053,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapter 1",
+                      "text": "The church set Christmas on an existing festival and never overwhelmed the feasting, family and giving"
+                    },
+                    {
+                      "name": "Chapter 2",
+                      "text": "Rulers' feasts and shows served power and loyalty, and the golden age of open hospitality is a legend"
+                    },
+                    {
+                      "name": "Chapter 3",
+                      "text": "Reformers banned Christmas but made it more secular; it returned as a sociable season"
+                    },
+                    {
+                      "name": "Chapter 4",
+                      "text": "The people held a street carnival, while the comfortable classes imagined a tame, generous past"
+                    },
+                    {
+                      "name": "Chapter 5",
+                      "text": "The middle classes revived old customs and gave more gifts, so the bringers of gifts gained prominence"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "The Dutch story of Santa Claus fails, because the colony's church allowed no saints' days. New York made him: John Pintard, a merchant, promoted St Nicholas, and the writer Washington Irving mocked up a Dutch past that readers took for fact. The name may be Swiss. A poem by Pintard's friend Clement Clarke Moore moved the visit to Christmas Eve, and Thomas Nast, a political cartoonist, gave Santa his lasting look.",
+                    "Print spread the tree too: a picture of Queen Victoria beside one, in 1848, fixed it in people's minds. In America it came from the people. Christmas now centred on children and the hearth. Irving's imagined old England influenced Charles Dickens, author of A Christmas Carol."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "In the standard story, St Nicholas, a fourth-century bishop, became the Dutch children's saint, crossed to New Amsterdam with settlers and turned into Santa Claus. Little of this happened. The bishop probably never existed, the colony's official church allowed no saints' days, and few of its people were Dutch.",
+                    "Santa came out of New York's clubs and satire. John Pintard, a merchant, helped to found a historical society that took St Nicholas as its emblem. The writer Washington Irving published a comic history of the Dutch city, and readers took it for fact. Yet a New York newspaper had already used the name Santa Claus in 1773. Flanders suggests, without being certain, that Swiss immigrants brought it, because their Samichlaus sounds closer than the Dutch name. In 1822 Pintard's friend Clement Clarke Moore wrote a poem that moved the visit from the saint's eve to Christmas Eve.",
+                    "The tree spread through high society, often with women of German families, and through print. The poet Samuel Taylor Coleridge described one German family's custom, and reprints made it seem the custom of all Germany. An engraving of Queen Victoria and Prince Albert, in 1848, fixed the tree in the popular mind, so people believed that Albert had brought it. In America the tree came with German settlers and from the people, not the aristocracy. It stood for home and for the nation.",
+                    "Santa's look took time. Thomas Nast, a political cartoonist, drew him during the Civil War as Union propaganda, and gave him round cheeks and a white-trimmed suit only in the 1880s. By then Santa had no religious ties and did not punish. The street revelry had given way to a family day that centred on children. Charles Dickens, author of A Christmas Carol, made the hearth stand for all that is good in the season. He was heavily influenced by The Sketch Book, in which Irving had imagined an old English Christmas, to suit the new passion for antiquarianism."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "New York makes Santa Claus",
+                      "text": "The colony's church allowed no saints' days. Santa came from the merchant Pintard's society and the writer Irving's comic history; the name may be Swiss."
+                    },
+                    {
+                      "title": "Print spreads the tree",
+                      "text": "An 1848 picture of Queen Victoria and Prince Albert fixed the tree in popular minds. America's came from the people and meant home and nation."
+                    },
+                    {
+                      "title": "Children take the centre",
+                      "text": "A poem by Moore, Pintard's friend, brought Santa on Christmas Eve, and the cartoonist Nast gave him his look. He brings gifts, never punishment."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Writers and artists made much of the modern Christmas, and readers took their invented pasts for fact."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "How Santa, tree and hearth took shape",
+                  "branches": [
+                    {
+                      "title": "The standard story",
+                      "note": "little of it happened",
+                      "leaves": [
+                        "St Nicholas of Myra",
+                        "Dutch settlers, no saints' days"
+                      ]
+                    },
+                    {
+                      "title": "New York's Santa Claus",
+                      "note": "clubs and satire make him",
+                      "leaves": [
+                        "Irving's comic history, 1809",
+                        "Pintard's broadside, 1810",
+                        "A Swiss name, perhaps"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Print spreads the tree",
+                      "note": "one custom becomes general",
+                      "leaves": [
+                        "Coleridge's essay",
+                        "Victoria and Albert, 1848"
+                      ]
+                    },
+                    {
+                      "title": "America's tree",
+                      "note": "made by the people",
+                      "leaves": [
+                        "Moravians, 1786",
+                        "Public trees for charity",
+                        "The White House, 1856"
+                      ]
+                    },
+                    {
+                      "title": "Santa's look",
+                      "note": "slow to settle",
+                      "leaves": [
+                        "Moore's elf",
+                        "Thomas Nast, 1860s–1880s"
+                      ]
+                    },
+                    {
+                      "title": "The family hearth",
+                      "note": "children, and an imagined past",
+                      "leaves": [
+                        "Dickens: A Christmas Carol",
+                        "Irving's Bracebridge Hall"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "How does the modern Christmas take shape?",
+                  "groups": [
+                    {
+                      "label": "Santa Claus",
+                      "items": [
+                        "The Dutch story of his origin fails",
+                        "New York's clubs and writers make him",
+                        "A poem and cartoons fix his image"
+                      ]
+                    },
+                    {
+                      "label": "The tree",
+                      "items": [
+                        "One poet describes one German family's custom",
+                        "Reprints make it seem all Germany's",
+                        "A royal picture makes the tree popular"
+                      ]
+                    },
+                    {
+                      "label": "The hearth",
+                      "items": [
+                        "Irving imagines an old English Christmas",
+                        "Readers take it for the real past",
+                        "His book influences Dickens's family hearth"
+                      ]
+                    }
+                  ],
+                  "key": "Print turns invention and local custom into tradition"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Did the Dutch bring Santa?",
+                  "columns": [
+                    "The standard story",
+                    "What Flanders finds"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "St Nicholas was a fourth-century bishop of Myra",
+                      "He probably never existed: first mentioned 200 years later"
+                    ],
+                    [
+                      "Dutch settlers took him to New Amsterdam",
+                      "The colony's official church allowed no saints' days"
+                    ],
+                    [
+                      "The city's English speakers took him from the Dutch",
+                      "Late in the seventeenth century, perhaps 2% were Dutch"
+                    ],
+                    [
+                      "Sint Nicolaas turned into Santa Claus",
+                      "Swiss-German names sound far closer"
+                    ]
+                  ],
+                  "key": "Little in the standard story happened"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "New York makes Santa Claus",
+                  "items": [
+                    {
+                      "when": "1773",
+                      "text": "A New York newspaper reports a feast for St Nicholas, also called Santa Claus"
+                    },
+                    {
+                      "when": "1804",
+                      "text": "John Pintard, a merchant, helps to found the New-York Historical Society, with St Nicholas as its emblem"
+                    },
+                    {
+                      "when": "1809",
+                      "text": "Washington Irving publishes a comic history that sets a gentle Dutch past against modern New York",
+                      "key": true
+                    },
+                    {
+                      "when": "1810",
+                      "text": "Pintard prints a picture of the saint, with good and bad children by a fireplace hung with stockings"
+                    },
+                    {
+                      "when": "Two years on",
+                      "text": "A children's book dismisses Santa as a foolish story, so his fame has already spread"
+                    },
+                    {
+                      "when": "By 1830",
+                      "text": "A bookseller uses Santa to recall the good ways of the past"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Where the name may begin",
+                  "start": "Someone in New York says Santa Claus in 1773",
+                  "groups": [
+                    {
+                      "label": "Not his supposed creators",
+                      "items": [
+                        "Pintard is 14; Irving is unborn",
+                        "The Dutch say Sint Nicolaas"
+                      ]
+                    },
+                    {
+                      "label": "The Swiss clue",
+                      "items": [
+                        "Swiss immigrants live in New York",
+                        "Their St Nicholas is Samichlaus or Santi-Chlaus",
+                        "Pintard owned a copy of the newspaper"
+                      ]
+                    }
+                  ],
+                  "key": "Santa Claus may be a Swiss name"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Moore's poem joins the pieces",
+                  "start": "1822: Moore, Pintard's friend, writes A Visit from St Nicholas",
+                  "groups": [
+                    {
+                      "label": "From The Children's Friend, 1821",
+                      "items": [
+                        "Stockings and reindeer, perhaps",
+                        "The visit comes on Christmas Eve"
+                      ]
+                    },
+                    {
+                      "label": "From Irving's history, 1809",
+                      "items": [
+                        "The finger beside the nose"
+                      ]
+                    },
+                    {
+                      "label": "In Moore's poem",
+                      "items": [
+                        "The reindeer get names",
+                        "An elf with a round belly",
+                        "A pedlar's pack full of toys"
+                      ]
+                    }
+                  ],
+                  "key": "Christmas Eve replaces the saint's eve, December 5th"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "One family's custom goes far",
+                  "items": [
+                    {
+                      "when": "1798",
+                      "text": "Samuel Taylor Coleridge, an English poet, sees a family in north Germany decorate a yew bough with candles and paper"
+                    },
+                    {
+                      "when": "1809",
+                      "text": "He describes it in his own journal, which few people read"
+                    },
+                    {
+                      "when": "1810",
+                      "text": "Three London papers have reprinted the essay"
+                    },
+                    {
+                      "when": "1834",
+                      "text": "The Times prints it"
+                    },
+                    {
+                      "when": "By 1844",
+                      "text": "Extracts have appeared in Britain and America, and it closes a popular children's book, so one family's custom passes for all Germany's",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The tree in high society",
+                  "items": [
+                    {
+                      "when": "1816",
+                      "text": "Henrietta, a Prussian-born archduke's wife, has a tree in Vienna; one in Paris follows twenty years later"
+                    },
+                    {
+                      "when": "1829",
+                      "text": "Princess Lieven, from a Baltic German family, sets up three trees at a house near Hertford"
+                    },
+                    {
+                      "when": "Also in England",
+                      "text": "Queen Adelaide has a tree at Brighton, and the young Princess Victoria has trees at Kensington Palace"
+                    },
+                    {
+                      "when": "1848",
+                      "text": "The Illustrated London News shows Victoria and Albert beside a tree, which fixes it in the popular mind",
+                      "key": true
+                    },
+                    {
+                      "when": "By 1861",
+                      "text": "People firmly believe that Albert brought the custom to England"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "A royal picture made democratic",
+                  "columns": [
+                    "London, 1848",
+                    "America, 1850"
+                  ],
+                  "rows": [
+                    [
+                      "Queen Victoria and Prince Albert at Windsor",
+                      "Called The Christmas Tree, with no mention of royalty"
+                    ],
+                    [
+                      "Her jewellery; his sash, medals and moustache",
+                      "All removed"
+                    ],
+                    [
+                      "Many presents",
+                      "Fewer presents"
+                    ],
+                    [
+                      "Several trees in one castle",
+                      "The title suggests one tree per household"
+                    ]
+                  ],
+                  "key": "The royal tree becomes every household's tree"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The tree spreads across America",
+                  "items": [
+                    {
+                      "when": "1786",
+                      "text": "In North Carolina a Moravian accuses an apprentice of cutting down a small pine on Christmas Eve"
+                    },
+                    {
+                      "when": "1805",
+                      "text": "In Georgia pupils at a Moravian mission school fetch a small green tree for Christmas"
+                    },
+                    {
+                      "when": "1821–1823",
+                      "text": "In Pennsylvania children fetch trees from a sawmill, and bachelors in York plan one for charity"
+                    },
+                    {
+                      "when": "1840s",
+                      "text": "Trees reach the Midwest, and German immigrants put them up in Texas"
+                    },
+                    {
+                      "when": "1851",
+                      "text": "New York's Washington market sets aside space to sell them"
+                    },
+                    {
+                      "when": "1856",
+                      "text": "President Franklin Pierce has one in the White House, so the tree takes on national status",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "What America's tree stands for",
+                  "start": "The people, not the aristocracy, set the fashion",
+                  "groups": [
+                    {
+                      "label": "For everyone",
+                      "items": [
+                        "Church groups sell tickets for charity",
+                        "Sunday schools put up trees",
+                        "Shopkeepers show one for profit, 1840"
+                      ]
+                    },
+                    {
+                      "label": "For the home",
+                      "items": [
+                        "A lawyer's family hangs gifts on one",
+                        "Harper's Weekly keeps it domestic in wartime"
+                      ]
+                    },
+                    {
+                      "label": "For the nation",
+                      "items": [
+                        "A President chooses to have one",
+                        "Civil War soldiers see comrades' trees"
+                      ]
+                    }
+                  ],
+                  "key": "Everyone's tree comes to stand for home and nation"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "From street to hearth",
+                  "columns": [
+                    "The older Christmas",
+                    "The new family Christmas"
+                  ],
+                  "rows": [
+                    [
+                      "Drunken revelry in the streets",
+                      "A family round a warm hearth"
+                    ],
+                    [
+                      "Apprentices shake free of their masters",
+                      "Children replace their parents as the stars"
+                    ],
+                    [
+                      "Apprentices go round and demand money",
+                      "Santa goes round and gives freely"
+                    ],
+                    [
+                      "St Nicholas is a stern bishop",
+                      "He softens into a jolly elf"
+                    ]
+                  ],
+                  "key": "Children take the centre, perhaps replaying the old upside-down customs"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Santa's look takes shape",
+                  "items": [
+                    {
+                      "when": "1821",
+                      "text": "The Children's Friend draws a tiny, bearded young man in a sleigh"
+                    },
+                    {
+                      "when": "1837",
+                      "text": "Robert Weir, a painter, gives him a red cloak over a dark Dutch suit"
+                    },
+                    {
+                      "when": "1856",
+                      "text": "A British journal puts him in a yellow coat"
+                    },
+                    {
+                      "when": "Civil War",
+                      "text": "Thomas Nast, a political cartoonist, draws him very short, in a dark fur hat"
+                    },
+                    {
+                      "when": "1866",
+                      "text": "Nast gives him a workshop, an ice palace in the north and a whiter beard"
+                    },
+                    {
+                      "when": "1880s",
+                      "text": "Round cheeks and a suit trimmed with white fur become the mark of Nast's Santa",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "network",
+                  "label": "Where Nast's Santa comes from",
+                  "centre": [
+                    "Nast's Santa"
+                  ],
+                  "nodes": [
+                    {
+                      "name": "Irving and Moore",
+                      "note": "New York writers"
+                    },
+                    {
+                      "name": "The Union cause",
+                      "note": "Civil War"
+                    },
+                    {
+                      "name": "Bacchus",
+                      "note": "God of wine"
+                    },
+                    {
+                      "name": "John Jacob Astor",
+                      "note": "Slum landlord"
+                    },
+                    {
+                      "name": "Boss Tweed",
+                      "note": "Corrupt politician"
+                    },
+                    {
+                      "name": "Pelz Nichol",
+                      "note": "German figure"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "from": "Irving and Moore",
+                      "to": "Nast's Santa",
+                      "label": "Likelier source",
+                      "arrow": true
+                    },
+                    {
+                      "from": "The Union cause",
+                      "to": "Nast's Santa",
+                      "label": "Flag costume",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Bacchus",
+                      "to": "Nast's Santa",
+                      "label": "Rosy face",
+                      "arrow": true
+                    },
+                    {
+                      "from": "John Jacob Astor",
+                      "to": "Nast's Santa",
+                      "label": "Rich furs",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Boss Tweed",
+                      "to": "Nast's Santa",
+                      "label": "Belly, perhaps",
+                      "arrow": true
+                    },
+                    {
+                      "from": "Pelz Nichol",
+                      "to": "Nast's Santa",
+                      "label": "Unlikely source",
+                      "arrow": true
+                    },
+                    {
+                      "from": "John Jacob Astor",
+                      "to": "Boss Tweed",
+                      "label": "Supports",
+                      "arrow": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Nast draws the divided family",
+                  "items": [
+                    {
+                      "when": "1862",
+                      "text": "His first Christmas picture for Harper's Weekly shows soldiers parted from their families, without Santa"
+                    },
+                    {
+                      "when": "The following year",
+                      "text": "Santa, dressed in stars and stripes, gives socks and toys to Union soldiers in camp",
+                      "key": true
+                    },
+                    {
+                      "when": "The next engraving",
+                      "text": "A woman prays over her sleeping children while a soldier looks at their portrait; Santa visits both"
+                    },
+                    {
+                      "when": "A year later",
+                      "text": "A couple kiss under mistletoe as their children dance by the tree; around them are Santa, stockings and dinner"
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "How Santa differs",
+                  "columns": [
+                    "Earlier gift-bringers",
+                    "Santa Claus"
+                  ],
+                  "rows": [
+                    [
+                      "St Nicholas and the Christkind have religious associations",
+                      "He has none"
+                    ],
+                    [
+                      "Some carry switches to punish",
+                      "By Nast's time he may threaten, but he never punishes"
+                    ],
+                    [
+                      "Companions and wild men are outsiders",
+                      "He is no longer an outsider"
+                    ],
+                    [
+                      "Fruit and nuts",
+                      "Substantial gifts"
+                    ]
+                  ],
+                  "key": "Santa becomes a god of enjoyment"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Santa and Christ",
+                  "columns": [
+                    "Santa Claus",
+                    "Christ"
+                  ],
+                  "rows": [
+                    [
+                      "Fat, old and dressed in red",
+                      "Thin, newborn on the day and dressed in white"
+                    ],
+                    [
+                      "Lives at the North Pole",
+                      "Lives in the Middle East"
+                    ],
+                    [
+                      "Married",
+                      "Single"
+                    ],
+                    [
+                      "Owns a factory that makes luxury goods",
+                      "A carpenter who preaches against riches"
+                    ]
+                  ],
+                  "key": "Flanders: perhaps a reversed image",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Invention is taken for fact",
+                  "start": "New Yorkers imagine the past",
+                  "groups": [
+                    {
+                      "label": "Irving's comic history, 1809",
+                      "items": [
+                        "He invents a church of St Nicholas",
+                        "A later history repeats it as fact"
+                      ]
+                    },
+                    {
+                      "label": "Pintard's verse, 1810",
+                      "items": [
+                        "He says an old lady recited it",
+                        "He probably made it up",
+                        "Its saint's Spanish home becomes Dutch tradition"
+                      ]
+                    },
+                    {
+                      "label": "Irving's Sketch Book, 1819",
+                      "items": [
+                        "A squire keeps old customs in Yorkshire",
+                        "Britons believe it shows their past",
+                        "American reviewers read it as reportage"
+                      ]
+                    }
+                  ],
+                  "key": "Invented pasts help to create the modern Christmas"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "Christmas is a hybrid wrapped in legends. Feasting came first, a ban secularised it further, and the middle classes revived customs and gave more gifts."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Santa Claus took shape in New York, where invented pasts soon passed for fact. Print spread the tree and made one family's custom seem Germany's."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "The writer Washington Irving's imagined old England influences Charles Dickens, author of A Christmas Carol, and helps to create the modern Christmas."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The name Santa Claus",
+                      "text": "Which group in New York used the name in 1773, before his supposed creators?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch7",
