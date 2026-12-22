@@ -1819,7 +1819,646 @@
           "id": "ch4",
           "number": "04",
           "title": "Chapter 4",
-          "length": 10898
+          "length": 10898,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry talks of a book he has not written, while the police, a strange couple and a man with a revolver disturb his home. That night he longs for his lost childhood.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry's book exists only in talk, and his mother wants him to give up writing and find a job."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Lieutenant Morgan",
+                  "tag": "New"
+                },
+                {
+                  "name": "O'Mara"
+                },
+                {
+                  "name": "Sheldon",
+                  "tag": "New"
+                },
+                {
+                  "name": "Osiecki"
+                },
+                {
+                  "name": "Louella"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{For hours at a time} Henry sits at his typewriter, with a sentence at most to show. He pretends to be writing a book. Mona plays along; Ulric and Kronski do so at other times.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{A week or more after} the couple's love letters vanish, Henry and O'Mara search [a rubbish dump] in vain: the cleaner had thrown them out. To Mona it is a bad omen.",
+                  "with": [
+                    "Henry",
+                    "O'Mara"
+                  ]
+                },
+                {
+                  "text": "{The next day} Lieutenant Morgan calls at [the flat], because a Mezzotint has drawn complaints. Henry and Mona each claim it. Henry wins him over; Mona fears they will have to move.",
+                  "with": [
+                    "Lieutenant Morgan",
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{A few days later}, out with his dentist and friends at [the Café Royal], Henry mocks an old peddler, who weeps. O'Mara gives the man money and leads Henry out.",
+                  "with": [
+                    "Henry",
+                    "O'Mara"
+                  ]
+                },
+                {
+                  "text": "{On the way out}, in [the streets], they meet Sheldon, who once worked for Henry. He trembles at a drunk he takes for a Pole. Henry gives him the address; O'Mara objects.",
+                  "with": [
+                    "Henry",
+                    "O'Mara",
+                    "Sheldon"
+                  ]
+                },
+                {
+                  "text": "{A few nights later} Osiecki brings Louella, his fiancée, to [the flat]. In a dull voice she says that he is mad, that she is going mad too, and that they will marry soon.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "O'Mara",
+                    "Osiecki",
+                    "Louella"
+                  ]
+                },
+                {
+                  "text": "{The same night} Sheldon calls at [the flat]. He rages at Osiecki, who is half Polish, shows his jewels, blows a police whistle and aims a revolver. Mona wants everyone out.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "O'Mara",
+                    "Sheldon",
+                    "Osiecki",
+                    "Louella"
+                  ]
+                },
+                {
+                  "text": "{At bedtime} Henry sees that nothing in [the flat] is from his past. He recalls how his mother gave away his things and told him to find work, and how he hoped to prove himself.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Sheldon",
+                  "text": "He once worked for Henry and now has a business of his own. He carries jewels and a revolver, and hates and fears Poles.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Lieutenant Morgan",
+                  "text": "A police lieutenant from Greenpoint. He says that people complain of a Mezzotint's tone, and calls it inflammatory himself, but leaves wishing Henry luck.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Louella",
+                  "text": "Osiecki's girl, only talked of in Chapter 3. Calm and humourless, she earns her own living, and says that his misfortune attracted her."
+                },
+                {
+                  "title": "Henry's mother",
+                  "text": "Last seen in his dream in Chapter 3. She cannot see why he wants his old things, and thinks it foolish to try writing."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Doc Zabriskie",
+                  "note": "Dentist",
+                  "tag": "New"
+                },
+                {
+                  "name": "Kronski",
+                  "note": "Friend"
+                },
+                {
+                  "name": "Mona",
+                  "note": "His wife"
+                },
+                {
+                  "name": "O'Mara",
+                  "note": "Lives with them"
+                },
+                {
+                  "name": "Sheldon",
+                  "note": "Ex-employee",
+                  "tag": "New"
+                },
+                {
+                  "name": "Osiecki",
+                  "note": "Half-Polish architect"
+                },
+                {
+                  "name": "Louella",
+                  "note": "Fiancée"
+                },
+                {
+                  "name": "Henry's mother"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Doc Zabriskie",
+                  "to": "Henry",
+                  "label": "Admires his prose",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Kronski",
+                  "label": "Trusts him to pretend",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Shields him",
+                  "arrow": true
+                },
+                {
+                  "from": "O'Mara",
+                  "to": "Sheldon",
+                  "label": "Finds him a pest",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Sheldon",
+                  "label": "Likes him",
+                  "arrow": true
+                },
+                {
+                  "from": "Sheldon",
+                  "to": "Osiecki",
+                  "label": "Raged at him",
+                  "arrow": true
+                },
+                {
+                  "from": "Osiecki",
+                  "to": "Louella",
+                  "label": "Engaged"
+                },
+                {
+                  "from": "Henry's mother",
+                  "to": "Henry",
+                  "label": "Wants him employed",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Two lives at once",
+              "start": "Henry writes in his head without a pause",
+              "groups": [
+                {
+                  "label": "The merry whirl",
+                  "items": [
+                    "People take him for what he seems",
+                    "Events come fast and confused"
+                  ]
+                },
+                {
+                  "label": "The contemplative life",
+                  "items": [
+                    "Nobody knows him, himself least of all",
+                    "Moments alone are enough to restore him",
+                    "He holds talks with an imagined Dostoievsky"
+                  ]
+                },
+                {
+                  "label": "Between head and paper",
+                  "items": [
+                    "Writing needs long stretches alone",
+                    "He fears to show his true self",
+                    "Friends miss his inner turmoil on paper"
+                  ]
+                }
+              ],
+              "key": "Only a tiny part of the inner melody is written"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How the mythical book grows",
+              "start": "After imagined talks, Henry types one sentence",
+              "groups": [
+                {
+                  "items": [
+                    "Mona bursts in and wants to read",
+                    "He claims to have hidden the rest",
+                    "He invents a story and acts it",
+                    "Both speak of chapters that don't exist"
+                  ]
+                }
+              ],
+              "key": "The missing chapters seem more real than written ones"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "Who plays along",
+              "start": "Others hear about the book",
+              "options": [
+                {
+                  "title": "Ulric and Kronski",
+                  "text": "Join in; Kronski improvises too much"
+                },
+                {
+                  "title": "Other friends",
+                  "text": "Ask awkward questions or grow uneasy"
+                },
+                {
+                  "title": "Morgan and Sheldon",
+                  "text": "Are told of books too, and believe it"
+                },
+                {
+                  "title": "Henry",
+                  "text": "Never lets on that it is a game",
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two ways with the police",
+              "columns": [
+                "Henry",
+                "Mona"
+              ],
+              "rows": [
+                [
+                  "Says that he wrote the Mezzotint",
+                  "Says that she wrote it"
+                ],
+                [
+                  "He was angry at an injustice",
+                  "She need not explain it to the police"
+                ],
+                [
+                  "Offers sherry and talks of the old ward",
+                  "Calls the visit a waste of time"
+                ],
+                [
+                  "The police are human too",
+                  "The police are never to be trusted"
+                ],
+                [
+                  "Thinks that he did pretty well",
+                  "Fears that they will be asked to move"
+                ]
+              ],
+              "key": "The lieutenant files the Mezzotint and wishes Henry luck"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What Louella says",
+              "start": "Osiecki's friends think Louella a bad influence",
+              "groups": [
+                {
+                  "label": "Of Osiecki",
+                  "items": [
+                    "He is as he always was",
+                    "He is mad, and drinks heavily",
+                    "His misfortune drew her to him"
+                  ]
+                },
+                {
+                  "label": "Of herself",
+                  "items": [
+                    "She is going mad too",
+                    "She feels the lice, real or not",
+                    "She can earn enough for both"
+                  ]
+                }
+              ],
+              "key": "They will marry soon; she hopes his friends won't mind"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Sheldon's visit",
+              "start": "Osiecki asks Sheldon whether he is Polish",
+              "groups": [
+                {
+                  "label": "The rage",
+                  "items": [
+                    "Sheldon curses all Poles",
+                    "Henry says that Osiecki is Canadian",
+                    "Sheldon calms down and shows his jewels"
+                  ]
+                },
+                {
+                  "label": "The whistle",
+                  "items": [
+                    "Asked about safety, he blows it",
+                    "The police come; Mona turns them away",
+                    "Osiecki wants to see it"
+                  ]
+                }
+              ],
+              "key": "Sheldon aims a revolver, so Mona wants everyone out"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What Henry has lost",
+              "start": "Everything in the flat is brand new",
+              "groups": [
+                {
+                  "label": "What his mother gave away",
+                  "items": [
+                    "A Chinese nut he loved to hold",
+                    "The toy theatre his uncle built",
+                    "His tool chest and story books"
+                  ]
+                },
+                {
+                  "label": "Why he wants it back",
+                  "items": [
+                    "The everyday world grows more distasteful",
+                    "So his childhood seems ever more golden",
+                    "He feels he has lost something precious"
+                  ]
+                }
+              ],
+              "key": "He wants ties to his past; his mother disapproves"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two sons, one classroom",
+              "columns": [
+                "Tony Marella",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "Finished at the head of the class",
+                  "Finished there with him"
+                ],
+                [
+                  "A poor cobbler's son who had to struggle",
+                  "Had every opportunity, says his mother"
+                ],
+                [
+                  "Studied law and went into politics",
+                  "Tries to write, and has little to show"
+                ],
+                [
+                  "Wants to reform his party",
+                  "Has never voted; says nothing matters"
+                ],
+                [
+                  "Always right in his parents' eyes",
+                  "The thorn in his parents' side"
+                ]
+              ],
+              "key": "Henry may yet prove himself, but when, and how?"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Two lives",
+                  "text": "Henry never stops writing in his head, but only a little reaches paper. He fears that the world would harm his true self."
+                },
+                {
+                  "title": "The mythical book",
+                  "text": "To convince Mona and himself that he is at work, Henry pretends to be writing a book. Mona and some friends play along."
+                },
+                {
+                  "title": "Golden childhood",
+                  "text": "Nothing at home comes from his past. His mother gave his things away and wants him to find a job; he hopes to prove himself."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Henry writes in his head all the time, but he fears to show his true self on paper",
+                "To convince Mona and himself that he is working, he invents a book, and she plays along",
+                "A Mezzotint draws complaints, so a police lieutenant calls; Henry charms him, but Mona fears trouble",
+                "Henry gives Sheldon his address, so Sheldon calls, rages at Osiecki as a Pole and draws a revolver",
+                "Nothing at home comes from his past, so Henry recalls his childhood and his hope to prove himself"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Henry leads two lives. People take him for what he seems; alone, he writes in his head and talks with an imagined Dostoievsky. Little reaches paper, and he fears to show his true self. When Mona finds him with a single typed sentence, he claims to have hidden the rest and acts out a story. Ulric and Kronski play along; others grow uneasy.",
+                "The cleaner throws out the couple's love letters. A search of the dump fails, and Mona sees a bad omen. Next day Lieutenant Morgan calls, because a Mezzotint has drawn complaints. Henry and Mona each claim to have written it. Henry talks of his old neighbourhood, and the lieutenant leaves on friendly terms. Mona, who trusts no police, fears that they will be asked to move.",
+                "Doc Zabriskie, Henry's dentist, admires a piece of his, so they meet at the Café Royal, where Henry mocks an old peddler until he weeps. O'Mara leads Henry out, and they meet Sheldon, who is terrified of Poles. Henry gives him the address, and claims that this fear shows him what a pogrom is; O'Mara doubts it.",
+                "A few nights later Osiecki brings Louella, his fiancée, who says calmly that they are both going mad. Sheldon arrives. He curses Osiecki as a Pole until Henry calls Osiecki a Canadian. He shows his jewels and blows a police whistle. Mona sends the police away, but he draws a revolver, so she has Henry clear the flat.",
+                "At bedtime Henry sees that nothing at home comes from his past. His mother gave away his nut, his toy theatre and his books. His father praises Tony Marella, a schoolmate in politics, while his mother tells Henry to find a job. He leaves them hoping to prove himself one day, but asks when, and how."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Writes in his head, pretends to be writing a book, mocks a peddler, and misses his childhood"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; plays along with the book, claims the Mezzotint, and wants the visitors out"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend who lives with them; searches the dump, leads Henry from the café, dislikes Sheldon"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; plays along with the book, mends his own slips and laughs loudest"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Once avoided; plays along with the book too well, and comes to the Café Royal"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Once avoided; introduced Henry to the dentist, and comes to the Café Royal"
+                },
+                {
+                  "name": "The cleaner",
+                  "text": "Throws out the couple's love letters; no name given"
+                },
+                {
+                  "name": "Lieutenant Morgan",
+                  "text": "Police lieutenant; calls about a Mezzotint and leaves on friendly terms"
+                },
+                {
+                  "name": "Doc Zabriskie",
+                  "text": "Dentist who loves talk, chess and boxing; admires Henry's prose and never presses for payment"
+                },
+                {
+                  "name": "Boris Zabriskie",
+                  "text": "The dentist's brother and chess partner; makes bridges and false teeth"
+                },
+                {
+                  "name": "The old peddler",
+                  "text": "Sells matches and shoelaces at the café; Henry mocks him, and he curses Henry"
+                },
+                {
+                  "name": "Sheldon",
+                  "text": "Once worked for Henry; carries jewels, a whistle and a revolver, and is terrified of Poles"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Architect, half Polish; no better, drinks heavily, and enjoys Sheldon's performance"
+                },
+                {
+                  "name": "Louella",
+                  "text": "Osiecki's fiancée; says in a dull voice that she too is going mad"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Remembered: gave away his things, and tells him to give up writing for a job"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Remembered: follows Tony Marella in the papers, and asks Henry about his writing"
+                },
+                {
+                  "name": "Tony Marella",
+                  "text": "Remembered: cobbler's son in politics; Henry likes him, but is sickened by his parents' praise of him"
+                },
+                {
+                  "name": "Martin Malone",
+                  "text": "Told of: once last in class, now a rising Republican through his father's influence"
+                },
+                {
+                  "name": "Ed Martini",
+                  "text": "Remembered: uncle whom others thought a good-for-nothing; he spent months building Henry's toy theatre"
+                },
+                {
+                  "name": "Little Arthur",
+                  "text": "Told of: the neighbours' boy who was given the toy theatre"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Two lives",
+                  "text": "The merry whirl, where people judge Henry by appearances, and the contemplative life, where nobody knows him"
+                },
+                {
+                  "name": "The inner melody",
+                  "text": "The endless writing in Henry's head, of which only a tiny part reaches paper"
+                },
+                {
+                  "name": "Excriminations",
+                  "text": "Henry's name for his talks with imagined spirits, such as Dostoievsky; none is written down"
+                },
+                {
+                  "name": "The mythical book",
+                  "text": "The book Henry pretends to be writing; he and Mona speak of chapters that do not exist"
+                },
+                {
+                  "name": "Golden childhood",
+                  "text": "The more distasteful the everyday world, the more Henry glorifies his childhood"
+                },
+                {
+                  "name": "The Mezzotints",
+                  "text": "From Chapter 3: Henry's printed prose poems, signed by Mona"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date: bedtime in the Brooklyn flat, on the night of Sheldon's visit. Henry's thoughts are at his parents' home."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, who is learning to write. Mona, his wife, was last seen in the locked bathroom; O'Mara, who lives with them, is not mentioned."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants his childhood things back, and hopes to prove that he is not hopeless. His mother wants him to find a job."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Sheldon, Henry's former employee, drew a revolver, so Mona had the visitors sent away. Henry saw that nothing at home came from his past."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The book",
+                  "text": "Will Henry write the book that he and Mona talk about?"
+                },
+                {
+                  "name": "The flat",
+                  "text": "Will the police visit cost them their home, as Mona fears?"
+                },
+                {
+                  "name": "Henry and his parents",
+                  "text": "Can Henry prove to them that he is not hopeless?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch5",
