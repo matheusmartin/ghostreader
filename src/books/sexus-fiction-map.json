@@ -3024,7 +3024,486 @@
           "id": "ch7",
           "number": "07",
           "title": "Chapter 7",
-          "length": 5145
+          "length": 5145,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Maude, Henry's wife, finds him at home with Mara, the dance-hall girl he loves. He feels free, and later that day Maude says she will get a divorce.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry has lost his place in his old home, so he and Mara can look for one together."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Maude"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "Stanley"
+                },
+                {
+                  "name": "Kronski"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mara"
+              ],
+              "scenes": [
+                {
+                  "text": "{From one dusk to the next} Henry is in [Rockaway], by the sea, with Mara, who is back from the woods and had waited for him. Their hotel night is like a bad dream.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{Two days after} telling him of her holiday, Maude leaves by [train] with the child. She will be away for several weeks, she says. Henry wonders if she has something to tell him.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{The following day} a bad ear takes Henry to [a doctor], Maude's friend, who hurts him badly. Mara, who waited outside, wants to nurse him, but he cannot bear anyone near.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{The next evening}, free of pain, he lies with Mara in the grass on [the downs]. She wants to go to another country, where nobody knows them, and he agrees.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{Later that evening}, by [the lake], a policeman catches them as lovers and threatens arrest. Henry says that Mara is his wife, and they pay to get away.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{That night} he takes her to [his home], in case the policeman calls. She will not go upstairs, but kisses the kitchen table where he wrote her letters.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{About seven the next morning} Maude appears at the doors of [the basement room] and finds them in bed. She has two witnesses, the landlord and his daughter.",
+                  "with": [
+                    "Maude",
+                    "Henry",
+                    "Mara"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That evening}, at [Ulric's studio], Stanley, drunk, says he planned it all. Kronski telephones about rooms in the Bronx, so Henry and Mara go to see them.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Ulric",
+                    "Stanley"
+                  ],
+                  "off": [
+                    "Kronski"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Maude",
+                  "text": "Henry's wife. She wants Mara out at once. Later, by telephone, she tells Henry to find a room and says she will get a divorce."
+                },
+                {
+                  "title": "Stanley",
+                  "text": "The old friend who promised in Chapter 4 to free Henry from Maude. He now says that he has done it, but not how."
+                },
+                {
+                  "title": "The policeman",
+                  "text": "Unnamed. He threatens Henry with arrest and the loss of his job, but lets the couple go for a few bills.",
+                  "tag": "New"
+                },
+                {
+                  "title": "The ear doctor",
+                  "text": "A friend of Maude's. He treats Henry's old ear trouble so painfully that Henry threatens to smash the machine.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "When the pain lets up",
+              "start": "A bad ear takes Henry to the doctor",
+              "groups": [
+                {
+                  "label": "In pain",
+                  "items": [
+                    "Each step hurts more than the last",
+                    "Mara wants to nurse him",
+                    "He cannot bear anyone near him"
+                  ]
+                },
+                {
+                  "label": "The next dawn",
+                  "items": [
+                    "He feels excellent",
+                    "Swans, trees, even cars seem beautiful",
+                    "He works all day without tiring"
+                  ]
+                }
+              ],
+              "key": "Without pain, life seems grand, even without money or friends"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two halves of the house",
+              "columns": [
+                "Upstairs",
+                "Downstairs"
+              ],
+              "negative": 0,
+              "rows": [
+                [
+                  "Maude's bed, where Mara would not sleep",
+                  "The divan where she and Henry sleep"
+                ],
+                [
+                  "A big desk in a gloomy parlour",
+                  "The little table where he writes"
+                ],
+                [
+                  "Mara would rather not see it",
+                  "She asks to see where he wrote her letters"
+                ]
+              ],
+              "key": "Mara says that the kitchen belongs to them"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How they are caught",
+              "start": "Maude is away for several weeks, she says",
+              "groups": [
+                {
+                  "label": "By the lake",
+                  "items": [
+                    "A policeman catches them as lovers",
+                    "Henry says that Mara is his wife",
+                    "Henry fears headlines and losing his job",
+                    "They pay him a few bills"
+                  ]
+                },
+                {
+                  "label": "At Henry's home",
+                  "items": [
+                    "Henry fears that the policeman may call",
+                    "He says Maude could now surprise them",
+                    "Mara, in Maude's kimono, plays the wife",
+                    "They sleep downstairs, not in Maude's bed"
+                  ]
+                }
+              ],
+              "key": "Maude finds them, with witnesses, so Henry feels free"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Stanley's favour",
+              "start": "In Chapter 4 Stanley promised to free Henry",
+              "groups": [
+                {
+                  "label": "What Henry guesses",
+                  "items": [
+                    "Maude may have something to tell him",
+                    "Stanley is behind it all"
+                  ]
+                },
+                {
+                  "label": "What Stanley says",
+                  "items": [
+                    "He fixed it, as he promised",
+                    "Henry walked into his web",
+                    "He knew just what Henry would do"
+                  ]
+                },
+                {
+                  "label": "What nobody explains",
+                  "items": [
+                    "What Stanley did",
+                    "Where Maude was that night"
+                  ]
+                }
+              ],
+              "key": "Henry feels free, but Stanley gives no details"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Stanley",
+                  "note": "Old friend"
+                },
+                {
+                  "name": "Maude",
+                  "note": "His wife"
+                },
+                {
+                  "name": "Mara",
+                  "note": "His lover"
+                },
+                {
+                  "name": "Ulric",
+                  "note": "Painter"
+                },
+                {
+                  "name": "The Bronx doctor",
+                  "note": "Not yet met"
+                },
+                {
+                  "name": "Kronski",
+                  "note": "Friend"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Stanley",
+                  "to": "Henry",
+                  "label": "Claims the credit",
+                  "arrow": true
+                },
+                {
+                  "from": "Maude",
+                  "to": "Henry",
+                  "label": "Says she will divorce",
+                  "arrow": true
+                },
+                {
+                  "from": "Maude",
+                  "to": "Mara",
+                  "label": "Wants her out",
+                  "arrow": true
+                },
+                {
+                  "from": "Mara",
+                  "to": "Henry",
+                  "label": "Acts as his wife",
+                  "arrow": true
+                },
+                {
+                  "from": "Ulric",
+                  "to": "Henry",
+                  "label": "Takes it gravely",
+                  "arrow": true
+                },
+                {
+                  "from": "Kronski",
+                  "to": "Henry",
+                  "label": "Congratulates him",
+                  "arrow": true
+                },
+                {
+                  "from": "Kronski",
+                  "to": "The Bronx doctor",
+                  "label": "Friends"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "How they are caught",
+                  "text": "Maude, Henry's wife, leaves for several weeks, she says. After a policeman catches the lovers, Henry takes Mara home, where Maude finds them, with witnesses."
+                },
+                {
+                  "title": "What Mara wants",
+                  "text": "Mara wants to go to another country, and Henry agrees. In his home, which she calls holy, she says the kitchen, where he wrote her letters, is theirs."
+                },
+                {
+                  "title": "Free, but how?",
+                  "text": "Henry feels free once caught; later Maude says she will get a divorce. Stanley, the friend who promised to free him, says he fixed it, but not how."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Maude, Henry's wife, leaves for several weeks, she says, so he and Mara count on time together",
+                "A policeman catches them by the lake, so Henry says Mara is his wife, and they pay him",
+                "Henry fears that the policeman may call, so he takes Mara home, where they sleep downstairs",
+                "Maude finds them with two witnesses, so Henry feels free; later she says she will get a divorce",
+                "Stanley, an old friend, says he fixed it; Kronski, another friend, offers the lovers rooms"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "A note on Ulric's bell says that Mara came back shortly after the friends left, and waited for hours. She has gone on to Rockaway, where Henry joins her at dusk. Their night in a shabby hotel is like a bad dream. They stay until the next evening.",
+                "At home Maude speaks of a few days in the country with a friend. When she leaves with the child, she says several weeks. Henry rides part of the way, because he thinks she may have something to tell him. She says nothing. The next day an old ear trouble returns. Maude's doctor friend hurts him so much that he cannot bear even Mara near him. By dawn the pain has gone.",
+                "That evening Mara wishes they could live in another country. Henry agrees: his life had no meaning before her. By the lake a policeman catches them. Henry says that they are married, and names the Catholic church on his corner. The policeman hints at his job and takes a few bills. Afraid that he may call, Henry brings Mara home. She wears Maude's kimono, says he needs a room of his own to write in, and wishes they could build the kitchen into a home of their own.",
+                "About seven Maude appears with the landlord and his daughter, and wants Mara out. Mara cannot see how Henry stays so calm. He is free, he says. Later Maude telephones: he should find a room, and she will get the divorce. At Ulric's studio that evening, Ulric is grave, and Mara is eager for the new life. Stanley, drunk, boasts that he planned it but gives no details. Kronski, who has been to the house, says Maude seems delighted and will live on Henry's alimony. He recommends a doctor friend's house in the Bronx, so Henry and Mara leave at once."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; joins Mara at the seaside, has his ear treated, is found with her and feels free"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; back from the woods, sees his home for the first time"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; leaves, comes back with witnesses and says she will get a divorce"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "Leaves on the train with Maude"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Mara's friend; in love with Bill, a backwoodsman, and going back to the woods"
+                },
+                {
+                  "name": "Hannah",
+                  "text": "Mara's friend; at the seaside, upset because she has lost her new false teeth"
+                },
+                {
+                  "name": "The ear doctor",
+                  "text": "Maude's friend; treats Henry twice, first with great pain"
+                },
+                {
+                  "name": "The policeman",
+                  "text": "Unnamed; catches the couple by the lake and takes their money"
+                },
+                {
+                  "name": "Father O'Malley",
+                  "text": "Priest of the church on Henry's corner; the policeman names him, and Henry plays along (spoken of only)"
+                },
+                {
+                  "name": "The landlord and his daughter",
+                  "text": "Live upstairs; come in with Maude as her witnesses"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; takes the news gravely, because all changes are serious to him"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend; comes drunk, claims the credit and falls silent in Ulric's bathtub"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend; telephones with congratulations and says that Maude seems delighted"
+                },
+                {
+                  "name": "The doctor in the Bronx",
+                  "text": "Kronski's friend; a Zionist and an anarchist who also performs abortions, and generous, Kronski says (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "Stanley's favour",
+                  "text": "The promise of Chapter 4: to free Henry from Maude by surprise, once and for all. Stanley says he has kept it"
+                },
+                {
+                  "name": "The corridor",
+                  "text": "In the Rockaway hotel it seems to divide two unrelated worlds: take the wrong turn, and you may never get back"
+                },
+                {
+                  "name": "A private honeymoon",
+                  "text": "What Henry expects of Maude's weeks away: time alone with Mara"
+                },
+                {
+                  "name": "When pain lets up",
+                  "text": "Henry's thought in the park at dawn: just to breathe and walk without pain makes life seem grand"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The evening of the day Maude found them. Henry and Mara are leaving Ulric's studio to look at rooms in the Bronx."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry and Mara, the dance-hall girl he loves; Ulric, his painter friend; and Stanley, an old friend, drunk in the bathtub."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry needs a place to live. Mara looks forward to the new life with him. Maude, his wife, wants him to find a room."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Maude found Henry with Mara, and later said she will get a divorce. Stanley claims the credit, and Kronski, another friend, has offered them rooms."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "A new home",
+                  "text": "Will Henry and Mara live in the house of Kronski's friend in the Bronx?"
+                },
+                {
+                  "name": "Stanley's part",
+                  "text": "What did Stanley do, did Maude know of his plan, and where was she that night?"
+                },
+                {
+                  "name": "The divorce",
+                  "text": "Will Maude get the divorce, and what will it cost Henry?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch8",
