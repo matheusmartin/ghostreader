@@ -2529,7 +2529,555 @@
           "id": "ch5",
           "number": "05",
           "title": "Chapter 5",
-          "length": 3619
+          "length": 3619,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapter 1",
+                      "text": "The church set Christmas on an existing festival and never overwhelmed the feasting, family and giving"
+                    },
+                    {
+                      "name": "Chapter 2",
+                      "text": "Rulers' feasts and shows served power and loyalty, and the golden age of open hospitality is a legend"
+                    },
+                    {
+                      "name": "Chapter 3",
+                      "text": "Reformers banned Christmas but made it more secular; it returned as a sociable season"
+                    },
+                    {
+                      "name": "Chapter 4",
+                      "text": "The people held a street carnival, while the comfortable classes imagined a tame, generous past"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "The middle classes were gradually transforming Christmas. Antiquarians, who recorded the people's customs, gave old traditions new life. Some new customs even gained an ancient history: mistletoe owes its British Druids to a misread Pliny, a Roman writer. The German tree travelled to England, where Queen Charlotte, the German wife of George III, put up the first firmly dated one in 1800. Moravians, Protestant missionaries, took nativity scenes to Pennsylvania. Carols returned after the Puritan silence.",
+                    "Gifts changed because society did. In cities of strangers the family came first, and parents gave each child more attention, so toys carried their values, love and success. Friends exchanged gifts too, in the new style on Christmas Day, and advertisers joined in."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "New customs were appearing, above all among the middle classes, who were gradually transforming the holiday. One reason was antiquarianism, a fashion for recording the customs of the people, which gave new life to traditions of the countryside and the working classes.",
+                    "Some of these customs were newer than they looked. Pliny, a Roman writer, had described Druids who cut mistletoe in Gaul; readers moved the rite to Britain and to Christmas. John Brand, an antiquarian, wrote in 1777 that earlier generations had customarily lit large candles on Christmas Eve, but no reference survives from the nearly 150 years before. His book may have recorded a living custom, revived a dead one or created a new one. At Glastonbury, legend told of a thorn that flowered at Christmas and had been cut down; it was put back for tourists.",
+                    "In German-speaking lands the decorated tree moved from upper-class Protestant homes in the cities down the social scale. The tradition travelled to England late in the century. Queen Charlotte, the German wife of George III, put up the first firmly dated tree in Britain at Windsor in 1800, though it may have been only a branch on a board. Moravians, Protestant missionaries, took nativity scenes to Pennsylvania, where they became the Putz.",
+                    "Carols slowly returned after the Puritan silence, written by Protestants and Catholics alike. Older ones had long circulated in cheap print, but only now did the middle classes notice them. In America, white people's carols were mostly about food and drink, as in Britain, while the spirituals of black Americans were more often about the nativity.",
+                    "Gifts showed how society was changing. People had moved to cities of strangers, so the immediate family became the centre of private life. Fewer children died, so parents could give each one more attention, and middle-class children started work later. The thinker John Locke held that education makes most people what they are. Toys therefore taught the parents' values, expressed their love and were a sign of their success. They also kept the old order, from superior to inferior. But friends exchanged gifts more and more, in the new style on Christmas Day, and advertisers offered books, toys and jewellery."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "New customs, ancient histories",
+                      "text": "Antiquarians gave the people's traditions new life. Some new customs gained an ancient past, and the real age of others cannot be known."
+                    },
+                    {
+                      "title": "Customs cross borders",
+                      "text": "George III's German wife, Queen Charlotte, put up Britain's first firmly dated Christmas tree in 1800. Moravian missionaries took nativity scenes to Pennsylvania."
+                    },
+                    {
+                      "title": "Gifts for children and friends",
+                      "text": "City life put the family first, so toys carried parents' values, love and success. Friends gave too, on Christmas Day, and advertisers joined in."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "As the middle classes gradually transform Christmas, old customs gain new life and gifts for children and friends spread."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "The middle classes transform Christmas",
+                  "branches": [
+                    {
+                      "title": "Ancient histories",
+                      "note": "antiquarians record customs",
+                      "leaves": [
+                        "Mistletoe: Pliny's Druids",
+                        "Brand's candles, 1777",
+                        "The Glastonbury thorn"
+                      ]
+                    },
+                    {
+                      "title": "Greenery",
+                      "note": "so routine at Christmas",
+                      "leaves": [
+                        "Kissing boughs",
+                        "Woodforde's holly"
+                      ]
+                    },
+                    {
+                      "title": "The German tree",
+                      "note": "reaches Britain",
+                      "leaves": [
+                        "Names show religion",
+                        "Queen Charlotte, 1800"
+                      ]
+                    },
+                    {
+                      "title": "Nativity scenes",
+                      "note": "Moravians carry them",
+                      "leaves": [
+                        "Francis of Assisi, 1223",
+                        "Pennsylvania's Putz"
+                      ]
+                    },
+                    {
+                      "title": "Carols return",
+                      "note": "new ones, old ones noticed",
+                      "leaves": [
+                        "While Shepherds Watched",
+                        "The Holly and the Ivy",
+                        "Spirituals"
+                      ]
+                    },
+                    {
+                      "title": "Gifts",
+                      "note": "for children and friends",
+                      "leaves": [
+                        "Toys and books",
+                        "Lewis and Clark's expedition, 1805",
+                        "Advertisements"
+                      ],
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Why is Christmas changing in the eighteenth century?",
+                  "groups": [
+                    {
+                      "label": "Old traditions",
+                      "items": [
+                        "Antiquarians record the customs of the people",
+                        "So rural and working-class traditions revive",
+                        "Some new customs even gain ancient histories"
+                      ]
+                    },
+                    {
+                      "label": "Gifts",
+                      "items": [
+                        "City life puts the family first",
+                        "So parents give children toys and books",
+                        "Friends give too, and advertisers join in"
+                      ]
+                    }
+                  ],
+                  "key": "The middle classes gradually transform Christmas"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "How old is the custom?",
+                  "columns": [
+                    "The claim",
+                    "The evidence"
+                  ],
+                  "rows": [
+                    [
+                      "Druids cut mistletoe in Britain at Christmas",
+                      "Pliny wrote of Gaul, and named no season"
+                    ],
+                    [
+                      "Our forefathers lit candles on Christmas Eve",
+                      "No reference for nearly 150 years before 1777"
+                    ],
+                    [
+                      "The Glastonbury thorn grew by Joseph of Arimathea's tomb",
+                      "A legend; the tree was put back for tourists"
+                    ],
+                    [
+                      "The Holly and the Ivy: very old, says its printer",
+                      "His sheet of 1864 is the only source"
+                    ]
+                  ],
+                  "key": "New customs can gain an ancient history"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The candle comes and goes",
+                  "items": [
+                    {
+                      "when": "1633",
+                      "text": "Francis Quarles, a poet, compares a hypocrite to a Christmas candle"
+                    },
+                    {
+                      "when": "Nearly 150 years",
+                      "text": "No reference to the custom survives"
+                    },
+                    {
+                      "when": "1777",
+                      "text": "John Brand, an antiquarian, says that people of the past lit large candles on Christmas Eve",
+                      "key": true
+                    },
+                    {
+                      "when": "1785",
+                      "text": "James Woodforde, a Norfolk vicar, lights one, as though he did it every year"
+                    },
+                    {
+                      "when": "Five years on",
+                      "text": "He mentions it again, and goes on until 1799"
+                    },
+                    {
+                      "when": "Nineteenth century",
+                      "text": "Yorkshire has the custom, but nobody knows if it came from families or from books"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two ways to hang greenery",
+                  "columns": [
+                    "Kissing boughs",
+                    "Greenery on its own"
+                  ],
+                  "rows": [
+                    [
+                      "Rural working classes, in the south and west",
+                      "The more prosperous"
+                    ],
+                    [
+                      "Crossed hoops of whatever is available or cheap",
+                      "Holly, which Woodforde, a vicar, buys every Christmas Eve"
+                    ],
+                    [
+                      "Apples, oranges, ribbons and paper roses",
+                      "For his parlour windows and his servants' kitchen"
+                    ]
+                  ],
+                  "key": "Greenery is so routine that it is called Christmas",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The tree reaches Britain",
+                  "items": [
+                    {
+                      "when": "1605",
+                      "text": "The first decorated indoor tree known stands in Strasbourg"
+                    },
+                    {
+                      "when": "Eighteenth century",
+                      "text": "The tree moves from upper-class Protestant homes in cities down the social scale and into the countryside"
+                    },
+                    {
+                      "when": "1770s–1780s",
+                      "text": "Trees are an integral part of the German Christmas"
+                    },
+                    {
+                      "when": "1780s",
+                      "text": "A popular novel by Goethe, with a candle-lit tree, appears in English"
+                    },
+                    {
+                      "when": "1789",
+                      "text": "A lady-in-waiting to Queen Charlotte doubts that a lit tree is worth the expense"
+                    },
+                    {
+                      "when": "1800",
+                      "text": "Queen Charlotte, George III's German wife, puts up Britain's first firmly dated tree, at Windsor, perhaps only a branch on a board",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "One tree, two faiths",
+                  "columns": [
+                    "Protestants",
+                    "Catholic regions"
+                  ],
+                  "rows": [
+                    [
+                      "Have the tree first, in upper-class city homes",
+                      "Adopt it in some places"
+                    ],
+                    [
+                      "Weihnachtsbaum or Tannenbaum: Christmas tree, fir tree",
+                      "Christbaum: tree of Christ"
+                    ],
+                    [
+                      "Lutherbäume: Luther trees",
+                      "Lichterbaum or Lebensbaum: tree of light, tree of life"
+                    ]
+                  ],
+                  "key": "The tree's name shows religious allegiance"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Nativity scenes cross the ocean",
+                  "items": [
+                    {
+                      "when": "1223",
+                      "text": "Francis of Assisi is said to create a living scene, with real people and animals"
+                    },
+                    {
+                      "when": "Fourteenth and fifteenth centuries",
+                      "text": "Models of wood, clay or paper are seen across northern Italy"
+                    },
+                    {
+                      "when": "Later sixteenth century",
+                      "text": "Jesuits create the first one recorded north of the Danube, in Prague"
+                    },
+                    {
+                      "when": "1741",
+                      "text": "Moravians, Protestant missionaries with a cult of the infant Jesus, travel to Bethlehem, Pennsylvania"
+                    },
+                    {
+                      "when": "Mid-eighteenth century",
+                      "text": "They set up pyramids of greenery with candles and apples, and a stable close by"
+                    },
+                    {
+                      "when": "In Pennsylvania",
+                      "text": "The scene becomes the Putz, at first sometimes interchangeable with the tree and the pyramid",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Carols wake up",
+                  "start": "Where do the carols come from?",
+                  "groups": [
+                    {
+                      "label": "New, by English writers",
+                      "items": [
+                        "Tate, poet laureate, 1694: While Shepherds Watched",
+                        "Wesley, a Methodist, 1739: Hark the Herald",
+                        "A Roman Catholic, next year: Adeste Fideles"
+                      ]
+                    },
+                    {
+                      "label": "Old, in cheap print",
+                      "items": [
+                        "Working-class ballads have long circulated",
+                        "Only now do the middle classes notice"
+                      ]
+                    },
+                    {
+                      "label": "In the colonies",
+                      "items": [
+                        "Boston tune book, 1750: a nativity hymn",
+                        "By 1770 many clergy write their own",
+                        "Black Americans independently develop spirituals"
+                      ]
+                    }
+                  ],
+                  "key": "Carols come from many faiths and classes"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "America copies and invents",
+                  "columns": [
+                    "As in Britain",
+                    "New in America"
+                  ],
+                  "rows": [
+                    [
+                      "White people's carols are mostly about food and drink",
+                      "Black Americans' spirituals are more about the nativity"
+                    ],
+                    [
+                      "Cookbooks printed in Virginia bring the South Britain's holiday meal",
+                      "American Cookery is published in Connecticut, 1796"
+                    ],
+                    [
+                      "The meal: turkey, plum pudding and mince pies",
+                      "The Christmas cookey, from a Dutch word"
+                    ]
+                  ],
+                  "key": "The new USA imitates, but also makes novelties"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "From New Year to Christmas",
+                  "columns": [
+                    "At New Year",
+                    "At Christmas"
+                  ],
+                  "rows": [
+                    [
+                      "Paris: children in a story get New Year's gifts",
+                      "Boston, 1789: the same story becomes The Christmas-Box"
+                    ],
+                    [
+                      "New York: callers get a drink and a cookey",
+                      "Connecticut, 1796: the cookey is for Christmas"
+                    ],
+                    [
+                      "1738: a catechism is advertised for New Year",
+                      "1805: Lewis and Clark, expedition leaders, exchange gifts"
+                    ]
+                  ],
+                  "key": "The new style is to give on Christmas Day"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why parents buy toys",
+                  "start": "Middle-class family life is changing",
+                  "groups": [
+                    {
+                      "label": "Family life",
+                      "items": [
+                        "Cities of strangers make the family central",
+                        "Fewer children die; each gets more attention",
+                        "Children stay out of work longer"
+                      ]
+                    },
+                    {
+                      "label": "John Locke's ideas",
+                      "items": [
+                        "Good people are made, not born",
+                        "Education makes most people what they are",
+                        "So toys can teach the parents' values"
+                      ]
+                    }
+                  ],
+                  "key": "Toys teach values, show love and signal success"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Gifts down, gifts across",
+                  "start": "Who gives to whom?",
+                  "groups": [
+                    {
+                      "label": "Downwards",
+                      "items": [
+                        "Parents give toys to their children",
+                        "Woodforde, a vicar, gives his nephews cash",
+                        "Like tips, these are called Christmas boxes"
+                      ]
+                    },
+                    {
+                      "label": "Among friends",
+                      "items": [
+                        "1805: Captain Lewis gives Lieutenant Clark socks",
+                        "Their men get tobacco or handkerchiefs",
+                        "Most of the expedition's gifts are useful"
+                      ]
+                    }
+                  ],
+                  "key": "The old hierarchy stays, but friends give more and more"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Gifts in the advertisements",
+                  "items": [
+                    {
+                      "when": "1728",
+                      "text": "Britain: a necklace for a teething baby, one of the first Christmas gifts advertised"
+                    },
+                    {
+                      "when": "1738",
+                      "text": "America: a catechism, as a New Year's gift for children"
+                    },
+                    {
+                      "when": "1750s",
+                      "text": "John Newbery, a pioneering children's publisher, sells a Christmas-box book; colonial newspapers advertise it too"
+                    },
+                    {
+                      "when": "By 1770",
+                      "text": "A New York newspaper offers jewellery, snuffboxes and games to ladies and gentlemen",
+                      "key": true
+                    },
+                    {
+                      "when": "By the century's end",
+                      "text": "Advertisers agree that Christmas is for the young, and a few offer toys"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "Today's Christmas is a hybrid wrapped in legends. Feasting came first, feasts served power, a ban made it more secular, and nostalgia invented its past."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "The middle classes are gradually transforming Christmas, partly because antiquarians gave old customs new life. A new family life gives toys new meaning."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "Gifts are more widespread, so Flanders says that the traditional bringers of gifts are gaining prominence too."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The gift-bringers",
+                      "text": "Who are the bringers of gifts who now gain prominence?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch6",
