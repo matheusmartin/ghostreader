@@ -4796,7 +4796,871 @@
           "id": "ch8",
           "number": "08",
           "title": "Chapter 8",
-          "length": 14163
+          "length": 14163,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Stanley turns Henry and Mona out, so they work unpaid for Karen Lundgren, a statistician, at his beach shack. His filthy town flat disgusts Henry, and they walk out with no home or plan.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry tells Karen what he wants to write about: life in the raw. Yet he has almost forgotten his writing."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Stanley"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Karen",
+                  "tag": "New"
+                },
+                {
+                  "name": "Lotta",
+                  "tag": "New"
+                },
+                {
+                  "name": "Karen's mother",
+                  "tag": "New"
+                },
+                {
+                  "name": "Her companion",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Karen"
+              ],
+              "scenes": [
+                {
+                  "text": "{One evening} Stanley, their host, is fed up and sees the couple to [the subway]. He hands Henry a dime and leaves without a goodbye.",
+                  "with": [
+                    "Stanley",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The same evening} they meet Karen, once Henry's boss, who offers board for work. At [his Far Rockaway shack], mosquitoes keep them awake; they go hungry because Lotta, his stingy wife, won't let Mona cook.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{One day} Henry says that they are hungry, so Karen buys heaps of food. At [the shack] Mona cooks a feast, and Lotta reads aloud until Karen is helpless with laughter.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{The next day}, on [the roof], Henry's shingle cuts Karen and his hammer hits Lotta's head. So Mona, to her joy, must cook again.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{Later}, at [the shack], Henry explains Nostradamus, to Karen's amazement, and says that he wants to write about life in the raw. Karen admits that he had misjudged him.",
+                  "with": [
+                    "Henry",
+                    "Karen"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On the third day after that}, Karen's mother comes to [the shack] with an old friend, a great traveller. Henry sees in her the superior being.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta",
+                    "Karen's mother",
+                    "Her companion"
+                  ]
+                },
+                {
+                  "text": "{Soon after the visit}, [the town flat] is so filthy that Karen and Lotta go to a hotel. Henry and Mona leave the next morning, with garbage and a mock note on his table.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{That morning}, while Mona goes to raise money, Henry visits [the zoo]. He remembers Renée, a girl of his boyhood, makes notes and throws them away.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Karen Lundgren",
+                  "text": "A Swede and a statistician, educated at Oxford: a polite giant with a passion for work. Henry was once his apprentice in a research bureau.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Lotta",
+                  "text": "Karen's wife, an artist once on the stage. She is stingy with food and dislikes housework, but lights up when she reads aloud.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Karen's mother",
+                  "text": "An ethnologist, warm and fearless, about to leave for India. To Henry she is a Mother such as he had only imagined.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Stanley",
+                  "text": "Henry's old friend, who took the couple in, now turns them out. Henry had expected it, and is amused, not angry."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry",
+                "Mona"
+              ],
+              "nodes": [
+                {
+                  "name": "Stanley",
+                  "note": "Old friend"
+                },
+                {
+                  "name": "Lotta",
+                  "tag": "New",
+                  "note": "Karen's wife"
+                },
+                {
+                  "name": "Karen",
+                  "tag": "New",
+                  "note": "Statistician"
+                },
+                {
+                  "name": "Karen's mother",
+                  "tag": "New",
+                  "note": "Ethnologist"
+                },
+                {
+                  "name": "Her companion",
+                  "tag": "New",
+                  "note": "Traveller"
+                },
+                {
+                  "name": "Rothermel",
+                  "note": "Mona's admirer"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Stanley",
+                  "to": "Henry",
+                  "label": "Turns them out",
+                  "arrow": true
+                },
+                {
+                  "from": "Lotta",
+                  "to": "Henry",
+                  "label": "Grudges them food",
+                  "arrow": true
+                },
+                {
+                  "from": "Karen",
+                  "to": "Henry",
+                  "label": "Gives board for work",
+                  "arrow": true
+                },
+                {
+                  "from": "Karen",
+                  "to": "Lotta",
+                  "label": "Married"
+                },
+                {
+                  "from": "Karen's mother",
+                  "to": "Karen",
+                  "label": "Calls him a fool",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Karen's mother",
+                  "label": "Is in awe",
+                  "arrow": true
+                },
+                {
+                  "from": "Karen's mother",
+                  "to": "Her companion",
+                  "label": "Old friends"
+                },
+                {
+                  "from": "Mona",
+                  "to": "Rothermel",
+                  "label": "Visits, Henry thinks",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "From Stanley to Karen",
+              "start": "Stanley is fed up, so the couple must leave at once",
+              "groups": [
+                {
+                  "items": [
+                    "They ride the subway back and forth",
+                    "At Sheridan Square they run into Karen",
+                    "Their plight delights him: he has work",
+                    "Henry pretends that he must think"
+                  ]
+                }
+              ],
+              "key": "Without a cent, they say yes in the morning"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The offer and the shack",
+              "columns": [
+                "What Karen says",
+                "What they find"
+              ],
+              "rows": [
+                [
+                  "As good as a first-class club, he implies",
+                  "A storeroom with a creaky bed"
+                ],
+                [
+                  "Swimming, ball games and perhaps canoeing",
+                  "Mosquitoes, which he failed to mention"
+                ],
+                [
+                  "Building is recreation after work with the brain",
+                  "Work from waking until Henry drops"
+                ],
+                [
+                  "Henry will master the machines in no time",
+                  "Ten pages of nonsense from the dictaphone"
+                ]
+              ],
+              "key": "They work for room and board, without pay",
+              "negative": 1
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Karen's contradictions",
+              "columns": [
+                "On one side",
+                "On the other"
+              ],
+              "rows": [
+                [
+                  "Calls his way of working efficient",
+                  "It is the longest and most complicated way"
+                ],
+                [
+                  "Has an index number for everything",
+                  "Works in a dirty muddle"
+                ],
+                [
+                  "Reads and speaks more than a dozen languages",
+                  "Little of his learning reaches his talk"
+                ],
+                [
+                  "Laughs until he cannot stop",
+                  "Seldom sees a joke, and imagines little"
+                ],
+                [
+                  "Seems a model husband, always solicitous",
+                  "Lotta may be an artist after the chores"
+                ]
+              ],
+              "key": "At times Henry sees in him a clever child"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "How Henry dodges work",
+              "centre": "Henry puts off Karen's work",
+              "branches": [
+                {
+                  "title": "Good listening",
+                  "leaves": [
+                    "Lets Karen praise mathematics",
+                    "Asks questions to prolong it"
+                  ],
+                  "note": "Karen feels he wins him"
+                },
+                {
+                  "title": "Slow preparations",
+                  "leaves": [
+                    "Gloves, to save his typing",
+                    "Sneakers, not to slip",
+                    "Practice walks on the ridge"
+                  ],
+                  "note": "Karen nods approval"
+                },
+                {
+                  "title": "A burnt back",
+                  "leaves": [
+                    "Will not wear a shirt",
+                    "Hopes to read all day"
+                  ],
+                  "note": "No dictaphone tomorrow",
+                  "key": true
+                },
+                {
+                  "title": "One offer to work",
+                  "leaves": [
+                    "A good dinner is coming",
+                    "Karen tells him to rest"
+                  ],
+                  "note": "The exception"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How Mona gets the kitchen",
+              "start": "Lotta is stingy: she fears the rich meals Mona would cook",
+              "groups": [
+                {
+                  "label": "The first feast",
+                  "items": [
+                    "Henry tells Karen that they are hungry",
+                    "Karen buys heaps of food",
+                    "He tells Lotta to enjoy a change"
+                  ]
+                },
+                {
+                  "label": "The second",
+                  "items": [
+                    "A shingle flies up and cuts Karen",
+                    "Henry's hammer falls on Lotta's head",
+                    "Lotta must go to bed"
+                  ]
+                }
+              ],
+              "key": "Karen asks Mona to cook, to Henry's joy"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The roof and the awnings",
+              "columns": [
+                "Karen's roof",
+                "His mother's awnings"
+              ],
+              "rows": [
+                [
+                  "Henry drops the hammer and the nails",
+                  "The hammer falls from Henry's hands"
+                ],
+                [
+                  "Lotta and Mona pick them up",
+                  "His sister runs down to fetch it"
+                ],
+                [
+                  "Karen directs, and never loses patience",
+                  "His mother groans, and flies into a rage"
+                ],
+                [
+                  "It must be done Karen's way, however long",
+                  "The neighbours must not see one awning alone"
+                ],
+                [
+                  "Karen: a good day's work",
+                  "His mother: as helpless as his father"
+                ]
+              ],
+              "key": "The likeness gives Henry the giggles on the roof"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "What Karen files",
+              "centre": "Karen's index has a place for everything",
+              "branches": [
+                {
+                  "title": "Spirit messages",
+                  "leaves": [
+                    "From a night of ouija",
+                    "At least 50 cross-references"
+                  ]
+                },
+                {
+                  "title": "Stray thoughts",
+                  "leaves": [
+                    "On napkins, menus and blotters",
+                    "A friend's words, a page"
+                  ]
+                },
+                {
+                  "title": "A region of limbo",
+                  "leaves": [
+                    "Borders given in a seance",
+                    "Shades of saints and sages"
+                  ]
+                },
+                {
+                  "title": "Old hats and shoes",
+                  "leaves": [
+                    "By size, colour and condition",
+                    "Fit only for a beggar"
+                  ],
+                  "note": "The last straw for Henry",
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two ways to know",
+              "columns": [
+                "Karen",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "Knowledge comes from rigorous discipline",
+                  "Learned haphazardly, Karen says"
+                ],
+                [
+                  "First tests what Henry has read",
+                  "Wants a definite answer, by any road"
+                ],
+                [
+                  "Was taught to put such questions off",
+                  "Suddenly finds the answer himself"
+                ],
+                [
+                  "Charts and mathematics make things clear",
+                  "Charts confuse him, and he detests mathematics"
+                ],
+                [
+                  "A work-horse who has put dreams behind him",
+                  "Still an aesthete, Karen says"
+                ]
+              ],
+              "key": "Karen: intelligence is one thing, trained knowledge another"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Henry's kinds of seer",
+              "centre": "Who sees the hidden, as Henry tells it",
+              "branches": [
+                {
+                  "title": "Nostradamus",
+                  "leaves": [
+                    "Keeps his imagination in check",
+                    "Gives God the credit"
+                  ],
+                  "note": "Works like a scientist",
+                  "key": true
+                },
+                {
+                  "title": "The true visionary",
+                  "leaves": [
+                    "Would recreate the world",
+                    "Or unite with his Creator"
+                  ],
+                  "note": "Fervent"
+                },
+                {
+                  "title": "The prophet",
+                  "leaves": [
+                    "Takes revenge on men",
+                    "May exult in catastrophe"
+                  ],
+                  "note": "More egotistical"
+                },
+                {
+                  "title": "The seer",
+                  "leaves": [
+                    "Knows where man went astray",
+                    "Can do little about it"
+                  ]
+                },
+                {
+                  "title": "Men of spirit",
+                  "leaves": [
+                    "Turn catastrophe to divine ends",
+                    "Teach by their own lives"
+                  ],
+                  "note": "Comforters"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Henry on history's end",
+              "start": "Nostradamus is said to foretell a Vulgar Advent",
+              "groups": [
+                {
+                  "label": "The common man",
+                  "items": [
+                    "He lacks faith and a guiding principle",
+                    "Democracy is the confusion he brings",
+                    "History may end on this note"
+                  ]
+                },
+                {
+                  "label": "The myth of the fall",
+                  "items": [
+                    "History shows man's fall in time",
+                    "It must run its whole course",
+                    "Man can only swim up to reality"
+                  ]
+                }
+              ],
+              "key": "So the end may be a beginning: a fertile chaos"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What Henry wants to write",
+              "start": "Karen says that Henry wastes his talents, and his time on idiots",
+              "groups": [
+                {
+                  "label": "What he says of himself",
+                  "items": [
+                    "Does not mean to be a thinker",
+                    "Is never a prophet or a seer",
+                    "Is at bottom a common man"
+                  ]
+                },
+                {
+                  "label": "What he wants",
+                  "items": [
+                    "To write about life in the raw",
+                    "To learn to tell a good story",
+                    "To stay among people, whom he loves"
+                  ]
+                }
+              ],
+              "key": "Writing draws him, perhaps, as communion with everyone"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Mother and son",
+              "columns": [
+                "Karen's mother",
+                "Karen"
+              ],
+              "rows": [
+                [
+                  "Divines what you want to say",
+                  "Is insensitive, and notices little"
+                ],
+                [
+                  "Carries great learning lightly",
+                  "Turns a slight detail into a harangue"
+                ],
+                [
+                  "Her laugh dissolves all problems",
+                  "Makes the simplest project complicated"
+                ],
+                [
+                  "Adapts to anything, and is off to India",
+                  "Is going stale, she tells him"
+                ]
+              ],
+              "key": "To her he is a boy who never grew up"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The superior being",
+              "columns": [
+                "As Henry once supposed",
+                "As Karen's mother shows"
+              ],
+              "rows": [
+                [
+                  "Remote, detached and abstract",
+                  "Closer to us, and more tender"
+                ],
+                [
+                  "A superman still to come",
+                  "Our potential nature, in flower now"
+                ],
+                [
+                  "A type found only in remote places",
+                  "In the flesh: eating, talking, laughing"
+                ]
+              ],
+              "key": "She wakes the hunger to become what we truly are",
+              "negative": 0
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How the stay ends",
+              "start": "His mother's visit throws Karen off course",
+              "groups": [
+                {
+                  "items": [
+                    "He takes everyone back to town",
+                    "The filth drives him to a hotel",
+                    "The couple are told to tidy up",
+                    "Indexed old shoes disgust Henry"
+                  ]
+                }
+              ],
+              "key": "They leave garbage and a note to file under C"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "From the bus to Renée",
+              "start": "Free, and no drudge, Henry takes a bus to the zoo",
+              "groups": [
+                {
+                  "label": "On the bus",
+                  "items": [
+                    "He feels superior to the hurrying workers",
+                    "Mansions he knew by the tradesmen's door",
+                    "Pictures how Rothermel and great men wake",
+                    "Buffalo Bill, who never let boys down"
+                  ]
+                },
+                {
+                  "label": "At the zoo",
+                  "items": [
+                    "Wild animals wipe his mind clean",
+                    "All creatures drift through space together",
+                    "Renée, silent at her gate, comes back"
+                  ]
+                }
+              ],
+              "key": "He rushes out to make notes, and throws them away"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Work for board",
+                  "text": "Turned out by Stanley, the couple work unpaid for Karen, who makes every job longer and files everything. They sleep badly and go hungry."
+                },
+                {
+                  "title": "Life in the raw",
+                  "text": "Henry's talk on Nostradamus amazes Karen. Henry means to be no thinker, but to write about people. Karen admits that he misjudged him."
+                },
+                {
+                  "title": "The superior being",
+                  "text": "Karen's mother shows Henry that the superior being is near, and wakes our true nature. Karen's filthy flat makes the couple walk out."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Stanley turns the couple out, so they accept Karen's offer of room and board for unpaid work",
+                "Hungry and tired, they get one feast, and the promise of another after Henry's accidents on the roof",
+                "Henry's talk on Nostradamus surprises Karen; Henry says that he wants to write about life in the raw",
+                "In Karen's mother Henry sees the superior being, who wakes the hunger to become what we truly are",
+                "Karen's filthy flat drives them out; homeless, Henry makes notes on a memory and throws them away"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "One evening Stanley, fed up, leaves Henry and Mona at the subway with a dime. They run into Karen Lundgren, a statistician whose apprentice Henry once was, who offers room and board for work at his unfinished shack at Far Rockaway. Mosquitoes keep them awake. Henry at first types nonsense from a dictaphone; Lotta, Karen's wife, doles out little food.",
+                "When Henry complains, Karen buys heaps of provisions, and Mona cooks a feast, at which he is a changed man and never mentions work. Lotta reads aloud from The Crock of Gold, and he laughs until he almost chokes. She doubts that Mona was on the stage; Henry, in reply, claims to have been a trapeze artist. Both hosts believe it, and Karen praises his storytelling. The next day Henry shingles the roof so badly that he cuts Karen's brow and drops the hammer on Lotta's head, so Mona is asked to cook again. In the evenings Karen plays games with great seriousness. One night he and Henry question spirits with a ouija board, and he files their messages.",
+                "Karen finds Henry reading Elie Faure. Asked about Nostradamus, he tests Henry, who answers his own question at length. Karen is amazed, but says that he wastes his gifts. Henry, at bottom a common man, he says, wants to write about life in the raw. Karen admits that he misjudged him. Both hope to talk more, but Karen's mother and a learned friend of hers come to stay. Henry sees in her the superior being.",
+                "Her visit upsets Karen's routine. All four go to his town flat, so filthy that he and Lotta sleep at a hotel. In the morning Henry and Mona walk out, and leave garbage and a mock filing note on his table. Mona goes to raise money. At the zoo Henry remembers Renée, a girl of his boyhood; he makes notes on a newspaper, throws it from the bus and feels relieved."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Works unpaid for Karen, says what he wants to write, walks out and visits the zoo"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; helps Lotta, cooks a feast, is asked to cook again, and goes to raise money"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend; turns the couple out and does not say goodbye"
+                },
+                {
+                  "name": "Karen Lundgren",
+                  "text": "Statistician who writes a book, directs the building and files everything"
+                },
+                {
+                  "name": "Lotta",
+                  "text": "Karen's wife; grudges the food, reads aloud with great skill and is hit by the hammer"
+                },
+                {
+                  "name": "Karen's mother",
+                  "text": "Ethnologist who has been to Africa and is about to leave for India; no name given"
+                },
+                {
+                  "name": "Her companion",
+                  "text": "Old friend who runs for governor and always loses; traveller, translator and chess player; no name given"
+                },
+                {
+                  "name": "Maxie Schnadig",
+                  "text": "Told of: the man who introduced Henry to Karen"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Told of: Henry's old friend, on whom, says Karen, he wastes his time"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Remembered: rages over the awnings and tells him that he is as helpless as his father"
+                },
+                {
+                  "name": "Henry's sister",
+                  "text": "Remembered: hands up the parts and fetches the hammer"
+                },
+                {
+                  "name": "Rothermel",
+                  "text": "Told of: lawyer and admirer of Mona, to whom, Henry is sure, she is going"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Told of: Henry's painter friend, at whose place the couple are to dine"
+                },
+                {
+                  "name": "Mr Roosevelt and Bendix",
+                  "text": "Remembered: rich men of Fifth Avenue; Henry delivered suits to the Roosevelt house as a boy, and loathed Bendix"
+                },
+                {
+                  "name": "Buffalo Bill",
+                  "text": "Remembered: Henry's idol at the circus, who never missed a shot"
+                },
+                {
+                  "name": "Renée Tietjen",
+                  "text": "Remembered: silent girl at the gate, about six years older than her brother"
+                },
+                {
+                  "name": "Richie Tietjen",
+                  "text": "Remembered: her brother, a fierce playmate, whipped by his father"
+                },
+                {
+                  "name": "The stationery seller",
+                  "text": "Old woman who does not understand what Henry wants; he swears at her and frightens her"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Efficiency",
+                  "text": "Karen's word for doing a job his own way, the longest and most complicated one"
+                },
+                {
+                  "name": "Intelligence and knowledge",
+                  "text": "Karen's distinction: a native gift is one thing; what training gives is another"
+                },
+                {
+                  "name": "The kinds of seer",
+                  "text": "Henry's distinctions: Nostradamus, the true visionary, the prophet, the seer and the men of spirit"
+                },
+                {
+                  "name": "The Vulgar Advent",
+                  "text": "The reign of the common man; to Henry, the rule of all that is abstract and negative"
+                },
+                {
+                  "name": "The myth of the fall",
+                  "text": "History, to Henry: man's fall shown in time, which must run its course"
+                },
+                {
+                  "name": "Life in the raw",
+                  "text": "What Henry wants to write about: human beings of any kind"
+                },
+                {
+                  "name": "The superior being",
+                  "text": "Near and tender, not remote; wakes the hunger to become what we truly are"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date, in the hot season. The morning after a night in Karen's town flat, Henry is on a bus back from the zoo."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone. Mona, his wife, has gone to raise money; they are to dine with Ulric, his painter friend."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to scrape up some money. Henry wants to write about life in the raw, but has almost forgotten his writing."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "The filthy flat of Karen, their employer, made the couple walk out. A memory of Renée made Henry write notes; he threw them away."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "A home and money",
+                  "text": "Where will the couple live, and can Mona raise any money?"
+                },
+                {
+                  "name": "The writing",
+                  "text": "Will Henry ever write about life in the raw?"
+                },
+                {
+                  "name": "Mona and Rothermel",
+                  "text": "Is Mona on her way to Rothermel, her admirer, as Henry believes?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch9",

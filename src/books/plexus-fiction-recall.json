@@ -2394,7 +2394,325 @@
           "id": "ch8",
           "number": "08",
           "title": "Chapter 8",
-          "length": 14163
+          "length": 14163,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why do Henry and Mona go to work for Karen, and why do they leave him?",
+                  "a": "Stanley turns them out without a cent, and Karen offers room and board. His filthy town flat, with its indexed old shoes, disgusts Henry, so they walk out."
+                },
+                {
+                  "q": "What does Karen's mother teach Henry about the superior being?",
+                  "a": "It is not remote and detached, as he once supposed, but near and tender. It wakes the hunger to become what we truly are."
+                },
+                {
+                  "q": "From Chapter 6: What becomes of the column that Cromwell wanted from Mona?",
+                  "a": "It is refused. Cromwell says that everybody praised it, but the big boss turned it down. He hints at something better; Henry takes that as politeness."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Stanley turns Henry and Mona out, so they work unpaid for Karen Lundgren, a statistician, at his beach shack. His filthy town flat disgusts Henry, and they walk out with no home or plan.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry tells Karen what he wants to write about: life in the raw. Yet he has almost forgotten his writing."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Stanley"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Karen",
+                  "tag": "New"
+                },
+                {
+                  "name": "Lotta",
+                  "tag": "New"
+                },
+                {
+                  "name": "Karen's mother",
+                  "tag": "New"
+                },
+                {
+                  "name": "Her companion",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Karen"
+              ],
+              "scenes": [
+                {
+                  "text": "{One evening} Stanley, their host, is fed up and sees the couple to [the subway]. He hands Henry a dime and leaves without a goodbye.",
+                  "with": [
+                    "Stanley",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The same evening} they meet Karen, once Henry's boss, who offers board for work. At [his Far Rockaway shack], mosquitoes keep them awake; they go hungry because Lotta, his stingy wife, won't let Mona cook.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{One day} Henry says that they are hungry, so Karen buys heaps of food. At [the shack] Mona cooks a feast, and Lotta reads aloud until Karen is helpless with laughter.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{The next day}, on [the roof], Henry's shingle cuts Karen and his hammer hits Lotta's head. So Mona, to her joy, must cook again.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{Later}, at [the shack], Henry explains Nostradamus, to Karen's amazement, and says that he wants to write about life in the raw. Karen admits that he had misjudged him.",
+                  "with": [
+                    "Henry",
+                    "Karen"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On the third day after that}, Karen's mother comes to [the shack] with an old friend, a great traveller. Henry sees in her the superior being.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta",
+                    "Karen's mother",
+                    "Her companion"
+                  ]
+                },
+                {
+                  "text": "{Soon after the visit}, [the town flat] is so filthy that Karen and Lotta go to a hotel. Henry and Mona leave the next morning, with garbage and a mock note on his table.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Karen",
+                    "Lotta"
+                  ]
+                },
+                {
+                  "text": "{That morning}, while Mona goes to raise money, Henry visits [the zoo]. He remembers Renée, a girl of his boyhood, makes notes and throws them away.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Work for board",
+                  "text": "Turned out by Stanley, the couple work unpaid for Karen, who makes every job longer and files everything. They sleep badly and go hungry."
+                },
+                {
+                  "title": "Life in the raw",
+                  "text": "Henry's talk on Nostradamus amazes Karen. Henry means to be no thinker, but to write about people. Karen admits that he misjudged him."
+                },
+                {
+                  "title": "The superior being",
+                  "text": "Karen's mother shows Henry that the superior being is near, and wakes our true nature. Karen's filthy flat makes the couple walk out."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "One evening Stanley, fed up, leaves Henry and Mona at the subway with a dime. They run into Karen Lundgren, a statistician whose apprentice Henry once was, who offers room and board for work at his unfinished shack at Far Rockaway. Mosquitoes keep them awake. Henry at first types nonsense from a dictaphone; Lotta, Karen's wife, doles out little food.",
+                "When Henry complains, Karen buys heaps of provisions, and Mona cooks a feast, at which he is a changed man and never mentions work. Lotta reads aloud from The Crock of Gold, and he laughs until he almost chokes. She doubts that Mona was on the stage; Henry, in reply, claims to have been a trapeze artist. Both hosts believe it, and Karen praises his storytelling. The next day Henry shingles the roof so badly that he cuts Karen's brow and drops the hammer on Lotta's head, so Mona is asked to cook again. In the evenings Karen plays games with great seriousness. One night he and Henry question spirits with a ouija board, and he files their messages.",
+                "Karen finds Henry reading Elie Faure. Asked about Nostradamus, he tests Henry, who answers his own question at length. Karen is amazed, but says that he wastes his gifts. Henry, at bottom a common man, he says, wants to write about life in the raw. Karen admits that he misjudged him. Both hope to talk more, but Karen's mother and a learned friend of hers come to stay. Henry sees in her the superior being.",
+                "Her visit upsets Karen's routine. All four go to his town flat, so filthy that he and Lotta sleep at a hotel. In the morning Henry and Mona walk out, and leave garbage and a mock filing note on his table. Mona goes to raise money. At the zoo Henry remembers Renée, a girl of his boyhood; he makes notes on a newspaper, throws it from the bus and feels relieved."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Works unpaid for Karen, says what he wants to write, walks out and visits the zoo"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; helps Lotta, cooks a feast, is asked to cook again, and goes to raise money"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend; turns the couple out and does not say goodbye"
+                },
+                {
+                  "name": "Karen Lundgren",
+                  "text": "Statistician who writes a book, directs the building and files everything"
+                },
+                {
+                  "name": "Lotta",
+                  "text": "Karen's wife; grudges the food, reads aloud with great skill and is hit by the hammer"
+                },
+                {
+                  "name": "Karen's mother",
+                  "text": "Ethnologist who has been to Africa and is about to leave for India; no name given"
+                },
+                {
+                  "name": "Her companion",
+                  "text": "Old friend who runs for governor and always loses; traveller, translator and chess player; no name given"
+                },
+                {
+                  "name": "Maxie Schnadig",
+                  "text": "Told of: the man who introduced Henry to Karen"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Told of: Henry's old friend, on whom, says Karen, he wastes his time"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Remembered: rages over the awnings and tells him that he is as helpless as his father"
+                },
+                {
+                  "name": "Henry's sister",
+                  "text": "Remembered: hands up the parts and fetches the hammer"
+                },
+                {
+                  "name": "Rothermel",
+                  "text": "Told of: lawyer and admirer of Mona, to whom, Henry is sure, she is going"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Told of: Henry's painter friend, at whose place the couple are to dine"
+                },
+                {
+                  "name": "Mr Roosevelt and Bendix",
+                  "text": "Remembered: rich men of Fifth Avenue; Henry delivered suits to the Roosevelt house as a boy, and loathed Bendix"
+                },
+                {
+                  "name": "Buffalo Bill",
+                  "text": "Remembered: Henry's idol at the circus, who never missed a shot"
+                },
+                {
+                  "name": "Renée Tietjen",
+                  "text": "Remembered: silent girl at the gate, about six years older than her brother"
+                },
+                {
+                  "name": "Richie Tietjen",
+                  "text": "Remembered: her brother, a fierce playmate, whipped by his father"
+                },
+                {
+                  "name": "The stationery seller",
+                  "text": "Old woman who does not understand what Henry wants; he swears at her and frightens her"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Efficiency",
+                  "text": "Karen's word for doing a job his own way, the longest and most complicated one"
+                },
+                {
+                  "name": "Intelligence and knowledge",
+                  "text": "Karen's distinction: a native gift is one thing; what training gives is another"
+                },
+                {
+                  "name": "The kinds of seer",
+                  "text": "Henry's distinctions: Nostradamus, the true visionary, the prophet, the seer and the men of spirit"
+                },
+                {
+                  "name": "The Vulgar Advent",
+                  "text": "The reign of the common man; to Henry, the rule of all that is abstract and negative"
+                },
+                {
+                  "name": "The myth of the fall",
+                  "text": "History, to Henry: man's fall shown in time, which must run its course"
+                },
+                {
+                  "name": "Life in the raw",
+                  "text": "What Henry wants to write about: human beings of any kind"
+                },
+                {
+                  "name": "The superior being",
+                  "text": "Near and tender, not remote; wakes the hunger to become what we truly are"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date, in the hot season. The morning after a night in Karen's town flat, Henry is on a bus back from the zoo."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone. Mona, his wife, has gone to raise money; they are to dine with Ulric, his painter friend."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to scrape up some money. Henry wants to write about life in the raw, but has almost forgotten his writing."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "The filthy flat of Karen, their employer, made the couple walk out. A memory of Renée made Henry write notes; he threw them away."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "A home and money",
+                  "text": "Where will the couple live, and can Mona raise any money?"
+                },
+                {
+                  "name": "The writing",
+                  "text": "Will Henry ever write about life in the raw?"
+                },
+                {
+                  "name": "Mona and Rothermel",
+                  "text": "Is Mona on her way to Rothermel, her admirer, as Henry believes?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch9",
