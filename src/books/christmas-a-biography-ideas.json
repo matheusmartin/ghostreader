@@ -828,7 +828,555 @@
           "id": "ch2",
           "number": "02",
           "title": "Chapter 2",
-          "length": 4885
+          "length": 4885,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapter 1",
+                      "text": "The church set Christmas on an existing festival and never overwhelmed the feasting, family and giving"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "app",
+                  "paragraphs": [
+                    "For most people Christmas meant food, drink and entertainment. Rulers saw more in it: spectacle displayed their might. Courts appointed Lords of Misrule to plan the season's shows. Ordinary people went mumming in disguise; much of what we know of it comes from bans. Gifts to patrons and tips to servants marked rank.",
+                    "Meanwhile the holiday gained new parts. Paradise plays gave German-speaking lands decorated trees, carols spread beyond the church, and one greeted Christmas as a person. Writers mourned a golden age when great halls welcomed everyone. Account books indicate otherwise: lords mostly fed allies, equals and dependants, because such meals built loyalty."
+                  ]
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "only": "pdf",
+                  "paragraphs": [
+                    "For the majority, medieval Christmas was about eating, drinking and entertainment. Rulers saw a further use. By the sixteenth century James VI of Scotland, later James I of England, understood feast days as tools of good governance, because spectacle delights the people, entertains allies and impresses foes. When music alone was no longer enough, courts appointed Lords of Misrule, men of status who planned the shows and ruled over the season. The title merged with that of the Bean King, the diner who found the bean in his Twelfth Night cake.",
+                    "Humbler people went mumming, in disguise. Much of what we know about it comes from bans, though customs that lived on in Newfoundland give a clue. Money and gifts moved between the ranks. The wassail toast had become a round: wassailers carried a cup about the town and offered toasts for money, food or drink. Servants received tips, while the older habit of giving upwards went on: Elizabeth I took gold from her courtiers, and landlords took fowl from their tenants. Hogglers, about whom almost nothing is known, collected for the parish.",
+                    "Greenery was everywhere in winter. In German-speaking lands, the fir of the paradise plays, performed for the feast of Adam and Eve, lived on as a decorated public tree. The first decorated indoor tree we know of stood in Strasbourg in 1605. The tale that Martin Luther, the Protestant reformer, brought one home is unlikely.",
+                    "Carols moved from Latin to local languages. On the continent they told of the nativity, while the earliest known English one is a drinking song. In the middle of the fifteenth century one greeted Sir Christmas in person. Other winter figures were darker: wild men with whips, often the companions of a saint. Luther promoted a gentler Christ child to draw attention away from these companions.",
+                    "Writers mourned a golden age when great halls stood open to all. The records indicate otherwise. Of the hundreds whom the Duke of Buckingham fed in the season of 1507, just three had no obvious obligation to him; the gentry and the clergy also fed equals, tenants and employees. The menu of the rich was becoming distinct, with meat at its centre: brawn, boar's head, savoury mince pies, plum pottage and the new turkey. In 1619 a masque showed Christmas as ailing, and worse wounds were to come."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Spectacle serves power",
+                      "text": "Rulers used Christmas shows as tools of governance: they displayed might and gave people a sense of a stake in the monarchy."
+                    },
+                    {
+                      "title": "Trees begin in German lands",
+                      "text": "Paradise plays left behind decorated public trees; the first known decorated indoor one stood in Strasbourg in 1605. Luther's part is a legend."
+                    },
+                    {
+                      "title": "Halls were not open",
+                      "text": "Account books show that lords mostly fed allies, equals and dependants, because shared meals built loyalty. Strangers got little."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "The golden age of open hospitality is a legend: great Christmas feasts served power and loyalty."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "What Christmas became, and whom it served",
+                  "branches": [
+                    {
+                      "title": "Spectacle as power",
+                      "note": "a tool of governance",
+                      "leaves": [
+                        "Lords of Misrule",
+                        "Court masques"
+                      ]
+                    },
+                    {
+                      "title": "Gifts by rank",
+                      "note": "they emphasise status",
+                      "leaves": [
+                        "Up: gold for Elizabeth I",
+                        "Down: the Christmas box"
+                      ]
+                    },
+                    {
+                      "title": "Christmas trees",
+                      "note": "first in German lands",
+                      "leaves": [
+                        "Paradise plays",
+                        "Strasbourg's indoor tree, 1605",
+                        "Legends: Boniface, Luther"
+                      ]
+                    },
+                    {
+                      "title": "Carols and figures",
+                      "note": "Christmas becomes a person",
+                      "leaves": [
+                        "Sir Christmas, a jolly host",
+                        "Wild men: Krampus",
+                        "The gentler Christ child"
+                      ]
+                    },
+                    {
+                      "title": "The golden age",
+                      "note": "a legend of open halls",
+                      "key": true,
+                      "leaves": [
+                        "Buckingham's guest list, 1507",
+                        "Gentry: equals, tenants, suppliers"
+                      ]
+                    },
+                    {
+                      "title": "The Christmas menu",
+                      "note": "meat at the centre",
+                      "leaves": [
+                        "Mince pies: once savoury",
+                        "Turkey: a novelty",
+                        "Boar's head, with a legend"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Was Christmas feasting only about pleasure?",
+                  "groups": [
+                    {
+                      "items": [
+                        "For most people, largely yes",
+                        "But rulers used it to display might",
+                        "Lords' account books: most guests had ties",
+                        "So dinners were useful: they bound dependants"
+                      ]
+                    }
+                  ],
+                  "key": "Open hospitality for all is a legend"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why rulers paid for spectacle",
+                  "start": "Rulers stage shows on feast days",
+                  "groups": [
+                    {
+                      "label": "Allies",
+                      "items": [
+                        "They are entertained"
+                      ]
+                    },
+                    {
+                      "label": "Foes",
+                      "items": [
+                        "They are impressed by the wealth"
+                      ]
+                    },
+                    {
+                      "label": "The people",
+                      "items": [
+                        "They feel a stake in the monarchy"
+                      ]
+                    }
+                  ],
+                  "key": "Feast days are tools of good governance"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The mock ruler of Christmas",
+                  "items": [
+                    {
+                      "when": "13th century",
+                      "text": "Paris markets sell bean cakes; whoever finds the bean is crowned Bean King"
+                    },
+                    {
+                      "when": "Early 14th century",
+                      "text": "By now the custom has reached England: King Edward II has a Bean King"
+                    },
+                    {
+                      "when": "Under Edward III",
+                      "text": "The king's Bean King is a Lord of Misrule too"
+                    },
+                    {
+                      "when": "Mid-15th century",
+                      "text": "Richard Smart, a clergyman, may write the first carol to greet Christmas as a person"
+                    },
+                    {
+                      "when": "Under Edward VI",
+                      "text": "Seven months before the king's death in 1553, his Lord of Misrule parades through London"
+                    },
+                    {
+                      "when": "Over time",
+                      "title": "Sir Christmas",
+                      "text": "The two titles merge, and the Tudor court's Lord of Misrule comes to be known by this name",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Masques and mumming",
+                  "columns": [
+                    "At court and the Inns",
+                    "Among the people"
+                  ],
+                  "rows": [
+                    [
+                      "Masques combine dancing, music and dialogue",
+                      "Mumming is far humbler"
+                    ],
+                    [
+                      "Costumes of angels, devils, gods and animals",
+                      "False beards and painted faces"
+                    ],
+                    [
+                      "Closed events for members and grand guests",
+                      "Out in the streets at night"
+                    ],
+                    [
+                      "The Inns of Court spend £20,000 in 1633",
+                      "In Newfoundland, mummers get food and drink"
+                    ]
+                  ],
+                  "key": "Both disguise, but at opposite ends of society"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "What the bans reveal",
+                  "columns": [
+                    "The ban",
+                    "What it shows"
+                  ],
+                  "rows": [
+                    [
+                      "Troyes bans mummery in 1263",
+                      "Disguising already exists"
+                    ],
+                    [
+                      "London forbids mumming by night",
+                      "People go about in disguise at Christmas"
+                    ],
+                    [
+                      "London bans servants' requests in 1419",
+                      "Servants ask suppliers for Christmas tips"
+                    ],
+                    [
+                      "Strasbourg bans the cutting of pine branches",
+                      "Seasonal greenery is very common"
+                    ]
+                  ],
+                  "key": "The earliest record of a custom is often a prohibition"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Gifts up, tips down",
+                  "columns": [
+                    "Upwards",
+                    "Downwards"
+                  ],
+                  "rows": [
+                    [
+                      "Courtiers give Elizabeth I gold, scaled by rank",
+                      "Superiors tip servants and tradespeople"
+                    ],
+                    [
+                      "Tenants offer landlords fowl or game",
+                      "Wassailers offer toasts from a cup for money or food"
+                    ],
+                    [
+                      "An older practice goes on, as thanks for patronage",
+                      "Apprentices reportedly break open tip boxes, which name the money"
+                    ],
+                    [
+                      "Elizabeth's courtiers never complain",
+                      "The givers complain endlessly"
+                    ]
+                  ],
+                  "key": "Gifts between ranks emphasise status"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The Christmas tree takes shape",
+                  "items": [
+                    {
+                      "when": "First",
+                      "text": "In German paradise plays, a fir hung with apples stands for the tree of knowledge"
+                    },
+                    {
+                      "when": "1419",
+                      "text": "A Freiburg guild puts up a tree with apples, wafers, tinsel and gingerbread"
+                    },
+                    {
+                      "when": "By the 1530s",
+                      "text": "Trees are so popular that Alsace allows each household one small one"
+                    },
+                    {
+                      "when": "By 1531",
+                      "text": "Strasbourg markets sell trees for indoors, apparently not yet decorated"
+                    },
+                    {
+                      "when": "1605",
+                      "title": "The first we know of",
+                      "text": "A decorated indoor tree stands in Strasbourg",
+                      "key": true
+                    },
+                    {
+                      "when": "A few years later",
+                      "text": "It has a name: Weihnachtsbaum, or Christmas tree"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Did Luther bring the tree?",
+                  "start": "Legend: pine trees inspire Luther to cut one",
+                  "groups": [
+                    {
+                      "items": [
+                        "Indoor trees are first recorded around Strasbourg",
+                        "Luther lives nearly 700 kilometres away, in Wittenberg",
+                        "No record there until the eighteenth century"
+                      ]
+                    }
+                  ],
+                  "key": "The legend is unlikely",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Carols leave the church",
+                  "start": "Early Christmas music: by churchmen, for churchmen",
+                  "groups": [
+                    {
+                      "label": "Continent: the nativity",
+                      "items": [
+                        "First in Latin",
+                        "Later mixed with the local language",
+                        "Finally the local language alone"
+                      ]
+                    },
+                    {
+                      "label": "Earliest English carol",
+                      "items": [
+                        "A drinking song, barely seasonal"
+                      ]
+                    },
+                    {
+                      "label": "Smart's carol",
+                      "items": [
+                        "It greets Christmas as a person"
+                      ]
+                    }
+                  ],
+                  "key": "Carols are sung at court, in streets and homes"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Who brings the treats?",
+                  "start": "In winter, spirits are more easily seen",
+                  "groups": [
+                    {
+                      "items": [
+                        "Wild men come, often with a saint",
+                        "They bring treats, but carry whips",
+                        "Luther wants attention off the saint's sidekicks",
+                        "He promotes a gentler Christ child"
+                      ]
+                    }
+                  ],
+                  "key": "The figures change; the treats stay"
+                },
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "Wild men by country",
+                  "centre": "Winter's wild men",
+                  "branches": [
+                    {
+                      "title": "Germany",
+                      "note": "many local names",
+                      "leaves": [
+                        "Knecht Ruprecht",
+                        "Klaubauf, who scatters nuts",
+                        "Hans Trapp"
+                      ]
+                    },
+                    {
+                      "title": "Switzerland",
+                      "note": "switches for bad children",
+                      "leaves": [
+                        "Schmutzli",
+                        "Samichlaus, with a sack"
+                      ]
+                    },
+                    {
+                      "title": "Austria",
+                      "note": "half-goat, half-demon",
+                      "leaves": [
+                        "Krampus"
+                      ]
+                    },
+                    {
+                      "title": "Netherlands",
+                      "note": "accompanies the saint",
+                      "leaves": [
+                        "Zwarte Piet"
+                      ]
+                    },
+                    {
+                      "title": "France",
+                      "note": "Father Whip",
+                      "leaves": [
+                        "Père Fouettard"
+                      ]
+                    },
+                    {
+                      "title": "Sweden",
+                      "note": "an elf",
+                      "leaves": [
+                        "Tomte Gubbe"
+                      ]
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The golden age of hospitality",
+                  "columns": [
+                    "The legend",
+                    "What the records show"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "Lords open their halls to strangers",
+                      "Just three of Buckingham's hundreds had no obvious tie"
+                    ],
+                    [
+                      "The great feed the lesser",
+                      "Most guests of the gentry are their equals"
+                    ],
+                    [
+                      "All ranks share the welcome",
+                      "The lord's family usually eats apart"
+                    ],
+                    [
+                      "The poor are welcome at the gates",
+                      "Strangers may get a loaf, as always"
+                    ]
+                  ],
+                  "key": "Invitations were useful, not charitable: they built loyalty"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The Christmas menu changes",
+                  "columns": [
+                    "At first",
+                    "Later"
+                  ],
+                  "rows": [
+                    [
+                      "Brawn is wild boar",
+                      "It is a pork joint, then pressed pig's head"
+                    ],
+                    [
+                      "Mince pies hold meat and dried fruit",
+                      "They turn sweet as sugar gets cheaper"
+                    ],
+                    [
+                      "To the poet Tusser, turkey is fairly new",
+                      "Half a century after him, it is commonplace"
+                    ]
+                  ],
+                  "key": "Meat is the centrepiece of the holiday"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "Today's Christmas is a hybrid wrapped in legends. The church set it on an existing festival, but food, family and giving came first."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Christmas feasts and shows also served power, because they displayed might and bound dependants; the golden age of open hospitality is a legend."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "In 1619 a masque shows Christmas as ailing. Flanders says grievous wounds will follow in the coming decades, but it will linger on."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The wounds of Christmas",
+                      "text": "What will hurt Christmas so badly in the decades after 1619?"
+                    },
+                    {
+                      "name": "Trees in Britain",
+                      "text": "How did German trees reach Britain, if the legend that Prince Albert brought them is untrue?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch3",
