@@ -131,7 +131,7 @@ them; the first chapter has no "Before this chapter"):
 | **Where it stands** | `points` "Where it stands" + `list` "Still open" | True story: the four Fiction items (below). How-to: its own four items (below). Ideas: The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
 
 No quiz and no "Terms" list: in Ideas and How-to, concepts live in the mind map and the diagrams of their groups,
-definitions in a branch note or a chart's labels. Every must-carry item (`SKILL.md` step 5) appears in In short,
+definitions in a branch note or a chart's labels. Every must-carry item (`references/writing-steps.md` step 5) appears in In short,
 the Recap or a Key moments diagram; the blind recall test checks it.
 
 ### True story
