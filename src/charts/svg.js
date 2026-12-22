@@ -144,23 +144,6 @@ export const inside = (b, x, y) => x > b.x && x < b.x + b.w && y > b.y && y < b.
 export const outOf = (b, w, h) => b.x < 0 || b.y < 0 || b.x + b.w > w || b.y + b.h > h;
 
 /**
- * Where the line from the centre of `b` towards (tx, ty) leaves the box.
- * @param {Box} b
- * @param {number} tx
- * @param {number} ty
- * @returns {[number, number]}
- */
-export function edgePoint(b, tx, ty) {
-  const cx = b.x + b.w / 2;
-  const cy = b.y + b.h / 2;
-  const dx = tx - cx;
-  const dy = ty - cy;
-  if (dx === 0 && dy === 0) return [cx, cy];
-  const t = Math.min(dx === 0 ? Infinity : b.w / 2 / Math.abs(dx), dy === 0 ? Infinity : b.h / 2 / Math.abs(dy));
-  return [cx + dx * t, cy + dy * t];
-}
-
-/**
  * @param {number} v
  * @param {number} lo
  * @param {number} hi

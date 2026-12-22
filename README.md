@@ -89,6 +89,18 @@ Swipe down or right to go back. On a computer, use the arrow keys or the mouse w
 |:---:|:---:|:---:|
 | <img src="docs/images/matrix.png" width="240" alt="Six examples in a table of three kinds of reality"> | <img src="docs/images/branches.png" width="240" alt="Three ways to tell a founding story"> | <img src="docs/images/bars.png" width="240" alt="A bar chart of child survival, from Goethe's family to Germany in 2020"> |
 
+### Follow a story
+
+| Who is where | What happens | Relations now |
+|:---:|:---:|:---:|
+| <img src="docs/images/scenes.png" width="240" alt="Chapter 3 of Pride and Prejudice: one line for each person; the lines meet in a numbered band when the people share a scene"> | <img src="docs/images/what-happens.png" width="240" alt="The text of scenes 3 to 5, with the same numbers as the bands"> | <img src="docs/images/relations.png" width="240" alt="Elizabeth in the centre, with labelled links to her family and Mr Darcy; an arrow from Mr Bingley to Jane says Admires her"> |
+
+| The story so far | Places on a map |
+|:---:|:---:|
+| <img src="docs/images/story-so-far.png" width="240" alt="The question of the story, one point from each earlier chapter, then the point of this chapter"> | <img src="docs/images/story-map.png" width="240" alt="A map of England with four numbered places, from Oxford to Derbyshire"> |
+
+These five are a sample of a Fiction guide, *Pride and Prejudice*. It is not in the library.
+
 ### Hold a finger still for the menu
 
 | Go to any section | Choose one of 156 themes |
@@ -104,7 +116,7 @@ this screen**.
   <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF: the cover with the contents, and two pages of Chapter 1">
 </p>
 
-These pictures show *Nexus*, an Ideas guide. A Fiction guide has four styles, which you choose in the menu:
+The other pictures show *Nexus*, an Ideas guide. A Fiction guide has four styles, which you choose in the menu:
 **Map** (diagrams), **Recap** (words), **Recall** (questions) and **Layers** (short, then detailed).
 
 ## Add a book
