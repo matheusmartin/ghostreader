@@ -1401,7 +1401,7 @@
                     },
                     {
                       "name": "Chapter 2",
-                      "text": "Rulers' feasts and shows served power and loyalty, so the golden age of open hospitality is a legend"
+                      "text": "Rulers' feasts and shows served power and loyalty, and the golden age of open hospitality is a legend"
                     }
                   ]
                 }
@@ -1986,7 +1986,544 @@
           "id": "ch4",
           "number": "04",
           "title": "Chapter 4",
-          "length": 5296
+          "length": 5296,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapter 1",
+                      "text": "The church set Christmas on an existing festival and never overwhelmed the feasting, family and giving"
+                    },
+                    {
+                      "name": "Chapter 2",
+                      "text": "Rulers' feasts and shows served power and loyalty, and the golden age of open hospitality is a legend"
+                    },
+                    {
+                      "name": "Chapter 3",
+                      "text": "Reformers banned Christmas but made it more secular; it returned as a sociable season"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "The ban had made Christmas more visible. For ordinary people it was now a winter carnival of taverns, plays, gunfire and drink. In the North American colonies immigrants brought their own customs, so even those who disapproved found the day hard to ignore. But customs need shared rules: without them, a visit from singers could look like robbery. Among slaves, misrule could be a challenge to the masters.",
+                    "Tips became almost obligatory, and givers grumbled. The gentry and middle classes believed Christmas should be theirs, and pictured a tame, generous holiday. Real lives differ: Horace Walpole, a politician, disliked the day, and James Woodforde, a Norfolk vicar, gave charity within strict limits."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "The gentry's hospitality had taken place in their own houses. The ban, against expectation, made Christmas more visible: the people spent it in taverns and on the streets, as a winter carnival. Some southern planters kept the older, private tradition; others ignored what the people did. Preachers disapproved, but in New England Cotton Mather, an influential minister, condemned only the bad behaviour, where his father had condemned the holidays themselves.",
+                    "Immigrants weakened Puritan dominance and brought customs from home, so the day became hard to ignore. The diary of Elizabeth Drinker, a Philadelphia Quaker, shows her slowly accepting it. Swiss, Scandinavian and German-speaking settlers fired guns; Norwegians in masks and descendants of Germans with blackened faces went from house to house, some in animal skins.",
+                    "Such customs worked only when everyone knew the rules. In Salem in 1679 a householder threw out four young men who sang and demanded drink, and they attacked his house. In the British Isles, plays mocked superiors and left the social order unharmed. Under slavery misrule could be a challenge: of the uprisings that can be dated, one in three took place or was planned for December. Many historians see covert protest in the John Canoe processions.",
+                    "All these rituals involved a gift of food, drink or money. Tips to servants and tradespeople became almost obligatory, so givers complained, and from 1767 London tradesmen advertised that they would not pay. The bakers' reason was drink, and drink was indeed part of Christmas at every level.",
+                    "The gentry and the comfortable middle classes believed that they should be in charge of the holiday. In great part this was because of the upheavals of the seventeenth century, and of pamphlets that worried that Christmas was no longer what it had been. A new nostalgia compared the day with a better past. The Spectator, a magazine, invented Sir Roger de Coverley, a squire with open house for twelve days. Two real men look very different. Horace Walpole, a politician, disliked Christmas. James Woodforde, a Norfolk vicar, enjoyed the season's parties, but gave sixpence only to the poor of his own parish.",
+                    "The parts of today's Christmas meal were falling into place, while plum porridge went out of fashion. Twelfth Night, which historians have assumed to be a general feast, was possibly a custom of fashionable London. Planters in the colonial South, who claimed kinship with upper-class England, kept it too."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "A winter carnival",
+                      "text": "The ban made Christmas more visible. The people spent it in taverns and on the streets, with plays, gunfire, drink and visits from house to house."
+                    },
+                    {
+                      "title": "Customs need shared rules",
+                      "text": "Where all sides know the rules, a rowdy visit is mumming; where they do not, it can look like robbery. Under slavery, misrule could be a challenge."
+                    },
+                    {
+                      "title": "Nostalgia rewrites the past",
+                      "text": "The comfortable classes believed Christmas should be theirs, and imagined it tame and generous. Royal gambling, and the letters and diaries of the time, show something else."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "While the people held a street carnival, the comfortable classes longed for a tame, generous Christmas that never was."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "Christmas in the eighteenth century",
+                  "branches": [
+                    {
+                      "title": "Winter carnival",
+                      "note": "taverns, then the streets",
+                      "leaves": [
+                        "Guns at Christmas",
+                        "Hero-plays: St George",
+                        "Heavy drinking"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Hard to ignore",
+                      "note": "immigrants bring customs",
+                      "leaves": [
+                        "Drinker, a Quaker, gives way",
+                        "Belsnickling and Julebukking"
+                      ]
+                    },
+                    {
+                      "title": "Rules and misrule",
+                      "note": "safety valve or challenge",
+                      "leaves": [
+                        "Salem, 1679",
+                        "John Canoe processions",
+                        "Slave uprisings"
+                      ]
+                    },
+                    {
+                      "title": "Tips as obligation",
+                      "note": "givers complain",
+                      "leaves": [
+                        "Bellmen's verses",
+                        "The bakers refuse, 1767"
+                      ]
+                    },
+                    {
+                      "title": "The new nostalgia",
+                      "note": "reality on its head",
+                      "leaves": [
+                        "Sir Roger's open house",
+                        "Small stakes at cards"
+                      ]
+                    },
+                    {
+                      "title": "What people really did",
+                      "note": "letters, diaries, recipes",
+                      "leaves": [
+                        "Walpole and Woodforde",
+                        "Plum porridge goes",
+                        "Twelfth Night: perhaps London's"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Whose holiday is Christmas after the ban?",
+                  "groups": [
+                    {
+                      "items": [
+                        "The ban has made Christmas more visible",
+                        "People spend it in taverns and streets",
+                        "After past upheavals, pamphlets mourn its decline",
+                        "So the comfortable classes believe it theirs"
+                      ]
+                    }
+                  ],
+                  "key": "The new nostalgia invents a tame, generous past"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Old customs in new places",
+                  "columns": [
+                    "At home",
+                    "In the colonies"
+                  ],
+                  "rows": [
+                    [
+                      "England: pupils bar the schoolmaster out",
+                      "Williamsburg, Virginia, 1702: the boys fire pistols"
+                    ],
+                    [
+                      "Switzerland and Sweden: bells, horns and guns",
+                      "Shooting from Pennsylvania to Texas"
+                    ],
+                    [
+                      "British Isles: a doctor revives St George or his foe",
+                      "Boston: a rich family sees only ruffians"
+                    ],
+                    [
+                      "Norway: the Julebukk, a man in goatskin",
+                      "Upper Midwest: Norwegians go Julebukking"
+                    ],
+                    [
+                      "German lands: Pelz Nichol",
+                      "Pennsylvania: the Belsnickle, with cakes and whips"
+                    ]
+                  ],
+                  "key": "Immigrants make Christmas hard to ignore"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "A Quaker comes round",
+                  "items": [
+                    {
+                      "when": "1760s–1770s",
+                      "text": "Quakers do not keep Christmas, so Elizabeth Drinker of Philadelphia generally stays at home"
+                    },
+                    {
+                      "when": "1780s",
+                      "text": "Her diary notes what other people do on the day"
+                    },
+                    {
+                      "when": "1793",
+                      "text": "She still hesitates to use the name without a qualifier"
+                    },
+                    {
+                      "when": "Next year",
+                      "text": "The doubt is gone: she writes simply of Christmas Day",
+                      "key": true
+                    },
+                    {
+                      "when": "1797",
+                      "text": "She has visitors on Christmas Eve"
+                    },
+                    {
+                      "when": "Four years on",
+                      "text": "There is a family dinner, with visitors afterwards"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Who knows the rules?",
+                  "start": "Masked or singing visitors come to the door",
+                  "groups": [
+                    {
+                      "label": "Rules shared",
+                      "items": [
+                        "It is mumming or wassailing",
+                        "Settlers of one origin share customs",
+                        "Visits keep scattered neighbours connected"
+                      ]
+                    },
+                    {
+                      "label": "Rules not shared",
+                      "items": [
+                        "It can look like robbery",
+                        "Salem, 1679: four singers demand perry",
+                        "Forced out, they stone the house"
+                      ]
+                    }
+                  ],
+                  "key": "A custom works only when all know its rules"
+                },
+                {
+                  "type": "chart",
+                  "chart": "branches",
+                  "label": "Is misrule harmless?",
+                  "start": "Misrule turns the ranks upside down",
+                  "options": [
+                    {
+                      "title": "Hero-plays",
+                      "text": "British Isles: a safety valve; order survives"
+                    },
+                    {
+                      "title": "John Canoe",
+                      "text": "Many historians: slaves' covert protest, passing as entertainment"
+                    },
+                    {
+                      "title": "Slave uprisings",
+                      "text": "Open challenge, often clustered around the holidays",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Gifts up, tips down",
+                  "columns": [
+                    "Upwards",
+                    "Downwards"
+                  ],
+                  "rows": [
+                    [
+                      "New year's gifts to the sovereign have vanished",
+                      "Tips to servants and workers are almost compulsory"
+                    ],
+                    [
+                      "Tenants still send landlords food from the farm",
+                      "Masters give to servants, slave-owners to slaves"
+                    ],
+                    [
+                      "1706: Lady Wentworth fumes that her son's tenants send nothing",
+                      "Fithian, a tutor, tips servants and slaves, and is tipped"
+                    ]
+                  ],
+                  "key": "The duty to give runs increasingly down the ranks"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The quarrel over tips",
+                  "start": "Tips become almost an obligation",
+                  "groups": [
+                    {
+                      "label": "Those who ask",
+                      "items": [
+                        "Bellmen hand out printed verses",
+                        "New England's news-carriers do the same",
+                        "Slaves shout first, and always win"
+                      ]
+                    },
+                    {
+                      "label": "Those who pay",
+                      "items": [
+                        "1710: Swift, a satirist, fears ruin",
+                        "1767: London bakers advertise their refusal",
+                        "Their reason: servants will drink it"
+                      ]
+                    }
+                  ],
+                  "key": "By the century's end dozens refuse in print"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The good old days?",
+                  "columns": [
+                    "The nostalgic story",
+                    "What the records show"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "Under Elizabeth I, cards only at Christmas, for little",
+                      "Courtiers and kings wager thousands of pounds"
+                    ],
+                    [
+                      "Sir Roger, a fictional squire, keeps open house",
+                      "Walpole, a politician, has no tenants to invite"
+                    ],
+                    [
+                      "The poor eat and drink for all twelve days",
+                      "Woodforde, a vicar, feeds six or seven on Christmas Day"
+                    ]
+                  ],
+                  "key": "Nostalgia turns reality on its head"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two real Christmases",
+                  "columns": [
+                    "Horace Walpole",
+                    "James Woodforde"
+                  ],
+                  "rows": [
+                    [
+                      "Upper class: a prime minister's son",
+                      "Upper middle class: a Norfolk vicar"
+                    ],
+                    [
+                      "Letters over four decades",
+                      "A diary of more than forty years"
+                    ],
+                    [
+                      "Repeats his distaste for Christmas",
+                      "Enjoys the twelve days, with no stress on Christmas Day"
+                    ],
+                    [
+                      "One year, no greenery and no turkey",
+                      "Often has turkey; gives poor men beef and pudding"
+                    ],
+                    [
+                      "Mocks those who make the neighbours drunk",
+                      "Gives singers and bell-ringers money or drink"
+                    ]
+                  ],
+                  "key": "Neither man looks much like Sir Roger"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Charity with limits",
+                  "start": "Gooding: the poor ask for alms on St Thomas's Day",
+                  "groups": [
+                    {
+                      "items": [
+                        "Woodforde gives each of them sixpence",
+                        "But only to his parish's poor",
+                        "Thirty-six years on, it is still sixpence",
+                        "Yet war has made wheat very dear"
+                      ]
+                    }
+                  ],
+                  "key": "Like open house, charity is narrower than nostalgia says"
+                },
+                {
+                  "type": "chart",
+                  "chart": "matrix",
+                  "label": "The Christmas meal takes shape",
+                  "columns": [
+                    "Christmas dish",
+                    "Eaten later"
+                  ],
+                  "rows": [
+                    {
+                      "label": "Plum porridge",
+                      "cells": [
+                        true,
+                        false
+                      ],
+                      "focus": true
+                    },
+                    {
+                      "label": "Christmas pies",
+                      "cells": [
+                        true,
+                        true
+                      ]
+                    },
+                    {
+                      "label": "Plum pudding",
+                      "cells": [
+                        false,
+                        true
+                      ]
+                    },
+                    {
+                      "label": "Mince pies",
+                      "cells": [
+                        false,
+                        true
+                      ]
+                    }
+                  ],
+                  "caption": "Christmas dish: named as one in Hannah Glasse's cookery book, 1747",
+                  "key": "Porridge goes; pudding joins roast beef and turkey"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Did everyone keep Twelfth Night?",
+                  "start": "Was Twelfth Night a feast for the whole country?",
+                  "groups": [
+                    {
+                      "label": "The assumption",
+                      "items": [
+                        "History leans on the ruling classes' records",
+                        "They kept it, with costly cakes",
+                        "So historians assume that everyone did"
+                      ]
+                    },
+                    {
+                      "label": "The evidence",
+                      "items": [
+                        "Newspapers mention it mostly in London",
+                        "1768 recipe: Twelfth cake is London's name",
+                        "Woodforde never calls his January parties that"
+                      ]
+                    }
+                  ],
+                  "key": "Possibly a custom of fashionable London"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Twelfth Night in everyday speech",
+                  "start": "London's customs give the language new images",
+                  "groups": [
+                    {
+                      "label": "The mock ruler",
+                      "items": [
+                        "Superiors must obey one normally below them",
+                        "So a Twelfth Night ruler means a false one",
+                        "Lady Jane Grey is dismissed as such a queen",
+                        "Philip IV of Spain insults a Portuguese rival"
+                      ]
+                    },
+                    {
+                      "label": "The iced cake",
+                      "items": [
+                        "Sugar gets cheaper, and cakes more elaborate",
+                        "Powdered sugar comes to mean grey hair",
+                        "So the cake stands for age"
+                      ]
+                    }
+                  ],
+                  "key": "In Philadelphia the iced cake is only a phrase",
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "Today's Christmas is a hybrid wrapped in legends. Feasting came first, great feasts served power, and a ban made the day more secular."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "The people spent Christmas as a street carnival, while the comfortable classes, who believed it theirs, looked back to a tame, generous past that never was."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "The parts of today's Christmas meal are falling into place, and Flanders says the holidays are becoming more elaborate."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "A more elaborate holiday",
+                      "text": "What will Christmas become, now that the holidays are growing more elaborate?"
+                    },
+                    {
+                      "name": "Trees in Britain",
+                      "text": "How did German trees reach Britain, if the legend that Prince Albert brought them is untrue?"
+                    },
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch5",
