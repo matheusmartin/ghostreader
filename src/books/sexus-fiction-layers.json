@@ -1,0 +1,472 @@
+{
+  "format": 1,
+  "id": "sexus-fiction-layers",
+  "guide": "sexus-fiction",
+  "style": "layers",
+  "type": "fiction",
+  "title": "Sexus",
+  "author": "Henry Miller",
+  "year": 1949,
+  "edition": "Penguin Classics, 2015",
+  "source": {
+    "kind": "book-file",
+    "file": "EPUB",
+    "written": "2026-12-22",
+    "skill": "3.1.0",
+    "effort": "full"
+  },
+  "parts": [
+    {
+      "id": "book",
+      "chapters": [
+        {
+          "id": "ch1",
+          "number": "01",
+          "title": "Chapter 1",
+          "length": 9107,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Henry falls for Mara, a dance-hall girl he does not trust, and her question makes him write again."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "Mara at any cost",
+                  "text": "Henry gives himself up to Mara, the dance-hall girl, although he believes she lies and hides something, because he cannot live without her."
+                },
+                {
+                  "title": "A life to escape",
+                  "text": "Henry does not want Maude, his wife, and her gloom stops his writing. He keeps his job for pay and to bring down Spivak, the company spy."
+                },
+                {
+                  "title": "A piece of his own",
+                  "text": "Mara's love frees something in him. Her question takes him back to childhood, so he writes about two friends and can say what he wants."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry leave his old life and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Henry is unhappy at home and work",
+                    "He falls for Mara, a dance-hall girl"
+                  ]
+                }
+              ],
+              "key": "Mara's question makes him write simply about his childhood"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Maude"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mara"
+                },
+                {
+                  "name": "Creighton"
+                },
+                {
+                  "name": "Ulric"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mara"
+              ],
+              "scenes": [
+                {
+                  "text": "{On Saturday}, two days after he met Mara, Henry cannot reach her by telephone, so he waits for her at [the dance hall] until midnight, in vain.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On Sunday} he goes to [Mara's house], where a hostile young man says she is out and shuts the door on him.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{For the next few nights}, while Maude, his wife, is in bed, he sits in [the kitchen] and writes Mara wild letters.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{At midnight} Mara meets him, but he cannot pay the bill at [Jimmy Kelly's]. Creighton, an old messenger, brings $50 from the company's till and lends $25.",
+                  "with": [
+                    "Henry",
+                    "Mara",
+                    "Creighton"
+                  ]
+                },
+                {
+                  "text": "{At daybreak}, in [a cab], they become lovers. Mara fears someone is following; Henry suspects lies, but her words of love set something free in him.",
+                  "with": [
+                    "Henry",
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{Towards noon} Mara rings him at [the telegraph office]. She has reread his letters, and she asks why he does not try to write.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mara"
+                  ]
+                },
+                {
+                  "text": "{Some months before}, at [Ulric's studio], Henry finished his first book, although an editor had told him that he had no talent.",
+                  "with": [
+                    "Henry",
+                    "Ulric"
+                  ]
+                },
+                {
+                  "text": "{That evening}, in the dark [at home], Mara's question takes him back to his childhood, so he gets up and writes about it.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Henry sees himself as a failure, so he is ready to risk everything for Mara, the dance-hall girl",
+                "He is turned away at her house, so he sends her wild letters; she agrees to meet him",
+                "In the cab she fears someone is following, so he suspects a crime, but he stays",
+                "Her love frees something in him; later, her question why he does not write will not leave him",
+                "He writes simply about his childhood and learns that he can say what he wants"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Henry, the narrator, is almost 33 and thinks himself a failure. On a Thursday night he meets Mara at a dance hall. By Saturday he wants her at any cost, so he borrows money and sends her a book, flowers and a letter. She is not at home when he rings, and she does not come to the dance hall. On Sunday he goes to her house, but a young man shuts the door on him. For some days he writes to her at night in the kitchen, while Maude, his wife, whose gloom stops his other writing, is in bed.",
+                "A message from Mara sets a meeting in Times Square and asks him to stop writing to her home. At Jimmy Kelly's he cannot pay, so he has $50 sent from the telegraph company's till; Creighton, the messenger, lends $25 more. In a cab at daybreak they become lovers. Mara believes they are being followed. Henry suspects lies and even a crime, but he feels that he belongs to her. She tells him she is falling in love, and he feels something break loose that was chained since his childhood.",
+                "At the office he cares only for his pay and for his secret war on Spivak, the efficiency expert sent to spy on him. Mara rings, offers to present him to writers and asks why he does not try to write. That evening the question keeps him at home. He thinks about writers who want power, about his friends, his marriage, his first book and the editors who dismissed him. At last he writes simply about his childhood friends, Joey and Tony. The piece moves him to tears; he keeps it as a promise, not for an editor. He can say what he wants if he thinks of nothing else and accepts what follows."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; pursues Mara, borrows money and starts to write again"
+                },
+                {
+                  "name": "Mara",
+                  "text": "The dance-hall girl he loves; fears a pursuer and urges him to write"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; expects only disappointments from him"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Girl at the dance hall; sends Henry to the Greek"
+                },
+                {
+                  "name": "The Greek",
+                  "text": "Man at the dance hall; says, wrongly, that Mara will come"
+                },
+                {
+                  "name": "The young man",
+                  "text": "Unnamed; turns Henry away at Mara's door"
+                },
+                {
+                  "name": "Mara's aunt",
+                  "text": "Hears parts of Henry's letters and says he must be a poet"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Friend who sits with Henry in the kitchen and mocks his hopes"
+                },
+                {
+                  "name": "Creighton",
+                  "text": "Old messenger and former minister; brings the $50 and lends $25"
+                },
+                {
+                  "name": "Spivak",
+                  "text": "Efficiency expert sent to spy on Henry, who plans his dismissal"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Henry's helper; makes hoax calls to Spivak"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Friend who lends Henry ten dollars after much begging"
+                },
+                {
+                  "name": "Joey and Tony",
+                  "text": "Childhood friends; the subject of what Henry writes"
+                },
+                {
+                  "name": "Ed Gavarni",
+                  "text": "Friend who studies for the priesthood; holds evenings where Henry talks"
+                },
+                {
+                  "name": "Zabrowskie",
+                  "text": "Telegraph operator; buys Henry lunch and listens to him"
+                },
+                {
+                  "name": "Costigan",
+                  "text": "Quiet telegraph clerk, violent off duty; offers Henry stories to sell"
+                },
+                {
+                  "name": "Tillie Jupiter",
+                  "text": "Costigan's wife, by her maiden name"
+                },
+                {
+                  "name": "Larry Hunt",
+                  "text": "Composer in Minnesota, once a lodger; fell in love with Maude and may visit New York"
+                },
+                {
+                  "name": "Ronald",
+                  "text": "Maude's old sweetheart; refused when Henry begged him to claim her"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; Henry finished his first book in his studio"
+                },
+                {
+                  "name": "Lucy",
+                  "text": "Model at Ulric's studio"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Cosmodemonic Telegraph Company",
+                  "text": "Henry's mocking name for the telegraph company that employs him"
+                },
+                {
+                  "name": "The preliminaries",
+                  "text": "The silent work before the words, for Henry the best part of writing; words are only a crude copy, so nobody puts down what they meant"
+                },
+                {
+                  "name": "The invisible temple",
+                  "text": "The world inside him, which nobody will see if he speaks only his own language; simple words can give it shape"
+                },
+                {
+                  "name": "The same source",
+                  "text": "Where everyone's truths come from; most people stifle them because they lack faith in themselves"
+                },
+                {
+                  "name": "The twelve messengers",
+                  "text": "The subject of Henry's first book, finished some months ago"
+                },
+                {
+                  "name": "Burning his bridges",
+                  "text": "Henry's way: no mere leave from his old life, such as Ulric's year in Europe, and no way back"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The evening after his first night out with Mara; Henry is at home, in the house he shares with his wife."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, the telegraph company man who wants to write, alone at a table with a pencil."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants Mara, the dance-hall girl, at any cost. She wants him to believe in her and to write."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mara asked why he does not write, so Henry wrote and found he can say what he wants, if he concentrates wholly and accepts the consequences."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Henry's old life",
+                  "text": "Will Henry leave Maude, his wife, and the telegraph job for Mara?"
+                },
+                {
+                  "name": "Mara's fear",
+                  "text": "Who does Mara think is following her, and does she tell Henry the truth?"
+                },
+                {
+                  "name": "Henry's writing",
+                  "text": "Can Henry go on writing after ten years of tries and the editors' rejections?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ch2",
+          "number": "02",
+          "title": "Chapter 2",
+          "length": 15381
+        },
+        {
+          "id": "ch3",
+          "number": "03",
+          "title": "Chapter 3",
+          "length": 8529
+        },
+        {
+          "id": "ch4",
+          "number": "04",
+          "title": "Chapter 4",
+          "length": 6512
+        },
+        {
+          "id": "ch5",
+          "number": "05",
+          "title": "Chapter 5",
+          "length": 5641
+        },
+        {
+          "id": "ch6",
+          "number": "06",
+          "title": "Chapter 6",
+          "length": 10391
+        },
+        {
+          "id": "ch7",
+          "number": "07",
+          "title": "Chapter 7",
+          "length": 5145
+        },
+        {
+          "id": "ch8",
+          "number": "08",
+          "title": "Chapter 8",
+          "length": 12473
+        },
+        {
+          "id": "ch9",
+          "number": "09",
+          "title": "Chapter 9",
+          "length": 12070
+        },
+        {
+          "id": "ch10",
+          "number": "10",
+          "title": "Chapter 10",
+          "length": 14766
+        },
+        {
+          "id": "ch11",
+          "number": "11",
+          "title": "Chapter 11",
+          "length": 6724
+        },
+        {
+          "id": "ch12",
+          "number": "12",
+          "title": "Chapter 12",
+          "length": 8041
+        },
+        {
+          "id": "ch13",
+          "number": "13",
+          "title": "Chapter 13",
+          "length": 8382
+        },
+        {
+          "id": "ch14",
+          "number": "14",
+          "title": "Chapter 14",
+          "length": 11978
+        },
+        {
+          "id": "ch15",
+          "number": "15",
+          "title": "Chapter 15",
+          "length": 9518
+        },
+        {
+          "id": "ch16",
+          "number": "16",
+          "title": "Chapter 16",
+          "length": 9329
+        },
+        {
+          "id": "ch17",
+          "number": "17",
+          "title": "Chapter 17",
+          "length": 6072
+        },
+        {
+          "id": "ch18",
+          "number": "18",
+          "title": "Chapter 18",
+          "length": 8513
+        },
+        {
+          "id": "ch19",
+          "number": "19",
+          "title": "Chapter 19",
+          "length": 1580
+        },
+        {
+          "id": "ch20",
+          "number": "20",
+          "title": "Chapter 20",
+          "length": 1086
+        },
+        {
+          "id": "ch21",
+          "number": "21",
+          "title": "Chapter 21",
+          "length": 13161
+        },
+        {
+          "id": "ch22",
+          "number": "22",
+          "title": "Chapter 22",
+          "length": 8358
+        },
+        {
+          "id": "ch23",
+          "number": "23",
+          "title": "Chapter 23",
+          "length": 6665
+        }
+      ]
+    }
+  ]
+}
