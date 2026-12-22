@@ -16,10 +16,14 @@ Commands (run from the repository root):
                        outside facts, wrong forms of names, and spoilers (a name the book has not
                        given yet). Confirmed exceptions go one per line in work/<guide>/names-ok.txt.
   text <guide>         The guide as plain text, for a verifier: --style (default map), --upto
-                       <chapter-id> (inclusive), --pdf to add the PDF-only blocks.
+                       <chapter-id> (inclusive), --pdf to add the PDF-only blocks. With --only
+                       <chapter-id>: every screen of that chapter, app-only and PDF-only ones too.
   test <guide>         The blind recall test: writes work/<guide>/recall-test/<style>-<chapter>.md
                        (the guide's app screens up to the chapter, then the must-carry questions of
                        those chapters, without answers) and a -key.md with the answers. Needs --upto.
+
+facts, names and text take --only <chapter-id>: that chapter alone. facts --only also checks a
+chapter that has no screens yet.
 
 Options: --work DIR (default work/<guide>), --books DIR (default src/books).
 Exit codes: 0 = clean, 1 = problems found (each line says what to fix), 2 = cannot run.
@@ -114,6 +118,16 @@ def written(book):
     return [(p, c, s) for p, c, s in chapters(book) if any(x.get('only') != 'pdf' for x in s)]
 
 
+def selected(book, only):
+    """The written chapters, or the one chapter of --only (written or not)."""
+    if not only:
+        return written(book)
+    found = [(p, c, s) for p, c, s in chapters(book) if c['id'] == only]
+    if not found:
+        fail(f'no chapter "{only}" (chapters: {", ".join(c["id"] for _, c, _ in chapters(book))})')
+    return found
+
+
 def strings(v, key=''):
     """Every prose string in a screen, with its key."""
     if key in NOT_PROSE:
@@ -172,7 +186,8 @@ def cmd_facts(args, guide, work, say):
     story = book['type'] in ('fiction', 'true-story')  # Fiction and True story: the ledger tracks people
     facts = Path(work) / 'facts'
     chapter_sources = {}
-    for _, ch, _ in written(book):
+    todo = selected(book, args.only)
+    for _, ch, _ in todo:
         path = facts / f'{ch["id"]}.md'
         if not path.exists():
             say(f'{ch["id"]}: no fact sheet {path}')
@@ -224,7 +239,7 @@ def cmd_facts(args, guide, work, say):
             current = line[3:].strip()
             seen.add(current)
             continue
-        if not line.startswith('- ') or current is None:
+        if not line.startswith('- ') or current is None or (args.only and current != args.only):
             continue
         where = f'{ledger}:{i}'
         a = ANCHOR.search(line)
@@ -239,7 +254,7 @@ def cmd_facts(args, guide, work, say):
                 say(f'{where}: a Fiction or True story ledger line is a change, "Person · field: old → new · anchor" (or "time · … · anchor")')
         elif kind not in LEDGER_KINDS[book['type']]:
             say(f'{where}: starts with one of {", ".join(sorted(LEDGER_KINDS[book["type"]]))}')
-    for _, ch, _ in written(book):
+    for _, ch, _ in todo:
         if ch['id'] not in seen:
             say(f'{ledger}: no "## {ch["id"]}" section')
 
@@ -321,7 +336,7 @@ def cmd_names(args, guide, work, say):
         ok |= {l.strip() for l in ok_file.read_text().splitlines() if l.strip() and not l.startswith('#')}
     facts = Path(work) / 'facts'
     last_source = {}
-    for _, ch, _ in written(main_file(guide)):
+    for _, ch, _ in selected(main_file(guide), args.only):
         p = facts / f'{ch["id"]}.md'
         if not p.exists():
             fail(f'no fact sheet {p}: the names check needs each chapter\'s "source" line')
@@ -355,7 +370,7 @@ def cmd_names(args, guide, work, say):
 
 def screen_text(s):
     t = s['type']
-    lines = [f'[{s.get("label") or t}]' + (' (PDF only)' if s.get('only') == 'pdf' else '')]
+    lines = [f'[{s.get("label") or t}]' + {'pdf': ' (PDF only)', 'app': ' (app only)'}.get(s.get('only'), '')]
     if t == 'summary':
         lines.append(s['text'])
         if s.get('takeaway'):
@@ -429,6 +444,16 @@ def screen_text(s):
     return '\n'.join(lines)
 
 
+def chapter_head(part, ch):
+    kicker = ' · '.join(x for x in (part.get('label'), part.get('title')) if x)
+    return f'## {ch["title"]}' + (f' ({kicker})' if kicker else '') + f' [{ch["id"]}]'
+
+
+def chapter_text(book, only):
+    part, ch, screens = selected(book, only)[0]
+    return '\n\n'.join([chapter_head(part, ch)] + [screen_text(s) for s in screens])
+
+
 def guide_text(book, upto=None, pdf=False):
     out = [f'# {book["title"]} · {book.get("style", "map")}']
     ids = [c['id'] for _, c, _ in chapters(book)]
@@ -437,8 +462,7 @@ def guide_text(book, upto=None, pdf=False):
     for part, ch, screens in chapters(book):
         shown = [s for s in screens if pdf or s.get('only') != 'pdf']
         if shown:
-            kicker = ' · '.join(x for x in (part.get('label'), part.get('title')) if x)
-            out.append(f'\n## {ch["title"]}' + (f' ({kicker})' if kicker else '') + f' [{ch["id"]}]')
+            out.append('\n' + chapter_head(part, ch))
             out += [screen_text(s) for s in shown if s.get('only') != 'app' or not pdf]
         if ch['id'] == upto:
             break
@@ -455,6 +479,9 @@ def pick(guide, style):
 
 
 def cmd_text(args, guide, work, say):
+    if args.only:
+        print(chapter_text(pick(guide, args.style), args.only))
+        return
     print(guide_text(pick(guide, args.style), args.upto, args.pdf))
 
 
@@ -493,8 +520,11 @@ def main():
     ap.add_argument('--books', default='src/books')
     ap.add_argument('--style', choices=STYLES)
     ap.add_argument('--upto', help='last chapter id (text, test)')
+    ap.add_argument('--only', help='one chapter id: check or print that chapter alone (facts, names, text)')
     ap.add_argument('--pdf', action='store_true', help='text: add the PDF-only blocks')
     args = ap.parse_args()
+    if args.only and (args.upto or args.command == 'test'):
+        ap.error('--only works with facts, names and text, and not with --upto')
     work = args.work or f'work/{args.guide}'
     guide = load_guide(args.books, args.guide)
     problems = []

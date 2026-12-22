@@ -2,7 +2,7 @@
 name: ghostreader-book
 description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A True story, Ideas or How-to guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - scenes, timelines, mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a Fiction guide is four files, one per style (Map, Recap, Recall, Layers). Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Four types - Fiction (an invented story), True story (memoir, biography, narrative history), Ideas (a book of claims, such as science, economics or philosophy) and How-to (self-help, methods, practical skills). Reads the book from an EPUB, PDF, text, Markdown or HTML file, or from summaries when no file is given. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, true story, memoir, biography, self-help or how-to book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
 metadata:
-  version: "2.1.0"
+  version: "2.2.0"
 compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium for the screen check and the PDF). Python 3.9+ for the book extractor, the checks and maps; PDF books also need poppler-utils (pdftotext) or the pypdf package.
 ---
 
@@ -93,13 +93,12 @@ Copy this checklist into the task list and tick it off:
 
 ```
 - [ ] 1 Inputs: type, title, author, limit, edition, book file (Fiction: four styles; other types: one file)
-- [ ] 2 Read docs/content-format.md, references/guides.md (the type), references/styles.md,
-        references/visuals.md, references/concepts.md, references/content-rules.md,
-        references/writing-style.md, references/verify.md
+- [ ] 2 Read the rules for the main session: rules.py main --type <type>
 - [ ] 3 Text: extract the book file into work/<guide>/source (or gather summaries); with a
         limit, move the files after it to work/<guide>/after-limit/
 - [ ] 4 Plan: id, the book's own parts and chapters (real titles and word counts), concept
-        inventory; Fiction, True story: the cast
+        inventory; Fiction, True story: the cast; work/<guide>/plan.md
+- [ ] 5–7 One chapter at a time, each with its own agents (references/chapter-agents.md):
 - [ ] 5 Fact sheets work/<guide>/facts/<chapter-id>.md, two reads per chapter (every fact
         anchored; outline, claims, concepts, examples, relations; must carry) and the ledger
         work/<guide>/ledger.md; check_guide.py facts
@@ -114,6 +113,18 @@ Copy this checklist into the task list and tick it off:
         the blind recall test (check_guide.py test), 80% or more
 - [ ] 9 Deliver: commit the guide's src/books/ files only (one, or four with styles); final message
 ```
+
+**2 · Rules.** Load only the rules this step and this type need. The chapter agents load theirs
+(`rules.py chapter`), so do not read the reference files here as well:
+
+```bash
+python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
+```
+
+**One chapter, one agent.** Do steps 5 to 7 for one chapter, then for the next, as
+`references/chapter-agents.md` says: a chapter agent does steps 5 and 6, a fresh agent checks,
+the chapter agent fixes. The main session never reads a chapter's text: every later request would
+pay for it again. Stop only between chapters.
 
 **3 · Text.** Put the book file in `work/<guide>/` (the folder is in `.gitignore`: book text must
 never be committed, the repository is public). Then run, from the repository root:
@@ -158,7 +169,10 @@ scenes. The fact-sheet, names and recall checks need the book's text, so they do
   no `title` (the app shows the book's title as its kicker). Never invent a label such as
   "Overview", "Opening" or "Closing". There is no colour field: the whole book uses one colour
   scheme.
-- **Concept inventory** (`references/concepts.md`): every concept the book defines and every
+- **The book file's frame**: write the book file now, with every part and chapter and no screens;
+  each chapter agent adds the screens of its chapter. `npm run validate` needs one written chapter.
+- **`work/<guide>/plan.md`**: these decisions, for the chapter agents (`references/chapter-agents.md`).
+- **Concept inventory** (`references/concepts.md`), filled chapter by chapter in step 5: every concept the book defines and every
   distinction it draws, directly or indirectly, with the chapter that introduces it.
 - **The book's goal** (How-to): what the reader will be able to do, in the book's terms (≤ 12
   words). It opens every "Where it stands", in the same words.
@@ -224,7 +238,7 @@ ledger lines start with `established`, `open`, `answered` or `promised`
 ("promised · the next part turns to computers · 014 p230"); How-to lines may also start with `goal` or `step`. Run:
 
 ```bash
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py facts <guide>
+python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py facts <guide> --only <chapter-id>
 ```
 
 **6 · Write.** Work chapter by chapter from the fact sheets and the ledger, never from memory:
@@ -250,8 +264,11 @@ the type's recipe (`references/guides.md`).
   "Key points" first, then "In short", "The logic", the main chart or the resume screens
   (`references/styles.md`, "Must carry in every style").
 
-Write each chapter into the file as soon as it is done, and run `npm run validate` after every few
-chapters. For more than 30 chapters, send a short progress note after
+**Write under the limit, fix in one edit.** Aim about 10% under each limit (110 words when it is
+120), so a small change does not break it. Run `validate`, `check:screens` and `names` together,
+collect every problem, count the words of the new text, and fix them all in one edit.
+
+Write each chapter into the file as soon as it is done. For more than 30 chapters, send a short progress note after
 each part.
 
 **6b · The other styles** (Fiction only). From the same fact sheets, write `work/<guide>/styles.json`: the
@@ -267,11 +284,12 @@ The script copies diagrams, key points, logic, PDF detail and the resume screens
 file, so fix those in the Map file and run it again; never edit the generated files by hand.
 
 **7 · Verify** (`references/verify.md`). Run `check_guide.py names <guide>` and fix each line.
-Then, for each chapter, start a fresh subagent with the chapter's text, fact sheet and ledger,
-and the chapter in every file of the guide (`check_guide.py text`), for a claim-by-claim check and a
+In the loop, each chapter gets a fresh subagent with its text, fact sheet and ledger,
+and its screens in every file of the guide (`check_guide.py text <guide> --only <chapter-id>`), for a claim-by-claim check and a
 must-carry check. Fix or remove each claim that does not hold; add each missing must-carry item;
 never "improve" a claim from memory; every link a chart draws is checked against its relation line
-and that line's passages. Then go through the concept inventory: every concept and distinction
+and that line's passages. When all chapters are done, run `check_guide.py facts` and `names` for the whole guide
+and go through the concept inventory: every concept and distinction
 must appear in a diagram of the chapter that introduces it (a minor item: a mind map leaf, a key
 point or a row in the PDF-only "Terms" list). Last,
 compare the guide's contents with the book's contents list: remove any chapter, part or label the
@@ -386,6 +404,8 @@ again.
   one page", "Who's who", "Warm-up", "Overview", "Opening", an invented "Prologue" or
   "Introduction") → remove it. The guide's contents are the book's contents; `npm run validate`
   reports the old overview chapter numbers (S, B, K, W, T, M).
+- The main session reads a chapter's text, or one agent writes several chapters → one agent per
+  chapter (`references/chapter-agents.md`).
 - Writing from memory or a study guide when the book file is there → write from the fact sheet.
 - A wall of points and steps with one chart → find the relations: who connects to whom, what
   leads to what, what loops back; then draw each group that passes the usefulness test.
@@ -407,8 +427,10 @@ again.
 
 | File | Read when |
 |---|---|
-| `docs/content-format.md` | step 2: every screen and chart type, with its JSON fields |
-| `references/guides.md` | step 2: the frame, the type's chapter recipe, PDF detail and limits |
+| `scripts/rules.py` | step 2 (`--help`): prints the rules below for one step and one type |
+| `references/chapter-agents.md` | steps 5–7: the agents for each chapter, their prompts, how to stop and continue |
+| `docs/content-format.md` | steps 4 and 6: every screen and chart type, with its JSON fields |
+| `references/guides.md` | step 6: the frame, the type's chapter recipe, PDF detail and limits |
 | `references/visuals.md` | step 6: from relations to diagrams, the usefulness test, which chart for which shape; layout rules for each chart |
 | `references/concepts.md` | steps 4–7: read twice; find and record claims, concepts, examples and the relations between them, by meaning |
 | `references/styles.md` | steps 6 and 6b: the resume rule; for Fiction, the four styles, their research basis, recipes and the styles.json format |

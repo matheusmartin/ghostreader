@@ -228,7 +228,7 @@ The fact sheet of an Ideas or How-to chapter has these sections (the anchors are
 - An indirect distinction is a concept line marked `shown` (or `joined`), with the anchors of the
   passages that build it.
 
-Then, in the plan (step 4, kept as a list in `work/<id>/concepts.md`), gather every concept from
+Then, in `work/<guide>/concepts.md` (started with the plan, each chapter adds its own), gather every concept from
 every fact sheet into one **concept inventory**, in book order, with the chapter that introduces
 each and its weight. A **core** concept always appears in a diagram of the chapter that introduces
 it, and later chapters may name it again.

@@ -131,7 +131,8 @@ Settings → Pages → Build and deployment and set Source to **GitHub Actions**
 
 Ask Claude Code in this repository, for example "Add Pride and Prejudice up to
 Chapter 6" with the book file attached. The **ghostreader-book** skill
-(`.claude/skills/ghostreader-book/`) does the work:
+(`.claude/skills/ghostreader-book/`) does the work. The main session keeps only the plan; each chapter gets its own agent to write it
+and a fresh one to check it, so no session holds the whole book:
 
 1. Extracts the book's text from an EPUB, PDF, TXT, Markdown or HTML file into `work/<id>/`
    (`scripts/extract_book.py`). `work/` is in `.gitignore`: book text is never committed.

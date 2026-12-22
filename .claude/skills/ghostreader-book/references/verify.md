@@ -2,9 +2,9 @@
 
 A guide is right when two things hold: **every claim is in the book** (no error added), and **a
 returning reader gets back what they need** (nothing important left out). AI checks catch added
-errors well but find omissions at close to chance, so each needs its own check. Run these after
-the Map file and the styles file are written (`SKILL.md` steps 7 and 8), and again after big
-fixes. Every check works on the files in `work/<guide>/`; none of them is committed.
+errors well but find omissions at close to chance, so each needs its own check. Run checks
+1 to 4 on each chapter as soon as it is written (`references/chapter-agents.md`), check 5 as below,
+and all of them again after big fixes. Every check works on the files in `work/<guide>/`; none of them is committed.
 
 | Check | Finds | How |
 |---|---|---|
@@ -47,10 +47,11 @@ For each chapter, start a subagent with only these: the chapter's text files, it
 the ledger up to it, and the guide's text for the chapter, in every file of the guide:
 
 ```bash
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py text <guide> --style map --upto <chapter-id> --pdf
+python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py text <guide> --only <chapter-id>
 ```
 
-(Give it the last chapter of that output; do the same for recap, recall and layers.) Ask it to:
+(It prints every screen of that chapter, app-only and PDF-only ones too. Fiction: once for each
+`--style`. The ledger holds what the earlier chapters established.) Ask it to:
 
 1. Split every sentence, item, chart label and quiz answer into single claims, and mark each
    **supported** (give the paragraph), **inferred** (a feeling, motive, cause or judgement the
