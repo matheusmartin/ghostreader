@@ -2948,7 +2948,283 @@
           "id": "ch11",
           "number": "11",
           "title": "Chapter 11",
-          "length": 6724
+          "length": 6724,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What did Mona do, and what did she say about Henry's visits, in Curley's report?",
+                  "a": "She tried to kill herself. She said that she was betrayed, and that Henry went to see his wife, not the child."
+                },
+                {
+                  "q": "Kronski told Mona that Henry is faithful. How do Curley and Henry judge this?",
+                  "a": "Curley calls it a clever lie. Henry calls it the truth and insists that he loves only Mona, though he had just betrayed her with Maude."
+                },
+                {
+                  "q": "From Chapter 9: Mona begs Henry to write at once. What holds him back?",
+                  "a": "He hates his job and wants a complete break to think. People who need him hold him fast, and he is afraid and has no plan."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona has tried to kill herself and says, Curley reports, that Henry betrays her. At her bed Henry doubts his own feelings, looks back on their love and remembers how she deceived him.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry says that he loves only Mona, but he has betrayed her, and he knows that she lies to him."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Curley"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Kronski"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{On Henry's return} to [Dr Onirifick's house], Curley says that Mona tried to kill herself. She felt betrayed, he reports: Henry goes to see his wife, not the child.",
+                  "with": [
+                    "Henry",
+                    "Curley"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{While Mona sleeps}, Curley says that Henry ruins women, Dolores among them. At [the door] Henry warns him to keep his distance from Mona, but regrets it: it may give Curley ideas.",
+                  "with": [
+                    "Henry",
+                    "Curley"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{After Curley leaves}, beside [the bed], Henry imagines that Mona is dead. Only then, he sees, could he love her as he thought he did: he is still an actor.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{The evening he left his old life}, Henry recalls, Mona came towards him at [the dance hall]. He shook his head out of fear, but later they danced and talked.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "On [the elevated train], Henry recalls, he told Mona his story of Joey and Tony. Her face grew bright. He had stopped her endless weaving of tales, he now thinks.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One day in spring}, Henry recalls, he knelt before Mona in [the Rose Room] of a large hotel. Her smile of peace has a place of honour in the legend that he keeps.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One day}, Henry recalls, he told Kronski one of Mona's dreams as his own. Kronski said that it was false: nobody can invent a dream as one invents a story.",
+                  "with": [
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{A few days later}, in [Dr Onirifick's library], Henry found pieces of Mona's dreams in a book of dreams recorded by a psychiatrist. So he doubted her waking life, and thought about lies.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "What Mona did",
+                  "text": "Mona tried to kill herself. She felt betrayed, Curley reports: Henry goes to see his wife, not the child. Kronski took care of her."
+                },
+                {
+                  "title": "Still the actor",
+                  "text": "Henry sees that he could love Mona as he imagined only if she were dead. He watches himself, yet insists that he loves only her."
+                },
+                {
+                  "title": "Mona's lies",
+                  "text": "Pieces of her dreams came from a book, so Henry doubted her waking life. Whoever seeks truth, he thought, learns more from a good lie and need not be angry."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Curley meets Henry at the door: Mona has tried to kill herself. She is asleep, and Kronski, who took care of her, wants nothing said to Dr Onirifick. Curley is not sure why she did it. When she came to, he says, she repeated that she could not stand it any longer. She talked of being betrayed: Henry went to see his wife, not the child, and he was weak. Kronski told her that no woman could tempt Henry, and she wept. Curley calls this a clever lie; Henry insists that it is true.",
+                "Curley is angry. Henry ruins women, he says, and he remembers Dolores, who wept on his shoulder. He used her tears to get close to her. Henry taunts him, but at the door warns him to keep his distance from Mona when he is away. He regrets it at once, because Curley may now want to test his powers. Alone, Henry thinks of Dolores with contempt. He once nearly asked her to marry him, but knew that she would say a weak yes.",
+                "He tries to imagine that Mona is dead, but thinks of his own death instead. He accuses himself of acting, and of driving her to this in order to feel again. Mona has guessed right about Maude, but he says that he loves only Mona. He recalls the first night: his no, the dance, her vague tales. His story of Joey and Tony, he thinks, stopped her weaving, and in the Rose Room she smiled at him. He thinks of souls that become full and cannot bear to wane. Mona lies in a strange glow.",
+                "He remembers the dreams she told him. Kronski called one false, and Henry found pieces of them in a book of dreams recorded by a psychiatrist, with his own envelope inside. He underlined them and put the book back. If her dreams were false, what about her past? He is sure that the woman he once saw in her back yard was her mother, not her aunt, as she says. He thinks of traps, but finds it better to ask why she lies. The first effect of a lie, he thinks, is alienation. Yet to a person who seeks truth a good lie reveals more than the truth, so there is no cause for anger."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; sits beside Mona, quarrels with Curley and looks back on his love"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Has tried to kill herself; asleep while Henry sits beside her, and awake in his memories"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Found Mona; tells Henry what she said, accuses him about Dolores and leaves in anger"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Took care of Mona and praised Henry to her; in memory, calls one of her dreams false"
+                },
+                {
+                  "name": "Dolores",
+                  "text": "Once Henry's lover; wept over him on Curley's shoulder (spoken of only)"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry was with her when Kronski praised him; he says that he feels nothing for her (spoken of only)"
+                },
+                {
+                  "name": "Dr Onirifick",
+                  "text": "Owner of the house; must not be told. His library holds the book of dreams (spoken of only)"
+                },
+                {
+                  "name": "Joey and Tony",
+                  "text": "Friends of Henry's childhood, in the story that he told Mona"
+                },
+                {
+                  "name": "Dr Tao",
+                  "text": "His poem was in Henry's hand on the telephone, after Mona had failed to meet him (in memory)"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Was with Mona that morning, Mona said; Henry was not sure (in memory)"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "The older admirer who helped Mona; Henry suspected him, but thinks that the danger is past (in memory)"
+                },
+                {
+                  "name": "Mona's mother, or aunt",
+                  "text": "A woman Henry saw in a back yard. The aunt, says Mona; the mother, he is sure"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The dropped stitch",
+                  "text": "A gap in one of Mona's stories. Henry wants to throw himself into every one"
+                },
+                {
+                  "name": "The three Fates",
+                  "text": "Sinister figures who spin and weave in twilight. Mona's pose at Chin Lee's reminds Henry of them"
+                },
+                {
+                  "name": "The ideal woman",
+                  "text": "One who has the world at her feet. The more lovers she has, the greater Henry's own triumph"
+                },
+                {
+                  "name": "The legend",
+                  "text": "A story in a quiet part of Henry, which Mona has fed: a tree, and Eve with an apple"
+                },
+                {
+                  "name": "Implosion",
+                  "text": "A sea animal from the depths bursts inwards when the pressure goes. Henry sees this in people"
+                },
+                {
+                  "name": "Alienation",
+                  "text": "The first and worst effect of a lie, Henry thinks. Finding the first one is like facing an insane person"
+                },
+                {
+                  "name": "A good lie",
+                  "text": "One that reveals more than the truth can, to a person who seeks truth"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "After the visit to Maude. Henry is at Dr Onirifick's house in the Bronx; the chapter ends in his memory of the library."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry sits beside Mona, the woman he lives with, who is asleep. Curley, his helper, has left in anger."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants all of Henry's love, he thinks. He insists that he loves only her, and in his last memory asks why she lies."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mona tried to kill herself and spoke of betrayal, Curley says. Beside her bed Henry questioned his feelings, and later remembered her lies."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's health",
+                  "text": "What else is wrong with Mona, besides her heart, as Curley says?"
+                },
+                {
+                  "name": "The visit to Maude",
+                  "text": "Will Mona learn that Henry did betray her with Maude, his wife?"
+                },
+                {
+                  "name": "Mona's lies",
+                  "text": "Why does Mona lie, and what is true about her past?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch12",

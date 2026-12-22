@@ -5146,7 +5146,560 @@
           "id": "ch11",
           "number": "11",
           "title": "Chapter 11",
-          "length": 6724
+          "length": 6724,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona has tried to kill herself and says, Curley reports, that Henry betrays her. At her bed Henry doubts his own feelings, looks back on their love and remembers how she deceived him.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry says that he loves only Mona, but he has betrayed her, and he knows that she lies to him."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Curley"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Kronski"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{On Henry's return} to [Dr Onirifick's house], Curley says that Mona tried to kill herself. She felt betrayed, he reports: Henry goes to see his wife, not the child.",
+                  "with": [
+                    "Henry",
+                    "Curley"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{While Mona sleeps}, Curley says that Henry ruins women, Dolores among them. At [the door] Henry warns him to keep his distance from Mona, but regrets it: it may give Curley ideas.",
+                  "with": [
+                    "Henry",
+                    "Curley"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{After Curley leaves}, beside [the bed], Henry imagines that Mona is dead. Only then, he sees, could he love her as he thought he did: he is still an actor.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{The evening he left his old life}, Henry recalls, Mona came towards him at [the dance hall]. He shook his head out of fear, but later they danced and talked.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "On [the elevated train], Henry recalls, he told Mona his story of Joey and Tony. Her face grew bright. He had stopped her endless weaving of tales, he now thinks.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One day in spring}, Henry recalls, he knelt before Mona in [the Rose Room] of a large hotel. Her smile of peace has a place of honour in the legend that he keeps.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One day}, Henry recalls, he told Kronski one of Mona's dreams as his own. Kronski said that it was false: nobody can invent a dream as one invents a story.",
+                  "with": [
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{A few days later}, in [Dr Onirifick's library], Henry found pieces of Mona's dreams in a book of dreams recorded by a psychiatrist. So he doubted her waking life, and thought about lies.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Curley",
+                  "text": "Henry's helper, who found Mona. He is angry with Henry, once wanted Dolores himself, and is now told to keep his distance from Mona."
+                },
+                {
+                  "title": "Dolores",
+                  "text": "Once a secretary in the employment bureau, and Henry's lover. He nearly asked her to marry him. She wept over him on Curley's shoulder."
+                },
+                {
+                  "title": "Kronski",
+                  "text": "The friend who took care of Mona and praised Henry to her. Henry now thinks him perhaps a better friend than he had believed."
+                },
+                {
+                  "title": "Mona",
+                  "text": "The woman Henry lives with. Her heart is not so good, says Curley, and something else is wrong too. Kronski is to tell Henry more."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Kronski's praise of Henry",
+              "columns": [
+                "Curley's view",
+                "Henry's view"
+              ],
+              "rows": [
+                [
+                  "Kronski lied cleverly to Mona",
+                  "Kronski told the truth"
+                ],
+                [
+                  "Henry is not faithful and will never change",
+                  "He loves only Mona"
+                ],
+                [
+                  "He was probably with Maude",
+                  "He was, but his feelings had only switched"
+                ]
+              ],
+              "key": "Kronski wants to believe in him, Henry thinks"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The quarrel with Curley",
+              "start": "Curley is angry: Henry is never there when he is needed",
+              "groups": [
+                {
+                  "label": "What Curley says",
+                  "items": [
+                    "Henry destroys something in women",
+                    "Dolores wept on Curley's shoulder",
+                    "Even so, she could not see him",
+                    "He used her tears to get close"
+                  ]
+                },
+                {
+                  "label": "Henry's answer",
+                  "items": [
+                    "He taunts Curley and hides his feelings",
+                    "He does not hold Dolores against him",
+                    "Curley must admire Mona from a distance"
+                  ]
+                }
+              ],
+              "key": "Henry regrets the warning: it may give Curley ideas"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Still the actor",
+              "start": "Does Henry love Mona as he imagines he does?",
+              "groups": [
+                {
+                  "items": [
+                    "He tries to imagine her death",
+                    "He thinks of his own death instead",
+                    "Only if she were dead, he sees",
+                    "He has watched himself love her"
+                  ]
+                }
+              ],
+              "key": "He is still the actor, he tells himself"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Two weaknesses",
+              "start": "Mona called Henry weak, says Curley",
+              "groups": [
+                {
+                  "label": "Henry's, he thinks",
+                  "items": [
+                    "Weak with women in general",
+                    "Yet he insists: he loves only Mona"
+                  ]
+                },
+                {
+                  "label": "Mona's, he thinks",
+                  "items": [
+                    "Weak with the one she loves",
+                    "Wants all his love, even in thought"
+                  ]
+                }
+              ],
+              "key": "Tempted to prove his power, he rejects the thought"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The first no",
+              "start": "At the dance hall his love is instant, Henry thinks",
+              "groups": [
+                {
+                  "items": [
+                    "Mona comes towards him",
+                    "He shakes his head, out of fear",
+                    "He fears she will never look again",
+                    "He knows that he wants her"
+                  ]
+                }
+              ],
+              "key": "The no itself proves the attraction"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The web",
+              "start": "At Chin Lee's Mona becomes vague, and Henry is charmed",
+              "groups": [
+                {
+                  "label": "How she weaves",
+                  "items": [
+                    "She embroiders, he thinks, not lies",
+                    "A dropped stitch leaves a gap",
+                    "She is like one of the Fates"
+                  ]
+                },
+                {
+                  "label": "What stops her",
+                  "items": [
+                    "He tells her of Joey and Tony",
+                    "Her face is terribly bright",
+                    "Her eyes show gratitude and love"
+                  ]
+                }
+              ],
+              "key": "For a few minutes, he thinks, her self was free"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Was it the money?",
+              "start": "What if he had had little money that first night?",
+              "groups": [
+                {
+                  "label": "The doubt",
+                  "items": [
+                    "He found money at the right moments",
+                    "It helped Mona to rely on him"
+                  ]
+                },
+                {
+                  "label": "His answer",
+                  "items": [
+                    "Without attraction no chance is of use",
+                    "He would do anything, so chances came"
+                  ]
+                }
+              ],
+              "key": "Money had nothing to do with it, he decides"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The legend",
+              "start": "Henry keeps a legend: a tree, and Eve with an apple",
+              "groups": [
+                {
+                  "label": "In the Rose Room",
+                  "items": [
+                    "Mona's voice wakes him from a trance",
+                    "He kneels at her feet",
+                    "Her smile gives peace and blessing",
+                    "Something is given, something received"
+                  ]
+                }
+              ],
+              "key": "A moment at the gates of Paradise, soon over"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "The full moon",
+              "start": "The soul, full like the moon",
+              "options": [
+                {
+                  "title": "Full for a moment",
+                  "text": "The miracle passes; something is given"
+                },
+                {
+                  "title": "Never full",
+                  "text": "Some lives seem a lasting eclipse"
+                },
+                {
+                  "title": "Always changing",
+                  "text": "Genius waxes and wanes without end"
+                },
+                {
+                  "title": "Full and afraid",
+                  "text": "A rare few cannot accept the wane",
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The divided self",
+              "start": "A rare few are terrified by their own fullness",
+              "groups": [
+                {
+                  "items": [
+                    "They try to stay full for ever",
+                    "The soul leaves a divided self behind",
+                    "They have lost their own light",
+                    "They catch every beam from others"
+                  ]
+                }
+              ],
+              "key": "They want to possess, and endanger, those who shine"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The borrowed dreams",
+              "start": "Mona cannot remember any dream",
+              "groups": [
+                {
+                  "items": [
+                    "Henry insists that everybody dreams",
+                    "Soon she tells him extraordinary dreams",
+                    "Kronski says that one is false",
+                    "Henry finds pieces in a library book"
+                  ]
+                }
+              ],
+              "key": "She took the most dramatic pieces and joined them"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What to do about lies",
+              "start": "If Mona's dreams are false, what about her waking life?",
+              "groups": [
+                {
+                  "label": "First plan",
+                  "items": [
+                    "Trap her with clever words",
+                    "Never show that he knows"
+                  ]
+                },
+                {
+                  "label": "Doubt",
+                  "items": [
+                    "Is it right to hide this?",
+                    "Better to find out why she lies"
+                  ]
+                },
+                {
+                  "label": "Calm view",
+                  "items": [
+                    "A lie can live only in truth",
+                    "A good lie reveals more than truth"
+                  ]
+                }
+              ],
+              "key": "Whoever seeks truth has no cause for anger"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "What Mona did",
+                  "text": "Mona tried to kill herself. She felt betrayed, Curley reports: Henry goes to see his wife, not the child. Kronski took care of her."
+                },
+                {
+                  "title": "Still the actor",
+                  "text": "Henry sees that he could love Mona as he imagined only if she were dead. He watches himself, yet insists that he loves only her."
+                },
+                {
+                  "title": "Mona's lies",
+                  "text": "Pieces of her dreams came from a book, so Henry doubted her waking life. Whoever seeks truth, he thought, learns more from a good lie and need not be angry."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Mona has tried to kill herself; she felt betrayed by Henry's visits to his wife, Curley reports",
+                "Kronski called Henry faithful: a lie, says Curley; the truth, says Henry, though he had just betrayed her",
+                "Curley says that Henry ruins women, and that he tried to win Dolores; Henry warns him off Mona",
+                "Henry imagines her death and sees that he is an actor, but memories make him feel again",
+                "He once found she borrowed dreams, but thought that a truth seeker learns more from a good lie"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Curley meets Henry at the door: Mona has tried to kill herself. She is asleep, and Kronski, who took care of her, wants nothing said to Dr Onirifick. Curley is not sure why she did it. When she came to, he says, she repeated that she could not stand it any longer. She talked of being betrayed: Henry went to see his wife, not the child, and he was weak. Kronski told her that no woman could tempt Henry, and she wept. Curley calls this a clever lie; Henry insists that it is true.",
+                "Curley is angry. Henry ruins women, he says, and he remembers Dolores, who wept on his shoulder. He used her tears to get close to her. Henry taunts him, but at the door warns him to keep his distance from Mona when he is away. He regrets it at once, because Curley may now want to test his powers. Alone, Henry thinks of Dolores with contempt. He once nearly asked her to marry him, but knew that she would say a weak yes.",
+                "He tries to imagine that Mona is dead, but thinks of his own death instead. He accuses himself of acting, and of driving her to this in order to feel again. Mona has guessed right about Maude, but he says that he loves only Mona. He recalls the first night: his no, the dance, her vague tales. His story of Joey and Tony, he thinks, stopped her weaving, and in the Rose Room she smiled at him. He thinks of souls that become full and cannot bear to wane. Mona lies in a strange glow.",
+                "He remembers the dreams she told him. Kronski called one false, and Henry found pieces of them in a book of dreams recorded by a psychiatrist, with his own envelope inside. He underlined them and put the book back. If her dreams were false, what about her past? He is sure that the woman he once saw in her back yard was her mother, not her aunt, as she says. He thinks of traps, but finds it better to ask why she lies. The first effect of a lie, he thinks, is alienation. Yet to a person who seeks truth a good lie reveals more than the truth, so there is no cause for anger."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; sits beside Mona, quarrels with Curley and looks back on his love"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Has tried to kill herself; asleep while Henry sits beside her, and awake in his memories"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Found Mona; tells Henry what she said, accuses him about Dolores and leaves in anger"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Took care of Mona and praised Henry to her; in memory, calls one of her dreams false"
+                },
+                {
+                  "name": "Dolores",
+                  "text": "Once Henry's lover; wept over him on Curley's shoulder (spoken of only)"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry was with her when Kronski praised him; he says that he feels nothing for her (spoken of only)"
+                },
+                {
+                  "name": "Dr Onirifick",
+                  "text": "Owner of the house; must not be told. His library holds the book of dreams (spoken of only)"
+                },
+                {
+                  "name": "Joey and Tony",
+                  "text": "Friends of Henry's childhood, in the story that he told Mona"
+                },
+                {
+                  "name": "Dr Tao",
+                  "text": "His poem was in Henry's hand on the telephone, after Mona had failed to meet him (in memory)"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Was with Mona that morning, Mona said; Henry was not sure (in memory)"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "The older admirer who helped Mona; Henry suspected him, but thinks that the danger is past (in memory)"
+                },
+                {
+                  "name": "Mona's mother, or aunt",
+                  "text": "A woman Henry saw in a back yard. The aunt, says Mona; the mother, he is sure"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The dropped stitch",
+                  "text": "A gap in one of Mona's stories. Henry wants to throw himself into every one"
+                },
+                {
+                  "name": "The three Fates",
+                  "text": "Sinister figures who spin and weave in twilight. Mona's pose at Chin Lee's reminds Henry of them"
+                },
+                {
+                  "name": "The ideal woman",
+                  "text": "One who has the world at her feet. The more lovers she has, the greater Henry's own triumph"
+                },
+                {
+                  "name": "The legend",
+                  "text": "A story in a quiet part of Henry, which Mona has fed: a tree, and Eve with an apple"
+                },
+                {
+                  "name": "Implosion",
+                  "text": "A sea animal from the depths bursts inwards when the pressure goes. Henry sees this in people"
+                },
+                {
+                  "name": "Alienation",
+                  "text": "The first and worst effect of a lie, Henry thinks. Finding the first one is like facing an insane person"
+                },
+                {
+                  "name": "A good lie",
+                  "text": "One that reveals more than the truth can, to a person who seeks truth"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "After the visit to Maude. Henry is at Dr Onirifick's house in the Bronx; the chapter ends in his memory of the library."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry sits beside Mona, the woman he lives with, who is asleep. Curley, his helper, has left in anger."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants all of Henry's love, he thinks. He insists that he loves only her, and in his last memory asks why she lies."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mona tried to kill herself and spoke of betrayal, Curley says. Beside her bed Henry questioned his feelings, and later remembered her lies."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's health",
+                  "text": "What else is wrong with Mona, besides her heart, as Curley says?"
+                },
+                {
+                  "name": "The visit to Maude",
+                  "text": "Will Mona learn that Henry did betray her with Maude, his wife?"
+                },
+                {
+                  "name": "Mona's lies",
+                  "text": "Why does Mona lie, and what is true about her past?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch12",
