@@ -30,7 +30,7 @@ For the chapter agent. Each line gives the mistake, then what to do. `rules.py c
   in order, as the last screens (`npm run validate` reports it).
 - "Still open" with a hint of the answer ("Will Wickham's lies be exposed?") → the stakes as the
   book raises them ("Is Wickham's account of Darcy true?").
-- "Before this chapter" or the "argument so far" that loses the book's question and its first
+- "Before this chapter" or the "story so far" that loses the book's question and its first
   parts by the late chapters → the frame first, then the chapter before.
 - A bare name ("Kramer", "Mr Collins") on a text screen → a role at its first mention.
 - A must-carry fact only in a second Map chart or an example box → Recall and Layers never show

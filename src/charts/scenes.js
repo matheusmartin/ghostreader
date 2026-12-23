@@ -218,7 +218,11 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
       const points = [{ x: home.get(nm), y: y0, state: 'in' }];
       for (let j = f; j <= l; j++) {
         const st = where(nm, j);
-        points.push({ x: st === 'gone' ? home.get(nm) : pos[j].get(nm), y: rows[j].band, state: st });
+        const x = st === 'gone' ? home.get(nm) : pos[j].get(nm);
+        // In one scene between two absences: both parts of the line are faint, so a part as high as
+        // the band shows that the person is there.
+        const alone = st !== 'gone' && j > f && j < l && where(nm, j - 1) === 'gone' && where(nm, j + 1) === 'gone';
+        for (const dy of alone ? [-BAND_H / 2, BAND_H / 2] : [0]) points.push({ x, y: rows[j].band + dy, state: st });
       }
       const leaves = l < c.scenes.length - 1;
       const yEnd = leaves ? rows[l].band + BAND_H : H - 2;
