@@ -5193,7 +5193,307 @@
           "id": "ch20",
           "number": "20",
           "title": "Chapter 20",
-          "length": 4427
+          "length": 4427,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "How do Val and Mona each see the journey, and what does he say that she brought him?",
+                  "a": "To him it is release from prison, and she brought the pardon. To her it is a vacation, nothing more: they will not stay there forever."
+                },
+                {
+                  "q": "Why does the beggar run away from Val?",
+                  "a": "He wants only a quarter. Val offers more, keeps him from a fallen coin, holds him and makes a speech. He panics, takes a dollar, and curses him."
+                },
+                {
+                  "q": "From Chapter 18: What does Val suspect about Stasia, and why does he put his doubts aside?",
+                  "a": "She may be waiting in Paris, while Mona hides her letters. He wants Europe, a longing that his friend Ulric woke, so he stops worrying."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "The novel is finished, and Val and Mona are about to sail for Europe: to her a vacation, to him a release from prison. He walks down Myrtle Avenue and says goodbye to America.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val will write no more novels, he says, but a chronicle of his own misery."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "The beggar",
+                  "tag": "New"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Sid Essen"
+                },
+                {
+                  "name": "The grandfather",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{One spring morning}, at [home], Val sways to a cantor's voice and thanks everyone, black people by a racist word. He is a prisoner set free, he tells Mona: she brought the pardon.",
+                  "with": [
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{At breakfast} Mona calls the journey only a vacation. Val has jeered at the neighbours; imitating a freed slave's speech, he says that he is free. No more novels: he will chronicle his misery.",
+                  "with": [
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On leaving home}, the novel finished, Val repays coins he once stole from a blind newspaper seller, but into another man's cup. At [Sid Essen's shop], his friend envies him the journey.",
+                  "with": [
+                    "Sid Essen",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On his walk}, dreary [Myrtle Avenue] looks better: Val is no longer a prisoner, but a tourist. On a bench he pictures the peaceful old village of his ancestors.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{As a boy}, in his memory, he reads aloud at [his grandfather's work-bench]. The old man left Germany to avoid being a soldier; the boy wants to be a sailor and see the world.",
+                  "with": [
+                    "Val",
+                    "The grandfather"
+                  ]
+                },
+                {
+                  "text": "{When the memory breaks off}, on [the bench], Val presses money and a speech on a trembling beggar, who wants only a quarter. In a panic, the man takes a dollar, and curses him.",
+                  "with": [
+                    "Val",
+                    "The beggar"
+                  ]
+                },
+                {
+                  "text": "{With the beggar gone}, Val finds no show worth seeing in [the city]. He tries to think of America as a place he has only heard about, and it opens to him: canyons, deserts, bayous.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{The day after tomorrow}, as he tells it, aboard [the Ile de France], Val says America was open to all but Native Americans, black people and Asians, using slurs, and bids it goodbye.",
+                  "with": [
+                    "Val"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Free, or on vacation",
+                  "text": "Val feels like a prisoner freed by Mona; to her it is a vacation. In his joy he uses a racist word for black people, and imitates a freed slave."
+                },
+                {
+                  "title": "The novel is finished",
+                  "text": "The money is in the bank and the trunk is packed, so nothing keeps Val at home. He will write no more novels, he says, but chronicle his misery."
+                },
+                {
+                  "title": "Goodbye to America",
+                  "text": "Val sees Myrtle Avenue as a tourist, and frightens a beggar with his money. He will never miss America, he says, yet says goodbye to those who still matter."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The last handshake",
+              "columns": [
+                "Who",
+                "What Val says"
+              ],
+              "rows": [
+                [
+                  "Buffalo Bill",
+                  "We gave him a shameful end"
+                ],
+                [
+                  "The Hopis",
+                  "Brave, and lovers of peace"
+                ],
+                [
+                  "Dubois",
+                  "A noble champion of black people"
+                ],
+                [
+                  "John Brown",
+                  "Blessed for his rare courage"
+                ],
+                [
+                  "Walt Whitman",
+                  "No other singer will equal him"
+                ],
+                [
+                  "Sacco and Vanzetti",
+                  "Asks them to forgive our sins"
+                ],
+                [
+                  "The Street of Early Sorrows",
+                  "Hopes never to see it again"
+                ]
+              ],
+              "key": "Near the end he says goodbye to his grandfather",
+              "only": "pdf"
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Spring has come, and the voice of the cantor Sirota drifts through the windows that Mrs Skolsky, the landlady, opened. Val makes up his own words, and thanks her, Sid Essen, a robin and, by a racist word, black people. No more slaving, begging or cheating, he tells Mona. He drags her to the window, and jeers at the neighbours. She leads him to his eggs, and he imitates a freed slave. He asks for a Scriabin piece, which once left him in a trance, and wishes to see Russia first, for its horses.",
+                "On the way he drops 50 cents in a news stand's cup, to make up for coins he once stole from a blind newspaper seller; it is the wrong man's cup. Sid Essen suggests that he visit the writers Maxim Gorky and Henri Barbusse. Val is too timid, he says; he would rather kiss the hand of Elie Faure, who wrote on art. A passing moustache reminds him of the novelist Knut Hamsun, once a tram driver in America.",
+                "The beggar shakes so much that his quarter rolls into the gutter. Val will not let him pick it up, and gives him a second, and a dollar instead of the first. Tomorrow, he says, the man should offer a dollar to some well-dressed idler on this bench.",
+                "The day after tomorrow, as he tells it, he is at the ship's rail, before it sails. He takes himself for Emma Goldman, an exiled anarchist; no, he is going on a holiday, he says. America was open to all, he says, but Native Americans, black people and Asians: he uses slurs for them. Yet he honours the Hopis and Dubois among those who come up for a last handshake. He hopes never to see his childhood street again."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; has finished the novel, walks through Brooklyn, and takes leave of America"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; serves breakfast, calms him, and suggests that he see a show"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Friend who keeps a shop; offers a drive, and says that he envies Val"
+                },
+                {
+                  "name": "The grandfather",
+                  "text": "Only remembered; hums as he sews, and tells the boy to spare his eyes"
+                },
+                {
+                  "name": "The beggar",
+                  "text": "Asks for a dime; takes a dollar, curses Val and runs"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "Landlady; not met; opens her windows to the spring"
+                },
+                {
+                  "name": "Sirota",
+                  "text": "Cantor; only heard; Val follows his singing with words of his own"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Old friend; only named; could not spoil the morning"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend; only named; once ate soup with Val at the German bakery"
+                },
+                {
+                  "name": "Tante Melia",
+                  "text": "Only named; Val's aunt, fond of the pastry shops of Bremen and Hamburg"
+                },
+                {
+                  "name": "Emma Goldman",
+                  "text": "Anarchist; only named; Val takes himself for her for a moment"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The pardon",
+                  "text": "What Mona has brought Val, he says: his release from the life of a prisoner"
+                },
+                {
+                  "name": "On parole",
+                  "text": "What he refuses to stay on: he has served his time, he says, and is through here"
+                },
+                {
+                  "name": "The little bird",
+                  "text": "After he first heard Scriabin's music, it sat in his chest, telling him to think each thought out"
+                },
+                {
+                  "name": "Cosmic ingredients",
+                  "text": "Tides, eclipses, comets, madmen and witches: what one needs, says Val, to whip up ecstasy"
+                },
+                {
+                  "name": "The Street of Early Sorrows",
+                  "text": "Val's name for the street of his childhood; one of his last goodbyes"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A spring day in Brooklyn, before the journey. The last words are set the day after tomorrow, aboard the Ile de France, before it sails."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone with the people he says goodbye to in his mind. Mona, his wife, was last seen at home."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants to break with America for good, and to chronicle his misery. Mona wants a vacation, nothing more."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "The novel is finished and the money is in the bank, so Val can go. He said goodbye to America and his childhood street."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The journey",
+                  "text": "Is it a vacation, as Mona says, or will Val stay away for good?"
+                },
+                {
+                  "name": "The two books",
+                  "text": "Will the novel be published, and will Val write the chronicle of his misery?"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Where is Mona's lost friend, and does Mona hide letters from her, as Val suspected?"
+                }
+              ]
+            }
+          ]
         }
       ]
     }
