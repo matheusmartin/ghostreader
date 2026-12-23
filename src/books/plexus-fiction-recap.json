@@ -4946,7 +4946,337 @@
           "id": "ch15",
           "number": "15",
           "title": "Chapter 15",
-          "length": 13234
+          "length": 13234,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Henry become a writer in his life with Mona? He quit his job, she keeps him, and they lost their homes. In Chapter 14 the South had no job for him, Kronski, an old friend, told him to write a book, and they went home in debt."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Disgusted with their haphazard life, Henry takes a job. Mona, his wife, says that he undermines all she has done, and becomes a waitress. He sells encyclopaedias, but clings to odd talkers, so his orders fall. It is a pretence: she earns enough for both. She tells him of Claude, 16, almost a Christ to her; Henry mocks, but agrees to meet him.",
+                "Instead he hears Dubois, a Black leader, and wishes him a spark of John Brown, who fought slavery. Next morning Claude foretells a harrowing year and a voyage, and tells Henry to throw off self-doubt and solve his own problems. Elated, he forgets his customers, loses his briefcase, and sets off to eat where Mona works."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The one lunch",
+                  "text": "Henry eats once where Mona works; the sight of her waiting on tables keeps him away"
+                },
+                {
+                  "name": "The man who never buys",
+                  "text": "One type of customer admires the books all day, only to pass the time"
+                },
+                {
+                  "name": "The dream",
+                  "text": "Henry roams the world with Claude, at peace, with nothing to prove to anyone"
+                },
+                {
+                  "name": "The lecture",
+                  "text": "Dubois speaks coolly of Africa's past; Henry hears a scream against the white man in his own mind"
+                },
+                {
+                  "name": "The missed heartbeat",
+                  "text": "Claude smiles, and Henry feels that his heart has stopped for a moment"
+                },
+                {
+                  "name": "The blind harper",
+                  "text": "He sees very well, says the barman, and owns the building with the two men who quarrel"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Claude",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "The sales manager",
+                  "tag": "New"
+                },
+                {
+                  "name": "The law student",
+                  "tag": "New"
+                },
+                {
+                  "name": "Dubois",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mimi Aguglia",
+                  "tag": "New"
+                },
+                {
+                  "name": "The barman",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Claude"
+              ],
+              "scenes": [
+                {
+                  "text": "Disgusted with their haphazard life, Henry says that he will take a job. Mona says that he undermines all she has done. {That very day} she becomes a waitress at [The Iron Cauldron].",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Day after day} Henry sells encyclopaedias in [towns such as Hoboken]. He starts well, but stays to hear odd men's life stories, so his orders fall. The sales manager cannot understand it.",
+                  "with": [
+                    "The sales manager",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One night} at [home] Mona tells of Claude, 16, almost a Christ to her. Henry mocks, until he hears that Claude claims to know him. He agrees to meet him, and dreams of him.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ],
+                  "off": [
+                    "Claude"
+                  ]
+                },
+                {
+                  "text": "{The next evening}, selling to a law student in [Newark or some such place], Henry lets Claude wait. He goes with the student's family to hear Dubois, a Black leader whom he admires.",
+                  "with": [
+                    "Henry",
+                    "The law student",
+                    "Dubois"
+                  ]
+                },
+                {
+                  "text": "{The next morning} Claude finds him in [a coffee shop]. He foretells a harrowing year, then a voyage, and tells Henry to throw off self-doubt. Henry walks away as if on clouds.",
+                  "with": [
+                    "Claude",
+                    "Henry"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That afternoon}, all thought of customers gone, Henry sees Mimi Aguglia in a tragedy at [a theatre]. He knows no Italian, but her voice stills his thoughts. The audience panics.",
+                  "with": [
+                    "Henry",
+                    "Mimi Aguglia"
+                  ]
+                },
+                {
+                  "text": "{After the play} he hides in [a bar]. Two men quarrel; a harper, seemingly blind, begs for drinks. The barman says that it is all an act, and pours out his own life.",
+                  "with": [
+                    "Henry",
+                    "The barman"
+                  ]
+                },
+                {
+                  "text": "{As workers go home}, Henry falls asleep on [the subway] and wakes at Coney Island, his briefcase and wallet gone. Hungry, in excellent spirits, he sets off to eat where Mona works.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Claude",
+                  "text": "A boy of 16, says Mona. He claims to know Henry from his dreams, and to believe in him, but says that nobody can help him."
+                },
+                {
+                  "title": "Dubois",
+                  "text": "Black leader whom Henry admires. He speaks of injustice, yet stays cool; Henry sets him beside John Brown, all passion and blind faith."
+                },
+                {
+                  "title": "Know thyself",
+                  "text": "The language that sets Henry alight: Claude's, that of an old friend and of an evangelist, and of certain books. To him, reason is gibberish."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "Henry is disgusted with their haphazard life, so he decides to take a job. Mona says that he undermines everything she has done, and that same day becomes a waitress at The Iron Cauldron. Henry wants no office routine, so he sells loose-leaf encyclopaedias. He starts well. But he stays half the night with any odd man who tells him his life, so his orders fall. The job is a pretence, he knows: Mona earns more than enough, and admirers give her presents.",
+                "One night she tells him of Claude, a boy of 16 who, she says, speaks many languages, heals and has raised the dead. Henry laughs. But Claude, she adds, knows all about him. Sobered, he agrees to meet him, and that night dreams of him: a dream of peace, with nothing to prove.",
+                "The next evening he is with a customer, a Black law student, when he learns that Dubois is to speak. The student's sister is going too, and that settles it: Claude can wait. Henry goes with the family. Dubois speaks coolly of Africa's past. In his mind Henry hears a cry against the white man. Dubois would scorn it, he thinks, yet has it in his heart.",
+                "In the morning Claude finds him at breakfast. He says that he was a foundling, that he knows Henry from his dreams, and that a harrowing year and a voyage await him. When Claude smiles, Henry feels his heart stop. He walks away on clouds, sees a tragedy in Italian, and drinks a beer in a bar where three men, says the barman, put on an act. On the subway he sleeps as far as Coney Island. His briefcase and wallet are gone, but he is in excellent spirits, and sets off to eat where Mona works."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Takes a job, disgusted with their haphazard life, though it is only a pretence; hears Dubois and Claude"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Becomes a waitress; earns enough for two; has Navajo jewellery from Claude, who is unique, she insists"
+                },
+                {
+                  "name": "The sales manager",
+                  "text": "Praises Henry, hints at a post out West, and cannot see why his orders fall"
+                },
+                {
+                  "name": "The kind physician",
+                  "text": "Jewish doctor who buys a set, keeps Henry to dinner and names friends who buy too"
+                },
+                {
+                  "name": "Claude",
+                  "text": "Boy of 16, by Mona's account; says that he has the gift of divination, and foretells Henry's future"
+                },
+                {
+                  "name": "The law student",
+                  "text": "Black docker, out of work, who pays for his own law studies; asks to sign his order"
+                },
+                {
+                  "name": "His mother and sister",
+                  "text": "Ask Henry to dinner and to the lecture; the sister offers to find buyers"
+                },
+                {
+                  "name": "Dubois",
+                  "text": "Black leader and scholar who speaks at the town hall"
+                },
+                {
+                  "name": "Hubert Harrison",
+                  "text": "Remembered: Black speaker of Madison Square, calm before every heckler, once Henry's idol"
+                },
+                {
+                  "name": "John Brown",
+                  "text": "Only thought of: enemy of slavery, whose passion Henry misses in Dubois"
+                },
+                {
+                  "name": "Rabindranath Tagore",
+                  "text": "Only named: Henry heard him years ago; Dubois reminds him of Tagore"
+                },
+                {
+                  "name": "Roy Hamilton",
+                  "text": "Remembered: old friend without learning, whose talk had, to Henry, an angel's authority"
+                },
+                {
+                  "name": "Benjamin Fay Mills",
+                  "text": "Remembered: evangelist who, to Henry, left Christianity in order to be a Christ"
+                },
+                {
+                  "name": "Jacob Boehme",
+                  "text": "Only named: wrote, to Henry, in a language that came straight from God"
+                },
+                {
+                  "name": "Mimi Aguglia",
+                  "text": "Italian actress whose voice and mad laugh throw a theatre into panic"
+                },
+                {
+                  "name": "The postcard seller",
+                  "text": "Offers Henry indecent cards; runs away when Henry's laughter draws a crowd"
+                },
+                {
+                  "name": "The two quarrellers",
+                  "text": "Argue about God and Darwin; one says that he is a Mason; they empty the harper's pockets"
+                },
+                {
+                  "name": "The harper",
+                  "text": "Pretends to be blind; the barman calls him Blind Ben, once a boxer"
+                },
+                {
+                  "name": "The barman",
+                  "text": "Once six months in prison; two marriages failed; longs for peace and quiet in the mountains"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The book racket",
+                  "text": "Henry's name for selling books: once in it, a man sees only prospects, and wants a fight for each sale"
+                },
+                {
+                  "name": "Pushovers",
+                  "text": "Buyers who give in at once; a good salesman, says Henry, does not enjoy their money"
+                },
+                {
+                  "name": "The Mongols",
+                  "text": "To Henry a secret clan known by its eyes, more a symbol than a matter of ancestry"
+                },
+                {
+                  "name": "The quick and the dead",
+                  "text": "Claude's two classes: those who cultivate the spirit, and all the others"
+                },
+                {
+                  "name": "Know thyself",
+                  "text": "The two words that sum up the one language that always sets Henry alight"
+                },
+                {
+                  "name": "The rambla",
+                  "text": "What Times Square is to Henry when he drifts there with no goal: a foreign street, a bazaar of the damned"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; late on the day of the breakfast with Claude, on the subway back from Coney Island, New York."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone. He is off to eat at The Iron Cauldron, in the Village, where Mona, his wife, is a waitress."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to keep his time free, and to seem to earn a living. Mona thinks it fatal for them ever to be apart."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Elated by Claude's words, Henry forgot his customers for a day. He slept on the train, and lost his briefcase and wallet."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The hard year",
+                  "text": "Will the harrowing year that Claude foretells come?"
+                },
+                {
+                  "name": "The true role",
+                  "text": "What is the role that Henry, says Claude, must not shun?"
+                },
+                {
+                  "name": "The warning",
+                  "text": "Will Henry regret his job, as Mona warns, because it keeps them apart?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch16",
