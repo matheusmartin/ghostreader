@@ -4418,7 +4418,288 @@
           "id": "ch16",
           "number": "16",
           "title": "Chapter 16",
-          "length": 9329
+          "length": 9329,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why does Maude quarrel with Henry on the outing, and who makes peace?",
+                  "a": "He presses her for sex near their child. She pushes him away and says that he poisoned her and treats her like an animal. Their child makes peace."
+                },
+                {
+                  "q": "What does the letter from Knut Hamsun ask, and what does it do to Henry?",
+                  "a": "It asks him to help sell the author's books in America. The others laugh at his hero worship, and he turns savage and bitter."
+                },
+                {
+                  "q": "From Chapter 14: How does Kronski become Henry's patient, and what does Henry conclude about healing?",
+                  "a": "Some ten years later Kronski wants to be an analyst, so he pays Henry to analyse him. Henry concludes that whoever forgets himself becomes a healer."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "While Mona enters the theatre, Henry quarrels with Maude, his wife, on an outing. That night he has sex with her and Elsie, the landlord's daughter, and goes on when Elsie begs him to stop.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Days before the divorce Maude says that she loves Henry, and he does not know what to tell Mona."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Rebecca"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Maude"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Arthur Raymond"
+                },
+                {
+                  "name": "Knut Hamsun",
+                  "tag": "New"
+                },
+                {
+                  "name": "The child"
+                },
+                {
+                  "name": "Elsie"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Maude"
+              ],
+              "scenes": [
+                {
+                  "text": "{While the divorce is pending}, the company moves Henry's office to [an old loft] and leaves him one assistant. He no longer cares about the job, and roller-skates with the messengers.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{In the evenings}, at [Arthur's apartment], Mona rehearses a part. Arthur and Rebecca, his wife, are dismayed. When Henry tries to write, Arthur keeps him from it.",
+                  "with": [
+                    "Rebecca",
+                    "Arthur Raymond",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One day} a letter comes from Knut Hamsun, Henry's idol. It asks him to help sell the author's books. The others laugh, and Henry turns bitter.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Knut Hamsun"
+                  ]
+                },
+                {
+                  "text": "{On the outing}, in [a field near Mineola], Henry presses Maude for sex near their child. She pushes him away, says that he poisoned her and treats her like an animal. Mocked, she weeps.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "The child"
+                  ]
+                },
+                {
+                  "text": "{Over lunch} the child asks Henry to kiss her mother, and he comforts Maude. She asks him for respect, and says that her lawyer has proposed to her.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "The child"
+                  ]
+                },
+                {
+                  "text": "{That night}, during a storm, Henry stays at [his old home], where he and Maude sleep together. She hates nobody, she says, but must now share him with Mona.",
+                  "key": true,
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{Later}, in [the kitchen], Maude brings in Elsie, the landlord's daughter. All three drink and have sex. Elsie cries out that it hurts and begs Henry to stop. He holds her and goes on.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "Elsie"
+                  ]
+                },
+                {
+                  "text": "{Late at night}, in [Maude's bed], Maude whispers that she loves Henry, who does not answer. While she sleeps, he and Elsie have sex again, and Elsie asks to meet him alone.",
+                  "with": [
+                    "Henry",
+                    "Maude",
+                    "Elsie"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Work, stage and writing",
+                  "text": "Banished to a loft, Henry no longer cares. Mona, now supposedly English, gets into the theatre, to the household's envy. Arthur Raymond, his host, keeps Henry from writing."
+                },
+                {
+                  "title": "The letter and the outing",
+                  "text": "A letter from Knut Hamsun, his idol, leaves Henry bitter. He presses Maude, his wife, for sex near their child; she says he treats her like an animal."
+                },
+                {
+                  "title": "The night at Maude's",
+                  "text": "Elsie, the landlord's daughter, joins them for sex. She begs Henry to stop; he goes on. Maude says she loves him; he does not answer. What can he tell Mona?"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "While the divorce is pending, the telegraph company moves Henry's office to an old loft and leaves him one assistant. He lets the work go and skates with the messengers. Mona gets into a little theatre under a new name, with a new English past, and later into the Guild, a theatre company. Arthur Raymond and Rebecca, his wife, doubt her, but soon the household is envious. With Mona away in the evenings, Henry eats out and begins to drink. When he tries to write, Arthur talks about other writers.",
+                "A letter comes from Knut Hamsun, Henry's idol: could Henry help to sell his books? The others laugh. Henry thinks that Hamsun signed it unread, but he turns bitter, and the coming trial makes it worse.",
+                "On the outing Henry presses Maude for sex in a field, although she fears that their daughter will see. She pushes him away and says that he never loved her, treated her like an animal and poisoned her. He mocks her, and she weeps. The child asks him to kiss her mother, and he comforts Maude. She wants respect, and says that her lawyer has proposed.",
+                "Henry takes them home in a storm and stays. He and Maude sleep together; both are to blame, he says, that it was never like this before. She fetches Elsie, the landlord's daughter, and tells her to dance with him. Elsie is unsure what her part is, and whether Maude is sincere. All three drink and have sex. Elsie cries that it hurts and begs Henry to stop. He insults her, holds her tightly and goes on. Later he nearly panics about what to tell Mona, but Elsie coaxes him not to telephone yet. In bed Maude says that she loves him, and he makes no answer. While she sleeps, he and Elsie have sex again, and Elsie asks him to meet her alone."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; has lost interest in his job; cannot write; goes on when Elsie, during sex, begs him to stop"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; now an actress with a new name and an English past; often out at rehearsals"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Old friend and host; keeps Henry from writing by talking about writers"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur's wife; nearly laughs at Mona's news of the theatre"
+                },
+                {
+                  "name": "Henry's assistant",
+                  "text": "Once a boxer; all that is left of his staff; asks whether he has trouble at home"
+                },
+                {
+                  "name": "Knut Hamsun",
+                  "text": "Norwegian author, Henry's idol; asks for help to sell his books (by letter only)"
+                },
+                {
+                  "name": "Hamsun's secretary",
+                  "text": "Wrote the letter; on her own idea, Henry thinks (spoken of only)"
+                },
+                {
+                  "name": "Mr Boyle",
+                  "text": "Another New Yorker who wrote to Hamsun, who has lost his address (spoken of only)"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife until the divorce; reproaches him on the outing; that night says that she loves him"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "Comes on the outing; asks her father to kiss her mother and make the tears go away"
+                },
+                {
+                  "name": "Maude's lawyer",
+                  "text": "Handles the divorce; has proposed to Maude, she says; Henry loathes him (spoken of only)"
+                },
+                {
+                  "name": "Melanie",
+                  "text": "Lives with Maude; afraid of the lightning; has a job now; must not learn of the night"
+                },
+                {
+                  "name": "Elsie",
+                  "text": "Landlord's daughter; has sex with Henry and Maude; begs him to stop; he goes on; later asks to meet him"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The evil dream",
+                  "text": "Henry's view of the city from the train: a dream from which nobody can wake"
+                },
+                {
+                  "name": "The animal and the divine",
+                  "text": "What Henry says are married in sex; Maude does not understand him, he thinks"
+                },
+                {
+                  "name": "The Guild",
+                  "text": "The theatre company that Mona joins after her start in a little theatre"
+                },
+                {
+                  "name": "Hero worship",
+                  "text": "What the others laugh at in Henry, when his idol's letter turns out to be about sales"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Late in the night after the outing, in Maude's bed at Henry's old home. The divorce trial is still to come."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; Maude, his wife, asleep; and Elsie, the landlord's daughter from upstairs. Mona, the woman he lives with, has not been told."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Maude wants Henry to respect her, and says that she loves him. Elsie wants to meet him alone. Mona wants to be an actress."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry had sex with Maude and Elsie, and went on when Elsie begged him to stop. Maude said she loves him; he gave no answer."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Maude and the divorce",
+                  "text": "What will become of Maude and Henry, now that the trial is so near?"
+                },
+                {
+                  "name": "Mona and the night",
+                  "text": "What will Henry tell Mona about his night away?"
+                },
+                {
+                  "name": "Mona on the stage",
+                  "text": "Will Mona become the actress she pretends to be?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch17",
