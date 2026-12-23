@@ -5434,7 +5434,305 @@
           "id": "ch17",
           "number": "17",
           "title": "Chapter 17",
-          "length": 8220
+          "length": 8220,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Alone at night Henry reads Spengler; he foretells ruin and renewal; years later, to write, he reopens a wound."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "The Decline of the West",
+                  "text": "Alone at night Henry reads Spengler as a poem, not a philosophy. He never gave up the questioning faculty, which Spengler owes to Nietzsche: it makes one think for oneself."
+                },
+                {
+                  "title": "Beyond history",
+                  "text": "Spengler makes past and future live in the present. Nietzsche, Dostoievsky and Faure also sustain Henry. Beyond history, he writes, man's one aim: open the eyes of the soul."
+                },
+                {
+                  "title": "The wound",
+                  "text": "Years later Henry says that he vowed to write this book because he felt wounded. He reopened the healed wound: only suffering shows, he says, that suffering is unnecessary."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry become a writer in his life with Mona?",
+              "groups": [
+                {
+                  "items": [
+                    "One article sold; the couple head South",
+                    "The South fails them; they go home",
+                    "Henry sells books; Claude foretells his future",
+                    "Mona has Anastasia; Henry doubts Mona's stories"
+                  ]
+                }
+              ],
+              "key": "Years later, to write this book, he reopened his wound"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Maxie Schnadig"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Russian physician",
+                  "tag": "New"
+                },
+                {
+                  "name": "Osiecki"
+                },
+                {
+                  "name": "Unknown sage",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Every evening after dinner} Henry, alone in [the furnished room], reads Spengler's The Decline of the West. To him it is a world-poem, and a momentous event in his life.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Now and then} a line drives him out into the street, or he orders a big meal at [Joe's restaurant]. How, he wonders, can a mere Brooklyn boy take all this in?",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Years before}, as Henry recalls, he studied sociology with Maxie Schnadig and Maxie's cousin, a Russian physician who praised Russia's daring thinkers. It was too much for Maxie, so the group broke up.",
+                  "with": [
+                    "Henry",
+                    "Maxie Schnadig",
+                    "Russian physician"
+                  ]
+                },
+                {
+                  "text": "{On a night walk}, probably at [Joe's], Henry meets Osiecki again. He is as odd as ever, but almost the only person who can talk of Spengler, in a code of their own.",
+                  "with": [
+                    "Henry",
+                    "Osiecki"
+                  ]
+                },
+                {
+                  "text": "{Soon} Mona picks up phrases from Henry's monologues and reads a page or two. That pleases him, but he likes to mystify his listener, and his contradictions infuriate her.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On lonely nights} in [the stuffy room], Henry can reconcile himself with the world, evil and ugliness too, but only in thought. The peace comes and goes: a funny thought can end it.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Almost 25 years later}, writing in [his room], Henry has a photograph of a sage. To him, the sage faces life unafraid and knows man's one aim: to open the eyes of the soul.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Unknown sage"
+                  ]
+                },
+                {
+                  "text": "{In days to come, undated}, Henry foretells, he will be crushed, but one day see a pattern in his life and be one with his creation. [Abroad], he will be named the Happy Rock.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Alone in the evenings, Henry reads Spengler, a thinker and poet: nothing so inspires one trying to write",
+                "He can share it with almost no one but Osiecki; Mona returns phrases, and his contradictions infuriate her",
+                "In thought he makes peace with the world, but the peace comes and goes",
+                "Years later he looks beyond Spengler's history, to a sage who, to him, faces life unafraid",
+                "He foretells ruin, then a pattern in his life; years later, to write, he reopened his wound"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "Lonely evenings have begun. After dinner Henry reads The Decline of the West in his room, slowly, as a poem. At times a line drives him into the street. He hated study and rejected all systems, so he is puzzled that he can follow Spengler; he sees that he has forgotten nothing. He remembers the deep books that he asked for as a youth, and did not understand, his friends' great questions, and a decline that they felt but did not name.",
+                "He also remembers a study group with Maxie Schnadig and Maxie's cousin, a Russian physician, who found America a kindergarten beside the Russian thinkers, and who missed, Henry thinks, even the horrors of the pogrom. It lasted a few months. Now almost only Osiecki, met again, can talk of Spengler. Mona picks up phrases; Henry teaches her, then contradicts himself, to her fury.",
+                "Almost 25 years later Henry, writing, still copies out passages, among them that history sacrifices truth and justice to might and race; he does not object. But Spengler stops at history. A photograph of an unknown Chinese sage shows him, as he sees it, a man who looks at life without fear, while others see a dragon. Back in the furnished room, he recalls, he could reconcile himself with the world in thought, until a funny idea brought him to earth. He calls it his misfortune that he was born neither in the time of Jesus nor in 19th-century Russia.",
+                "He thanks Spengler, who shatters rigid thought and makes past and future live in the present: one of four authors, with Nietzsche, Dostoievsky and Elie Faure, who came when he needed them. In days to come, he foretells, with no date, he will be crushed and keep only what they gave him. One day he will see a pattern in his life, and be one with his creation. Abroad, a young man will call him the Happy Rock. His life, he will say, was one long, rosy crucifixion. As the writer, he says that he once vowed to write this book because he felt wounded. The wound had healed, so he opened it again. To suffer on purpose, in order to understand suffering and end it, is not like suffering in ignorance. Suffering is unnecessary, he ends, but one learns that only by suffering, and is free at last."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Reads Spengler in lonely evenings; as the writer, looks back almost 25 years later and foretells what is to come"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Picks up phrases from Henry's talk, reads a page or two, and is infuriated by his contradictions"
+                },
+                {
+                  "name": "Osiecki",
+                  "text": "Architect met again on a night walk; takes in Spengler as easily as music"
+                },
+                {
+                  "name": "Maxie Schnadig",
+                  "text": "Remembered: friend who dressed a shop window; Ward's sociology was too much for him"
+                },
+                {
+                  "name": "Russian physician",
+                  "text": "Remembered: Maxie's cousin, who proposed the study group and praised the Russian thinkers"
+                },
+                {
+                  "name": "Unknown sage",
+                  "text": "Chinese man in a photograph beside Henry as he writes; to Henry, all spirit"
+                },
+                {
+                  "name": "The young man",
+                  "text": "Only foretold: will call Henry the Happy Rock, in a foreign land"
+                },
+                {
+                  "name": "Oswald Spengler",
+                  "text": "Author of The Decline of the West; the pattern-maker, to Henry"
+                },
+                {
+                  "name": "Nietzsche",
+                  "text": "Gave Spengler the questioning faculty; Henry's first great love, the iconoclast"
+                },
+                {
+                  "name": "Dostoievsky",
+                  "text": "One of Henry's four authors; free, by his own words, in his yearning for Russia"
+                },
+                {
+                  "name": "Elie Faure",
+                  "text": "The magician among Henry's four authors"
+                },
+                {
+                  "name": "Goethe",
+                  "text": "Gave Spengler his method, as Spengler's preface says"
+                },
+                {
+                  "name": "Jesus and Tolstoy",
+                  "text": "In Spengler's pages: the one proclaims a new world, the other makes Christianity a social revolution"
+                },
+                {
+                  "name": "Belinsky and Fedorov",
+                  "text": "Russians: the person matters more than the world; each person is answerable for all"
+                },
+                {
+                  "name": "Hermann Hesse",
+                  "text": "Writer of Siddhartha, whose two Buddhas are opposites and do not destroy one another"
+                },
+                {
+                  "name": "The Buddha",
+                  "text": "Had one aim all his life: to end human suffering"
+                },
+                {
+                  "name": "Lester F. Ward and Herbert Spencer",
+                  "text": "Writers on sociology whom Henry read; Spencer's mind, he says, holds only problems"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "A world-poem",
+                  "text": "What Spengler's book is to Henry, rather than a philosophy of history"
+                },
+                {
+                  "name": "The perfect life",
+                  "text": "What the Russian thinkers want, says the physician, rather than a rich cultural life"
+                },
+                {
+                  "name": "The juggler",
+                  "text": "Henry, who balances Spengler's heavy book and the Tao Teh Ching, light as a feather"
+                },
+                {
+                  "name": "The intellectual nomad",
+                  "text": "Spengler's man of the giant cities: rootless, sceptical, homesick only for the city"
+                },
+                {
+                  "name": "The dragon of life",
+                  "text": "What people see who dare not look at life; real only in superstition"
+                },
+                {
+                  "name": "The Happy Rock",
+                  "text": "The name that a young man, Henry foretells, will give him, and that he will give as his own"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given. The story stops in the furnished room in Brooklyn; the book ends almost 25 years later, as Henry writes."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, the writer, with a photograph of an unknown Chinese sage. Mona, his wife, last appears as a listener to his talk of Spengler."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry, the writer, wants to look beyond history, and to keep his vow to write this book. What Mona wants is not told."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Almost 25 years later, Henry says that he vowed to write this book because he felt wounded; the wound healed, so he reopened it."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's family",
+                  "text": "Is Mona's mother dead, as she says, and why does she hide her family?"
+                },
+                {
+                  "name": "The only friend",
+                  "text": "Where does Henry come in, now that Mona has Anastasia, her new friend?"
+                },
+                {
+                  "name": "The wound",
+                  "text": "What wounded Henry so deeply that he vowed to write this book?"
+                }
+              ]
+            }
+          ]
         }
       ]
     }
