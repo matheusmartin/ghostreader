@@ -7661,7 +7661,551 @@
           "id": "ch16",
           "number": "16",
           "title": "Chapter 16",
-          "length": 5580
+          "length": 5580,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Val's novel grows, and Pop, Mona's rich admirer, pays for it. But Val dares not use the strange life of the poor streets near his home, and his own thoughts stay buried.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val still copies the writers he loves, but wants to turn on them once the novel is written."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Donato",
+                  "tag": "New"
+                },
+                {
+                  "name": "The Customs inspector"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Patrick Garstin",
+                  "tag": "New"
+                },
+                {
+                  "name": "Pop"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Pop"
+              ],
+              "scenes": [
+                {
+                  "text": "{After Thanksgiving}, [at home], Val is well into the novel. He has no clear idea where it leads, but Pop is pleased and the money comes. No old crony has found them.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On regular visits} Val sees black people, all, to him, easy-going, musical and untouched by the sickness around them. The Customs inspector, a fine pianist, is fond of Val, who is wary of his advances.",
+                  "with": [
+                    "Val",
+                    "The Customs inspector"
+                  ]
+                },
+                {
+                  "text": "{On his walks} he crosses into [the poor quarter], like the world of his childhood. Two from his old job live there: Patrick Garstin, an Egyptologist, and Donato, who cut off his father's arm.",
+                  "with": [
+                    "Val",
+                    "Patrick Garstin",
+                    "Donato"
+                  ]
+                },
+                {
+                  "text": "{Minutes after a talk} with some labourer, it goes on in Val's head and grows. Back at [his desk], he cannot pick up the thread of the novel.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "At times a broken marble head in a backyard seems to speak to Val, and smiles at his touch. {An hour later} it greets him from [an empty shop], and he is terrified.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On some nights} strange characters come out and perform in his head. He feels that the writer's life is the only one, and that he has a world of his own.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{While he copies the masters}, his instincts rise in revolt. The novel he must write, for honour's sake. After that he wants vengeance on culture and on all his idols.",
+                  "key": true,
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{Each time he sits down} to write a page for Pop, his only reader, Val dresses it up. If only Pop, he thinks, could see him at work.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "Pop"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The streets and the novel",
+              "columns": [
+                "Beyond the line",
+                "In the novel"
+              ],
+              "rows": [
+                [
+                  "Strange people at every step",
+                  "No such characters so far"
+                ],
+                [
+                  "A man who lives and eats with a dog",
+                  "Dogs that talk, to mock characters"
+                ],
+                [
+                  "Odd houses, and junk of all kinds",
+                  "No dirt: kept like a boudoir"
+                ],
+                [
+                  "Worn out, like the world of his childhood",
+                  "Polished until every page gleams"
+                ],
+                [
+                  "All of it excites him",
+                  "He is still timid"
+                ]
+              ],
+              "key": "He dares put none of it into the novel"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "What goes into the novel",
+              "centre": "Val's novel for Pop",
+              "branches": [
+                {
+                  "title": "Dogs and cats",
+                  "note": "Pop seems to like them",
+                  "leaves": [
+                    "Mock unruly characters",
+                    "Mock ideas he hates",
+                    "Val fears dogs, loathes cats"
+                  ],
+                  "key": true
+                },
+                {
+                  "title": "Odd images",
+                  "note": "They intrigue Pop",
+                  "leaves": [
+                    "Stolen from almanacs",
+                    "Born of dreams"
+                  ]
+                },
+                {
+                  "title": "The hero",
+                  "note": "Also the narrator",
+                  "leaves": [
+                    "A little like Val",
+                    "Keeps the story turning"
+                  ]
+                },
+                {
+                  "title": "Borrowed learning",
+                  "note": "He hunts for hours",
+                  "leaves": [
+                    "Phrases: Pater, Henry James",
+                    "History: Rome, Wall Street",
+                    "Paris and its sewers"
+                  ]
+                },
+                {
+                  "title": "The finish",
+                  "note": "Mud, but it must shine",
+                  "leaves": [
+                    "An idiot who talks learnedly",
+                    "Lines from mad Caesars"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What the walks do",
+              "start": "Val walks to relax, or to find ideas",
+              "groups": [
+                {
+                  "label": "To the novel",
+                  "items": [
+                    "A stranger's talk goes on inside him",
+                    "He cannot pick up the thread",
+                    "Broken statues speak to him too"
+                  ]
+                },
+                {
+                  "label": "To his eye",
+                  "items": [
+                    "Chance objects look like paintings",
+                    "He hunts all night for the painting",
+                    "Gestures stay when words are gone"
+                  ]
+                }
+              ],
+              "key": "The walks train his eye, but derail the novel"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two ways to find words",
+              "columns": [
+                "Forcing them",
+                "Waiting for them"
+              ],
+              "negative": 0,
+              "rows": [
+                [
+                  "Think in front of the blank page",
+                  "Do not think: let it come"
+                ],
+                [
+                  "Make the words do your bidding",
+                  "Let the Voice within speak"
+                ],
+                [
+                  "Here the difficulty began",
+                  "The Voice was with everyone, before Homer"
+                ],
+                [
+                  "Fan them, stir them",
+                  "Be patient, like a bird of prey"
+                ]
+              ],
+              "key": "Be as still as a mirror, whose surface can yield fury"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "What silences his own voice?",
+              "start": "Val's own thoughts lie buried",
+              "options": [
+                {
+                  "title": "The masters",
+                  "text": "He hoards their words, which bar his way"
+                },
+                {
+                  "title": "A lack of courage",
+                  "text": "He dares not dig up his own",
+                  "key": true
+                },
+                {
+                  "title": "Not ready yet?",
+                  "text": "Perhaps he is a worm in its cocoon"
+                },
+                {
+                  "title": "Fear of finding it?",
+                  "text": "He might never know peace again"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Is it worth writing?",
+              "start": "What can a mere writer create?",
+              "groups": [
+                {
+                  "label": "Nothing",
+                  "items": [
+                    "He only rearranges what is there",
+                    "Books change nothing; problems remain",
+                    "He is beaten before he starts"
+                  ]
+                },
+                {
+                  "label": "And yet",
+                  "items": [
+                    "On good nights his characters perform",
+                    "He has a world of his own",
+                    "One day others may answer him"
+                  ]
+                }
+              ],
+              "key": "A grand life all the same"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The revolt",
+              "start": "Val slavishly copies the masters",
+              "groups": [
+                {
+                  "label": "What he wants",
+                  "items": [
+                    "His instincts rise in revolt",
+                    "First the novel, for honour's sake",
+                    "After it, vengeance on culture",
+                    "Their own powers will serve to curse"
+                  ]
+                },
+                {
+                  "label": "What he asks",
+                  "items": [
+                    "Were his idols not derelicts too?",
+                    "Do great works make life harder?",
+                    "Is art useless if life cannot change?"
+                  ]
+                }
+              ],
+              "key": "Only one yet to find his way may ask"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Val and his ideas",
+              "columns": [
+                "What he does",
+                "What he refuses"
+              ],
+              "negative": 1,
+              "rows": [
+                [
+                  "Enjoys them, like flowers in a garden",
+                  "Exploit them"
+                ],
+                [
+                  "Greets them each day with a smile",
+                  "Send them out to earn"
+                ],
+                [
+                  "The look or scent of one is enough",
+                  "Study them, or give them names"
+                ],
+                [
+                  "Sees the poet in everything",
+                  "Distil thought into a pure poem"
+                ]
+              ],
+              "key": "Neither poet nor drudge, he is out of step"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two readers",
+              "columns": [
+                "Pop",
+                "The ideal reader"
+              ],
+              "rows": [
+                [
+                  "The only one Val has",
+                  "One to whom he can speak freely"
+                ],
+                [
+                  "Indulgent",
+                  "An intimate, and a rascal"
+                ],
+                [
+                  "Val dresses each page up for him",
+                  "Only what the two of them value counts"
+                ],
+                [
+                  "Takes a young woman for the author",
+                  "No other than Val's own self"
+                ]
+              ],
+              "key": "To write for everyone is to sign your death warrant"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Streets and novel",
+                  "text": "Pop pays, so Val does not mind where the novel leads. The poor quarter nearby is full of strange people, but he dares not use them: the novel stays polished."
+                },
+                {
+                  "title": "The buried voice",
+                  "text": "His walks derail him, and he hoards the masters' words. Words come to one who waits; the trouble began when men forced them. He dares not dig up his own."
+                },
+                {
+                  "title": "A grand life",
+                  "text": "A writer creates nothing and books change nothing, thinks Val, yet it is a grand life. After the novel he wants vengeance on culture. His ideal reader is himself."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Pop",
+                  "text": "Mona's rich admirer, who pays for the novel and takes her for its author. Its odd images intrigue him, and he seems to like the animals best."
+                },
+                {
+                  "title": "Donato",
+                  "text": "A Sicilian boy, also from Val's years as employment manager. He cut off his father's arm with an axe, and at 17 dreamed of a job in the Vatican.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Patrick Garstin",
+                  "text": "An Egyptologist from Val's years as employment manager, now in the poor quarter. He has come to look more like a gold-digger.",
+                  "tag": "New"
+                },
+                {
+                  "title": "The Customs inspector",
+                  "text": "Sid Essen's tenant, with the erotic books, last seen in Chapter 15. A wonderful pianist, he has grown very fond of Val."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Pop is pleased and the money comes, so Val need not know where the novel leads",
+                "The poor quarter nearby is full of strange people, but he is too timid to use them",
+                "His walks derail the novel, because the talk of strangers goes on in his head",
+                "Words come to one who waits, but his own thoughts stay buried, for lack of courage",
+                "A writer changes nothing, yet it is a grand life: first the novel, after it vengeance on culture"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The chapter opens with a question of Gogol's: why must writers always describe misery, and dig up characters in the far corners of the land? For Val such corners are next door. Thanksgiving is over. The novel goes on, Pop is pleased, and no old crony knows the address, so Val roams the streets in the cold wind. A few steps beyond his respectable district lies a poor quarter of junk, odd houses and odder people. One very small man lives in a dog's kennel.",
+                "None of it goes into the novel. Val is more in love with words, and spends hours on a phrase, a Japanese print or the sewers of Paris. He gives each page a shine. Pop wonders how a young woman comes by such images.",
+                "The walks do harm, since talks and even statues go on speaking to him. They also teach him to see chance objects as paintings, and to remember gestures. He learns that nobody can hide behind the third person, or prove who he is by saying \"I\" alone, and that one must not think before a blank page.",
+                "He recalls the letter about trees. He would like to send such a plea to the god of literature, to be freed of his obsession with the authors whose words block his way. Has someone cast a spell on him, or whispered that he will never do it? A writer, he thinks, must learn privation and live apart, until he falls into the stream of life.",
+                "Writers create nothing, yet he calls it a grand life. No rules or drill are needed. He dreams of laying culture waste after the novel, and grants that only one who has not yet found his way may hope for that. Writing is a war without end, whose generals sleep while the others fight. Against Paul Valéry, he finds the mark of the poet in everything. Readers who hunt for what pleases them kill genius, he says, so to write for them is to sign one's own death warrant. He ends with a short poem by Issa, about a sparrow and a horse, and dares anyone to state its value."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; walks, writes for Pop, and broods on what stops his own voice"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Mona's rich admirer; pays, and is Val's only reader; not seen"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; only named, as the author in Pop's eyes"
+                },
+                {
+                  "name": "The Customs inspector",
+                  "text": "Tenant of Sid Essen's; a pianist, fond of Val, who is wary of his advances"
+                },
+                {
+                  "name": "Patrick Garstin",
+                  "text": "Egyptologist from Val's years as employment manager; lives in the poor quarter"
+                },
+                {
+                  "name": "Donato",
+                  "text": "Sicilian boy, also from those years; took an axe to his father; wanted to know St Francis better"
+                },
+                {
+                  "name": "The man in the kennel",
+                  "text": "Very small; eats with his dog, and barks; pretends to speak only Bulgarian"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Visitor of Chapter 6; only named: he would hiss that Val will fail, not whisper it"
+                },
+                {
+                  "name": "Paul Valéry",
+                  "text": "Poet, only quoted; Val disagrees with him about poetry"
+                },
+                {
+                  "name": "Issa",
+                  "text": "Poet, only quoted, at the end of the chapter"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The Grenze",
+                  "text": "Val's word for the line between his respectable district and the poor quarter"
+                },
+                {
+                  "name": "The letter about trees",
+                  "text": "The stranger's letter of Chapter 11, now the kind of plea Val would send to the god of literature"
+                },
+                {
+                  "name": "The Voice",
+                  "text": "What was with every man before the great authors; it speaks to one who waits"
+                },
+                {
+                  "name": "Babel",
+                  "text": "The tower that words upon words build; also the bone in Val's jaws that he can neither chew nor grind"
+                },
+                {
+                  "name": "Still life",
+                  "text": "To Val, a chance group of objects in the street, such as playing cards beside a toy pistol"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Some time after Thanksgiving, in sharp, windy weather, at home and in the poor streets nearby. The chapter ends in thought, not in a scene."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone with his thoughts. Mona, his wife, is only named. Pop, her rich admirer and Val's only reader, is not there."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val must write the novel, for honour's sake. After it he wants vengeance on culture. He would like to be free of the masters' words."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val concludes that his ideal reader can only be himself, not Pop, and that to write for everyone is to sign one's own death warrant."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Val's own voice",
+                  "text": "Will he find the courage to dig up his own thoughts?"
+                },
+                {
+                  "name": "The novel",
+                  "text": "Where does it lead, and will Pop pay for Europe, as Mona says he promised?"
+                },
+                {
+                  "name": "The old cronies",
+                  "text": "How long will the address of Val and Mona stay unknown to them?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch17",
