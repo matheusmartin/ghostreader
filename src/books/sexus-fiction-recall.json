@@ -3230,7 +3230,307 @@
           "id": "ch12",
           "number": "12",
           "title": "Chapter 12",
-          "length": 8041
+          "length": 8041,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why did Sheridan leave home, and why can he not decide what to do now?",
+                  "a": "He loved Ella, his brother's wife, and left after his brother attacked him. She threatens to kill herself, but sharing her could change her feelings and cause talk."
+                },
+                {
+                  "q": "Why did Harcourt have Nina dismissed, in O'Rourke's account, and what will O'Rourke do?",
+                  "a": "Harcourt was jealous of his son, her sweetheart. O'Rourke will report that he was wrong about her, and will protect Henry too."
+                },
+                {
+                  "q": "From Chapter 10: How does Henry's new flood of inspiration differ from the first, near Lorimer Street?",
+                  "a": "The first left him helpless. Now he knows what is happening and has some control. He keeps a few words as clues and wants to create."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Told to work with Spivak, Henry hears of Sheridan's unhappy love. He visits Nina, an accused messenger, with O'Rourke, the company's detective, who will clear her and links Harcourt, her accuser, to Mona's dance hall.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "A case that almost cost Henry his job leads to Mona's dance hall, and to thoughts of O'Rourke's tolerance."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Clancy",
+                  "tag": "New"
+                },
+                {
+                  "name": "O'Rourke"
+                },
+                {
+                  "name": "The brother"
+                },
+                {
+                  "name": "Ella"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Nina",
+                  "tag": "New"
+                },
+                {
+                  "name": "Sheridan",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "O'Rourke"
+              ],
+              "scenes": [
+                {
+                  "text": "{That day}, in [Clancy's office], the general manager is disappointed in Henry. Henry must co-operate with Spivak, whom he calls a spy, now the go-between of Twilliger, the vice-president.",
+                  "with": [
+                    "Henry",
+                    "Clancy"
+                  ]
+                },
+                {
+                  "text": "{After the meeting}, in [a bar], Henry tells Sheridan, who drills the messenger boys, to be rough with them. Sheridan was beaten as a child and does not believe in punishment.",
+                  "with": [
+                    "Henry",
+                    "Sheridan"
+                  ]
+                },
+                {
+                  "text": "{Before New York}, Sheridan says, he and Ella, his brother's wife, became lovers on [a picnic]. His brother later attacked him with a razor, wept and offered to go. Sheridan left instead.",
+                  "with": [
+                    "Sheridan",
+                    "Ella",
+                    "The brother"
+                  ]
+                },
+                {
+                  "text": "{Now} Ella has run away, Sheridan says in [the bar], and threatens to kill herself if she does not hear from him. He cannot decide what to do, and Henry has no answer.",
+                  "with": [
+                    "Henry",
+                    "Sheridan"
+                  ]
+                },
+                {
+                  "text": "At [the office] Clancy, by telephone, calls Nina, a messenger, a prostitute: a client says that she tried to solicit him. {That evening} Henry, who doubts it, visits her with O'Rourke, the company's detective.",
+                  "with": [
+                    "Henry",
+                    "O'Rourke"
+                  ],
+                  "off": [
+                    "Clancy"
+                  ]
+                },
+                {
+                  "text": "{Later that evening}, in [her room], Nina says that John, the client's son, was her sweetheart, and that his father wanted to part them. O'Rourke shows that he knows her real name.",
+                  "with": [
+                    "Henry",
+                    "O'Rourke",
+                    "Nina"
+                  ]
+                },
+                {
+                  "text": "{After the visit}, near [a restaurant], O'Rourke links Harcourt, the client, to Mona's dance hall: a woman can hardly get a job there without sleeping with him, Monahan claims. Henry is furious.",
+                  "with": [
+                    "Henry",
+                    "O'Rourke"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That night}, in [bed], Henry thinks of O'Rourke. He knows nothing of the detective's private life, but he feels tenderness and understands what it means to be delicate.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Henry and Spivak",
+                  "text": "Clancy is disappointed in Henry, who must co-operate with Spivak. Spivak's coming, Henry feels, helped to end his old life."
+                },
+                {
+                  "title": "Harcourt",
+                  "text": "Jealous of his son, he had Nina dismissed, says O'Rourke. Monahan claims that women hardly get jobs at Mona's dance hall without sleeping with him."
+                },
+                {
+                  "title": "O'Rourke",
+                  "text": "He will clear Nina and protect Henry. He shows Henry what tolerance and respect for freedom are, but his own life is a sealed book."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Clancy, the general manager, is disappointed in Henry, who must co-operate with Spivak. In a bar Henry thinks that Spivak, who came when the work was in order, helped to end his old life. In the noisy main office he lost his voice three times, and he went on whispering to foil Spivak. A clock reminds him of his only poem, written because of Valeska, who is dead.",
+                "He calls in Sheridan, who drills the messengers. The boys laugh at Sheridan and one has bitten him, but he will not punish them. He tells Henry why he left home. He and Ella, his brother's wife, became lovers; his brother cut him with a razor, wept and offered to go. Now Ella has run away and threatens to kill herself. His brother would share her, but Sheridan fears that her feelings would change and people would talk. Henry has no answer.",
+                "At the office Clancy calls Nina Andrews a prostitute, because a client says that she tried to solicit him. Henry and O'Rourke visit her. She has a better job. She and Harcourt's son were sweethearts. His father tried to part them, so she left home and asked for work in the building where John was. In the street O'Rourke says that Harcourt had her dismissed because he is jealous of his son. O'Rourke guesses, but does not know, that Harcourt had made advances to Nina himself. He will clear her and cover up for Henry. Harcourt, he says, has many dance halls, and Monahan claims that a woman can hardly get a job at Mona's dance hall without sleeping with him. Henry is furious and wonders what Mona would say. In bed he thinks of O'Rourke, a tolerant man whose private life is a blank, and feels tenderness for him."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; is rebuked, listens to Sheridan, visits Nina and learns about Harcourt"
+                },
+                {
+                  "name": "Clancy",
+                  "text": "General manager; admires blind obedience, rebukes Henry and wants a report on Nina"
+                },
+                {
+                  "name": "Twilliger",
+                  "text": "Vice-president, a hard man; brought in Spivak and is a friend of Harcourt (spoken of only)"
+                },
+                {
+                  "name": "Spivak",
+                  "text": "Efficiency expert, whom Henry calls a spy; suspects that Henry only pretends to have lost his voice (in memory)"
+                },
+                {
+                  "name": "Sheridan",
+                  "text": "Colonel Sheridan, drillmaster of the messengers; tells Henry about Ella and his brother"
+                },
+                {
+                  "name": "Ella",
+                  "text": "Loved Sheridan while married to his brother; has run away and written from Texas (in Sheridan's story)"
+                },
+                {
+                  "name": "Sheridan's brother",
+                  "text": "Owner of a barber's shop; first jealous, now willing to share Ella (in Sheridan's story)"
+                },
+                {
+                  "name": "Hymie Laubscher",
+                  "text": "Switchboard operator; has noted the details of Nina's case"
+                },
+                {
+                  "name": "Nina Andrews",
+                  "text": "Messenger and violinist, really Marjorie Blair; is dismissed, but has a better job"
+                },
+                {
+                  "name": "John",
+                  "text": "Harcourt's son and Nina's sweetheart, from the same small town (spoken of only)"
+                },
+                {
+                  "name": "Harcourt",
+                  "text": "Client who says that Nina tried to solicit him; has many dance halls, says O'Rourke (spoken of only)"
+                },
+                {
+                  "name": "O'Rourke",
+                  "text": "The company's detective; will clear Nina, covers up for Henry and tells him about Harcourt"
+                },
+                {
+                  "name": "Monahan",
+                  "text": "Detective whose assignment is Mona's dance hall; likes Henry and wants to see him again (spoken of only)"
+                },
+                {
+                  "name": "The Greek",
+                  "text": "Runs the dance hall; an honest man, O'Rourke thinks (spoken of only)"
+                },
+                {
+                  "name": "Mona",
+                  "text": "The woman Henry lives with; works at the dance hall (thought of only)"
+                },
+                {
+                  "name": "Valeska",
+                  "text": "Sat opposite Henry in an office; he wrote his only poem because of her; now dead (in memory)"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Henry's helper; was Valeska's lover, as Henry has learned lately (thought of only)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The good soldier",
+                  "text": "Clancy's model: a man who takes orders and gives them, and obeys blindly. Henry is a poor one"
+                },
+                {
+                  "name": "The only poem",
+                  "text": "Henry's one poem, inspired by the clock on a tower and written because of Valeska"
+                },
+                {
+                  "name": "The brigade",
+                  "text": "The messengers whom Spivak has organised and Sheridan drills. The boys show no interest"
+                },
+                {
+                  "name": "The blind",
+                  "text": "A business that hides another one: Harcourt's insurance agency, in O'Rourke's account"
+                },
+                {
+                  "name": "The Law",
+                  "text": "What O'Rourke stands for, Henry thinks: not petty law, but a cosmic one, implacable, just and so merciful"
+                },
+                {
+                  "name": "Delicate",
+                  "text": "The word on which the chapter ends. Thinking of O'Rourke, Henry first understands what it means"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The night after a long working day in New York. Henry is in bed; the book does not say where."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, awake. Mona, the woman he lives with, is not mentioned. He has spent hours with O'Rourke, the company's detective."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to do something about Harcourt, Nina's accuser. Clancy, the general manager, wants him to obey. Sheridan, the drillmaster, wants to save Ella."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "O'Rourke linked Harcourt to the dance hall where Mona works, so Henry was furious. In bed he felt tenderness for O'Rourke."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona and Harcourt",
+                  "text": "What would Mona say if Henry mentioned Harcourt's name?"
+                },
+                {
+                  "name": "Monahan",
+                  "text": "Is Monahan, the detective, laying a trap for Harcourt, as Henry thinks possible?"
+                },
+                {
+                  "name": "Sheridan and Ella",
+                  "text": "What will Sheridan do about Ella, his brother's wife, and her threat?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch13",
