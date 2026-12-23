@@ -7382,7 +7382,766 @@
           "id": "ch12",
           "number": "12",
           "title": "Chapter 12",
-          "length": 5752
+          "length": 5752,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapters 1–3",
+                      "text": "Rulers governed through Christmas; feasting and role reversal outlived bans; the golden age of open house is legend"
+                    },
+                    {
+                      "name": "Chapters 4–6",
+                      "text": "Nostalgia remade the past; children gained ground; New York made Santa, and Nast, a cartoonist, drew his look"
+                    },
+                    {
+                      "name": "Chapters 7–9",
+                      "text": "A Christmas Carol made customs a duty; shops became shows; trees stood for nation; the centre stayed secular"
+                    },
+                    {
+                      "name": "Chapter 10",
+                      "text": "In the USA customs mixed into a hybrid; collectors made carols look old; Chanukah answered Christmas"
+                    },
+                    {
+                      "name": "Chapter 11",
+                      "text": "The truce of 1914 made Christmas seem inviolable; parades covered the commerce; ritual turned purchases into emotion"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Coca-Cola did not invent the red-suited Santa, but it spread him, because its advertisements ran for decades in many places. Rudolph, a store chain's invention of 1939, came to seem old too. In war, both sides rewrote Christmas for their cause. The Nazis had to teach people supposedly pagan customs, because they were new.",
+                    "Yet Germans, Americans and Britons had all grown used to a hybrid Christmas that felt their own. Radio, film and television sped this up: they spread new habits and made them feel old. Versions of A Christmas Carol lost their fear. It's a Wonderful Life, a dark film of 1946, failed at first and was loved later, when it looked nostalgic."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Santa Claus, the main symbol of the Anglo-American Christmas, kept up with the times but kept his values. He was also a salesman. White Rock, a mineral-water company, reinforced the look that Nast, the cartoonist, had given him, and the cover artists J. C. Leyendecker and Norman Rockwell drew him for a magazine. Coca-Cola's campaign, from 1931, did most, because it ran so long in so many places. New details joined the fixed image. Robert L. May, a store chain's copywriter, invented Rudolph in 1939, and a song made him famous ten years later. Christmas songs were a business too, and in the war they reminded servicemen of home.",
+                    "Politics used the holiday as well. American radio placed Santa in Finland while the Soviet Union bombed it. In Germany the fighting on Christmas Eve 1918, after the defeat, helped create the idea that the pre-war Christmas was the real one. Under the Nazis public trees and family customs served the nation, and markets were promoted against Jewish-owned stores. Anti-Semitic papers and radio accused Jewish store owners of commercialising the day, and told people to use small Christian shops. The Nazi Christmas was secular, and with so little religion in it the day could be remade for the future of the \"Aryan\" family. Its supposedly pagan customs had to be taught. In the USA the public tree became political too. But symbols crossed political divides: in 1944 an SS officer came to a party as Santa Claus.",
+                    "People had grown used to a hybrid that felt their own, and broadcasting sped this up. The BBC presented new traditions, such as the carol service from King's College, Cambridge, as ancient. The king spoke of home and family. Radio's Britain was a picture book, and ceramic villages later sold the same view. The Victorians, the 20th century and the 21st each imagined a better Christmas in the past. Distance removes fear, so versions of A Christmas Carol lost their fear. It's a Wonderful Life retold that story with its darkness, and at first few noticed it. Television specials praised family over things, yet showed the things to buy. The film came back after its copyright expired in 1974, when it could be shown without charge and its dark world had come to look nostalgic."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Things made to sell become tradition",
+                      "text": "Coca-Cola spreads a Santa it did not invent. Rudolph, made for a store chain in 1939, comes to seem as if he had always been there."
+                    },
+                    {
+                      "title": "Politics rewrites Christmas",
+                      "text": "Both sides in the war use the holiday, and public trees become political. The Nazis have to teach their supposedly ancient customs, because they are new."
+                    },
+                    {
+                      "title": "Media speed up the hybrid",
+                      "text": "A mixed Christmas already feels native. Radio, film and television spread new habits and make them feel old. A Christmas Carol loses its fear."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Commerce, politics and media remake Christmas: new customs feel old, foreign ones our own, and dark stories lose their fear."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "How the 20th century remakes Christmas",
+                  "branches": [
+                    {
+                      "title": "The standard Santa",
+                      "note": "fixed by repetition",
+                      "leaves": [
+                        "White Rock, mineral water",
+                        "Magazine covers: Rockwell",
+                        "Coca-Cola, from 1931"
+                      ]
+                    },
+                    {
+                      "title": "Goods become traditions",
+                      "note": "made to sell",
+                      "leaves": [
+                        "Rudolph, 1939",
+                        "Songs: White Christmas"
+                      ]
+                    },
+                    {
+                      "title": "Christmas as politics",
+                      "note": "rewritten for a cause",
+                      "leaves": [
+                        "Public trees",
+                        "Nazi \"pagan\" customs",
+                        "Cards for good citizens"
+                      ]
+                    },
+                    {
+                      "title": "The hybrid Christmas",
+                      "note": "new feels old, foreign ours",
+                      "leaves": [
+                        "Radio: King's College carols",
+                        "An SS officer as Santa"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "The picture-book Christmas",
+                      "note": "a better, safer past",
+                      "leaves": [
+                        "Radio: the king's speech",
+                        "Small towns: ceramic, on television",
+                        "Dickens without the fear"
+                      ]
+                    },
+                    {
+                      "title": "The new Christmas Carol",
+                      "note": "It's a Wonderful Life",
+                      "leaves": [
+                        "Mr Potter as Scrooge",
+                        "Hardly noticed in 1946",
+                        "Free to broadcast from 1974"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "How does the 20th century remake Christmas?",
+                  "groups": [
+                    {
+                      "label": "Commerce",
+                      "items": [
+                        "Advertisements repeat one Santa for decades",
+                        "Rudolph and songs are made to sell",
+                        "Many think Rudolph was always there"
+                      ]
+                    },
+                    {
+                      "label": "Politics",
+                      "items": [
+                        "Each side rewrites Christmas for its cause",
+                        "The Nazis call new customs ancient",
+                        "Yet symbols cross political divides"
+                      ]
+                    },
+                    {
+                      "label": "Mass media",
+                      "items": [
+                        "Radio makes new habits feel old",
+                        "Versions of Dickens lose the fear",
+                        "A dark film becomes a cosy favourite"
+                      ]
+                    }
+                  ],
+                  "key": "New feels old, foreign feels ours, dark feels safe"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Santa's image is fixed",
+                  "items": [
+                    {
+                      "when": "1880s",
+                      "text": "Colour printing gets cheaper, so the red suit becomes the standard"
+                    },
+                    {
+                      "when": "From 1912",
+                      "text": "Magazine covers first show people dressed as Santa; later Norman Rockwell, a cover artist, draws him fat, at the North Pole"
+                    },
+                    {
+                      "when": "1915 to 1925",
+                      "text": "White Rock, a mineral-water company, repeats the fur trim, belt and boots of Nast's Santa"
+                    },
+                    {
+                      "when": "1931 to 1964",
+                      "text": "Coca-Cola's campaign spreads the standard Santa, not because it is first, but because it runs so long, in so many places",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "How Rudolph became a tradition",
+                  "start": "1939: a chain of shops wants a gift for customers' children",
+                  "groups": [
+                    {
+                      "items": [
+                        "Robert L. May, a copywriter, invents Rudolph",
+                        "Nearly 2.5m free copies serve the chain",
+                        "Ten years later, it becomes a song",
+                        "Gene Autry's record sells millions"
+                      ]
+                    }
+                  ],
+                  "key": "Many people would swear that Rudolph had always been there"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Songs made to sell",
+                  "start": "The music industry sees that Christmas sells",
+                  "groups": [
+                    {
+                      "label": "The market",
+                      "items": [
+                        "Radio sets bring songs a larger audience",
+                        "So professional songwriters set to work"
+                      ]
+                    },
+                    {
+                      "label": "The war",
+                      "items": [
+                        "Songs remind servicemen of their families",
+                        "Immigrants and their children know such longing",
+                        "So Jews write many lasting hits"
+                      ]
+                    },
+                    {
+                      "label": "White Christmas",
+                      "items": [
+                        "Irving Berlin's song starts in sunny California",
+                        "Without that opening, it mourns lost Christmases",
+                        "A wartime film adds troops and factories"
+                      ]
+                    }
+                  ],
+                  "key": "Commercial, secular songs come to carry home and patriotism"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Christmas rewritten for a cause",
+                  "columns": [
+                    "Before",
+                    "For the cause"
+                  ],
+                  "rows": [
+                    [
+                      "Santa lives in an ice palace",
+                      "1939: his home is Finland, which the Soviet Union bombs"
+                    ],
+                    [
+                      "St Nicholas arrives in Amsterdam from Spain",
+                      "After the German invasion, he visits children in New York"
+                    ],
+                    [
+                      "1914: many soldiers stop fighting (Ch 11)",
+                      "1933: in Nazi fiction, an Allied sniper kills a German"
+                    ]
+                  ],
+                  "key": "Both sides in World War II do this; German propaganda began earlier"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The real German Christmas",
+                  "start": "Germany loses World War I",
+                  "groups": [
+                    {
+                      "label": "A lost Christmas",
+                      "items": [
+                        "Army and socialists fight on Christmas Eve 1918",
+                        "Pre-war Christmases now seem the real ones",
+                        "Modern ones seem a sham"
+                      ]
+                    },
+                    {
+                      "label": "A national Christmas",
+                      "items": [
+                        "1920s nationalists collect supposedly pagan customs",
+                        "Radio and electricity may serve these rituals",
+                        "The secular Weihnachtsmann overtakes the Christkind"
+                      ]
+                    }
+                  ],
+                  "key": "The real Christmas is said to belong to an undefeated Germany",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The public tree turns political",
+                  "start": "The public tree first shared the comfort of home (Ch 8)",
+                  "groups": [
+                    {
+                      "label": "America",
+                      "items": [
+                        "It stands for social reform",
+                        "1923: White House tree moves outside",
+                        "1941: lit for morale, despite the blackout",
+                        "2001: it commemorates the September attack"
+                      ]
+                    },
+                    {
+                      "label": "Germany",
+                      "items": [
+                        "1920s: trees for those who have none",
+                        "Nazis claim it for the German people",
+                        "Their paramilitary SA swear oaths there",
+                        "Regions take turns to send Berlin one"
+                      ]
+                    },
+                    {
+                      "label": "Britain",
+                      "items": [
+                        "Since 1947 Oslo has sent London one",
+                        "It gives thanks for help in war"
+                      ]
+                    }
+                  ],
+                  "key": "Soon the tree is about politics, not the home"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "A purely German Christmas?",
+                  "columns": [
+                    "The Nazi picture",
+                    "What happens"
+                  ],
+                  "rows": [
+                    [
+                      "The customs are old and pagan",
+                      "They are so new that people must be taught them"
+                    ],
+                    [
+                      "Real Germans keep the real Christmas alive",
+                      "Symbols and ideas cross political divides"
+                    ],
+                    [
+                      "Anglo-American customs are alien",
+                      "1944: an SS officer comes dressed as Santa Claus"
+                    ]
+                  ],
+                  "key": "Germans too are used to a hybrid Christmas",
+                  "negative": 0
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Markets against department stores",
+                  "items": [
+                    {
+                      "when": "18th century",
+                      "text": "The Christmas markets of Berlin and Nuremberg flourish"
+                    },
+                    {
+                      "when": "Before the Nazis",
+                      "text": "The few stalls left stand in poor districts and sell cheap souvenirs; people do their main shopping in the new retail centres"
+                    },
+                    {
+                      "when": "1933",
+                      "text": "The Nazis promote the markets as better than Jewish-owned department stores, and create an opening ceremony for Nuremberg",
+                      "key": true
+                    },
+                    {
+                      "when": "Soon after",
+                      "text": "Berlin's market moves to the centre. Nazi leaders open it, and it too is presented as a revived custom"
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Cards for good citizens",
+                  "items": [
+                    {
+                      "when": "World War I",
+                      "text": "German printers, who make most of the cards sold in Britain and the USA, lose these markets"
+                    },
+                    {
+                      "when": "After the war",
+                      "text": "The Depression and hyperinflation make cards seem a luxury, so makers promote them as a sign of right thinking",
+                      "key": true
+                    },
+                    {
+                      "when": "1940s",
+                      "text": "Patriotic subjects are common"
+                    },
+                    {
+                      "when": "After World War II",
+                      "text": "Cards are sold to help UNICEF, the children's fund; other charities follow, and so do museums and orchestras"
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "How the hybrid feels native",
+                  "start": "Germans, Americans and Britons grow used to mixed customs",
+                  "groups": [
+                    {
+                      "label": "In Germany",
+                      "items": [
+                        "1924: Berlin's first Christmas Eve broadcast",
+                        "Families time the day by the programmes",
+                        "Carols and stories suggest a shared heritage"
+                      ]
+                    },
+                    {
+                      "label": "In Britain",
+                      "items": [
+                        "The BBC invents new traditions",
+                        "It presents them as ancient at once",
+                        "The king speaks of home and family"
+                      ]
+                    }
+                  ],
+                  "key": "Radio, film and television make new habits feel old"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Christmas by radio",
+                  "columns": [
+                    "The family's day",
+                    "The German broadcast"
+                  ],
+                  "rows": [
+                    [
+                      "Going to church",
+                      "A religious service"
+                    ],
+                    [
+                      "Celebrating with the children",
+                      "Children's programmes"
+                    ],
+                    [
+                      "A concert, a party",
+                      "Christmas music, dance music"
+                    ],
+                    [
+                      "Unwrapping presents",
+                      "Music to unwrap them by"
+                    ],
+                    [
+                      "Lighting the tree",
+                      "The recorded sound of matches being struck"
+                    ]
+                  ],
+                  "key": "The programmes follow the holiday, and families follow the programmes",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "How old is the custom?",
+                  "columns": [
+                    "The claim",
+                    "The evidence"
+                  ],
+                  "rows": [
+                    [
+                      "Rudolph was in the story all along",
+                      "A store chain invented him in 1939"
+                    ],
+                    [
+                      "Bethlehem, a nativity play, is a link with the past",
+                      "It is brand new when the BBC first broadcasts it"
+                    ],
+                    [
+                      "King's College has held carols for nearly 500 years",
+                      "Only since 1918, after a service at Truro"
+                    ]
+                  ],
+                  "key": "New customs soon pass for old ones"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The picture-book Christmas",
+                  "columns": [
+                    "What radio shows",
+                    "What it leaves out"
+                  ],
+                  "rows": [
+                    [
+                      "Family togetherness",
+                      "A peak in divorces; a third more domestic violence"
+                    ],
+                    [
+                      "A shepherd, a miner, an island crofter",
+                      "Shop assistants and car workers"
+                    ]
+                  ],
+                  "key": "From 1932 the king's speech ties monarchy to family, home"
+                },
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "Ceramic villages",
+                  "centre": "The Putz (Ch 5), a model scene, returns",
+                  "branches": [
+                    {
+                      "title": "Places",
+                      "note": "for sale from 1976",
+                      "leaves": [
+                        "Alpine, New England",
+                        "New York at Christmas",
+                        "Adobe, by another firm"
+                      ]
+                    },
+                    {
+                      "title": "Dickens",
+                      "note": "two villages",
+                      "leaves": [
+                        "Dickens Village",
+                        "A Christmas Carol Village"
+                      ]
+                    },
+                    {
+                      "title": "Film and television",
+                      "note": "half a dozen villages",
+                      "leaves": [
+                        "Elf, Frozen",
+                        "The Grinch, Peanuts",
+                        "Bedford Falls, by another firm"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Religion",
+                      "note": "only one village",
+                      "leaves": [
+                        "Bethlehem"
+                      ]
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Each age has its ideal",
+                  "columns": [
+                    "Who looks back",
+                    "What they imagine"
+                  ],
+                  "rows": [
+                    [
+                      "The Victorians",
+                      "A Tudor Christmas"
+                    ],
+                    [
+                      "The 20th century",
+                      "A Victorian Christmas, as in Dickens"
+                    ],
+                    [
+                      "The 21st century",
+                      "The 1940s of Frank Capra's film It's a Wonderful Life"
+                    ]
+                  ],
+                  "key": "Each imagines a better version of itself, whatever the history"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Dickens without the fear",
+                  "columns": [
+                    "In the book",
+                    "In later versions"
+                  ],
+                  "rows": [
+                    [
+                      "A half-frozen child sings alone",
+                      "The Cratchits ride a sled, warmly wrapped"
+                    ],
+                    [
+                      "The second-hand shop is filthy and sinister",
+                      "A ceramic model is freshly painted and charming"
+                    ],
+                    [
+                      "The Cratchits are Scrooge's employees",
+                      "They become his substitute family"
+                    ],
+                    [
+                      "The poor fear starving to death",
+                      "1938: Scrooge's reform shows in toys, not food"
+                    ]
+                  ],
+                  "key": "Distance removes the fear: the world looks stable and secure"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two versions of Scrooge",
+                  "columns": [
+                    "British, 1935",
+                    "American, 1938"
+                  ],
+                  "rows": [
+                    [
+                      "Rich and poor sing together, as one society",
+                      "The social world is less hierarchical"
+                    ],
+                    [
+                      "Everyone knows their place",
+                      "Scrooge and Bob play together in the snow"
+                    ],
+                    [
+                      "The poor are ragged",
+                      "The Cratchits' house is small, but not poor"
+                    ]
+                  ],
+                  "key": "Each country gets a happier Christmas Carol of its own",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The same story, darkness included",
+                  "columns": [
+                    "A Christmas Carol",
+                    "It's a Wonderful Life"
+                  ],
+                  "rows": [
+                    [
+                      "Scrooge, the hard employer",
+                      "Mr Potter, the hard banker, played by a radio Scrooge"
+                    ],
+                    [
+                      "The ghosts of Christmas step in",
+                      "An angel shows George Bailey a town without him"
+                    ],
+                    [
+                      "Scrooge is carried away by the Christmas spirit",
+                      "George runs through the town, wishing all well"
+                    ],
+                    [
+                      "Scrooge reforms",
+                      "Mr Potter learns nothing and is not punished"
+                    ]
+                  ],
+                  "key": "The film retells Dickens and accepts the darkness"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "From failure to favourite",
+                  "start": "It's a Wonderful Life is hardly noticed in 1946",
+                  "groups": [
+                    {
+                      "label": "Why it fails at first",
+                      "items": [
+                        "Its publicity stresses the small town",
+                        "The Christmas film hardly exists yet",
+                        "Unlike other such films, evil goes unpunished"
+                      ]
+                    },
+                    {
+                      "label": "Why it returns",
+                      "items": [
+                        "1974: its copyright ends; showing is free",
+                        "Its dark camerawork now looks nostalgic",
+                        "Mr Potter's capitalism now seems mild"
+                      ]
+                    }
+                  ],
+                  "key": "Darkness held it back in 1946; nostalgia later hid it"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The paradox of the specials",
+                  "columns": [
+                    "The picture",
+                    "The other side"
+                  ],
+                  "rows": [
+                    [
+                      "Warmth and family matter more than things",
+                      "Trees, wreaths, food and presents fill the screen"
+                    ],
+                    [
+                      "Stars come home to small towns",
+                      "Most viewers live in cities and suburbs"
+                    ],
+                    [
+                      "Walt Disney's family welcomes its guests",
+                      "A trailer for his next film"
+                    ]
+                  ],
+                  "key": "To enjoy a day not about buying, buy the goods"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "A hybrid wrapped in legends: secular at its centre, it outlived bans; print, shops and immigrants remade it, and ritual gave bought goods feeling."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Radio, film and television helped a hybrid Christmas feel native and made new habits feel old; advertisers and politicians reshaped it for their own ends."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "It's a Wonderful Life is now loved: it was free to broadcast, and nostalgia for its small town has hidden its darkness."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The hybrid's reach",
+                      "text": "Germany, Britain and the USA share the hybrid. How did it become known across the globe?"
+                    },
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch13",
