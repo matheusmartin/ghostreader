@@ -6400,7 +6400,678 @@
           "id": "ch13",
           "number": "13",
           "title": "Chapter 13",
-          "length": 8382
+          "length": 8382,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "In Henry's dream the loss of Una, an old love, is healed. Awake, he remembers Carlotta, whom he left, met again and did not help. Maude, his wife, refused to take her in.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "In the dream Una reads words from the book of his life, which he has written only in his head."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Julie",
+                  "tag": "New"
+                },
+                {
+                  "name": "George Marshall"
+                },
+                {
+                  "name": "Una"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Carlotta",
+                  "tag": "New"
+                },
+                {
+                  "name": "Georgie",
+                  "tag": "New"
+                },
+                {
+                  "name": "Maude"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Carlotta"
+              ],
+              "scenes": [
+                {
+                  "text": "{One morning} Henry wakes in [his room] from a dream: Una's kiss healed a wound, but she read his unwritten words to another man. In a recurrent dream George Marshall leads him to her house.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Una",
+                    "George Marshall"
+                  ]
+                },
+                {
+                  "text": "{One winter long ago}, he remembers, Carlotta, who lives with him in [a rented room], lies bleeding. After seven months of pregnancy, the child is dead. The form in the window opposite is Una.",
+                  "with": [
+                    "Henry",
+                    "Carlotta"
+                  ],
+                  "off": [
+                    "Una"
+                  ]
+                },
+                {
+                  "text": "{Weeks later} Henry meets Una in the street. In [her house] she shows him the bed that she shares with another man, where a child has been born.",
+                  "with": [
+                    "Henry",
+                    "Una"
+                  ]
+                },
+                {
+                  "text": "{Three months after his wedding} to Maude, Henry meets Carlotta, an usherette, at [a cinema]. She weeps. In the cab she says that he was terribly cruel and could have told her everything.",
+                  "with": [
+                    "Henry",
+                    "Carlotta"
+                  ]
+                },
+                {
+                  "text": "{That night}, in [her attic], they sleep together. She fears that Georgie, her dying son, will hear. She weeps silently and begs Henry not to risk a pregnancy; he does so, knowingly.",
+                  "with": [
+                    "Henry",
+                    "Carlotta"
+                  ],
+                  "off": [
+                    "Georgie"
+                  ]
+                },
+                {
+                  "text": "{About three weeks later} Henry, who brought Carlotta no rent money, asks Maude to let her live with them. Maude says no. Furious, he leaves [the house] in the middle of the night.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Some days later}, in [Julie's flat], Henry, selling books, paws Maude's cousin for lunch, though she objects. He treats her like dirt, she says; she would have helped him. Her bathroom floods, and he flees.",
+                  "with": [
+                    "Henry",
+                    "Julie"
+                  ]
+                },
+                {
+                  "text": "{After his flight}, on [a bench by the Hudson], Henry reads with relief of great spirits who, he thinks, still wait for a call, as on a switchboard. He hates the view across the river.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Carlotta",
+                  "text": "She lived with Henry before he married Maude. He ran away from her. Later she is an usherette, poor, with a dying son.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Georgie",
+                  "text": "Carlotta's son, ill in both lungs. Henry believes that Georgie blames him for his suffering. She does everything for her son.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Una Gifford",
+                  "text": "The girl Henry loved when he was 15, last recalled in Chapter 8. He left her one summer's day, and she married another man."
+                },
+                {
+                  "title": "Julie",
+                  "text": "Maude's cousin, married to Mike. Good-natured. She says that she would have helped Henry if he had been nicer.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Dream and waking",
+              "columns": [
+                "The dream",
+                "Waking"
+              ],
+              "rows": [
+                [
+                  "The deeper and truer reality",
+                  "Painful, and against his will"
+                ],
+                [
+                  "Embraces and sustains life",
+                  "Death is this world's one solution"
+                ],
+                [
+                  "Una's kiss heals the wound",
+                  "Other images of Una leave stains"
+                ],
+                [
+                  "Bliss, where creation reigns",
+                  "He can neither return nor depart"
+                ]
+              ],
+              "key": "What is a dream, he asks: who experienced what?"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The dream of Una",
+              "start": "The loss of Una is a wound that still bleeds",
+              "groups": [
+                {
+                  "label": "Together",
+                  "items": [
+                    "Their kiss heals the wound",
+                    "Their two voices become one"
+                  ]
+                },
+                {
+                  "label": "Cut off",
+                  "items": [
+                    "Una reads aloud the words of Henry",
+                    "He has never put them on paper",
+                    "She reads to a young man",
+                    "She looks at Henry without recognising him"
+                  ]
+                }
+              ],
+              "key": "Far from each other, but no longer separated"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "Four views of Una",
+              "start": "Una, as Henry sees her",
+              "options": [
+                {
+                  "title": "In this morning's dream",
+                  "text": "Lovelier after years of pain; her kiss heals",
+                  "key": true
+                },
+                {
+                  "title": "The girl he left",
+                  "text": "Her beseeching eyes follow him down the street"
+                },
+                {
+                  "title": "The married woman",
+                  "text": "Years later, she shows him her bedroom"
+                },
+                {
+                  "title": "In a recurrent dream",
+                  "text": "A matron taking the air, unaware of him"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The guide in the dream",
+              "start": "In a recurrent dream Henry cannot find Una's house without help",
+              "groups": [
+                {
+                  "items": [
+                    "George Marshall, his double, leads him there",
+                    "Unseen, they watch her at her house",
+                    "Marshall promises to bring him back someday",
+                    "He slips away; Henry is beaten"
+                  ]
+                }
+              ],
+              "key": "A terrible price, but worth it, he thinks"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "One memory calls up another",
+              "start": "Awake, Henry thinks of Una in other years",
+              "groups": [
+                {
+                  "items": [
+                    "Suddenly he sees a yard in winter",
+                    "Una moves in the window opposite",
+                    "He lived there with Carlotta",
+                    "Not long after, he left Carlotta"
+                  ]
+                }
+              ],
+              "key": "He remembers how he met Carlotta again"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Carlotta and Georgie",
+              "start": "Carlotta says she bore Georgie alone, hiding from his drunken father",
+              "groups": [
+                {
+                  "label": "Carlotta",
+                  "items": [
+                    "Starves to feed him",
+                    "Sells herself for his schooling",
+                    "Weeps in secret; Henry suspects Georgie",
+                    "Lets Georgie blame Henry, Henry thinks"
+                  ]
+                },
+                {
+                  "label": "Georgie",
+                  "items": [
+                    "Weeps, and says he is no good",
+                    "Goes to a ranch with sick lungs",
+                    "Blames Henry, as Henry sees it"
+                  ]
+                },
+                {
+                  "label": "Henry",
+                  "items": [
+                    "Sees no good in Georgie",
+                    "Would do anything to break free",
+                    "Cannot think when he loved her"
+                  ]
+                }
+              ],
+              "key": "Georgie will not last another week, she whispers"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Why he asks Maude",
+              "start": "Carlotta's silent weeping goes on in Henry's ears",
+              "groups": [
+                {
+                  "label": "What he failed to do",
+                  "items": [
+                    "He brought no money for the rent",
+                    "He stayed away from the funeral"
+                  ]
+                },
+                {
+                  "label": "What he tells Maude",
+                  "items": [
+                    "Of that night, only the ride home",
+                    "He pitied Carlotta, but never loved her",
+                    "So he owes her something",
+                    "She should have a room with them"
+                  ]
+                },
+                {
+                  "label": "While he speaks",
+                  "items": [
+                    "Maude has already made up her mind",
+                    "His own voice drowns the weeping"
+                  ]
+                }
+              ],
+              "key": "Maude's answer is no, and he is furious for days"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two ways to say no",
+              "columns": [
+                "Maude's no",
+                "The no he wanted"
+              ],
+              "rows": [
+                [
+                  "No, and nothing more",
+                  "No, because it is mad"
+                ],
+                [
+                  "She listens like a rock",
+                  "She too would like to help"
+                ],
+                [
+                  "He walks out in the night",
+                  "He would laugh and agree"
+                ],
+                [
+                  "It eats him up for days",
+                  "He would think better of her"
+                ]
+              ],
+              "key": "He admits that few women would have said yes"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The call on Julie",
+              "start": "Still furious, Henry calls on Maude's cousin",
+              "groups": [
+                {
+                  "label": "His plan",
+                  "items": [
+                    "Sell her a set of books",
+                    "Eat well and sleep with her"
+                  ]
+                },
+                {
+                  "label": "What he does",
+                  "items": [
+                    "Reads on when she joins him",
+                    "Paws her for lunch, though she objects",
+                    "Apologises, and blames a quarrel with Maude"
+                  ]
+                },
+                {
+                  "label": "What she tells him",
+                  "items": [
+                    "He treats her like dirt",
+                    "Asked nicely, she would have helped",
+                    "He should stick to his wife"
+                  ]
+                }
+              ],
+              "key": "The bathroom floods, she sets it right, he runs"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The switchboard",
+              "start": "The spirit of man is like a switchboard",
+              "groups": [
+                {
+                  "items": [
+                    "Dark in Europe, but bright elsewhere",
+                    "Giants shine through the Dark Ages",
+                    "Their epoch goes under; they stand out",
+                    "They stay plugged in, awaiting a call"
+                  ]
+                }
+              ],
+              "key": "Only a new catastrophe could put out their light"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two views from the bench",
+              "columns": [
+                "In the prospectus",
+                "Across the river"
+              ],
+              "rows": [
+                [
+                  "Ancient writings and unknown continents",
+                  "A desolate shore"
+                ],
+                [
+                  "Great spirits who still give light",
+                  "Nothing important ever happened there, he thinks"
+                ],
+                [
+                  "A relief after the visit to Julie",
+                  "He has always detested the Hudson"
+                ]
+              ],
+              "key": "He wishes that both banks would blow up"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations in his memories",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "George Marshall",
+                  "note": "His double"
+                },
+                {
+                  "name": "Una",
+                  "note": "Old love"
+                },
+                {
+                  "name": "Georgie",
+                  "note": "Carlotta's son"
+                },
+                {
+                  "name": "Carlotta",
+                  "note": "Former lover"
+                },
+                {
+                  "name": "Maude",
+                  "note": "His new wife"
+                },
+                {
+                  "name": "Julie",
+                  "note": "Maude's cousin"
+                },
+                {
+                  "name": "Mike",
+                  "note": "Husband"
+                }
+              ],
+              "links": [
+                {
+                  "from": "George Marshall",
+                  "to": "Henry",
+                  "label": "Guides him in dreams",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Una",
+                  "label": "Turned his back",
+                  "arrow": true
+                },
+                {
+                  "from": "Georgie",
+                  "to": "Henry",
+                  "label": "Blames him",
+                  "arrow": true
+                },
+                {
+                  "from": "Carlotta",
+                  "to": "Georgie",
+                  "label": "Lives for him",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Carlotta",
+                  "label": "Left her",
+                  "arrow": true
+                },
+                {
+                  "from": "Maude",
+                  "to": "Carlotta",
+                  "label": "Refuses her",
+                  "arrow": true
+                },
+                {
+                  "from": "Maude",
+                  "to": "Julie",
+                  "label": "Cousins"
+                },
+                {
+                  "from": "Henry",
+                  "to": "Julie",
+                  "label": "Insults her",
+                  "arrow": true
+                },
+                {
+                  "from": "Julie",
+                  "to": "Mike",
+                  "label": "Married"
+                }
+              ],
+              "caption": "As Henry remembers them; he and Maude had just married"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The dream of Una",
+                  "text": "Una's kiss heals the wound of losing her, but she reads his unwritten words to another man. To Henry the dream is truer than waking: bliss, where creation reigns."
+                },
+                {
+                  "title": "Carlotta",
+                  "text": "He ran away from her. Later they slept together. She feared that her dying son would hear, wept, and begged him not to risk a pregnancy; he did, knowingly."
+                },
+                {
+                  "title": "Maude's no",
+                  "text": "He pitied Carlotta and felt that he owed her something, so he asked Maude to take her in. Maude refused. Still furious, he insulted Julie, her cousin."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "To Henry the dream is truer: bliss, where creation reigns; he and Una are far apart, not separated",
+                "Awake, he recalls a winter with Carlotta, a dead child, and Una in the window opposite",
+                "He ran away from Carlotta, married Maude, and months later met Carlotta again, poor, with a dying son",
+                "He brings no money, misses the funeral, but from pity asks Maude to take her in; she refuses",
+                "Furious, he insults Julie and flees, but finds relief in great spirits who still wait for a call"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Henry wakes against his will from a dream of Una. Their kiss healed an old wound, but she read his unwritten words to a young man. He felt bliss, a state where creation reigns. He recalls a recurrent dream: George Marshall leads him to Una's house but slips away, and Henry is beaten in the streets.",
+                "He remembers a winter with Carlotta. He found her bleeding; the child, lost after seven months of pregnancy, lay dead in the dresser. Henry speaks of a crime that nobody will record, but does not explain it. The form in the window opposite was Una, who later showed him her marriage bed. Soon he left Carlotta; he was already seeing Maude, and married her.",
+                "Three months later he meets Carlotta at a cinema. In the cab she says that he was terribly cruel. In her attic they sleep together. She is terrified that Georgie, her son, dying in the next room, will hear: she has silently let him blame Henry, Henry believes, and would now betray him. She weeps silently and begs Henry not to risk a pregnancy. He knows that it would go hard with her, and does so all the same. He never brings the rent money, and stays away from the funeral ten days later, evidently Georgie's.",
+                "Later he asks Maude to give Carlotta a room, but hides that they slept together. She refuses, and he walks to Coney Island in fury. Days later he tries to sell books to Julie, her cousin, and paws her to get lunch, though she objects. She feeds him, but says that he treats her like dirt and that she would have helped him. She softens, but her toilet overflows and he runs. By the Hudson he reads of great spirits, and hates the view."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; wakes from a dream and remembers Una, Carlotta, the first months with Maude, and Julie"
+                },
+                {
+                  "name": "Una Gifford",
+                  "text": "Old love; in a dream her kiss heals him; in the past, a married woman who showed him her bedroom"
+                },
+                {
+                  "name": "The young man",
+                  "text": "Lies beside Una in the dream and listens to the words of Henry"
+                },
+                {
+                  "name": "George Marshall",
+                  "text": "Henry's double, friend and traitor; guides him to Una's house in a recurrent dream, but disappears"
+                },
+                {
+                  "name": "Carlotta",
+                  "text": "Lived with Henry; he ran away from her; later an usherette, who asks him for the rent money"
+                },
+                {
+                  "name": "Georgie",
+                  "text": "Carlotta's son, dying in the next room; blames Henry, Henry believes (heard of, not seen that night)"
+                },
+                {
+                  "name": "Georgie's father",
+                  "text": "A drinker from whom Carlotta hid; went to prison and died, and she buried him (in memory)"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's new wife in his memory; refuses to take in Carlotta"
+                },
+                {
+                  "name": "Stanley",
+                  "text": "Old friend; once spent a drunken night with Henry after four years in the cavalry (in memory)"
+                },
+                {
+                  "name": "Julie",
+                  "text": "Maude's cousin; feeds Henry, reproaches him, begins to trust him and clears up the flood"
+                },
+                {
+                  "name": "Mike",
+                  "text": "Julie's husband; would have bought the books to help Henry, she says (spoken of only)"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Bliss",
+                  "text": "What Henry finds in the dream: a state of the world where creation reigns"
+                },
+                {
+                  "name": "The book of his life",
+                  "text": "The unborn book, written only in his head, from which Una reads in the dream"
+                },
+                {
+                  "name": "August Angst",
+                  "text": "Henry's name for himself in the winter with Carlotta. Rigor Mortis and Tracy le Crève-coeur are others"
+                },
+                {
+                  "name": "The burning house",
+                  "text": "Henry's picture of himself in Carlotta's attic: he sits still in a house he has set on fire"
+                },
+                {
+                  "name": "The world's best literature",
+                  "text": "The shelf of books that Henry sold for a living, early in his marriage to Maude"
+                },
+                {
+                  "name": "Writings of the ancients",
+                  "text": "They look like what children invent, Henry thinks, while the insane compose in the most intellectual way"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "One morning, Henry lies awake in bed. The chapter ends in his memory of a day by the Hudson, early in his marriage."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone in the memory, after his flight from Julie, Maude's cousin. Mona, the woman he lives with now, is not mentioned."
+                },
+                {
+                  "title": "What they want",
+                  "text": "On waking, Henry wants to return to his dream of Una, an old love. Earlier, he wanted Maude, his wife, to take in Carlotta."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry woke from dreaming of Una. He remembered how Maude refused to take in Carlotta, his former lover, and how he insulted Julie, her cousin."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The unwritten book",
+                  "text": "Will Henry put on paper the words that Una reads in his dream?"
+                },
+                {
+                  "name": "Carlotta",
+                  "text": "What became of Carlotta, to whom Henry never brought the rent money?"
+                },
+                {
+                  "name": "Mona and Harcourt",
+                  "text": "What will Henry do about Harcourt, the man linked to Mona's dance hall?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch14",
