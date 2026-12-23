@@ -139,7 +139,6 @@ scripts/
   check-screens.js     every screen of every book at three sizes
   build-icons.js       one drawing → public/icons/ (SVG and PNG)
   build-screenshots.js the README's pictures → docs/images/ (PNG and GIF)
-  samples/             a small Fiction sample for the README's pictures; not in the library
 tests/                 unit tests (Vitest)
 .claude/skills/ghostreader-book/   the skill that writes the books
 ```
@@ -191,7 +190,7 @@ npm run build:screenshots -- menu theme reading
 
 To add a picture, add an entry to `STILLS` (one screen) or `GIFS` (a series of actions) in the script. The
 `pdf` picture needs `npm run build` first, and `poppler-utils`. The Fiction pictures come from
-`scripts/samples/`, because the library has no Fiction guide; `npm run validate` checks that file too. [CLAUDE.md](../CLAUDE.md) has the rules for
+one chapter of a Fiction guide: `STORY` and `STORY_CHAPTER` in the script. [CLAUDE.md](../CLAUDE.md) has the rules for
 the README and for when to update each document.
 
 ## Deploy
