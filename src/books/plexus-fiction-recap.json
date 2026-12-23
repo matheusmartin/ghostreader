@@ -332,7 +332,7 @@
                 },
                 {
                   "name": "Money",
-                  "text": "How long can Mona's borrowing pay for the flat?"
+                  "text": "How long can the money that Mona gets from admirers and others pay for the flat?"
                 },
                 {
                   "name": "Mona's past",
@@ -358,7 +358,7 @@
               "label": "Recap",
               "paragraphs": [
                 "Three days off work make it impossible for Henry to return, so he quits his job as employment manager and vows never to work for anyone again. Mona, his wife, urges him on and will find the money. At Coney Island he fails to force an article; it comes easily after a night's sleep. Editors reject everything, but he keeps going.",
-                "Mona raises most of the alimony for Maude, the mother of his child. Partings from the child hurt, so he avoids visits and asks if writing is worth it. His old minister calls his work crude; Henry insults him and repents. He sees himself in Van Gogh, who lived for art. Years later he concludes creation is play."
+                "Mona raises most of the alimony for Maude, the mother of his child. Partings from the child hurt, so he avoids visits and asks if writing is worth it. His old minister calls his work crude; Henry insults him and repents. He sees himself in Van Gogh, whose life later teaches him: embrace the world, and create, as play."
               ]
             },
             {
@@ -699,7 +699,7 @@
                 },
                 {
                   "title": "What just happened",
-                  "text": "Henry insulted his old minister, who called his work crude, and repented. He reveres and spits on his past. Creation, he later concludes, is play."
+                  "text": "Henry insulted his old minister, who called his work crude, and repented. He reveres and spits on his past. Van Gogh's life later teaches him: creation is play."
                 }
               ]
             },
@@ -1116,7 +1116,7 @@
                 },
                 {
                   "name": "Louella speaks",
-                  "text": "Osiecki's fiancée calmly says that both of them are going mad, and will marry soon"
+                  "text": "Osiecki's fiancée calmly implies that he is mad, and says that she is going mad too"
                 },
                 {
                   "name": "Sheldon's revolver",
@@ -1195,7 +1195,7 @@
                   ]
                 },
                 {
-                  "text": "{A few nights later} Osiecki brings Louella, his fiancée, to [the flat]. In a dull voice she says that he is mad, that she is going mad too, and that they will marry soon.",
+                  "text": "{A few nights later} Osiecki brings Louella, his fiancée, to [the flat]. In a dull voice she implies that he is mad, and says that she is going mad too and they will marry soon.",
                   "with": [
                     "Mona",
                     "Henry",
@@ -1250,7 +1250,7 @@
                 "Henry leads two lives. People take him for what he seems; alone, he writes in his head and talks with an imagined Dostoievsky. Little reaches paper, and he fears to show his true self. When Mona finds him with a single typed sentence, he claims to have hidden the rest and acts out a story. Ulric and Kronski play along; others grow uneasy.",
                 "The cleaner throws out the couple's love letters. A search of the dump fails, and Mona sees a bad omen. Next day Lieutenant Morgan calls, because a Mezzotint has drawn complaints. Henry and Mona each claim to have written it. Henry talks of his old neighbourhood, and the lieutenant leaves on friendly terms. Mona, who trusts no police, fears that they will be asked to move.",
                 "Doc Zabriskie, Henry's dentist, admires a piece of his, so they meet at the Café Royal, where Henry mocks an old peddler until he weeps. O'Mara leads Henry out, and they meet Sheldon, who is terrified of Poles. Henry gives him the address, and claims that this fear shows him what a pogrom is; O'Mara doubts it.",
-                "A few nights later Osiecki brings Louella, his fiancée, who says calmly that they are both going mad. Sheldon arrives. He curses Osiecki as a Pole until Henry calls Osiecki a Canadian. He shows his jewels and blows a police whistle. Mona sends the police away, but he draws a revolver, so she has Henry clear the flat.",
+                "A few nights later Osiecki brings Louella, his fiancée, who calmly implies that he is mad, and says that she is going mad too. Sheldon arrives. He curses Osiecki as a Pole until Henry calls Osiecki a Canadian. He shows his jewels and blows a police whistle. Mona sends the police away, but he draws a revolver, so she has Henry clear the flat.",
                 "At bedtime Henry sees that nothing at home comes from his past. His mother gave away his nut, his toy theatre and his books. His father praises Tony Marella, a schoolmate in politics, while his mother tells Henry to find a job. He leaves them hoping to prove himself one day, but asks when, and how."
               ]
             },
@@ -2170,7 +2170,7 @@
               "type": "text",
               "label": "Recap",
               "paragraphs": [
-                "Henry has written nothing since Cromwell's evening. His old pages stir him, but the landlord kindly asks them to leave over unpaid rent. Stanley, an old friend, turns up and says that men of the 14th Ward, Henry too, are doomed. The Milwaukee millionaire's cheque proves worthless, so they cannot go South. They wreck their next room and move in with Stanley.",
+                "Henry has written nothing since Cromwell's evening. His old pages stir him, but the landlord kindly asks them to leave over unpaid rent. Stanley, an old friend, turns up and says that men of the 14th Ward, Henry too, are doomed. The Milwaukee millionaire's cheque proves worthless, so they cannot go South. Henry, Stanley and his boys wreck the next room; the couple move in with Stanley.",
                 "Stanley resents Mona's luxuries, which spoil his family. At night Henry imagines Rothermel, a one-legged lawyer: he loves Mona and pays her, and she buys a secret friend gifts. Old letters show Henry the seeds of his imagination. By a canal, as in a page of Hamsun, he finds the enchantment of childhood."
               ]
             },
@@ -3254,7 +3254,7 @@
                   ]
                 },
                 {
-                  "text": "{On the opening night} [the speakeasy] takes some $500. MacGregor, Henry's lawyer friend, thinks it a stupid business for a man of his mind.",
+                  "text": "{On the opening night} [the speakeasy] takes over $500. MacGregor, Henry's lawyer friend, thinks it a stupid business for a man of his mind.",
                   "with": [
                     "Mona",
                     "Henry"
@@ -4039,7 +4039,7 @@
                 },
                 {
                   "title": "Mooney",
-                  "text": "Newspaper seller from Jersey City who gives Henry papers to sell, lends him and O'Mara money, and Henry five dollars for the journey home."
+                  "text": "Newspaper seller from Jersey City who gives Henry a few papers, lends him and O'Mara money to buy more, and Henry five dollars for the journey home."
                 },
                 {
                   "title": "An artist, yet to prove it",
@@ -4271,7 +4271,7 @@
               "label": "Recap",
               "paragraphs": [
                 "Short of money, Henry writes at his parents' home, and Mona, his wife, lives with her family. An editor offers $250 for an article about words. Henry, stuck, visits Dr Vizetelly, a dictionary editor, who says that he has the makings of a writer. The article is never printed and no job follows, but the money buys a room.",
-                "Hungry, they hide it. Mona wins magazine orders; Henry reworks old stories until weary, and the editor courts her and pays more. Curley, a young friend, tells of a killer and of Tony Maurer's suicide; Henry's dream of both becomes a tale, which gives him courage. O'Mara, an old friend, wires of a job, so they borrow $50 and hitch-hike."
+                "Hungry, they hide it. Mona wins orders from Scurrilous Stories; Henry reworks old stories; when he stops, the editor courts her, paying more. Curley, a young friend, tells of a killer and Tony Maurer's suicide; Henry's dream of both becomes a tale, which gives him courage. O'Mara, an old friend, wires of a job, so Mona borrows $50 and they hitch-hike."
               ]
             },
             {
@@ -4436,7 +4436,7 @@
                 "Short of money, Henry goes back to his parents, on the street of early sorrows, and Mona to her family. He writes all day at the front window, and ducks into the clothes closet when a visitor comes. Mona, full of doubts and jealousy, cannot believe that he is writing. He makes friends with Mr Cohen, a storekeeper who once wanted to write; his mother is shocked, because Cohen is a Jew.",
                 "One morning he takes his manuscripts to a magazine. Gerald Miller, an editor, offers $250 for an article about words, and hands him $20. Henry finds nothing to say, so he calls on Dr Vizetelly, the editor of a dictionary, whose advice and faith in him make him weep. The article takes a month or more. It is paid for, but never printed, and no job follows.",
                 "The couple take a room on Hancock Street. Mrs Henniker, the landlady, offers him cakes and tales from her life. They are always hungry, and never admit it to her. They borrow, or walk to his parents for a meal, where he claims to have sold stories. Back alimony piles up. Mona wins orders from Scurrilous Stories; Henry reworks its old stories, then gives up, and its editor pays Mona more. By her account he asks only for half an hour in a public place.",
-                "Curley tells them of Butch, a killer he met in Central Park, and argues with them about crime. He also says that Tony Maurer has killed himself. Sick of the magazine work, Henry writes a story about a killer. He dreams of the two men as one, and turns the dream into a tale, which gives him courage for bolder ones. O'Mara wires that a big job waits in North Carolina. On $50 from a perfume seller they hitch-hike to Harper's Ferry, where Henry honours John Brown; both feel desolate, for different reasons."
+                "Curley tells them of Butch, a killer he met in Central Park, and argues with them about crime. He also says that Tony Maurer has killed himself. That night Henry dreams of the two men as one. He turns the dream into a tale, which gives him courage for bolder ones. Sick of the magazine work, he also writes a story about a killer. O'Mara wires that a big job waits in North Carolina. On $50 from a perfume seller they hitch-hike to Harper's Ferry, where Henry honours John Brown; both feel desolate, for different reasons."
               ]
             },
             {
@@ -4575,7 +4575,7 @@
                 },
                 {
                   "title": "What just happened",
-                  "text": "O'Mara wired of a big job, so they borrowed $50, left their room and hitch-hiked. John Brown's story moves Henry; both feel desolate."
+                  "text": "O'Mara wired of a big job, so Mona borrowed $50, and they left their room and hitch-hiked. John Brown's story moves Henry; both feel desolate."
                 }
               ]
             },
@@ -5293,7 +5293,7 @@
               "type": "text",
               "label": "Recap",
               "paragraphs": [
-                "Mona takes up Anastasia, a needy artist, because, she says, she was lonely; Henry is her husband, not her friend. He would even give her up if she stopped lying; she admits only to fibs. Artists must be protected, she says. He objects to the begging, but secretly likes the idea, and, as he feels her slipping away, talks until almost dawn instead of writing.",
+                "Mona takes up Anastasia, a needy artist, because, she says, she was lonely; Henry is her husband, not her friend. He would even give her up if she stopped lying; she admits only to fibs. Artists must be protected, she says. He objects to the begging, but secretly likes the idea, and talks until almost dawn instead of writing, perhaps because he feels her slipping away.",
                 "Mona spends nights with Anastasia, or with her sick mother, she says. So he telephones, as a stranger: the mother, as he believes, has not seen her for months, and learns that she is really married. Mona says that her mother is dead. He promises not to visit, but means to."
               ]
             },
@@ -5451,7 +5451,7 @@
               "rows": [
                 {
                   "name": "Henry",
-                  "text": "Sells a few books, no longer writes, is perhaps a little jealous, and calls Mona's mother, posing as someone else"
+                  "text": "Sells a few books, no longer writes, is perhaps a little jealous, and telephones the woman whom he takes for Mona's mother"
                 },
                 {
                   "name": "Mona",

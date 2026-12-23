@@ -325,7 +325,7 @@
                 },
                 {
                   "name": "Money",
-                  "text": "How long can Mona's borrowing pay for the flat?"
+                  "text": "How long can the money that Mona gets from admirers and others pay for the flat?"
                 },
                 {
                   "name": "Mona's past",
@@ -487,7 +487,7 @@
                 "The Coney Island article comes only when he stops forcing it, but editors reject all that he writes",
                 "His letters and talk keep the natural voice that his articles lack",
                 "Mona bears most of the alimony and the child suffers, so he asks if writing is worth it",
-                "He insults the old minister but reveres Van Gogh, from whom he later learns that creation is play"
+                "He insults his old minister; Van Gogh's life later teaches him to embrace the world: creation is play"
               ]
             },
             {
@@ -679,7 +679,7 @@
                 },
                 {
                   "title": "What just happened",
-                  "text": "Henry insulted his old minister, who called his work crude, and repented. He reveres and spits on his past. Creation, he later concludes, is play."
+                  "text": "Henry insulted his old minister, who called his work crude, and repented. He reveres and spits on his past. Van Gogh's life later teaches him: creation is play."
                 }
               ]
             },
@@ -1159,7 +1159,7 @@
                   ]
                 },
                 {
-                  "text": "{A few nights later} Osiecki brings Louella, his fiancée, to [the flat]. In a dull voice she says that he is mad, that she is going mad too, and that they will marry soon.",
+                  "text": "{A few nights later} Osiecki brings Louella, his fiancée, to [the flat]. In a dull voice she implies that he is mad, and says that she is going mad too and they will marry soon.",
                   "with": [
                     "Mona",
                     "Henry",
@@ -1207,7 +1207,7 @@
                 "Henry leads two lives. People take him for what he seems; alone, he writes in his head and talks with an imagined Dostoievsky. Little reaches paper, and he fears to show his true self. When Mona finds him with a single typed sentence, he claims to have hidden the rest and acts out a story. Ulric and Kronski play along; others grow uneasy.",
                 "The cleaner throws out the couple's love letters. A search of the dump fails, and Mona sees a bad omen. Next day Lieutenant Morgan calls, because a Mezzotint has drawn complaints. Henry and Mona each claim to have written it. Henry talks of his old neighbourhood, and the lieutenant leaves on friendly terms. Mona, who trusts no police, fears that they will be asked to move.",
                 "Doc Zabriskie, Henry's dentist, admires a piece of his, so they meet at the Café Royal, where Henry mocks an old peddler until he weeps. O'Mara leads Henry out, and they meet Sheldon, who is terrified of Poles. Henry gives him the address, and claims that this fear shows him what a pogrom is; O'Mara doubts it.",
-                "A few nights later Osiecki brings Louella, his fiancée, who says calmly that they are both going mad. Sheldon arrives. He curses Osiecki as a Pole until Henry calls Osiecki a Canadian. He shows his jewels and blows a police whistle. Mona sends the police away, but he draws a revolver, so she has Henry clear the flat.",
+                "A few nights later Osiecki brings Louella, his fiancée, who calmly implies that he is mad, and says that she is going mad too. Sheldon arrives. He curses Osiecki as a Pole until Henry calls Osiecki a Canadian. He shows his jewels and blows a police whistle. Mona sends the police away, but he draws a revolver, so she has Henry clear the flat.",
                 "At bedtime Henry sees that nothing at home comes from his past. His mother gave away his nut, his toy theatre and his books. His father praises Tony Marella, a schoolmate in politics, while his mother tells Henry to find a job. He leaves them hoping to prove himself one day, but asks when, and how."
               ]
             },
@@ -1392,7 +1392,7 @@
                 },
                 {
                   "title": "The column",
-                  "text": "Cromwell, Mona's admirer, would pay her $100 a week for a daily column. He doesn't know that Henry would write it, and hasn't decided."
+                  "text": "Mona wants Henry to write at home, not sell. Her admirer Cromwell, she says, may pay her $100 a week for a daily column, unaware that Henry would write it."
                 },
                 {
                   "title": "The lost twin",
@@ -2109,7 +2109,7 @@
               "items": [
                 {
                   "title": "Two homes lost",
-                  "text": "Rent they owe costs them the love nest; a worthless cheque, the journey South. They wreck a hostile landlady's room and join Stanley."
+                  "text": "Rent they owe costs them the love nest; a worthless cheque, the journey South. Henry, Stanley and his boys wreck a hostile landlady's room; the couple join Stanley."
                 },
                 {
                   "title": "Stanley's flat",
@@ -2248,7 +2248,7 @@
               "steps": [
                 "Henry has written nothing since Cromwell's evening; old pages stir him, but debt costs them the love nest",
                 "In a furnished room Stanley, an old friend, tells Henry that men of the 14th Ward are doomed",
-                "The Milwaukee millionaire's cheque proves worthless, so they stay; they wreck the landlady's room and join Stanley",
+                "The millionaire's cheque is worthless; Henry, Stanley and his boys wreck the landlady's room; the couple join Stanley",
                 "Luxuries dazzle Sophie, but Stanley resents them; Henry imagines Rothermel, a lawyer who loves and pays Mona",
                 "By a canal, in Hamsun and in a dream led by Stanley, Henry finds the enchantment of childhood"
               ]
@@ -3158,7 +3158,7 @@
                   ]
                 },
                 {
-                  "text": "{On the opening night} [the speakeasy] takes some $500. MacGregor, Henry's lawyer friend, thinks it a stupid business for a man of his mind.",
+                  "text": "{On the opening night} [the speakeasy] takes over $500. MacGregor, Henry's lawyer friend, thinks it a stupid business for a man of his mind.",
                   "with": [
                     "Mona",
                     "Henry"
@@ -4153,7 +4153,7 @@
                 },
                 {
                   "title": "Hungry on Hancock Street",
-                  "text": "The money reunites the couple in a room. They hide their hunger, and Henry invents sales. His mother wants him to take a job; his father says give him time."
+                  "text": "The money reunites the couple. They hide their hunger. Henry reworks old stories for Scurrilous Stories, a magazine; when he stops, its editor courts Mona and pays more."
                 },
                 {
                   "title": "Out of a dream",
@@ -4291,7 +4291,7 @@
                 "Without money, Henry and Mona live apart with their families; he writes all day, which she cannot believe",
                 "Dr Vizetelly gives him advice and faith; the article's $250 buys a room with Mona",
                 "Money melts; Mona wins magazine orders, Henry reworks old stories, and the editor courts Mona and pays more",
-                "Sick of hack work, he writes of a killer; dreaming of him and Tony Maurer brings new courage",
+                "Curley tells of a killer and Tony Maurer's suicide; Henry dreams them into one, writes, and gains courage",
                 "O'Mara's wire cuts this short: on a borrowed $50 they head South, unsure that his job is real"
               ]
             },
@@ -4303,7 +4303,7 @@
                 "Short of money, Henry goes back to his parents, on the street of early sorrows, and Mona to her family. He writes all day at the front window, and ducks into the clothes closet when a visitor comes. Mona, full of doubts and jealousy, cannot believe that he is writing. He makes friends with Mr Cohen, a storekeeper who once wanted to write; his mother is shocked, because Cohen is a Jew.",
                 "One morning he takes his manuscripts to a magazine. Gerald Miller, an editor, offers $250 for an article about words, and hands him $20. Henry finds nothing to say, so he calls on Dr Vizetelly, the editor of a dictionary, whose advice and faith in him make him weep. The article takes a month or more. It is paid for, but never printed, and no job follows.",
                 "The couple take a room on Hancock Street. Mrs Henniker, the landlady, offers him cakes and tales from her life. They are always hungry, and never admit it to her. They borrow, or walk to his parents for a meal, where he claims to have sold stories. Back alimony piles up. Mona wins orders from Scurrilous Stories; Henry reworks its old stories, then gives up, and its editor pays Mona more. By her account he asks only for half an hour in a public place.",
-                "Curley tells them of Butch, a killer he met in Central Park, and argues with them about crime. He also says that Tony Maurer has killed himself. Sick of the magazine work, Henry writes a story about a killer. He dreams of the two men as one, and turns the dream into a tale, which gives him courage for bolder ones. O'Mara wires that a big job waits in North Carolina. On $50 from a perfume seller they hitch-hike to Harper's Ferry, where Henry honours John Brown; both feel desolate, for different reasons."
+                "Curley tells them of Butch, a killer he met in Central Park, and argues with them about crime. He also says that Tony Maurer has killed himself. That night Henry dreams of the two men as one. He turns the dream into a tale, which gives him courage for bolder ones. Sick of the magazine work, he also writes a story about a killer. O'Mara wires that a big job waits in North Carolina. On $50 from a perfume seller they hitch-hike to Harper's Ferry, where Henry honours John Brown; both feel desolate, for different reasons."
               ]
             },
             {
@@ -4442,7 +4442,7 @@
                 },
                 {
                   "title": "What just happened",
-                  "text": "O'Mara wired of a big job, so they borrowed $50, left their room and hitch-hiked. John Brown's story moves Henry; both feel desolate."
+                  "text": "O'Mara wired of a big job, so Mona borrowed $50, and they left their room and hitch-hiked. John Brown's story moves Henry; both feel desolate."
                 }
               ]
             },
@@ -5134,7 +5134,7 @@
             {
               "type": "summary",
               "label": "In one line",
-              "text": "Mona is taken up with Anastasia, a new friend; Henry, suspicious, telephones her mother, whom Mona later calls dead."
+              "text": "Mona is taken up with Anastasia, a new friend; Henry, suspicious, telephones her mother, as he believes; Mona later says that her mother is dead."
             },
             {
               "type": "points",
@@ -5146,7 +5146,7 @@
                 },
                 {
                   "title": "Talk, not writing",
-                  "text": "Henry talks until almost dawn instead of writing, asks Mona to stop lying, and feels her slipping away. He dislikes begging, yet secretly likes her idea that artists need protection."
+                  "text": "No longer writing, Henry talks until almost dawn, perhaps because he feels Mona slipping away. He wants no lies or begging, but secretly likes her idea that artists need protection."
                 },
                 {
                   "title": "The mother's voice",
@@ -5288,7 +5288,7 @@
               "rows": [
                 {
                   "name": "Henry",
-                  "text": "Sells a few books, no longer writes, is perhaps a little jealous, and calls Mona's mother, posing as someone else"
+                  "text": "Sells a few books, no longer writes, is perhaps a little jealous, and telephones the woman whom he takes for Mona's mother"
                 },
                 {
                   "name": "Mona",
