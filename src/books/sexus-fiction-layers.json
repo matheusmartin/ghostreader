@@ -5360,7 +5360,247 @@
           "id": "ch19",
           "number": "19",
           "title": "Chapter 19",
-          "length": 1580
+          "length": 1580,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "With new eyes Henry sees the ghetto as the only living part of a cold New York."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "New eyes",
+                  "text": "Minutes after the talk with Mr Eisenstein, Henry sees the ghetto with new eyes. Only there is the human touch, he says; all New York should have been one."
+                },
+                {
+                  "title": "The wheel",
+                  "text": "Whoever stands still and thinks no thoughts, he says, is at the centre of a turning wheel, in nothingness, and everything becomes meaningful."
+                },
+                {
+                  "title": "Old sorrows",
+                  "text": "Henry pictures an old man who still hears sabres and bullets. Nostalgia is a river of souvenirs and broken nests, he says, and another race waits below the city."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry leave his old life and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Henry shields Mona, who tells of abuse",
+                    "Mona acts; Henry ignores Elsie's plea",
+                    "Rebecca hears of the night; Mona proposes",
+                    "Mona's father is dead, she says"
+                  ]
+                }
+              ],
+              "key": "All New York should have been one ghetto, Henry says"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "The cellar man",
+                  "tag": "New"
+                },
+                {
+                  "name": "The entranced man",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "The two talkers",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry"
+              ],
+              "scenes": [
+                {
+                  "text": "{Some minutes later} Henry walks out into [the ghetto] and sees it with new eyes. Only here, he says, can one find the human touch; to live outside is to wither and die.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{In the violet light}, says Henry, a thousand sensations come at once in [any street]. Some streets never stand still; in others all is suddenly silent.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On sultry nights} all goes round like a heavy wheel. Stand still on [a stoop] and think no thoughts, says Henry: you are at the centre, in nothingness, and everything becomes meaningful.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "Henry pictures a man in a trance, who smells the food of his ancestors, and the young, who lie out on [the balconies] {in the cool of the evening}, under the stars.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "The entranced man"
+                  ]
+                },
+                {
+                  "text": "At [a marble table], as Henry pictures it, two men talk without a pause over bread, soup and seltzer water. Strange music plays in a cellar nearby.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "The two talkers"
+                  ]
+                },
+                {
+                  "text": "In [another cellar], as Henry pictures it, an old man sits in the dark, as he did in Cracow, and counts his coal. He still hears hoofs, shrieks, sabres and bullets.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "The cellar man"
+                  ]
+                },
+                {
+                  "text": "[Below the deepest foundations] of the city, says Henry, lives another race of men. They wait with a terrible patience, and come out {when everything falls into dust}.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "At sunset the dirty light is often gone, and Henry sees the ghetto with new eyes",
+                "Only there is the human touch, he says; the rest of New York is cold, rigid and insane",
+                "Whoever stands still there and thinks no thoughts, he says, finds everything alive and meaningful",
+                "Old sorrows live on, he says: an old man still hears sabres; Nostalgia is a river of souvenirs",
+                "Below the proud city, he says, another race waits, and comes out when everything falls into dust"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Some minutes after the talk with Mr Eisenstein, the owner of a dress shop, Henry walks out into the early evening, with company that he does not name, and sees the ghetto with new eyes. The dirty light that shows only ugly factories and poor tenements is often gone at sunset. All the glamour of New York, he says, is squeezed into this district, which New Yorkers reject. Only here is the human touch. The rest of the city is cold, rigid and insane, and people there are like corpses wound up each day. All New York should have been one vast ghetto, with the poison drained off, the misery shared out and the joy spread everywhere. His praise is mixed: he also speaks of a contagion, dangerous but healthy, and describes the people of the ghetto partly as animals, and its women with contempt.",
+                "In any street, he says, a thousand sensations come at once. A smell of sweat, a sexual one, lies over everything and spares nobody. All goes round like a heavy wheel. Whoever stands still and thinks no thoughts is at its centre, in nothingness, and everything becomes alive and meaningful.",
+                "He pictures a man in a trance, who smells the food of his ancestors. The silks, samovars and carpets come from other times and places, and birds brought along pine away in their cages. He also pictures two men who talk without a pause at a marble table, and an old man in a cellar, who sits in the dark, as he did in Cracow, and counts his coal. The old man still hears shrieks, sabres and bullets.",
+                "Wherever one sits, he says, bitter and sweet music play. Nostalgia is a river full of souvenirs of the homeless, who build again and again, like birds; everywhere the nests are broken. Below the proud city, Henry ends, lives another race of men. They wait, and come out when everything falls into dust."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; walks out into the ghetto and says what he sees, pictures and believes"
+                },
+                {
+                  "name": "The entranced man",
+                  "text": "As Henry pictures him, smells the food that his ancestors cooked long ago"
+                },
+                {
+                  "name": "The two talkers",
+                  "text": "As Henry pictures them, talk at a marble table over bread, soup and seltzer water"
+                },
+                {
+                  "name": "The cellar man",
+                  "text": "Counts his coal in the dark, as Henry pictures him; still hears shrieks and sabres"
+                },
+                {
+                  "name": "The young",
+                  "text": "As Henry pictures them, lie out in the cool of the evening, under the stars"
+                },
+                {
+                  "name": "The race below",
+                  "text": "Men below the city, says Henry: he calls them scavengers, devourers and avengers"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The beehive",
+                  "text": "Henry's picture of the crowded ghetto, where people live close together and share warmth"
+                },
+                {
+                  "name": "The pale",
+                  "text": "The border of the ghetto; to live outside it, Henry says, is to wither and die"
+                },
+                {
+                  "name": "The hub",
+                  "text": "The empty centre of the turning wheel, where one stands when one thinks no thoughts"
+                },
+                {
+                  "name": "The river called Nostalgia",
+                  "text": "Henry's picture: a river full of souvenirs of the homeless, from the wreckage of the world"
+                },
+                {
+                  "name": "The iron harp",
+                  "text": "The sad sound that rings deep in the human heart"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Early evening, some minutes after the talk with Mr Eisenstein, in the streets of the ghetto on the East Side of New York."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, the narrator, with company that this chapter does not name. The other figures are people he pictures."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry says that all New York should have been one vast ghetto. In Chapter 18 he wanted to marry Mona, the actress he lives with, soon."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry saw the ghetto with new eyes and praised it above the rest of the city. He ended with a race of men who wait below."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's family",
+                  "text": "Will Henry go to Mona, as Mr Eisenstein told him to? Will he meet her family?"
+                },
+                {
+                  "name": "The marriage",
+                  "text": "Is Henry free, and will he marry Mona soon, as he says?"
+                },
+                {
+                  "name": "The taxi",
+                  "text": "Where did Mona go, if Irma saw her run?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch20",
