@@ -9631,7 +9631,665 @@
           "id": "ch18",
           "number": "18",
           "title": "Chapter 18",
-          "length": 8513
+          "length": 8513,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona says that her father is dying, and later dead. In between, Henry has sex with Irma, Arthur's ex-wife, and goes on touching Dolores, who tries to push his hand away. A shop owner tells him: go to Mona.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry means to marry Mona soon, but he never met her father, and has never been inside her home."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Dolores"
+                },
+                {
+                  "name": "Irma"
+                },
+                {
+                  "name": "Mr Eisenstein",
+                  "tag": "New"
+                },
+                {
+                  "name": "Juan Rico",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{On the day of the trial}, in [court], Henry refuses the alimony that the judge names and offers double. All he wants is to be free to marry again.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{At lunchtime}, in [a restaurant], Henry sexually touches an Irish woman too drunk to walk alone. At her home she begs him to wait until her bath; sexual contact follows there, and he runs off.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{A few nights later}, outside [the theatre], Henry sees Mona kiss a frail man: her dying father, she says. She will not say why Henry could not meet him, and leaves alone.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Soon after} Irma says Mona ran from her taxi. At [Irma's flat] Henry goes on touching Dolores, who tries to push his hand away, pleads, but gives way by turns; he has sex with Irma.",
+                  "with": [
+                    "Dolores",
+                    "Irma",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Towards dawn}, in [Arthur Raymond's apartment], Mona is not back. Henry fears an accident, or that she has killed herself, or tried to. Has she been out all night again, asks Kronski.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{After closing time}, at [the office], Henry hires Juan Rico. Mona telephones: her father is dead, and she was at his side all along, she says. She asks for a mourning dress and gloves.",
+                  "with": [
+                    "Henry",
+                    "Juan Rico"
+                  ],
+                  "off": [
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Soon after the call} Henry skates with Juan on [the rink]. He pulls faces, shouts and imagines fire, a burial and a wedding, until Juan, afraid for him, begs him to stop.",
+                  "with": [
+                    "Henry",
+                    "Juan Rico"
+                  ]
+                },
+                {
+                  "text": "{Later that evening}, on [the East Side], Henry orders the dress from Mr Eisenstein. Over a drink the shop owner tells him to go to Mona: he is marrying a people.",
+                  "with": [
+                    "Henry",
+                    "Juan Rico",
+                    "Mr Eisenstein"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Irma",
+                  "text": "Arthur Raymond's ex-wife, once a secretary in Henry's office; lives with Dolores. She likes Henry without loving him; they were once briefly intimate."
+                },
+                {
+                  "title": "Dolores",
+                  "text": "Once Henry's lover, last spoken of in Chapter 11. She loves Ulric, Henry's painter friend, says Irma. She does not like Mona."
+                },
+                {
+                  "title": "Juan Rico",
+                  "text": "A very small Cuban who says that he is 18, a poet and an acrobat. He wants a messenger's job to complete his studies.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mr Eisenstein",
+                  "text": "Owner of a dress shop on the East Side, a Jew who left Russia. Juan reminds him of his dead son.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "At court",
+              "start": "All has been agreed before the trial",
+              "groups": [
+                {
+                  "label": "What Henry sees",
+                  "items": [
+                    "The law is a blind machine",
+                    "The judge has no importance at all"
+                  ]
+                },
+                {
+                  "label": "What he does",
+                  "items": [
+                    "Refuses the sum that the judge names",
+                    "Offers to pay double",
+                    "Will not hear the penalty for failure"
+                  ]
+                },
+                {
+                  "label": "How the judge takes it",
+                  "items": [
+                    "Looks as if Henry were mad",
+                    "Agrees, as if to trap him"
+                  ]
+                }
+              ],
+              "key": "All Henry wants is to be free to marry again"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Mona's father",
+              "start": "Mona begs Henry not to come and watch her act",
+              "groups": [
+                {
+                  "label": "At the theatre",
+                  "items": [
+                    "He would make her nervous, she says",
+                    "From across the street: a kiss",
+                    "The frail man: her father, she says",
+                    "He left his bed to come"
+                  ]
+                },
+                {
+                  "label": "Afterwards",
+                  "items": [
+                    "Henry asks why they could not meet",
+                    "She refuses to talk about it",
+                    "She leaves alone, to weep"
+                  ]
+                }
+              ],
+              "key": "Dead the next day, she says; Henry never met him"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Where did Mona go?",
+              "start": "Mona takes a taxi, to go home and weep",
+              "groups": [
+                {
+                  "label": "What Irma says",
+                  "items": [
+                    "Mona got out just round the corner",
+                    "She ran down the street, distracted",
+                    "She wore a little velvet cape"
+                  ]
+                },
+                {
+                  "label": "What Henry thinks at dawn",
+                  "items": [
+                    "An accident?",
+                    "Has she killed herself, or tried to?",
+                    "The subway? It is not that way",
+                    "To her parents' home?"
+                  ]
+                },
+                {
+                  "label": "What Mona says the next evening",
+                  "items": [
+                    "Her father died a little while ago",
+                    "She was at his side ever since"
+                  ]
+                }
+              ],
+              "key": "The two accounts are never brought together"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Old ties",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Arthur Raymond",
+                  "note": "Henry's host"
+                },
+                {
+                  "name": "Irma",
+                  "note": "Lives with Dolores"
+                },
+                {
+                  "name": "O'Mara",
+                  "note": "Old friend"
+                },
+                {
+                  "name": "Ulric",
+                  "note": "Painter"
+                },
+                {
+                  "name": "Dolores",
+                  "note": "Lives with Irma"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Arthur Raymond",
+                  "to": "Irma",
+                  "label": "Once married"
+                },
+                {
+                  "from": "O'Mara",
+                  "to": "Irma",
+                  "label": "Made her miserable",
+                  "arrow": true
+                },
+                {
+                  "from": "Irma",
+                  "to": "Henry",
+                  "label": "Likes, not loves",
+                  "arrow": true
+                },
+                {
+                  "from": "Dolores",
+                  "to": "Ulric",
+                  "label": "In love with him",
+                  "arrow": true
+                },
+                {
+                  "from": "Dolores",
+                  "to": "Henry",
+                  "label": "Has not forgotten him",
+                  "arrow": true
+                }
+              ],
+              "caption": "What Dolores feels for Ulric and Henry is what Irma says"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Irma and Dolores",
+              "columns": [
+                "Irma",
+                "Dolores"
+              ],
+              "rows": [
+                [
+                  "Glad that Henry has found the right woman",
+                  "Does not like Mona"
+                ],
+                [
+                  "Says that she is not jealous",
+                  "Is jealous of Mona, says Irma"
+                ],
+                [
+                  "Would not want to be in love with him",
+                  "Says that she never loved him"
+                ],
+                [
+                  "At ease, and ready for anything",
+                  "Wants him out; tries to push his hand away"
+                ]
+              ],
+              "key": "He goes on touching Dolores all the same"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The skating",
+              "start": "Mona's call: her father is dead",
+              "groups": [
+                {
+                  "label": "What Juan sees",
+                  "items": [
+                    "Henry pulls faces, from sad to idiotic",
+                    "He plays a monkey and a bear",
+                    "He sings, shouts and laughs"
+                  ]
+                },
+                {
+                  "label": "What Henry thinks",
+                  "items": [
+                    "Mona would never suspect this",
+                    "She is waiting for her mourning dress",
+                    "The world is a merry-go-round in flames"
+                  ]
+                }
+              ],
+              "key": "Juan, afraid for him, begs him to stop"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Three painters in his head",
+              "start": "As Henry skates, one vision replaces another",
+              "groups": [
+                {
+                  "label": "Like Brueghel",
+                  "items": [
+                    "Fire: he imagines Juan in flames",
+                    "Wild turns, and out of the window"
+                  ]
+                },
+                {
+                  "label": "Like Bosch",
+                  "items": [
+                    "A season in hell, limbs torn off",
+                    "Bells, and a woman's lament"
+                  ]
+                },
+                {
+                  "label": "Like Chagall",
+                  "items": [
+                    "Weddings, births and funerals",
+                    "A bride who has lost her mind"
+                  ]
+                }
+              ],
+              "key": "Bury the father, and marry the daughter in mourning"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Juan and the lost son",
+              "columns": [
+                "Juan Rico",
+                "Mr Eisenstein's son"
+              ],
+              "rows": [
+                [
+                  "Was in Odessa as a cabin boy, he says",
+                  "A boy in Odessa"
+                ],
+                [
+                  "Poet and acrobat, he says",
+                  "A little philosopher with ideas of his own"
+                ],
+                [
+                  "Wants a job, and a beautiful wife someday",
+                  "Wanted to tramp around the world"
+                ],
+                [
+                  "Learned languages from his father, he says",
+                  "Ran away to Egypt to study the pyramids"
+                ],
+                [
+                  "Eager to please Henry",
+                  "Found the world not good enough"
+                ]
+              ],
+              "key": "Juan reminds Mr Eisenstein of the son who died"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "A religion or more?",
+              "columns": [
+                "Mr Eisenstein",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "The religion is everything, not people or race",
+                  "Faith does not explain how the Jews survive"
+                ],
+                [
+                  "A bad Christian cannot be a good Jew",
+                  "Does not care about the religion"
+                ],
+                [
+                  "Henry likes them because they are different",
+                  "Feels at home; may have Jewish blood"
+                ],
+                [
+                  "Tells him to study his wife",
+                  "Finds her a mystery"
+                ]
+              ],
+              "key": "Later Mr Eisenstein speaks of a race, and a people",
+              "caption": "Over drinks; Henry calls his wife a Jew, and makes a demeaning comparison about the Jews"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Mr Eisenstein's advice",
+              "start": "Henry has never been inside Mona's home",
+              "groups": [
+                {
+                  "label": "What is wrong",
+                  "items": [
+                    "Mona is proud",
+                    "Is she ashamed of her parents?"
+                  ]
+                },
+                {
+                  "label": "What Henry should do",
+                  "items": [
+                    "Go to her, even if not asked",
+                    "Show that he cares for her family",
+                    "Be gentle; better surrender than master"
+                  ]
+                },
+                {
+                  "label": "Whom he marries",
+                  "items": [
+                    "Not Mona alone, but a people",
+                    "A family that flows like a river",
+                    "In the end all peoples unite"
+                  ]
+                }
+              ],
+              "key": "If Henry leaves her alone now, he will regret it"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Water and rocks",
+              "columns": [
+                "Water",
+                "Rocks"
+              ],
+              "rows": [
+                [
+                  "Lost Gentiles, like Henry",
+                  "The Jews"
+                ],
+                [
+                  "They search, and do not know for what",
+                  "Often betrayed, they are wary of such love"
+                ],
+                [
+                  "Nobody is sure where they stand",
+                  "With a good enemy, they know"
+                ],
+                [
+                  "They lap gently, with kindness",
+                  "They can meet the big waves"
+                ],
+                [
+                  "They live in a world that passes away",
+                  "They live in the spirit, which is eternal"
+                ]
+              ],
+              "key": "The gentle lapping takes the rocks' strength away",
+              "caption": "Mr Eisenstein's picture of lost Gentiles and Jews"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Mona's father",
+                  "text": "Mona says that her dying father came to see her act. She leaves alone, but Irma, Arthur's ex-wife, says that she saw her leave the taxi and run."
+                },
+                {
+                  "title": "A night and a death",
+                  "text": "Henry has sex with Irma and goes on touching Dolores, who tries to push his hand away. Next evening Mona says that she was with her father, who is dead."
+                },
+                {
+                  "title": "Go to her",
+                  "text": "Henry never met Mona's father and has never been inside her home. Mr Eisenstein, a shop owner, tells him to go to her: he is marrying a people."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "At the trial Henry offers double the alimony; all he wants is to be free to marry again",
+                "Mona says that a frail man is her dying father; she leaves her taxi and runs, says Irma",
+                "Henry has sex with Irma, and goes on touching Dolores, who tries to push his hand away",
+                "The father is dead, says Mona; Henry skates and laughs until Juan, a messenger, begs him to stop",
+                "Henry has never been inside Mona's home, he says, so Mr Eisenstein tells him to go to her"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "At the trial all has been agreed beforehand. Henry refuses the alimony that the judge names and offers double; the judge seems to doubt his sanity. On his day off Henry helps an Irish woman who is too drunk to walk alone, and touches her sexually. As she sobers up she offers herself in thanks. At her home he wants to take off the last of her clothes; she begs him to wait until her bath. There they have sexual contact, and he runs off with a pretext.",
+                "A few nights later Mona acts in a private performance. She has begged Henry not to come. From across the street he sees her kiss a frail man. It is her father, she says: he left his bed to come, and can now die in peace. She will not say why Henry could not meet him, and takes a taxi, to weep at home.",
+                "Irma, Arthur Raymond's ex-wife, tells Henry that she has just seen Mona leave the taxi and run. At the apartment that Irma shares with Dolores, he embraces both women, and says that he will marry Mona soon. Dolores says that she never loved him, and that she will have no part in it. He kisses her; she gives way, then says to get him out. He touches her, and she tries to push his hand away, but the effort is too much. He goes on touching her. She calls it disgusting, then tells the two to get it done. As the light goes out she says no, and pleads. He lies down between them; she kisses him, and he has sex with Irma.",
+                "By morning Mona is not back, and Henry fears the worst. After closing time he hires Juan Rico, a small Cuban. Mona telephones: her father has died, she says, and she has been at his side since she left Henry. She asks for a mourning dress and black gloves. Henry skates with Juan, wildly, in a demonic joy, while he thinks of her in the house of mourning. He imagines fire, a burial and a wedding. Juan, afraid for him, begs him to stop laughing.",
+                "On the East Side they order the dress. Juan reminds the owner, Mr Eisenstein, of his son, who died, he says, of shame for the world. Henry says that his wife is a Jew. In Chapter 17 Rebecca said that Mona denies it. He is drawn to the Jews, he says, but also makes a demeaning comparison about them. He admits that he never met her father and has never been inside her home. Something is wrong there, says Mr Eisenstein: Henry must go to her."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; goes to the trial, waits for Mona, skates after the news and orders the mourning dress"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; acts, leaves alone in tears, stays away a night and a day, telephones the news"
+                },
+                {
+                  "name": "Mona's father",
+                  "text": "A frail man who leaves his bed to see her act, she says; dead the next day, by her account"
+                },
+                {
+                  "name": "Irma",
+                  "text": "Arthur's ex-wife; says that she saw Mona run from the taxi; takes Henry home for a drink"
+                },
+                {
+                  "name": "Dolores",
+                  "text": "Lives with Irma; tries to push Henry's hand away, but gives way by turns; he goes on touching her"
+                },
+                {
+                  "name": "Juan Rico",
+                  "text": "New messenger; offers Henry his company, skates with him and is afraid for him"
+                },
+                {
+                  "name": "Mr Eisenstein",
+                  "text": "Sells Henry the dress, invites him for a drink and tells him to go to Mona"
+                },
+                {
+                  "name": "The judge",
+                  "text": "Annoyed by Henry's calm; accepts the double alimony"
+                },
+                {
+                  "name": "The Irish woman",
+                  "text": "Switchboard operator in a big hotel; Henry touches her sexually when she is too drunk to walk alone"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend who lives in the same apartment; asks if Mona has been out all night again"
+                },
+                {
+                  "name": "Arthur Raymond and Rebecca",
+                  "text": "Henry's hosts; came home late and have no message from Mona"
+                },
+                {
+                  "name": "Mr Eisenstein's son",
+                  "text": "Wanted to tramp around the world; ran away to Egypt (spoken of only)"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Henry's painter friend; Dolores loves him, says Irma (spoken of only)"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Henry's friend; Irma once loved him, and he made her miserable (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The blind machine",
+                  "text": "Henry's picture of the law: judge, Bible, flag and books work together without sense"
+                },
+                {
+                  "name": "The rink",
+                  "text": "The empty room beside Henry's office, where he skates with Juan"
+                },
+                {
+                  "name": "The merry-go-round in flames",
+                  "text": "The world, as Henry sees it while he skates"
+                },
+                {
+                  "name": "Seeds in the wind",
+                  "text": "Mr Eisenstein's picture of the Jews: they blossom everywhere, and do not perish even when they are pulled up"
+                },
+                {
+                  "name": "Lost Gentiles",
+                  "text": "Mr Eisenstein's name for men like Henry, who search for something and do not know what"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The evening after the private performance, some days after the trial, in an ice-cream parlour on the East Side."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; Juan Rico, his new messenger; Mr Eisenstein, owner of a dress shop. Mona says that she has been at her father's side."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to marry Mona soon, and to understand her. Mr Eisenstein wants him to go to her now, and to care for her family."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mona said that her father was dead. Henry ordered a mourning dress for her, and admitted that he has never been inside her home."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The taxi",
+                  "text": "Where did Mona go, if Irma saw her run?"
+                },
+                {
+                  "name": "The family",
+                  "text": "Will Henry go to Mona and meet her family?"
+                },
+                {
+                  "name": "The marriage",
+                  "text": "Is Henry free, and will he marry Mona soon, as he says?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch19",
