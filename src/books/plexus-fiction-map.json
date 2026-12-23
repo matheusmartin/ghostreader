@@ -11071,7 +11071,673 @@
           "id": "ch16",
           "number": "16",
           "title": "Chapter 16",
-          "length": 10612
+          "length": 10612,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona is taken up with Anastasia, a new friend, and spends nights away. Henry no longer writes. He telephones her family: a woman who speaks as her mother has not seen Mona for months.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry feels that Mona is slipping away, and he means to find out the truth about her family."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Anastasia",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona's mother"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "As Mona tells it, Anastasia comes to [The Iron Cauldron] for work, her money gone. Mona will not let her wash dishes: she sits her down to eat, and lends her money.",
+                  "with": [
+                    "Anastasia",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{At bedtime} in [their room], Mona says that she is infatuated with her new friend. Henry, she says, is her husband, not her friend any more, and she needs a woman to confide in.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One night} Mona laughs at her admirer Ricardo, who, she says, threatens to kill her; Henry does not. He would give her up if she stopped lying. Fibs only, she says, to spare him.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Until almost dawn}, more and more often, Henry, who no longer writes, talks about his life. [The room] fills with Anastasia's things. They quarrel over her, and agree to drop it.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{By day} Henry sells a few books in [drab suburbs], which bring back his boyhood. He sees Mona and Anastasia in his mind, asks where he comes in, and feels cut off.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Anastasia",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Three or four nights a week} Mona stays away: Anastasia, she says, is ill, or in one difficulty after another. Henry, back in [their room] from his rounds, very lonely, finds only her message.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{When Mona's story changes} to a sick mother, Henry telephones [her family's home] as a stranger. The mother, as he believes, has not seen her for months, and learns that she is really married.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona's mother"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Several nights later}, in [bed], Henry tells Mona. She laughs, says that her mother is dead, and threatens to run away if he visits her family. He promises not to, but does not mean it.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Anastasia",
+                  "text": "Also 'Stasia: an artist of 22 or 23, Mona thinks, new in New York. Henry has not met her: Mona will not share her yet.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Ricardo",
+                  "text": "By Mona's account a poor, gentle Cuban with a wife and children, who says that he will kill her if he cannot have her.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mona",
+                  "text": "Henry's wife, still a waitress. She calls Anastasia the only friend she has ever had, and spends several nights a week with her, she says."
+                },
+                {
+                  "title": "Mona's mother",
+                  "text": "Last heard of when she insulted Mona over the mortgage. The woman whom Henry takes for her sounds distressed, and asks if Mona is dead."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry",
+                "Mona"
+              ],
+              "nodes": [
+                {
+                  "name": "Claude",
+                  "note": "Quoted by Mona"
+                },
+                {
+                  "name": "Anastasia",
+                  "note": "Artist",
+                  "tag": "New"
+                },
+                {
+                  "name": "Ricardo",
+                  "note": "Admirer",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona's mother",
+                  "note": "On the phone"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Husband, not friend",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Anastasia",
+                  "label": "Her only friend",
+                  "arrow": true
+                },
+                {
+                  "from": "Claude",
+                  "to": "Anastasia",
+                  "label": "Get on splendidly"
+                },
+                {
+                  "from": "Henry",
+                  "to": "Anastasia",
+                  "label": "Perhaps jealous",
+                  "arrow": true
+                },
+                {
+                  "from": "Claude",
+                  "to": "Henry",
+                  "label": "One of the few",
+                  "arrow": true
+                },
+                {
+                  "from": "Ricardo",
+                  "to": "Mona",
+                  "label": "Threat, says Mona",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Mona's mother",
+                  "label": "Calls as a stranger",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Why Mona needs a friend",
+              "start": "Mona says that she was desperate, lonely and miserable",
+              "groups": [
+                {
+                  "label": "What she tells Henry",
+                  "items": [
+                    "He has loads of friends",
+                    "With them he is a different person",
+                    "Some things no man can be told",
+                    "She missed him lately, and grew desperate"
+                  ]
+                }
+              ],
+              "key": "Henry is her husband; her friend must be a woman"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Anastasia, by two judges",
+              "columns": [
+                "Mona",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "A real genius, who cannot write a bad poem",
+                  "Simply a freak"
+                ],
+                [
+                  "Mad, perhaps, but no fraud, like Blake or Strindberg",
+                  "Doubts that she belongs in such company"
+                ],
+                [
+                  "Too good an artist to sell her work",
+                  "Let her sell it cheaply, to keep afloat"
+                ],
+                [
+                  "Cannot look after herself, or earn",
+                  "Mona borrows for her; let her learn"
+                ]
+              ],
+              "key": "Henry: Mona's help keeps Anastasia a child"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Anastasia's world",
+              "centre": "Anastasia, as Mona describes her",
+              "branches": [
+                {
+                  "title": "What she does",
+                  "leaves": [
+                    "Paints and sculpts",
+                    "Makes puppets",
+                    "Writes poems, dances"
+                  ]
+                },
+                {
+                  "title": "What she reveres",
+                  "leaves": [
+                    "Giotto and Grunewald",
+                    "Chinese and Japanese masters",
+                    "Modigliani and El Greco"
+                  ]
+                },
+                {
+                  "title": "Her code",
+                  "leaves": [
+                    "Steals to help others",
+                    "Whatever is bad: bourgeois",
+                    "Gives her money away"
+                  ]
+                },
+                {
+                  "title": "In the couple's room",
+                  "key": true,
+                  "leaves": [
+                    "Two Japanese prints",
+                    "A puppet, a Russian icon",
+                    "Bracelets, books, perfume"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Is Ricardo dangerous?",
+              "columns": [
+                "Mona",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "Laughs at his threat to kill her",
+                  "Tells her to watch herself"
+                ],
+                [
+                  "He is harmless",
+                  "He is gentle and serious, so capable of it"
+                ],
+                [
+                  "He cannot love her: she shows no affection",
+                  "He loves an image, the woman of his dreams"
+                ],
+                [
+                  "Offers to introduce him",
+                  "Likes him, but will not meet him"
+                ]
+              ],
+              "key": "Such a man, says Henry, cannot be fooled"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "If Mona stopped lying",
+              "start": "Henry asks Mona to stop lying to him",
+              "groups": [
+                {
+                  "label": "What he offers",
+                  "items": [
+                    "To do anything she asks",
+                    "Even to give her up",
+                    "To another man, if she wished"
+                  ]
+                },
+                {
+                  "label": "What she answers",
+                  "items": [
+                    "She would never ask it",
+                    "She tells fibs, not lies",
+                    "Fibs spare him what is sordid"
+                  ]
+                }
+              ],
+              "key": "She seems relieved, and says that she hides nothing vital"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Protected, or in the world?",
+              "columns": [
+                "Mona",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "The world is vicious; he is an infant in it",
+                  "He knows it, but refuses to make terms"
+                ],
+                [
+                  "People do not want what is good",
+                  "They will read him once he can express himself"
+                ],
+                [
+                  "Artists like him must be protected",
+                  "No more begging: they ought to learn to work"
+                ],
+                [
+                  "He will never hold down a real job",
+                  "He might make a good ambassador"
+                ],
+                [
+                  "A writer lives in a world of his own",
+                  "A writer must know the everyday world too"
+                ]
+              ],
+              "key": "Secretly Henry likes the idea, and admits she is right"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two kinds of suffering",
+              "columns": [
+                "For oneself",
+                "With or for others"
+              ],
+              "negative": 0,
+              "rows": [
+                [
+                  "Comes from ego, lack or misdeeds",
+                  "Comes from being all in the same boat"
+                ],
+                [
+                  "A kind of humiliation",
+                  "One feels enriched"
+                ]
+              ],
+              "key": "Henry would rather be bruised for reasons that matter"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Why Henry talks so much",
+              "start": "Henry's talks come more and more often, with something desperate",
+              "groups": [
+                {
+                  "label": "Perhaps because",
+                  "items": [
+                    "He no longer writes",
+                    "He is alone most of the day",
+                    "Mona seems to be slipping away",
+                    "To seem as exciting as Anastasia"
+                  ]
+                }
+              ],
+              "key": "He seems to blame Mona, but really blames himself"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Fringe and candy shop",
+              "columns": [
+                "On the fringe, now",
+                "In his boyhood"
+              ],
+              "rows": [
+                [
+                  "Drab suburbs, among strangers",
+                  "The candy shop in the 14th Ward"
+                ],
+                [
+                  "Cut off: doors seem to lock behind him",
+                  "Safe inside, not shut out"
+                ],
+                [
+                  "Asks where he comes in, beside the two women",
+                  "Annie Meinken smiles and kisses him goodbye"
+                ],
+                [
+                  "Thinks of the world, which sours",
+                  "Does not yet know that word"
+                ]
+              ],
+              "key": "The drabber the place, the more wonderful the memory"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "God and food, a vision",
+              "start": "May one eat before God's existence is decided?",
+              "groups": [
+                {
+                  "label": "Henry tells his comrades",
+                  "items": [
+                    "Their talk of God proves His presence",
+                    "Behind a problem is something real",
+                    "God decides whether we exist"
+                  ]
+                }
+              ],
+              "key": "So eat: it was settled before the world began"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Mona's mother, by two accounts",
+              "columns": [
+                "Mona says",
+                "The voice on the telephone"
+              ],
+              "rows": [
+                [
+                  "Her mother was ill, and she stayed the night",
+                  "Has not seen Mona for months"
+                ],
+                [
+                  "Her mother is dead",
+                  "Speaks as the mother, and fears that Mona is dead"
+                ],
+                [
+                  "Her aunt knows that she is married",
+                  "Learns only now that the marriage is real"
+                ],
+                [
+                  "A neighbour or her sister, fooling a stranger",
+                  "Thoroughly genuine, to Henry"
+                ]
+              ],
+              "key": "Henry has a feeling he will meet her real mother"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The only friend",
+                  "text": "Mona is infatuated, she says, with Anastasia, a needy artist. Henry, she says, is her husband, no longer her friend; she was lonely, and needs a woman to confide in."
+                },
+                {
+                  "title": "Talk, not writing",
+                  "text": "Henry talks until almost dawn instead of writing, asks Mona to stop lying, and feels her slipping away. He dislikes begging, yet secretly likes her idea that artists need protection."
+                },
+                {
+                  "title": "The mother's voice",
+                  "text": "A woman whom Henry telephones, Mona's mother, as he believes, has not seen her for months. Mona says her mother is dead. He promises not to visit, but means to."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Mona, lonely, as she says, finds a friend in Anastasia, a needy artist; Henry is her husband",
+                "Henry offers even to give her up if she stops lying; she admits to fibs, not lies",
+                "Artists must be protected, she says; he dislikes the begging, secretly likes the idea, and talks, not writes",
+                "On his rounds he feels cut off, and asks where he comes in beside Mona and Anastasia",
+                "Mona's changed story makes him telephone; the mother, as he believes, has not seen her for months"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "Mona tells Henry of Anastasia, an artist who came to The Iron Cauldron for work, her money gone. Mona, she says, fed her and lent her money. She calls her the only friend she has ever had. Henry is her husband, she says, but she needs a woman to confide in. She does not want to share her yet, so Henry keeps away from The Iron Cauldron.",
+                "Every night she talks of 'Stasia, and of four admirers who annoy her. One, Ricardo, says, by her account, that he will kill her if he cannot have her. She laughs; Henry does not. If she stopped lying, he says, he would even give her up to another man. She tells fibs, she says, to spare him. He is tired of begging. Selling books beats a wife who prostitutes herself, he says; she answers that she earns every penny. Artists must be protected, she says.",
+                "Henry no longer writes. He talks about his life until almost dawn. Anastasia's gifts fill the room, and they quarrel over her. By day he sells a few books in drab suburbs, returns in memory to his boyhood, and imagines himself speaking of God to Dostoievsky and others.",
+                "Three or four nights a week Mona stays away. Anastasia, she says, is put out of her room, sees a ghost, is attacked by a drunkard who tries to rape her, and grows incoherent. When Mona names a sick mother instead, Henry telephones, posing as one of her admirers. The woman who answers as the mother has not seen Mona for months, and learns that she is really married. Mona laughs, and says that her mother is dead. If he goes there, she warns, she will run away. On her knees, she begs for his promise. He gives it falsely."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Sells a few books, no longer writes, is perhaps a little jealous, and calls Mona's mother, posing as someone else"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Spends much of her free time, Henry suspects, and several nights a week, she says, with Anastasia"
+                },
+                {
+                  "name": "Anastasia",
+                  "text": "Artist whom Mona, she says, feeds, funds and nurses; Henry has not met her"
+                },
+                {
+                  "name": "Ricardo",
+                  "text": "Only told of, by Mona: walks her to the subway; will kill her, he says, if he cannot have her"
+                },
+                {
+                  "name": "Tinkelfels",
+                  "text": "Only told of: a millionaire, one of four whose attentions annoy Mona, she says"
+                },
+                {
+                  "name": "Jim Driscoll",
+                  "text": "Only told of: the wrestler from the speakeasy, another of the four"
+                },
+                {
+                  "name": "The bookshop owner",
+                  "text": "Only told of: the last of the four; Mona does not know his name"
+                },
+                {
+                  "name": "Claude",
+                  "text": "Only told of: about to leave town; called Henry one of the few, says Mona"
+                },
+                {
+                  "name": "Mona's mother",
+                  "text": "As Henry believes, the woman on the telephone, who asks a stranger if her daughter could be dead"
+                },
+                {
+                  "name": "Mona's aunt and sister",
+                  "text": "Only told of: the aunt knows of the marriage, says Mona; the sister may be the voice on the telephone"
+                },
+                {
+                  "name": "Annie Meinken",
+                  "text": "Remembered: kept the candy shop in the 14th Ward, and was kind to little Henry"
+                },
+                {
+                  "name": "Henry's parents",
+                  "text": "Remembered: angry when he came home from church a Christian Socialist"
+                },
+                {
+                  "name": "The coal miner",
+                  "text": "Remembered: spoke from the pulpit, and won young Henry for Christian Socialism"
+                },
+                {
+                  "name": "Dostoievsky",
+                  "text": "In Henry's vision: sits on his right among the comrades"
+                },
+                {
+                  "name": "The Emperor Anathema",
+                  "text": "In Henry's vision: sits on his left, and barks a question"
+                },
+                {
+                  "name": "Alan Cromwell",
+                  "text": "Only named: no such fool as Mona thinks, says Henry"
+                },
+                {
+                  "name": "McFarland",
+                  "text": "Only thought of: the publisher who should have had Henry's talks taken down"
+                },
+                {
+                  "name": "Gilles de Rais",
+                  "text": "Historical murderer of children, in a book that Anastasia lends Mona"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "Fibs",
+                  "text": "What Mona calls her small untruths, made up, she says, so as not to hurt or soil Henry"
+                },
+                {
+                  "name": "Bourgeois",
+                  "text": "Anastasia's word for whatever is no good"
+                },
+                {
+                  "name": "The idealist",
+                  "text": "To Henry, one who wants to turn the wheels back, and does not think of what they might give"
+                },
+                {
+                  "name": "The fringe",
+                  "text": "The drab outskirts where Henry sells, and where he feels shut out"
+                },
+                {
+                  "name": "For the time being",
+                  "text": "God's time, and Henry's own, in his vision; saying it breaks the spell"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; at night, several nights after the telephone call, in the couple's room in New York."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, and Mona, his wife, on her knees beside him. Anastasia, her new friend, is not there."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to keep her friend, and Henry away from her family. Henry wants to get to the bottom of the mystery."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry told Mona of the call. She says that her mother is dead, and begged him not to visit her family, so he promised, falsely."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's mother",
+                  "text": "Is the voice on the telephone her mother, and why does Mona hide her family?"
+                },
+                {
+                  "name": "The only friend",
+                  "text": "Where does Henry come in, now that Mona has Anastasia?"
+                },
+                {
+                  "name": "Ricardo",
+                  "text": "Is his threat to kill Mona a joke, as she thinks, or serious?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch17",
