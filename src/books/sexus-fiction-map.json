@@ -12340,7 +12340,631 @@
           "id": "ch23",
           "number": "23",
           "title": "Chapter 23",
-          "length": 6665
+          "length": 6665,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "A few years later Henry lives in a cellar with Mona and her friend Hegoroboru. He leaves, comes back like a beaten dog, and hears Mona swear that she never loved him.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "The book ends without saying whether Mona loves Henry, and leaves him a dog in his own dream."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Hegoroboru",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "The truck driver",
+                  "tag": "New"
+                },
+                {
+                  "name": "The gunman",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{A few years later}, in [a cellar], Henry feels betrayed and humiliated: Mona and her friend Hegoroboru leave him hungry, he says. Playing the animal, he knocks them down and threatens Mona with a knife.",
+                  "with": [
+                    "Mona",
+                    "Hegoroboru",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One cold evening}, in [the cellar], Henry breaks up and burns the furniture, though the women scream and try to pull him away. That night Mona says she loves him and begs him to stay.",
+                  "with": [
+                    "Mona",
+                    "Hegoroboru",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Next morning} he leaves in secret and feels free. Given a lift on [the road to Pittsburgh], he asks himself what he wants. The answer is always the same: nothing.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{After dark}, in the rain, he boards [a truck] without asking where it goes. It takes him back towards New York. He longs for the cellar, where he would live like a dog.",
+                  "with": [
+                    "Henry",
+                    "The truck driver"
+                  ]
+                },
+                {
+                  "text": "{That night}, on [the stairs], he hears Mona swear to Hegoroboru that she never loved him: he was a child to her. They seem to be lovers. He must leave, he feels, or go mad.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona",
+                    "Hegoroboru"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Late at night}, in [a dark street], Henry knocks down and kicks a man who follows him. The man catches up, insults and hits him and aims a gun. Shots are fired; Henry is unhurt.",
+                  "with": [
+                    "Henry",
+                    "The gunman"
+                  ]
+                },
+                {
+                  "text": "{Back at home}, in [Hegoroboru's bed], Henry dreams that he is a dog: a man whips him, though he begs with his eyes for peace. The women wake him, full of blood and bruises.",
+                  "with": [
+                    "Mona",
+                    "Hegoroboru",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Asleep again}, he dreams that he is a prize dog at [a dog show]. In the dream his mistress shows him a bone with a wedding ring around it. The bone falls, and he barks.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Hegoroboru",
+                  "text": "A few years later, Mona's inseparable friend, who lives with the couple. Henry feels betrayed by both. She accuses Mona of still loving him.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mona",
+                  "text": "The actress whom Henry married a few years earlier. This chapter does not name her, but she calls him Val, as only Mona does."
+                },
+                {
+                  "title": "Henry",
+                  "text": "The narrator, a few years after the wedding. Hungry and full of fears, he steals pennies and begs, yet tells a guard that he is a writer."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Why he plays the animal",
+              "start": "Henry has lost the power to feel",
+              "groups": [
+                {
+                  "label": "What he plays",
+                  "items": [
+                    "Rage: insults them and knocks them down",
+                    "Jealousy: over a kiss on the hand",
+                    "A knife: he threatens Mona's throat"
+                  ]
+                },
+                {
+                  "label": "What comes of it",
+                  "items": [
+                    "He jabs Hegoroboru, and nurses the wound",
+                    "The women laugh: he is a clown",
+                    "They would show him to their friends"
+                  ]
+                }
+              ],
+              "key": "He pretends passion to stir feeling and hide the loss"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The damned",
+              "columns": [
+                "The damned",
+                "Henry in the cellar"
+              ],
+              "rows": [
+                [
+                  "Sit for ever at a table",
+                  "Sits like a prisoner on a chain"
+                ],
+                [
+                  "Are petrified, with emptiness inside",
+                  "Has almost no feelings left"
+                ],
+                [
+                  "Their excuse: the loss of the beloved",
+                  "She is out, and her friend with her"
+                ]
+              ],
+              "key": "Alone with his fears, he waits for a flood to drown him",
+              "caption": "The left side is his picture of the damned, just before the cellar"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The fire",
+              "start": "The women complain of the cold, and do not ask about him",
+              "groups": [
+                {
+                  "label": "What he burns",
+                  "items": [
+                    "A chair, broken against the wall",
+                    "A second chair",
+                    "Table and commode, with an axe"
+                  ]
+                },
+                {
+                  "label": "What he says",
+                  "items": [
+                    "He will leave tomorrow",
+                    "He promises them a great fire",
+                    "He needs nobody"
+                  ]
+                },
+                {
+                  "label": "What the women do",
+                  "items": [
+                    "They scream",
+                    "They try to pull him away",
+                    "Mona begs him to stay"
+                  ]
+                }
+              ],
+              "key": "In the morning, as they sleep, he goes",
+              "caption": "Henry begins this evening as a supposed case"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "No goal on the road",
+              "start": "Henry sets out, light and free",
+              "groups": [
+                {
+                  "label": "Roads, as he sees them",
+                  "items": [
+                    "The first road gave direction",
+                    "Millions of roads make a spider web",
+                    "Man, its maker, is caught there"
+                  ]
+                },
+                {
+                  "label": "His day",
+                  "items": [
+                    "He wants no job, no new life",
+                    "He knows that he needs a goal",
+                    "He takes any lift, and lands back"
+                  ]
+                }
+              ],
+              "key": "With no goal, he lets a truck take him back"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "A dog's life",
+              "start": "In the rain the cellar seems not so bad",
+              "groups": [
+                {
+                  "label": "What he would give up",
+                  "items": [
+                    "Scenes of jealousy",
+                    "Favours and complaints",
+                    "Any objection to her lovers"
+                  ]
+                },
+                {
+                  "label": "What he hopes for",
+                  "items": [
+                    "A corner near the hearth",
+                    "A bone from time to time",
+                    "To be petted, if he behaves"
+                  ]
+                },
+                {
+                  "label": "What he fears",
+                  "items": [
+                    "That they shut him out",
+                    "That they have fled"
+                  ]
+                }
+              ],
+              "key": "He goes home to crawl back like a beaten dog"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "What Mona says of love",
+              "columns": [
+                "To Henry, on the floor",
+                "To Hegoroboru, overheard"
+              ],
+              "rows": [
+                [
+                  "She loves him",
+                  "She swears that she never loved him"
+                ],
+                [
+                  "He must believe her",
+                  "Hegoroboru must believe her"
+                ],
+                [
+                  "Ill, he needs her, and she fears for him",
+                  "He was only a child to her"
+                ]
+              ],
+              "key": "Henry believes nobody, and he is no child, he says"
+            },
+            {
+              "type": "chart",
+              "chart": "timeline",
+              "label": "What he takes himself for",
+              "items": [
+                {
+                  "when": "In the cellar",
+                  "title": "A zoo animal",
+                  "text": "He growls, and eats with his fingers"
+                },
+                {
+                  "when": "On the way home",
+                  "title": "A beaten dog",
+                  "text": "He would live on bones and crumbs"
+                },
+                {
+                  "when": "On the stairs",
+                  "title": "No child",
+                  "text": "He does not know if he wants to be a man, but he must go somewhere or go mad",
+                  "key": true
+                },
+                {
+                  "when": "In the street",
+                  "title": "A tomcat",
+                  "text": "The cat is independent; life in the kennel is over"
+                },
+                {
+                  "when": "In his dreams",
+                  "title": "A dog again",
+                  "text": "First whipped, later petted"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Who he is to others",
+              "centre": "Henry, as others see him",
+              "branches": [
+                {
+                  "title": "The schoolteacher",
+                  "note": "she once had high hopes",
+                  "key": true,
+                  "leaves": [
+                    "He begged for a nickel",
+                    "Her look: he cannot cope"
+                  ]
+                },
+                {
+                  "title": "The truck driver",
+                  "note": "has met many like him",
+                  "leaves": [
+                    "Does not seem to care",
+                    "He always comes home"
+                  ]
+                },
+                {
+                  "title": "The gunman",
+                  "note": "finds nothing on him",
+                  "leaves": [
+                    "A dirty dog"
+                  ]
+                },
+                {
+                  "title": "The guard",
+                  "note": "suspicious, then kinder",
+                  "leaves": [
+                    "A writer, Henry tells him",
+                    "Given a dollar"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Osmanli and Henry",
+              "columns": [
+                "Osmanli, in the story",
+                "Henry, a few years later"
+              ],
+              "rows": [
+                [
+                  "His wife said that she never loved him",
+                  "Mona swears that she never loved him"
+                ],
+                [
+                  "He felt freer than ever",
+                  "He felt light and free on the road"
+                ],
+                [
+                  "He ran, and did not know why",
+                  "He rode, and wanted nothing"
+                ],
+                [
+                  "A bullet killed him in a dark street",
+                  "Shots in a dark street leave him unhurt"
+                ]
+              ],
+              "key": "Osmanli's fall acted out a scene of Henry's life, says Henry",
+              "caption": "Henry names only the fall, in advance; the likenesses are drawn from Chapters 22 and 23"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The street and the dream",
+              "start": "Visions like Osmanli's, says Henry, have something real in them",
+              "groups": [
+                {
+                  "label": "In the street",
+                  "items": [
+                    "Henry knocks a man down, kicks him",
+                    "The man hits him, aims a gun",
+                    "He calls Henry a dirty dog",
+                    "The shots do not touch Henry"
+                  ]
+                },
+                {
+                  "label": "In the dream",
+                  "items": [
+                    "A man kicks and whips a dog",
+                    "The dog, Henry, begs for peace",
+                    "His back seems broken"
+                  ]
+                },
+                {
+                  "label": "Awake",
+                  "items": [
+                    "He is full of blood and bruises",
+                    "His back feels broken"
+                  ]
+                }
+              ],
+              "key": "He recalls the dream, and the gunman's words with it",
+              "caption": "What Henry says of visions, he does not say of this dream"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two dreams",
+              "columns": [
+                "The whip",
+                "The dog show"
+              ],
+              "rows": [
+                [
+                  "He guards a bone licked clean",
+                  "He is shown a bone full of marrow"
+                ],
+                [
+                  "A man kicks and whips him",
+                  "A woman kisses and strokes him"
+                ],
+                [
+                  "He is told to get out",
+                  "He is told to beg"
+                ],
+                [
+                  "He begs with his eyes for peace, and howls",
+                  "He prances, and barks for joy"
+                ],
+                [
+                  "The man leaves him for dead",
+                  "She holds him tight; the bone falls"
+                ]
+              ],
+              "key": "In both dreams Henry is a dog"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "In the cellar",
+                  "text": "A few years later Mona and her friend Hegoroboru leave Henry hungry, he says. He can hardly feel, so he plays rage and threatens Mona with a knife."
+                },
+                {
+                  "title": "What he hears",
+                  "text": "Mona told Henry that she loves him. A night later he hears her swear to Hegoroboru that she never did: he was only a child to her."
+                },
+                {
+                  "title": "The street and the dream",
+                  "text": "Shots are fired, but miss Henry. The fall of Osmanli, the agitator, had acted out a scene of his life, he says. Asleep, he dreams that he is a dog."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "A few years later Henry sits hungry in a cellar and only plays feelings that he has lost",
+                "He burns the furniture and leaves, though Mona begs him to stay; on the road he wants nothing",
+                "He goes back, ready to live like a dog, but hears Mona swear that she never loved him",
+                "In the street he is shot at; Osmanli's fall, he says, acted out a scene of his life",
+                "He creeps home to sleep, and in his dreams he is a dog, first whipped and later petted"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The fall of Osmanli in the street, says Henry, acted out in advance a scene of his own life. A few years later he lives in a cellar with a woman and her friend, Hegoroboru. The chapter does not name the woman; she calls him Val, as Mona does. They leave him without food, heat or light, he says, and have plotted to betray him. After months of humiliation he opens the door to nobody. To stir his almost dead feelings he plays every passion: he knocks them down, threatens to cut Mona's throat and jabs her friend with a knife. They laugh.",
+                "One cold evening, which Henry first puts as a case, he smashes the furniture to feed the fire, while the women scream and try to pull him away. Mona says that she loves him and is afraid for him, and begs him not to go. In the morning he goes and gets a lift towards Pittsburgh, but wants nothing. A truck takes him back.",
+                "From the stairs at home he hears Mona swear to Hegoroboru that she never loved him. The two seem to him to make love. He must go or go mad, he feels, and leaves again. By the river a man follows him. Henry knocks him down, kicks him and runs, but the man catches up, hits him and aims a gun. Shots are fired, and none hits Henry. A guard chases the man, shooting as he runs.",
+                "In Hegoroboru's empty bed Henry dreams that he is a dog, whipped by a man though he begs for peace. The women wake him, full of blood and bruises. Asleep again, he dreams of a dog show, and of a bone with a gold wedding ring, which falls. In the dream he barks, and the book ends."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator, a few years after the wedding; leaves the cellar, returns twice, and dreams that he is a dog"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Not named here, but calls him Val; says that she loves him, and swears to her friend that she never did"
+                },
+                {
+                  "name": "Hegoroboru",
+                  "text": "The big one, now her inseparable friend; has a small bedroom at the back; doubts that Mona is over Henry"
+                },
+                {
+                  "name": "The blind newsman",
+                  "text": "Sells papers; Henry steals a few pennies from him"
+                },
+                {
+                  "name": "The silent driver",
+                  "text": "Gives Henry a lift in the direction of Pittsburgh, and turns off at dusk"
+                },
+                {
+                  "name": "The truck driver",
+                  "text": "Talks about matches and engines; picks Henry up twice and lends him a nickel"
+                },
+                {
+                  "name": "His father's customer",
+                  "text": "Old man in a house on Columbia Heights, whom Henry once helped to dress (in memory)"
+                },
+                {
+                  "name": "The schoolteacher",
+                  "text": "Once fond of Henry; had high hopes for him, until he begged her for a nickel (in memory)"
+                },
+                {
+                  "name": "The man in uniform",
+                  "text": "Swings a stick near the docks and pushes Henry away"
+                },
+                {
+                  "name": "The gunman",
+                  "text": "Follows Henry by the river, searches him, aims a gun at him and runs"
+                },
+                {
+                  "name": "The guard",
+                  "text": "Chases the gunman and shoots at him; suspicious of Henry, but gives him a dollar for a cab"
+                },
+                {
+                  "name": "The man with the whip",
+                  "text": "Beats Henry, a dog, in his first dream"
+                },
+                {
+                  "name": "The mistress and the big woman",
+                  "text": "Two women at the dog show whom Henry seems to recognise, in his second dream"
+                },
+                {
+                  "name": "Osmanli",
+                  "text": "The agitator of Chapter 22; his fall acted out a scene of Henry's life (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The pot of horror",
+                  "text": "Henry's name for this time of his life, a few years after the wedding"
+                },
+                {
+                  "name": "The damned",
+                  "text": "People turned to stone around an emptiness, who blame the loss of the one they loved"
+                },
+                {
+                  "name": "Kennel",
+                  "text": "Henry's word for home, where the truck driver says roost: he means to crawl back like a dog"
+                },
+                {
+                  "name": "Ten years",
+                  "text": "How long Henry says he has been away; it was one day, from morning to midnight"
+                },
+                {
+                  "name": "Breathing places",
+                  "text": "Streets, which stay calm whatever people suffer indoors; otherwise, says Henry, life would be unbearable"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A few years after the wedding, on the night of Henry's return or later, in Hegoroboru's bed in the cellar home."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, asleep. Mona, his wife (not named here; she calls him Val), and Hegoroboru, her friend, were at his bed when he was last awake."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to be left alone. Mona wants to call an ambulance; Hegoroboru wants to let him sleep."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Bruised, Henry fell asleep, and dreamt that he was a petted dog. In the dream a bone with a wedding ring fell, and he barked."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's love",
+                  "text": "She told Henry that she loves him, and Hegoroboru that she never did. Which is true?"
+                },
+                {
+                  "name": "The writer",
+                  "text": "Henry tells a guard in the street that he is a writer. Has he become one?"
+                },
+                {
+                  "name": "The bruises",
+                  "text": "The shots missed him, yet he wakes bloody and bruised. What happened to him?"
+                }
+              ]
+            }
+          ]
         }
       ]
     }
