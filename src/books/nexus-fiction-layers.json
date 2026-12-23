@@ -4427,7 +4427,298 @@
           "id": "ch17",
           "number": "17",
           "title": "Chapter 17",
-          "length": 8295
+          "length": 8295,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Two friends bring Val their troubles; left alone, he longs for something to worship and for like-minded companions."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "MacGregor and Guelda",
+                  "text": "Val's parents gave MacGregor the number. He loves Guelda, he says, a teacher who shuns him, and wants Val to win her over. Val, promising nothing, will do his best."
+                },
+                {
+                  "title": "Sid Essen",
+                  "text": "Sid Essen calls himself a failure, trapped mostly by himself. Be yourself, says Val: that matters more than doing. Val thinks his novel no good; Sid Essen would publish it."
+                },
+                {
+                  "title": "India and loneliness",
+                  "text": "Val loves India's art, perhaps because man is not its centre, and because nameless workers made it from a shared love. He has met only two writers he calls artists."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Val keep Mona and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Stasia is probably in Africa, says Mona",
+                    "Val vows to write a true book",
+                    "Val and Mona live in peace",
+                    "Val's own thoughts stay buried"
+                  ]
+                }
+              ],
+              "key": "Val longs for something to worship, and for like minds"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Guelda",
+                  "tag": "New"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Sid Essen"
+                },
+                {
+                  "name": "O'Mara",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "MacGregor"
+              ],
+              "scenes": [
+                {
+                  "text": "{One Saturday morning}, just after Mona leaves, MacGregor, the last man Val wants to see, finds [Val's home] through Val's parents. Val will never write a novel, he says; Val has his own way.",
+                  "with": [
+                    "Val",
+                    "MacGregor"
+                  ]
+                },
+                {
+                  "text": "{Some two months before}, MacGregor says, he met Guelda at [a dance hall in the Village]. She refused her number; he followed her home and rang. Furious, she later said not to bother her.",
+                  "with": [
+                    "MacGregor",
+                    "Guelda"
+                  ]
+                },
+                {
+                  "text": "{Before he leaves} [Val's room], MacGregor is told by Val to forget Guelda. He asks Val to win her over, hiding that they are friends. Val promises nothing, but will do his best.",
+                  "with": [
+                    "Val",
+                    "MacGregor"
+                  ]
+                },
+                {
+                  "text": "{Later that day} Sid Essen comes to [Val's room], lonely and disgusted with himself. The Japanese prints move him to tears of joy. He is a failure, he says, and wants to live again.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{As they talk}, Val says that being yourself matters more than doing something. Shut the shop at times, he says, and enjoy yourself. Some of the advice is crude and racist. Sid Essen is cheered.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{Before Sid Essen goes}, Val calls his novel no good, but reads out a passage at [the machine]. Marvellous, says Sid Essen: if publishers refuse the book, he will pay to publish it.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{Once he is alone} in [his room], Val thinks that to be king of the world is to worship it, not to rule it. He reads Elie Faure on the temples of India.",
+                  "with": [
+                    "Val"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{One night}, in his barren years, Val rose at [the Rand School] and spoke as if in a trance. The hall was spellbound, said his companion, O'Mara; Val remembered almost nothing.",
+                  "with": [
+                    "Val",
+                    "O'Mara"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "MacGregor, given the phone number by Val's parents, finds him, and says Val has no feeling for plot",
+                "Guelda, a teacher, shuns MacGregor, so he wants Val to plead for him and hide their friendship",
+                "Sid Essen feels a failure and trapped; being yourself matters more than doing something, Val tells him",
+                "Val calls his novel no good, but Sid Essen admires a passage, and would publish the book",
+                "Left alone, Val wants to worship the world, not rule it, but finds nothing to worship around him"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Mrs Skolsky, the landlady, announces MacGregor, the last man Val wants to see. He will tell nobody the address, he says. Val should start as a reporter, he thinks; Val reminds him that he once put him on a level with John Dos Passos.",
+                "MacGregor has come about Guelda, who has told him not to bother her. When Val laughs, he calls it tragic: he has never loved like this. The two men also talk crudely about her body. Val first tells him to forget her. MacGregor cannot. Val asks for money for flowers and theatres; MacGregor would pay for flowers, perhaps. Val says that he will do his best, and MacGregor puts out his hand on it. He once laughed at Val for always falling in love, and he remembers that Val talked of killing himself over Mona. As the title of the novel Val offers a joke, then This Gentile World.",
+                "Sid Essen has left his son in the shop, unable to bear it any longer. He would gladly shine shoes, or be one of the ordinary people in a drawing by Hokusai. Val tells him to go fishing, and to give presents to a black tenant. Some of the advice is crude: it includes other women, with a racist remark about black women, and a joke about rape. Sid Essen asks for more. They plan to visit the black tenants next day.",
+                "Alone, Val reads Elie Faure on people who hollowed temples out of a mountain. The loneliness of being an artist troubles him most. After his speech he was asked to take over the meetings, slipped away, and never spoke in public again. Friends expect a book, but do not know him, he feels. Around him he sees a wilderness of steel, stocks and factories."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; receives two friends, then thinks about art. MacGregor calls him Hen, Sid Essen calls him Miller"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Old friend; says that he loves Guelda; asks Val to plead for him, and will ring in a few days"
+                },
+                {
+                  "name": "Guelda",
+                  "text": "School teacher; only in MacGregor's account; Scotch-Irish, he imagines"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Friend who keeps a shop; Val calls him Reb; feels a failure, and leaves cheered"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; leaves for the city before the visits; MacGregor keeps forgetting her name"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "Landlady; announces MacGregor"
+                },
+                {
+                  "name": "Val's parents",
+                  "text": "Gave MacGregor the phone number, but not the address"
+                },
+                {
+                  "name": "Mrs Essen",
+                  "text": "Sid Essen's wife; only talked of; longs to read the book, he says"
+                },
+                {
+                  "name": "Sid Essen's son",
+                  "text": "Only talked of; minds the shop. His father does not want his pity"
+                },
+                {
+                  "name": "George",
+                  "text": "Only named; used to haunt the dance hall, and would take MacGregor's love for a joke"
+                },
+                {
+                  "name": "The widow",
+                  "text": "Val's old love of Chapter 13; only named; her son died a few years ago"
+                },
+                {
+                  "name": "Una Gifford",
+                  "text": "Val's first sweetheart; only named; he guesses that he never got over her"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Mona's rich admirer; only named: Val wants another reader's reaction than his"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Companion in Val's memory of the Rand School; praises the speech"
+                },
+                {
+                  "name": "The master of ceremonies",
+                  "text": "In the same memory; asks Val to take over the meetings"
+                },
+                {
+                  "name": "Elie Faure",
+                  "text": "Writer on art, only read; he opened Val's eyes to India"
+                },
+                {
+                  "name": "John Cowper Powys and Frank Harris",
+                  "text": "The only two writers met by Val whom he could call artists"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "King of the world",
+                  "text": "Sid Essen's phrase for Val at his desk; to Val, one who worships the world"
+                },
+                {
+                  "name": "The procession",
+                  "text": "Ordinary life, which Sid Essen wants to join, as in a drawing by Hokusai"
+                },
+                {
+                  "name": "The other side of the moon",
+                  "text": "What Val calls the part of himself that Sid Essen has never seen"
+                },
+                {
+                  "name": "This Gentile World",
+                  "text": "Mr Elfenbein's title from Chapter 15, which Val now gives to MacGregor as a possible one"
+                },
+                {
+                  "name": "The mask",
+                  "text": "Val's gift for impressing others: a trick of acting, he thinks, but at times he wonders"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A Saturday, after two visits, in Val's room at home in Brooklyn. The chapter ends in his thoughts, not in a scene."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone. MacGregor, an old friend, and Sid Essen, his shopkeeper friend, have left. Mona, his wife, went to the city that morning."
+                },
+                {
+                  "title": "What they want",
+                  "text": "MacGregor wants Guelda, a teacher who shuns him. Sid Essen wants to live again. Val craves something to worship, and companions who feel the same."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Sid Essen said that he loves Oriental art. Alone, Val thought of India at these words, and later of his loneliness as an artist."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "MacGregor and Guelda",
+                  "text": "Will Val plead for him with a woman who wants to be left alone?"
+                },
+                {
+                  "name": "The address",
+                  "text": "What will Mona say if she hears that MacGregor has found them?"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Will he take Val's advice, and live again?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch18",
