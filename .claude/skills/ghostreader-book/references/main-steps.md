@@ -143,7 +143,7 @@ python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
 - **The book's goal** (How-to): what the reader will be able to do, in the book's terms (≤ 12
   words). It opens every "Where it stands", in the same words.
 - **The book's question** (Ideas): the question the book sets out to answer, in the book's
-  terms (≤ 12 words). It opens every "Where it stands" and every "argument so far" chart.
+  terms (≤ 12 words). It opens every "Where it stands" and every "story so far" chart.
 - Fiction and True story: the cast (who is main, groups, one role each in the book's words), and whether real
   places matter (a map in the chapters where the story moves between them). Ideas and How-to: the
   book's own terms. The diagrams are chosen later, from each chapter's relations (step 6).

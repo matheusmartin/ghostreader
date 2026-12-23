@@ -16,7 +16,7 @@ the same state of play in any style.
 
 Recall's "Try to remember" holds the chapter's first two questions and, from the second written
 chapter on, the third question of the chapter two before ("From Chapter 3: …"): a spaced repeat.
-In the first chapter it holds all three. Layers' "argument so far" keeps the frame: one item per
+In the first chapter it holds all three. Layers' "story so far" keeps the frame: one item per
 finished part, then the points of the current part's earlier chapters (four items at most).
 
 The files have exactly the Map file's parts and chapters, the book's own: the script adds no
@@ -131,8 +131,8 @@ class Guide:
             return self.chapters[written[0]]['point']
         fail(f'styles file: "parts" needs a point for part "{pid}" (it has {len(written)} chapters)')
 
-    def argument_so_far(self, cid):
-        """Items of Layers' "argument so far": the finished parts, then the current part's earlier chapters."""
+    def story_so_far(self, cid):
+        """Items of Layers' "story so far": the finished parts, then the current part's earlier chapters."""
         i = self.order.index(cid)
         if i == 0:
             return self.notes.get('first_items', [])
@@ -222,14 +222,14 @@ def recall(cid, screens, n, g):
 
 
 def layers(cid, screens, n, g):
-    items = g.argument_so_far(cid)
+    items = g.story_so_far(cid)
     out = [{'type': 'summary', 'label': 'In one line', 'text': n['line']}]
     points = first(screens, 'points', 'Key points') or first(screens, 'points', style_not='box')
     if points:
         points['label'] = 'In three points'
         out.append(points)
     if items:
-        out.append({'type': 'chart', 'chart': 'flow', 'label': 'The argument so far', 'start': g.question,
+        out.append({'type': 'chart', 'chart': 'flow', 'label': 'The story so far', 'start': g.question,
                     'groups': [{'items': items}], 'key': n['key']})
     out.append(main_chart(screens, n.get('main'), cid))
     steps = first(screens, 'steps')

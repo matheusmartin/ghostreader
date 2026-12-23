@@ -53,6 +53,19 @@ describe('scene chart (storyline)', () => {
     expect(tom.points.map((p) => p.state)).toEqual(['in', 'in', 'gone', 'in', 'in']);
   });
 
+  it('draws a line through the band of a scene between two absences', () => {
+    const scene = (...people) => ({ text: '{One} a [b].', with: people });
+    const c = { ...chart, scenes: [scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom')] };
+    for (const w of [340, 640]) {
+      const L = sceneLayout(c, w);
+      const tom = L.people.find((p) => p.name === 'Tom');
+      expect(tom.points.map((p) => p.state)).toEqual(['in', 'in', 'gone', 'in', 'in', 'gone', 'in', 'in']);
+      const [top, bottom] = tom.points.slice(3, 5);
+      expect(top.x).toBe(bottom.x);
+      expect([top.y, bottom.y]).toEqual([L.rows[2].band - 17, L.rows[2].band + 17]);
+    }
+  });
+
   it('puts the scene text in the chart only when it is wide', () => {
     expect(sceneLayout(chart, 340).text).toBe(false);
     const wide = sceneLayout(chart, 640);

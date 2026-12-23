@@ -82,7 +82,7 @@ here only after the source is checked.
 
 No style adds a chapter of its own: every file has exactly the book's parts and chapters. What
 helps a reader resume sits inside the chapters: "Where it stands" and "Still open" at the end of
-each, Recap's "Before this chapter", Recall's "Try to remember", Layers' "The argument so far".
+each, Recap's "Before this chapter", Recall's "Try to remember", Layers' "The story so far".
 Nothing in any chapter looks past that chapter.
 
 ## Map
@@ -125,7 +125,7 @@ the prefix "From Chapter N:", so keep it ≤ 20 words and make it the chapter's 
 |---|---|
 | `summary` "In one line" | one sentence, ≤ 20 words, no takeaway |
 | `points` "In three points" | exactly 3, ≤ 25 words |
-| `chart` "The argument so far" | `flow`, built by the script: `start` = the book's question; items = one point per finished part, then the points of the current part's earlier chapters, four at most (the frame is kept, older chapters of the part drop out first); `key` = this chapter's point |
+| `chart` "The story so far" | `flow`, built by the script: `start` = the book's question; items = one point per finished part, then the points of the current part's earlier chapters, four at most (the frame is kept, older chapters of the part drop out first); `key` = this chapter's point |
 | the chapter's diagram | one chart |
 | `steps` "In detail" | 5 steps; the last is the conclusion |
 | PDF: `text` "The chapter in full", `list` "Terms" | as in the Map recipes |
@@ -164,8 +164,8 @@ file:
 
 | Field | Used by | Content |
 |---|---|---|
-| `question` | Layers | `start` of every "argument so far" chart: the book's question (≤ 12 words). The same words as "The question" in "Where it stands" |
-| `first_items` | Layers | items of the first chapter's "argument so far" chart (≤ 7 words each) |
+| `question` | Layers | `start` of every "story so far" chart: the book's question (≤ 12 words). The same words as "The question" in "Where it stands" |
+| `first_items` | Layers | items of the first chapter's "story so far" chart (≤ 7 words each) |
 | `parts` | Layers | the point of each part with two or more chapters (≤ 7 words), by part id; a one-chapter part (a prologue) uses its chapter's `point` |
 | `chapters.<id>` | all three | one entry per written chapter (the script stops when one is missing) |
 | `main` | all three | label of the chapter's main diagram in the Map file (default: its first chart or scenes) |
