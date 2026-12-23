@@ -5988,7 +5988,711 @@
           "id": "ch10",
           "number": "10",
           "title": "Chapter 10",
-          "length": 4009
+          "length": 4009,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapters 1–2",
+                      "text": "Feasting survived church rules; rulers used shows to govern; the golden age of open house is a legend"
+                    },
+                    {
+                      "name": "Chapters 3–4",
+                      "text": "Bans failed to end Christmas; immigrants brought customs to America; misrule could be harmless or a challenge"
+                    },
+                    {
+                      "name": "Chapters 5–6",
+                      "text": "Some new customs gained ancient histories; carols returned; print spread the tree; New York made Santa"
+                    },
+                    {
+                      "name": "Chapters 7–8",
+                      "text": "Dickens joined Christmas to the modern world; commerce gave old customs new forms; servants made the peace possible"
+                    },
+                    {
+                      "name": "Chapter 9",
+                      "text": "Christmas stayed secular at its centre; new customs became goods; many claimed an age they did not have"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "In the USA, immigrants' customs met, as Spanish bonfires met Mexican lanterns. The customs mixed, and the holiday became a hybrid. The immigrants' children forgot where the customs came from: they were just theirs. Christmas pulled so strongly that Chanukah, a minor Jewish holiday, grew in response.",
+                    "In Britain, William Hone, an antiquarian editor, and later collectors gave carols a religious past, though they were recent, secular songs of the street. Churches took them in, and soon they were called ancient. By the end of the 19th century rich and poor wanted the same Christmas for the first time. Steamships and refrigeration brought its food from many countries, so the meal belonged to no one country: it was just Christmas."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Many people prayed for luck at New Year. Methodists in Bristol began watch-night services in the 1740s, at full moon, when the dark streets were safe. The services moved to New Year's Eve, and by the 19th century many evangelicals held them, on Christmas Eve too. More people were like Calvin Fletcher, a Methodist in Indiana, who went to chapel but also liked the noise. Shooting probably came to the USA with German and Swedish immigrants, and turned into fireworks. Customs of many peoples met there, and the next generation no longer knew where they came from.",
+                    "Music stayed outdoors. In Britain the middle and upper classes rarely heard carols. In 1822 Davies Gilbert, an antiquarian MP, published some for prosperous middle-class readers. William Hone, editor of the Every-Day Book, gave carols a church history that they hardly had. Later collectors dismissed the popular ones. One of them, William Sandys, knew that carols lived on in cities, but looked for their origins in an imaginary countryside. For the same reasons, African-American spirituals had to wait until the 20th century to be valued. High Church services took carols in, clergymen wrote new ones to feed the new taste, and soon carols were talked of as ancient.",
+                    "In the USA the day varied by place and population. The South drank and held parties. John Pierpont, a tutor in South Carolina, saw slaves enjoy two or three days of holiday, with tubs of rum; Frederick Douglass, an escaped slave and abolitionist leader, said that this kept rebellion down. Later in the century attention moved to slave children, as it had to their owners' children. In the North, young men drank in the street while families stayed at home. French-speaking Canada kept to Old World tradition. Chanukah became more public and more secular as Christmas trees spread, with songs, candles and presents of its own.",
+                    "In Britain the holiday drew together. A farm child, an architect's son and a titled widow had much the same meal, tree, presents and carols. The working poor joined in as far as they could afford; early in the century one lodger even cooked a turkey in the copper used for laundry. Trains, steamships and refrigeration brought beef from Argentina and dried fruit from the Middle East. Modernity delivered an old holiday to each home."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Many customs become one holiday",
+                      "text": "In the USA immigrants' customs mix into a hybrid, and their children forget where the customs come from. Chanukah grows there as a response to Christmas."
+                    },
+                    {
+                      "title": "Carols are made respectable",
+                      "text": "Collectors and churches turn recent street songs into religious ones for the middle class, and soon they are called ancient."
+                    },
+                    {
+                      "title": "Britain's Christmas draws together",
+                      "text": "Rich and poor want the same holiday for the first time, and modern transport brings the food from abroad."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Customs and foods of many origins mix until they belong to no one country: they are just Christmas."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "Many customs become just Christmas",
+                  "branches": [
+                    {
+                      "title": "Prayer and noise",
+                      "note": "two ways at New Year",
+                      "leaves": [
+                        "Watch-night services: Bristol",
+                        "Shooting: German, Swedish"
+                      ]
+                    },
+                    {
+                      "title": "The American hybrid",
+                      "note": "customs graft together",
+                      "leaves": [
+                        "Philadelphia's mixed table",
+                        "Spanish bonfires, Mexican lanterns",
+                        "The Veblens' toys"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Carols made respectable",
+                      "note": "from street to church",
+                      "leaves": [
+                        "Davies Gilbert",
+                        "William Hone",
+                        "New church carols"
+                      ]
+                    },
+                    {
+                      "title": "The southern Christmas",
+                      "note": "parties and drink",
+                      "leaves": [
+                        "Eggnog",
+                        "The slaves' holiday: Douglass's view",
+                        "The plantation ideal"
+                      ]
+                    },
+                    {
+                      "title": "Counter-holidays",
+                      "note": "an answer to Christmas",
+                      "leaves": [
+                        "Chanukah",
+                        "Dreidels"
+                      ]
+                    },
+                    {
+                      "title": "Britain draws together",
+                      "note": "aims align, food from abroad",
+                      "leaves": [
+                        "The working poor's paper chains",
+                        "Food by steamship"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "How do many customs become one Christmas in the USA and Britain?",
+                  "groups": [
+                    {
+                      "label": "In the USA",
+                      "items": [
+                        "Immigrants' customs meet and mix",
+                        "The holiday becomes a hybrid",
+                        "Their children forget the origins",
+                        "Christmas's pull makes Chanukah grow too"
+                      ]
+                    },
+                    {
+                      "label": "In Britain",
+                      "items": [
+                        "Street carols are made respectable",
+                        "New traditions soon seem ancient",
+                        "Rich and poor come to share aims",
+                        "Modern transport brings the food"
+                      ]
+                    }
+                  ],
+                  "key": "The result has no nationality: it is just Christmas"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Prayer and noise",
+                  "columns": [
+                    "Prayer",
+                    "Noise"
+                  ],
+                  "rows": [
+                    [
+                      "Bristol's full-moon watch-night services (1740s) move to New Year's Eve",
+                      "Immigrants, not the British, bring shooting to the USA"
+                    ],
+                    [
+                      "People look back on their faults and promise to improve",
+                      "Guns are fired, and children run for New Year gifts"
+                    ],
+                    [
+                      "Other evangelicals and High Church Anglicans hold night services too",
+                      "Prussia bans shooting from December 24th to 26th"
+                    ]
+                  ],
+                  "key": "Many people want both, like Calvin Fletcher, a Methodist in Indiana"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Shooting reaches America",
+                  "start": "In Sweden a man fires outside his neighbour's house and runs away",
+                  "groups": [
+                    {
+                      "label": "The custom moves",
+                      "items": [
+                        "German and Swedish immigrants probably bring it",
+                        "In the USA fireworks replace guns"
+                      ]
+                    },
+                    {
+                      "label": "Houston, 1849",
+                      "items": [
+                        "A German and some Texans fire guns",
+                        "The residents do not know the custom",
+                        "They learn that it is no attack",
+                        "They welcome the visitors, perhaps for whisky"
+                      ]
+                    }
+                  ],
+                  "key": "Confusion ends once the residents understand the custom"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Customs meet in the USA",
+                  "columns": [
+                    "Where",
+                    "What meets there"
+                  ],
+                  "rows": [
+                    [
+                      "Philadelphia",
+                      "English mumming, German belsnickling, Scandinavian visits on December 26th"
+                    ],
+                    [
+                      "Philadelphia's table",
+                      "Turkey with plum pudding, or turkey with sauerkraut"
+                    ],
+                    [
+                      "Texas and New Mexico",
+                      "Spanish bonfires and Mexican lanterns become little lights"
+                    ],
+                    [
+                      "The Veblens, a Norwegian immigrant family",
+                      "A long Norwegian holiday, with American toys"
+                    ],
+                    [
+                      "Mining towns in Montana",
+                      "Slav visitors scatter wheat; the Cornish parade in costume"
+                    ]
+                  ],
+                  "key": "To the next generation the customs are just theirs"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The waits",
+                  "items": [
+                    {
+                      "when": "16th century",
+                      "text": "Civic bodies in England employ small bands, the waits, to play in the street or at town events"
+                    },
+                    {
+                      "when": "Gradually",
+                      "text": "Their performances become confined to Christmas"
+                    },
+                    {
+                      "when": "Each season",
+                      "text": "Westminster licenses bands to play after midnight, and unlicensed players join in"
+                    },
+                    {
+                      "when": "By the 19th century",
+                      "text": "Complaining about them is a pastime too: in 1826 a Yorkshire schoolmaster objects that they wake people and still ask for money",
+                      "key": true
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Carols in England and Germany",
+                  "columns": [
+                    "England",
+                    "Germany"
+                  ],
+                  "rows": [
+                    [
+                      "The middle and upper classes rarely hear a carol",
+                      "The carol tradition has always been stronger"
+                    ],
+                    [
+                      "Goldsmith's novel of the 1760s places carols in remote districts",
+                      "A famous carol appears in 1818, and Silent Night two years later"
+                    ],
+                    [
+                      "Scholars treat carols as relics to be saved",
+                      "Other popular carols are about trees and toys"
+                    ]
+                  ],
+                  "key": "In England the carol has to be introduced to polite society",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Carols made respectable",
+                  "columns": [
+                    "What carols were",
+                    "What collectors made them"
+                  ],
+                  "rows": [
+                    [
+                      "A fairly recent tradition",
+                      "Songs with a long history"
+                    ],
+                    [
+                      "Secular",
+                      "Religious"
+                    ],
+                    [
+                      "Working class, sung in the street",
+                      "Middle class, sung at home"
+                    ],
+                    [
+                      "Alive in cities such as London and Birmingham",
+                      "Born in an imaginary countryside"
+                    ]
+                  ],
+                  "key": "William Hone, an antiquarian editor, leads, and later collectors follow"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Carols enter the church",
+                  "items": [
+                    {
+                      "when": "1822",
+                      "text": "Davies Gilbert, an antiquarian MP, publishes the first English carol collection meant for prosperous middle-class readers"
+                    },
+                    {
+                      "when": "1826",
+                      "text": "William Hone, editor of the Every-Day Book, presents carols as unknown and hints at a church history"
+                    },
+                    {
+                      "when": "1833",
+                      "text": "William Sandys, another collector, prints many carols that are still sung"
+                    },
+                    {
+                      "when": "As High Church rises",
+                      "text": "Its love of ritual encourages choirs, and carols are sung among the hymns",
+                      "key": true
+                    },
+                    {
+                      "when": "To feed the taste",
+                      "text": "Churchmen and a few women write dozens of new carols, such as We Three Kings"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Where carols come from",
+                  "columns": [
+                    "The carol",
+                    "Its source"
+                  ],
+                  "rows": [
+                    [
+                      "Once in Royal David's City",
+                      "Words by the wife of the Primate of Ireland"
+                    ],
+                    [
+                      "We Three Kings of Orient Are",
+                      "A rector from Pennsylvania"
+                    ],
+                    [
+                      "O Little Town of Bethlehem",
+                      "Words by an Episcopalian minister"
+                    ],
+                    [
+                      "Hark the Herald Angels Sing",
+                      "Music adapted from Mendelssohn, born into a Jewish family"
+                    ],
+                    [
+                      "Jingle Bells, which is secular",
+                      "A church organist, after a minstrel song's chorus"
+                    ]
+                  ],
+                  "key": "Sacred and secular customs graft on to each other",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "How old is the custom?",
+                  "columns": [
+                    "The claim",
+                    "The evidence"
+                  ],
+                  "rows": [
+                    [
+                      "1872: a carol book says it restores carols to church",
+                      "They had only recently been introduced there"
+                    ],
+                    [
+                      "Carols were common in 18th-century churches",
+                      "The novel used as proof says the opposite"
+                    ],
+                    [
+                      "In the 1860s a Hampshire child sings ancient carols",
+                      "One was translated into English about 20 years before"
+                    ],
+                    [
+                      "1903: Oxford's carol service is ancient",
+                      "None of its three customs is over 110 years old"
+                    ]
+                  ],
+                  "key": "New traditions are swiftly made old"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The slaves' holiday",
+                  "start": "What is the slaves' holiday in the South for?",
+                  "groups": [
+                    {
+                      "label": "A South Carolina tutor's account",
+                      "items": [
+                        "Slaves get two or three days off",
+                        "They visit, dance and sing",
+                        "They eat meat ordered by the master",
+                        "Rum and water bring the enjoyment"
+                      ]
+                    },
+                    {
+                      "label": "What Douglass says",
+                      "items": [
+                        "Drinking is expected of everyone",
+                        "To stay sober is a disgrace",
+                        "Three days of licence keep rebellion down"
+                      ]
+                    }
+                  ],
+                  "key": "Douglass, an escaped slave, sees a safety valve for masters"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The plantation ideal",
+                  "columns": [
+                    "The ideal",
+                    "The reality"
+                  ],
+                  "negative": 0,
+                  "rows": [
+                    [
+                      "Irving's kind squire and happy villagers become planter and slaves",
+                      "Everyone drinks, from eggnog at breakfast until late"
+                    ],
+                    [
+                      "Everybody is expected, so nobody is invited",
+                      "One night for former overseers, another for plain neighbours"
+                    ],
+                    [
+                      "Old England's great houses were open to all",
+                      "The tales hide a more complex economic story"
+                    ]
+                  ],
+                  "key": "The South retells the golden age of old England"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "One holiday, many forms",
+                  "start": "In North America the day depends on place and population",
+                  "groups": [
+                    {
+                      "label": "The South",
+                      "items": [
+                        "Food is shared, and drink matters more",
+                        "Saloons give patrons free drinks"
+                      ]
+                    },
+                    {
+                      "label": "The North",
+                      "items": [
+                        "Young men drink outside; families stay in",
+                        "Pintard's day: a toast, later Santa"
+                      ]
+                    },
+                    {
+                      "label": "French-speaking Canada",
+                      "items": [
+                        "Old World tradition holds",
+                        "Family and friends gather for the réveillon",
+                        "In 1867 one paper mentions only Mass"
+                      ]
+                    }
+                  ],
+                  "key": "A hybrid of many backgrounds has no single form"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Customs that travel",
+                  "columns": [
+                    "The custom in Canada",
+                    "Where it comes from"
+                  ],
+                  "rows": [
+                    [
+                      "Poutine râpée, a Christmas dish with a French name",
+                      "A German dumpling, brought by settlers from Pennsylvania"
+                    ],
+                    [
+                      "Poutine en sac",
+                      "The English plum pudding, renamed"
+                    ],
+                    [
+                      "Mi-Carême, an old woman, brings Christmas gifts",
+                      "In western France she gave sweets in Lent"
+                    ]
+                  ],
+                  "key": "In the Maritimes, Mi-Carême keeps Santa away until the century's end"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Chanukah answers Christmas",
+                  "start": "Chanukah has always been a minor Jewish holiday",
+                  "groups": [
+                    {
+                      "label": "In the USA",
+                      "items": [
+                        "Late 19th century: Christmas trees become widespread",
+                        "Russian and Polish Jews find trees American",
+                        "From the 1870s educators build new traditions",
+                        "Chanukah becomes more public and more secular"
+                      ]
+                    }
+                  ],
+                  "key": "A response to Christmas: in Israel it stays secondary"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Two holidays side by side",
+                  "columns": [
+                    "Christmas",
+                    "Chanukah in the USA"
+                  ],
+                  "rows": [
+                    [
+                      "The nativity story",
+                      "The Chanukah story, stressed in Hebrew school"
+                    ],
+                    [
+                      "Carols",
+                      "Chanukah songs"
+                    ],
+                    [
+                      "Candles on the tree",
+                      "Candles in menorahs for eight nights"
+                    ],
+                    [
+                      "Presents for children",
+                      "Presents on their own holiday"
+                    ],
+                    [
+                      "Decorations bought or made at home",
+                      "Paper chains of menorahs and dreidels"
+                    ]
+                  ],
+                  "key": "Chanukah in the USA comes to mirror Christmas"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "From gambling top to dreidel",
+                  "items": [
+                    {
+                      "when": "At first",
+                      "text": "The teetotum, an Anglo-Irish spinning top, has four letters that tell gamblers what they win or pay"
+                    },
+                    {
+                      "when": "In Germany",
+                      "text": "It becomes popular with adult gamblers and as a children's toy"
+                    },
+                    {
+                      "when": "In the USA",
+                      "text": "Hebrew initials for a sentence about a great miracle replace the gambling letters, and holiday games are made to fit",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Britain's Christmas draws together",
+                  "start": "The Christmases of rich and poor had been quite different",
+                  "groups": [
+                    {
+                      "label": "Three different homes",
+                      "items": [
+                        "Farm child, architect's son, titled widow",
+                        "All eat turkey or beef, and pudding",
+                        "All have a tree, there or nearby",
+                        "All have presents, carols and greenery"
+                      ]
+                    },
+                    {
+                      "label": "The working poor",
+                      "items": [
+                        "They keep the customs they can afford",
+                        "Trees are too dear, rooms too small",
+                        "Some decoration is the least they do"
+                      ]
+                    }
+                  ],
+                  "key": "By the century's end, their aims align"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Modernity delivers Christmas",
+                  "columns": [
+                    "On the table",
+                    "Where it comes from"
+                  ],
+                  "rows": [
+                    [
+                      "Beef",
+                      "Argentina and Australia"
+                    ],
+                    [
+                      "Turkeys",
+                      "Europe and Canada"
+                    ],
+                    [
+                      "Dried fruit",
+                      "The Middle East"
+                    ],
+                    [
+                      "Nuts",
+                      "Europe and Turkey"
+                    ],
+                    [
+                      "Puddings",
+                      "Sherry and madeira from Spain, brandy from France"
+                    ]
+                  ],
+                  "key": "Trains, steamships and refrigeration bring the meal of old England"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "A hybrid wrapped in legends: a day of pleasure almost from the start, it outlived bans; print and commerce remade it; its centre stayed secular."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Customs and foods of many origins mix until they are just Christmas. Carols gain an invented past. In the USA, Chanukah grows in response."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "In Britain rich and poor now share the same aims, and steamships and refrigeration bring the old holiday to each home."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    },
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch11",
