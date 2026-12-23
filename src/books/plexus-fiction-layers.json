@@ -3771,7 +3771,366 @@
           "id": "ch12",
           "number": "12",
           "title": "Chapter 12",
-          "length": 8455
+          "length": 8455,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "In Florida Henry goes hungry; a broke artist tells him that he is one too, and he goes home."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "The speakeasy sinks",
+                  "text": "Rothermel screams a sexual threat about Mona and is thrown out. Arthur Raymond pays and leaves; creditors, police, Maude's lawyer and the landlord close in."
+                },
+                {
+                  "title": "Stranded",
+                  "text": "O'Mara wants quick money in Miami, but the boom is over. Pride keeps them in Jacksonville, hungry, until shops give them food they would discard."
+                },
+                {
+                  "title": "Fletcher's verdict",
+                  "text": "A broke artist feeds them; his tip lets Henry write articles under Ned's name. He calls Henry an artist. Henry's father sends the fare home."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry become a writer in his life with Mona?",
+              "groups": [
+                {
+                  "items": [
+                    "Henry wants to write about raw life",
+                    "Henry believes that his child fears him",
+                    "Henry, serving drinks, writes in his head",
+                    "Henry recalls losing Una, and George's deceit"
+                  ]
+                }
+              ],
+              "key": "He is sure he is an artist, but unproven"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Arthur Raymond"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "O'Mara"
+                },
+                {
+                  "name": "Ned"
+                },
+                {
+                  "name": "Fletcher",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "O'Mara"
+              ],
+              "scenes": [
+                {
+                  "text": "{One evening}, at [the speakeasy], Rothermel, Mona's drunken admirer, insults Tony Maurer and screams a sexual threat about her. Henry, O'Mara and Ned throw him out; Henry and O'Mara dance round him, mocking.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "O'Mara",
+                    "Ned"
+                  ]
+                },
+                {
+                  "text": "{A few nights later}, in [the speakeasy], Arthur Raymond, a regular, pays his debt and says goodbye: one last concert, then the Communist Party. From then on creditors, police and a lawyer close in.",
+                  "with": [
+                    "Arthur Raymond",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The evening after a wild night in Harlem}, in [the kitchen], O'Mara plans to get rich in Miami and send for Mona. She is not keen; Henry promises to phone her every night.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "O'Mara",
+                    "Ned"
+                  ]
+                },
+                {
+                  "text": "{From a snowy Saturday} they travel to [Jacksonville]. By phone Mona says that she must appear in court. A driver who, he says, killed a friend by accident gives Henry and O'Mara ten dollars.",
+                  "with": [
+                    "Henry",
+                    "O'Mara",
+                    "Ned"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{After days without work or a bed}, they are fed at [the studio] of Fletcher, a broke artist, who shares his silver anniversary with them. Laura, his wife, no longer remembers him.",
+                  "with": [
+                    "Henry",
+                    "O'Mara",
+                    "Ned",
+                    "Fletcher"
+                  ]
+                },
+                {
+                  "text": "{Over the next two days} Henry writes articles for Ned to sell, gets little by begging, and sells few papers on [the streets] with O'Mara. Mooney, a newspaper seller, lends them money.",
+                  "with": [
+                    "Henry",
+                    "O'Mara"
+                  ]
+                },
+                {
+                  "text": "{The day after}, shops give Henry and O'Mara the food they would throw out. At the feast in [Fletcher's studio] Fletcher says that Henry is an artist, and should go back to New York.",
+                  "with": [
+                    "Henry",
+                    "O'Mara",
+                    "Ned",
+                    "Fletcher"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{The next evening} Henry leaves on [the train], with the fare from his father. He writes in his head again. Mona expects to be put out; he wonders where he will find her.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "After Arthur Raymond's farewell, creditors, police and the landlord close in on the speakeasy",
+                "O'Mara wants to make money fast in Miami, so three men go; Henry promises Mona nightly calls",
+                "The boom is over, but pride keeps them in Jacksonville without work, bed or food",
+                "Fletcher and Mooney help; Henry writes articles that Ned sells, and shops give their waste food",
+                "Fletcher calls Henry an artist; he goes home to Mona, sure of it, but with nothing proved yet"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "The speakeasy becomes a club of friends who owe money. One evening Rothermel comes with judges and politicians. Drunk, he dislikes Tony Maurer, whom, Maurer says, he takes for a German; he insults him and screams a sexual threat about Mona, so Henry, O'Mara and Ned throw him out; Henry and O'Mara taunt him until he falls, and send him off to a false address. Later Arthur Raymond beats an apology out of Duffy, who beats him in turn outside. A few nights on, he pays his bill and announces a last concert, before he works for the Communist Party.",
+                "From then on creditors, police and Maude's lawyer besiege the couple. After a night out in Harlem with Osiecki's party, Cromwell, very drunk, shouts at their window until a policeman drags him away. The next evening O'Mara proposes Florida. The landlord serves a summons; Henry begs ten dollars from the son of his father's friend.",
+                "He and O'Mara hitch-hike through snow. When Henry phones Mona he is full of remorse, but O'Mara says that she will find a way out. They join Ned in Washington and split up again at Charlotte. A mechanic who says that he killed a friend by accident takes the two to Jacksonville and gives them ten dollars. The boom is over. They sleep in the park and the jail, and Henry collapses from pain.",
+                "Fletcher, an old artist, shares his silver anniversary with them; all weep, then sing. Through him Ned gets newspaper articles to write, which Henry does for him. A priest, a rabbi and the Salvation Army turn Henry away; Mooney helps, but Henry sells few papers. A coal miner takes them to a brothel for the comfort and the music. Mona writes that she will be put out any day.",
+                "At last Henry asks shops for waste food, and they feast. Fletcher tells him to go home: he is an artist. Ned offers the fare from his next pay, but Henry, sleepless over Mona, cannot wait and wires his father, who sends the full fare. On the train he writes in his head, and thinks that experience is golden."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Throws out Rothermel, goes to Florida, goes hungry, writes for Ned, and takes the train home"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Stays in New York; must appear in court, and expects to be put out any day"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend, also called Ted; his idea takes them to Florida, where he stays"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Friend from advertising; sells Henry's articles under his own name; stays, and says that he will be layout man"
+                },
+                {
+                  "name": "Rothermel",
+                  "text": "Mona's admirer; drunk, picks a quarrel, screams a sexual threat about her, and is thrown out"
+                },
+                {
+                  "name": "Rothermel's friends",
+                  "text": "Judges and politicians from New Jersey; they apologise and offer help with the police"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "text": "Cartoonist; stays cool when insulted; tells of his war as an intelligence officer and spy"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "A regular; fights over Mona, pays his debt and says goodbye to this life"
+                },
+                {
+                  "name": "Duffy",
+                  "text": "Young stranger, beaten by Arthur Raymond; beats him in turn, and becomes his friend"
+                },
+                {
+                  "name": "Roberto and George Innes",
+                  "text": "Come to the speakeasy to fence in the afternoon"
+                },
+                {
+                  "name": "Mathias",
+                  "text": "Mona's important customer; when he comes, Henry and his friends leave through the window"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Told of: has engaged a lawyer to collect the back alimony"
+                },
+                {
+                  "name": "The ice man",
+                  "text": "Pounds on the door in the early morning for his money"
+                },
+                {
+                  "name": "The landlord",
+                  "text": "Demands the rent, then serves a summons"
+                },
+                {
+                  "name": "Osiecki, O'Shaughnessy and Andrews",
+                  "text": "The three architects; they bring three dancers, and the party goes on to Harlem"
+                },
+                {
+                  "name": "Spud Jason and Alameda",
+                  "text": "The painter and his lover, thrown out in Chapter 10, are back; ride to Harlem with a little dog, Fifi"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Joins the party in Harlem, and sleeps on the tables at the speakeasy"
+                },
+                {
+                  "name": "Alan Cromwell",
+                  "text": "Mona's admirer; drunk, begs at the window to be let in; a policeman takes him away"
+                },
+                {
+                  "name": "The steamship man",
+                  "text": "Son of a friend of Henry's father; humiliates Henry, then hands over ten dollars"
+                },
+                {
+                  "name": "The men in the car",
+                  "text": "Five drunk men with drugs, chased by federal agents; they drop Henry and O'Mara near Philadelphia"
+                },
+                {
+                  "name": "The driver",
+                  "text": "A mechanic on the run; says that he killed a friend by accident, in self-defence"
+                },
+                {
+                  "name": "Fletcher",
+                  "text": "Commercial artist near 70; feeds and houses the three, and tells Henry to go home"
+                },
+                {
+                  "name": "Laura",
+                  "text": "His wife, let out of the asylum for the anniversary; eats, sings and falls asleep"
+                },
+                {
+                  "name": "The newspaper editor",
+                  "text": "Fletcher's friend; turns Henry down, and gives Ned a series of articles to write"
+                },
+                {
+                  "name": "Father Hoolihan",
+                  "text": "Irish priest with a Packard; tells O'Mara and Henry to be off"
+                },
+                {
+                  "name": "The rabbi",
+                  "text": "Asks if Henry is a Jew, and grudgingly writes a note to the Salvation Army"
+                },
+                {
+                  "name": "Mooney",
+                  "text": "Newspaper seller; shares papers, offers his room, and lends Henry five dollars for the journey"
+                },
+                {
+                  "name": "The coal miner",
+                  "text": "From Pennsylvania, stranded too; tells them how to get a meal by seeming ready to convert"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Told of: wires the money for the whole journey"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The Florida boom",
+                  "text": "The rush for quick money in real estate; it is over when they arrive"
+                },
+                {
+                  "name": "The friendly face",
+                  "text": "Their song on the road, about looking for one; Fletcher asks for it too"
+                },
+                {
+                  "name": "The morgue",
+                  "text": "The coal miner's name for the YMCA, where stranded men wait for money from home"
+                },
+                {
+                  "name": "Asking for waste",
+                  "text": "Henry's idea: beg only for what shops would throw out"
+                },
+                {
+                  "name": "Experience is golden",
+                  "text": "What Henry tells himself on the train; it sounds a bit silly to him"
+                },
+                {
+                  "name": "An artist, yet to prove it",
+                  "text": "Fletcher's verdict, which Henry shares, and the task that remains"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; the night after the feast at Fletcher's studio, on the train from Jacksonville to New York."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, alone. O'Mara, his old friend, and Ned, from advertising, stay in Jacksonville, near Fletcher, the old artist."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to reach Mona, his wife, and his typewriter. O'Mara and Ned mean to stick it out on Ned's pay and scavenged food."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Fletcher called Henry an artist. Unable to sleep because of Mona, Henry asked his father for the fare, and got it."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona and the speakeasy",
+                  "text": "Has she been put out, and where will Henry find her?"
+                },
+                {
+                  "name": "The artist",
+                  "text": "Will Henry prove that he is one?"
+                },
+                {
+                  "name": "The debts",
+                  "text": "What will the landlord, the creditors and Maude's lawyer do?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch13",
