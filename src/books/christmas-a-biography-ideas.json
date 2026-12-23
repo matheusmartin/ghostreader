@@ -8147,7 +8147,670 @@
           "id": "ch13",
           "number": "13",
           "title": "Chapter 13",
-          "length": 3554
+          "length": 3554,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapters 1–3",
+                      "text": "Rulers governed through Christmas; feasting and role reversal outlived bans; the golden age of open house is legend"
+                    },
+                    {
+                      "name": "Chapters 4–6",
+                      "text": "Nostalgia remade the past; children gained ground; New York made Santa, and Nast, a cartoonist, drew his look"
+                    },
+                    {
+                      "name": "Chapters 7–9",
+                      "text": "A Christmas Carol made customs a duty; shops became shows; trees stood for nation; the centre stayed secular"
+                    },
+                    {
+                      "name": "Chapters 10–11",
+                      "text": "In the USA customs mixed into a hybrid; parades covered the commerce; repetition turned purchases into emotion"
+                    },
+                    {
+                      "name": "Chapter 12",
+                      "text": "Radio, film and television made new habits feel old; each age imagined a better Christmas in the past"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Print, film and television carried Christmas to people who share none of its traditions. In Japan it is a holiday of shopping for young couples. The day looks endlessly flexible, yet it has firm, unspoken rules. The Nutcracker, a German tale, became a Russian ballet, then a yearly business in the USA.",
+                    "Critics attack Christmas, which shows how much it matters. It has passed from the elite to the many, from adults to children, from public to family. It thrives because it is what people hope for. Memory drops the hard parts of the past, and people miss a safe world that never existed. Each year the rituals let them believe in it for a day."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "By the 21st century many people who were not Christian kept Christmas. Magazines, books, film and television had made its symbols alike and carried them to places where their meaning mattered little: they stood for the modern West. In Japan, Christmas is above all a holiday of shopping, lights and music, and it belongs to young couples, not to children. Western unease at Japanese advertisements shows that this flexible holiday has firm rules. In Indiana in the 1970s, 90% of those asked followed a rule about who puts up a tree, though none knew of it. Such rules let what looks commercial strengthen social ties. Once Santa sat in the stores, children in effect did the shopping; yet bought things can become nostalgia too.",
+                    "The Nutcracker shows how traditions travel. A tale by E. T. A. Hoffmann, a German official, was adapted in France, became a ballet in Russia and now brings US companies their yearly profit; its characters even hang on trees. Christmas becomes what each culture needs. Santa is tame, but a little fear stays in ghost stories. Hatred of the day became an industry, and its fury shows how much Christmas means to most people. Christmas markets in South Tyrol were called too commercial, too secular or too historic. Some looked for a real Christmas in ever-earlier, rare customs. The majority kept a familiar one, most of it recent.",
+                    "The holiday passed from the elite to the many, from adults to children, from public to family. It survives because it is what people hope for. In a story by G. K. Chesterton, a journalist, Father Christmas has been dying for centuries and never dies; for Flanders this death and renewal is the heart of Christmas, and gives an illusion of stability. Memory drops what was hard: people picture the party and forget the maid's 18-hour day. The deepest changes in Christmas came with four revolutions, from England's Civil War to the Industrial Revolution. They could not be undone, and industry and cities fed the longing for a loving, protected past that never existed. The rituals let them believe in it for one day, and go back every year."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "The media take Christmas worldwide",
+                      "text": "For many people who are not Christian, its symbols stand for the modern West. In Japan it is for shopping and young couples, not children."
+                    },
+                    {
+                      "title": "It bends, but has rules",
+                      "text": "Christmas becomes what each culture needs, as The Nutcracker's journey shows. Yet people follow firm rules, such as who puts up a tree, without knowing it."
+                    },
+                    {
+                      "title": "People miss an imagined past",
+                      "text": "Memory drops the hard parts. Change that cannot be undone feeds the longing for a safe world that never existed, and yearly rituals revive it."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Christmas keeps changing and still thrives, because it is not what is or was, but what people hope for."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "Why a changing Christmas thrives",
+                  "branches": [
+                    {
+                      "title": "The global formula",
+                      "note": "signs of the modern West",
+                      "leaves": [
+                        "Japan: shopping and couples"
+                      ]
+                    },
+                    {
+                      "title": "Unspoken rules",
+                      "note": "firm, though unspoken",
+                      "leaves": [
+                        "The Tree Rule",
+                        "Posted gifts, wrapped twice"
+                      ]
+                    },
+                    {
+                      "title": "The two-way street",
+                      "note": "goods can become nostalgia",
+                      "leaves": [
+                        "Wishes on Santa's lap",
+                        "Johan's Christmas, a book"
+                      ]
+                    },
+                    {
+                      "title": "The shape-shifting holiday",
+                      "note": "becomes what cultures need",
+                      "leaves": [
+                        "The Nutcracker",
+                        "Santa, tame and kind",
+                        "Yet some fear stays: ghosts"
+                      ]
+                    },
+                    {
+                      "title": "Critics and purists",
+                      "note": "what people complain about",
+                      "leaves": [
+                        "Shaw, Bierce and Larkin",
+                        "Markets: South Tyrol",
+                        "Originalists: no tree, no Santa"
+                      ]
+                    },
+                    {
+                      "title": "What we hope for",
+                      "note": "not what is or was",
+                      "leaves": [
+                        "Father Christmas never dies",
+                        "Memory drops the hard parts",
+                        "Rituals, repeated every year"
+                      ],
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "Christmas keeps changing, and still it thrives",
+                  "groups": [
+                    {
+                      "label": "What changes",
+                      "items": [
+                        "Media standardise symbols and carry them abroad",
+                        "It becomes what each culture needs",
+                        "Yet it keeps firm, unspoken rules"
+                      ]
+                    },
+                    {
+                      "label": "What it means to people",
+                      "items": [
+                        "Critics attack it with fury",
+                        "That shows how much most people care"
+                      ]
+                    },
+                    {
+                      "label": "What it gives",
+                      "items": [
+                        "Memory drops what was hard",
+                        "People miss lives they would like",
+                        "Rituals make that world seem real"
+                      ]
+                    }
+                  ],
+                  "key": "Not what is or was, but what people hope for"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Christmas in Japan",
+                  "start": "Christmas reaches Japan",
+                  "groups": [
+                    {
+                      "label": "How it arrives",
+                      "items": [
+                        "16th century on: missionaries teach its meaning",
+                        "By the 1870s some Tokyo shops decorate",
+                        "A year-end gift season may help it",
+                        "20th century: non-Christians join in"
+                      ]
+                    },
+                    {
+                      "label": "What it becomes",
+                      "items": [
+                        "A holiday of shopping, lights and music",
+                        "Santa takes orders in department stores",
+                        "A day for couples, not children",
+                        "Silent Night sells champagne and chocolates"
+                      ]
+                    }
+                  ],
+                  "key": "The symbols stand for modernity; their meaning matters little"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Who puts up a tree?",
+                  "columns": [
+                    "The household",
+                    "The tree"
+                  ],
+                  "rows": [
+                    [
+                      "Married couples with children of any age",
+                      "They put one up"
+                    ],
+                    [
+                      "Unmarried couples without children",
+                      "They do not"
+                    ],
+                    [
+                      "Single, widowed or divorced parents",
+                      "They may, but need not"
+                    ],
+                    [
+                      "The 10% who break the rule",
+                      "They explain why: away from home, ill"
+                    ]
+                  ],
+                  "key": "The Tree Rule, Indiana, 1970s: 90% follow it, unknowingly"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Rules for gifts",
+                  "columns": [
+                    "The gift",
+                    "The custom"
+                  ],
+                  "rows": [
+                    [
+                      "Sent by post",
+                      "Wrapped twice, so it can be unwrapped with ceremony"
+                    ],
+                    [
+                      "From adults to children",
+                      "Nine-tenths of all gifts; no equal return"
+                    ],
+                    [
+                      "From children to adults",
+                      "Two-thirds have only nominal value"
+                    ],
+                    [
+                      "To distant relatives, friends and acquaintances",
+                      "Equal number and value are more expected"
+                    ]
+                  ],
+                  "key": "The rules let what looks commercial strengthen social ties"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The two-way street",
+                  "start": "Christmas is part of consumer culture",
+                  "groups": [
+                    {
+                      "label": "Giving becomes shopping",
+                      "items": [
+                        "First, gifts are meant to improve children",
+                        "Next, toys are what parents choose",
+                        "On Santa's lap, children list their wishes"
+                      ]
+                    },
+                    {
+                      "label": "Goods become nostalgia",
+                      "items": [
+                        "1947: Johan's Christmas, a Swedish children's book",
+                        "Many now copy its old-fashioned Christmas",
+                        "Film and television give models: Bedford Falls"
+                      ]
+                    }
+                  ],
+                  "key": "Children become shoppers, and bought things can become nostalgia"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The Nutcracker crosses borders",
+                  "items": [
+                    {
+                      "when": "1816",
+                      "text": "A tale by E. T. A. Hoffmann, a state official, makes the carved nutcrackers of Germany's Erzgebirge mountains famous"
+                    },
+                    {
+                      "when": "1844",
+                      "text": "Alexandre Dumas, a Frenchman, adapts the tale"
+                    },
+                    {
+                      "when": "1892",
+                      "text": "Russia's Mariinsky Theatre makes it a ballet, to mild praise; Tchaikovsky's orchestral suite travels the world"
+                    },
+                    {
+                      "when": "1944",
+                      "text": "San Francisco stages it from two exiled dancers' memories; ten years later one, George Balanchine, makes his own version"
+                    },
+                    {
+                      "when": "1957 and 1958",
+                      "text": "Television brings it its largest public so far"
+                    },
+                    {
+                      "when": "21st century",
+                      "text": "Nearly every US ballet company relies on it for its yearly profit; branded versions of its characters become tree ornaments",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The ballet and the holiday",
+                  "columns": [
+                    "The Nutcracker",
+                    "Christmas"
+                  ],
+                  "rows": [
+                    [
+                      "A formal structure",
+                      "Fixed rituals"
+                    ],
+                    [
+                      "Family love and family discord; the magic of toys",
+                      "The essence of Christmas, says Flanders"
+                    ],
+                    [
+                      "A giant tree on stage, on which Balanchine insists",
+                      "New York's tree outdoors"
+                    ],
+                    [
+                      "Greenery, winter scenes and gifts on television",
+                      "Other Christmas broadcasts show the same"
+                    ]
+                  ],
+                  "key": "The ballet holds a Christmas spirit without Christianity",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why ghosts at Christmas?",
+                  "start": "Santa is tame, yet a little fear remains",
+                  "groups": [
+                    {
+                      "label": "Perhaps a holy day",
+                      "items": [
+                        "Shakespeare: no spirit walks at Christmas",
+                        "So people could speak of their fears"
+                      ]
+                    },
+                    {
+                      "label": "Perhaps a safe home",
+                      "items": [
+                        "The holiday is wholly domestic",
+                        "A safe hearth makes ghosts enjoyable",
+                        "As safe societies enjoy crime fiction"
+                      ]
+                    }
+                  ],
+                  "key": "No one quite knows why, but the link is strong"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Ghost stories come back",
+                  "items": [
+                    {
+                      "when": "1658",
+                      "text": "A history of apparitions has five tales that link ghosts to the holiday"
+                    },
+                    {
+                      "when": "By 1730",
+                      "text": "Ghost stories count as no more than a pastime of country people"
+                    },
+                    {
+                      "when": "19th century",
+                      "text": "Antiquarianism, the love of old customs (Ch 5), brings them back; Walter Scott promises ghosts and goblins, and Dickens puts a goblin story in The Pickwick Papers",
+                      "key": true
+                    },
+                    {
+                      "when": "Today",
+                      "text": "Gory Christmas horror films are a genre of their own"
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "What complaints show",
+                  "columns": [
+                    "The complaint",
+                    "What it shows"
+                  ],
+                  "rows": [
+                    [
+                      "Early clerics condemn drinking and dancing",
+                      "People were drinking and dancing"
+                    ],
+                    [
+                      "Comic writers mock the gloomy family gathering",
+                      "Dislike of Christmas finds a market"
+                    ],
+                    [
+                      "Shaw, Bierce and Larkin attack the whole day",
+                      "Christmas means much to the majority"
+                    ]
+                  ],
+                  "key": "If few people cared, nobody would pay the critics"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The markets' dilemma",
+                  "start": "South Tyrol sets up Christmas markets, 1960s and 1970s",
+                  "groups": [
+                    {
+                      "label": "More historic",
+                      "items": [
+                        "Too true to the past",
+                        "The stalls lose customers"
+                      ]
+                    },
+                    {
+                      "label": "More modern",
+                      "items": [
+                        "The stalls sell what customers want",
+                        "Critics see just another shopping centre"
+                      ]
+                    }
+                  ],
+                  "key": "An illusory world must still meet modern commercial standards"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Rare or familiar?",
+                  "columns": [
+                    "The originalists",
+                    "The majority"
+                  ],
+                  "rows": [
+                    [
+                      "Look for ever-earlier customs",
+                      "Keep largely recent traditions"
+                    ],
+                    [
+                      "No Santa, no tree, no Dickens, no Irving",
+                      "A tree, presents, turkey or goose"
+                    ],
+                    [
+                      "An anthology even rejects robins",
+                      "Carols, It's a Wonderful Life, the Queen's Speech"
+                    ],
+                    [
+                      "The real Christmas is rare and secret",
+                      "Christmas is comforting because it is familiar"
+                    ]
+                  ],
+                  "key": "Two ways out of the dilemma between the authentic and the popular"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Whose Christmas is it?",
+                  "items": [
+                    {
+                      "when": "First",
+                      "text": "Nobles display their wealth to their dependants: a public feast of the elite"
+                    },
+                    {
+                      "when": "Later",
+                      "text": "Adults enjoy what little extra they can gather"
+                    },
+                    {
+                      "when": "Now",
+                      "text": "A festival mainly for and about children: for the many, in the family. It has changed, yet it thrives",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Father Christmas is always dying",
+                  "items": [
+                    {
+                      "when": "In a story",
+                      "text": "G. K. Chesterton, a journalist, sends customers from the past to a toy shop, where Father Christmas says that he is dying"
+                    },
+                    {
+                      "when": "Dickens's day",
+                      "text": "Dickens says that he was dying then too"
+                    },
+                    {
+                      "when": "18th century",
+                      "text": "Richard Steele, an essayist, says that he was dying when he wrote about Christmas"
+                    },
+                    {
+                      "when": "17th century",
+                      "text": "Ben Jonson, the playwright, remembers him in failing health"
+                    },
+                    {
+                      "when": "The end",
+                      "text": "Dickens sees that he will never die. For Flanders, this death and renewal is Christmas's heart: it gives an illusion of stability",
+                      "key": true
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "What memory leaves out",
+                  "columns": [
+                    "What people imagine",
+                    "What they forget"
+                  ],
+                  "rows": [
+                    [
+                      "Jane Carlyle's Christmas party (Ch 8)",
+                      "Hannah Cullwick, a maid, works 18-hour days"
+                    ],
+                    [
+                      "The taste of home-grown vegetables",
+                      "Carrying water, weeding, fear of drought"
+                    ],
+                    [
+                      "The old holiday traditions",
+                      "Guns fired at night; meat once a year"
+                    ]
+                  ],
+                  "key": "People miss lives they would like, not those they have"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "How family stories change",
+                  "start": "A family tells its stories again, over generations",
+                  "groups": [
+                    {
+                      "label": "What goes",
+                      "items": [
+                        "Distressing or embarrassing parts vanish",
+                        "Events without meaning for the young are forgotten"
+                      ]
+                    },
+                    {
+                      "label": "What comes in",
+                      "items": [
+                        "Unfamiliar details are replaced",
+                        "Familiar ones come from the listeners' own lives"
+                      ]
+                    }
+                  ],
+                  "key": "Christmas customs have changed in the same way in every country",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Why people go back",
+                  "start": "Four revolutions: the Civil War, American, French, Industrial",
+                  "groups": [
+                    {
+                      "label": "From loss to ritual",
+                      "items": [
+                        "Christmas changes most in these times",
+                        "Irreversible change feeds desire for the past",
+                        "That safe, loving past never existed",
+                        "Rituals let people believe in it"
+                      ]
+                    }
+                  ],
+                  "key": "Repeating the rituals takes people back there every year"
+                },
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "Which Christmas do people miss?",
+                  "centre": "Nostalgia mixes many Christmases",
+                  "branches": [
+                    {
+                      "title": "Their own",
+                      "note": "as they remember them",
+                      "leaves": [
+                        "Childhood Christmases"
+                      ]
+                    },
+                    {
+                      "title": "Their parents'",
+                      "note": "at second hand",
+                      "leaves": [
+                        "What they think parents recalled"
+                      ]
+                    },
+                    {
+                      "title": "Print and screen",
+                      "note": "books, magazines, films, television",
+                      "leaves": [
+                        "Martha Stewart, Nigella Lawson",
+                        "New customs, said to be old"
+                      ]
+                    }
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "A hybrid wrapped in legends: secular at its centre, it outlived bans; print, shops and immigrants remade it, and broadcasting helped it feel native."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Media carried Christmas abroad. It passed from elite to mass, adult to child, public to family, and thrives because it is what people hope for."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "The book ends with Scrooge's nephew Fred: people need to believe that Christmas is a kind, forgiving time, and its rituals hold that feeling."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "Ghosts at Christmas",
+                      "text": "Why did winter, and Christmas above all, become the time of ghost stories?"
+                    },
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         }
       ]
     }
