@@ -3548,7 +3548,337 @@
           "id": "ch11",
           "number": "11",
           "title": "Chapter 11",
-          "length": 19333
+          "length": 19333,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Henry become a writer in his life with Mona? He quit his job, she keeps him, and they lost their homes. In Chapter 10 they opened a secret speakeasy and lived in it; he served all night, and wrote only in his head."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "MacGregor, Henry's lawyer friend, wants to marry Trix, a divorcee; his wife knows nothing. He asks Henry to dinner, to meet her and to help with the bedtime stories that he cannot finish. Henry forgets Goldilocks, so he invents it, and the children are caught. Talk turns to George Marshall, once like Henry's twin.",
+                "Henry remembers a farm where they played wild games and George promised help with Una, the girl he loved. But George had hidden her engagement, so Henry stopped trusting him; when he came home, she was married. MacGregor says that Henry is wasting his time, with no first book finished. Henry asks for time; MacGregor, he sees, can do nothing in peace."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The book",
+                  "text": "Tony Maurer, a cartoonist, promises Henry his copy of Decline of the West"
+                },
+                {
+                  "name": "Goldilocks",
+                  "text": "The bears eat her, and magic schnapps brings her back; the children howl with delight"
+                },
+                {
+                  "name": "The ticket window",
+                  "text": "On the farm George plays a clerk, and Henry learns to take the lead"
+                },
+                {
+                  "name": "Midnight",
+                  "text": "George says that Una loves Henry, and promises to try to make peace between them"
+                },
+                {
+                  "name": "The farmer's table",
+                  "text": "Henry invents a man of prayer; George's doubts start a quarrel, and Herbie's hymn ends it"
+                },
+                {
+                  "name": "The walk back",
+                  "text": "George admits that Una has been engaged for three months; Henry will never trust him again"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Herbie",
+                  "tag": "New"
+                },
+                {
+                  "name": "George Marshall"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Trix",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "George Marshall"
+              ],
+              "scenes": [
+                {
+                  "text": "{One night} MacGregor comes to [the speakeasy], in love with Trix, a divorcee. He asks Henry to dinner, to meet her and help with her children's stories. Tony Maurer, a cartoonist, promises Henry a book.",
+                  "with": [
+                    "MacGregor",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Two nights later}, at [Trix's home] in the Bronx, Henry invents a wild Goldilocks for the children. Once they are in bed, the talk turns to George Marshall, an old friend.",
+                  "with": [
+                    "Trix",
+                    "MacGregor",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{In his early twenties}, as Henry remembers, he visits George, who is recovering on [a farm] in New Jersey. With Herbie, George's young cousin, they play wild games of make-believe.",
+                  "with": [
+                    "Henry",
+                    "George Marshall",
+                    "Herbie"
+                  ]
+                },
+                {
+                  "text": "{Around midnight}, in [the big room upstairs], George asks about Una. Henry loves nobody else. George says that she loves him, and promises to try to make peace between them.",
+                  "with": [
+                    "Henry",
+                    "George Marshall",
+                    "Herbie"
+                  ]
+                },
+                {
+                  "text": "{The next evening}, at [the farmer's table], Henry invents a man of prayer. George's doubts enrage the old man, his uncle, until Herbie sings, prays and restores the peace.",
+                  "with": [
+                    "Henry",
+                    "George Marshall",
+                    "Herbie"
+                  ]
+                },
+                {
+                  "text": "{Later that night}, George sexually abuses Kitty, only a kid by his words, as Henry had; Henry keeps watch, then reproaches him. Near [the farmhouse] George admits Una's engagement. Henry never trusts him again.",
+                  "with": [
+                    "Henry",
+                    "George Marshall"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After the story}, at [Trix's home], MacGregor says that Henry is wasting his time, but may yet be a writer. Trix doubts that she should marry MacGregor, and Henry will not advise her.",
+                  "with": [
+                    "Trix",
+                    "MacGregor",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{An hour or so later}, on [the way home], Henry thinks of MacGregor, who complicates his life and can do nothing in peace, and of their nights at his parents' house.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Una",
+                  "text": "Una Gifford, the girl Henry loved in his early twenties. She married while he was away. He says that he may still love her."
+                },
+                {
+                  "title": "Taking the lead",
+                  "text": "The game on the farm: one invents a part or a story on the spot, and the others follow. Herbie is good at it, says George."
+                },
+                {
+                  "title": "Trix",
+                  "text": "A divorcee with two small children. MacGregor wants to marry her, but is still married to Tess, who does not know."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "MacGregor turns up at the speakeasy, mellow, and pays for his drinks. He is in love with Trix, a divorcee with two children; Tess, his wife, thinks that he gambles. He cannot finish the bedtime stories he starts, so he wants Henry's help, and wants him to meet her. Tony Maurer joins them and promises Henry his copy of Decline of the West. Two nights later, half drunk, Henry gets Goldilocks wrong, so he races on and invents: the bears eat her, magic schnapps brings her back, and her father beats her for giving it away.",
+                "With the children in bed, the friends speak of George Marshall, a school principal who, MacGregor says, leads a double life and has sexually abused a pupil of 15. Henry remembers a farm in late autumn, where George was recovering from pneumonia. With Herbie they play ticket clerks, outlaws and madmen. George also takes Henry to Kitty, a country girl who, he says, is only a kid, and both men sexually abuse her.",
+                "One night George promises to try to win Una back for Henry. The next evening Henry tells the pious farmer of Abercrombie, an invented man of prayer; George's doubts start a quarrel, which Herbie ends with a hymn. Afterwards Henry warns George that he could get twenty years in prison, but George abuses Kitty again, while Henry keeps watch. Henry then says that he is thinking of her, not of George. George now declines to speak to Una, and admits that she is engaged. Henry leaves in the morning, and finds that she had married three days before.",
+                "MacGregor thinks it all for the best, and gives Henry and Mona two more years. He says that ideals end in disillusion, and that Henry is wasting his time. Trix doubts him, until his talk of schemes softens her. On the way home Henry thinks of MacGregor's restless habits, and of nights in his old room, where he read a page of the dictionary aloud."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Tells the children a story, remembers the farm and Una, and defends his wish to write"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Lawyer and Henry's friend for twenty years; in love with Trix, lazy by his own account, always restless"
+                },
+                {
+                  "name": "Trix",
+                  "text": "Trix Miranda, a jovial divorcee in the Bronx; asks Henry if she should marry MacGregor"
+                },
+                {
+                  "name": "Trix's children",
+                  "text": "A boy of five and a girl of about three and a half, no names given; they correct Henry's story"
+                },
+                {
+                  "name": "Tess",
+                  "text": "Told of: MacGregor's wife, busy with law work; he says that she suspects nothing, and wants him to be a judge"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "text": "Cartoonist and admirer of Mona; carries Decline of the West and promises it to Henry"
+                },
+                {
+                  "name": "Mona",
+                  "text": "At the speakeasy when MacGregor calls; he gives her and Henry two more years"
+                },
+                {
+                  "name": "George Marshall",
+                  "text": "In memory: leads the games, sexually abuses Kitty, hides Una's engagement; now a principal who, MacGregor says, abused a pupil"
+                },
+                {
+                  "name": "Herbie",
+                  "text": "In memory: George's young cousin; joins every game, and ends a quarrel with a hymn and a prayer"
+                },
+                {
+                  "name": "The aunt",
+                  "text": "In memory: sister of George's mother; kind and motherly, takes the boys' hymns for real devotion"
+                },
+                {
+                  "name": "The old man",
+                  "text": "In memory: her husband, a Methodist farmer; surly when he loses at cards, moved by tales of prayer"
+                },
+                {
+                  "name": "Kitty",
+                  "text": "In memory: only a kid, says George; he and Henry sexually abuse her, and he makes her promise silence"
+                },
+                {
+                  "name": "Una",
+                  "text": "In memory: Una Gifford, whom Henry loves; engaged for three months, and married when he comes back"
+                },
+                {
+                  "name": "Carnahan",
+                  "text": "Told of: the man Una is engaged to; George first calls him a mere stopgap"
+                },
+                {
+                  "name": "The widow",
+                  "text": "Told of: Henry's lover in his youth, old enough to be his mother, says MacGregor"
+                },
+                {
+                  "name": "George's parents",
+                  "text": "Told of: the mother who, he says, saved his life; the father who, says the farmer, has no faith"
+                },
+                {
+                  "name": "The spinster",
+                  "text": "In memory: a woman at the station who is alarmed by the baby carriage and goes for the constable"
+                },
+                {
+                  "name": "Abercrombie",
+                  "text": "Invented: a man of prayer with second sight, in the tale that Henry tells the farmer"
+                },
+                {
+                  "name": "Woodruff",
+                  "text": "Told of: he owes MacGregor a few dollars"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Told of: his business had twelve customers; the two friends once wrote a thousand letters for it"
+                },
+                {
+                  "name": "MacGregor's parents",
+                  "text": "Remembered: they dislike Henry, says MacGregor; their house in Greenpoint keeps their son's room as he left it"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Told of: he could take over the speakeasy for a few hours, says MacGregor, who would not trust him"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Taking the lead",
+                  "text": "On the farm, to invent a part or a story on the spot, so that the others must follow"
+                },
+                {
+                  "name": "Decline of the West",
+                  "text": "Philosophy of history that Tony Maurer calls prophetic; Henry has never heard of it"
+                },
+                {
+                  "name": "The ancient song",
+                  "text": "What Henry hears in the farmyard noises: ease, abundance and life without end"
+                },
+                {
+                  "name": "In Tune with the Infinite",
+                  "text": "The pious book that the farmer has been reading for over a year"
+                },
+                {
+                  "name": "Prolonged adolescence",
+                  "text": "The narrator's view of himself and MacGregor, even in their thirties"
+                },
+                {
+                  "name": "Everyone for himself",
+                  "text": "MacGregor's view: people stay what they are, so the more faith, the greater the disillusion"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; in the small hours, on Henry's way home from the Bronx to the speakeasy in Greenwich Village, where he lives."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; no one else is named. He thinks of MacGregor, his lawyer friend, after their evening at the home of Trix, a divorcee."
+                },
+                {
+                  "title": "What they want",
+                  "text": "MacGregor wants to marry Trix, but first needs a divorce. Trix will not support him. Henry wants time to become a writer."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "MacGregor's schemes softened Trix. Henry had told how George Marshall hid Una's engagement, and may still love her."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The writer",
+                  "text": "Will Henry prove MacGregor wrong and finish a first book?"
+                },
+                {
+                  "name": "MacGregor and Trix",
+                  "text": "Will he tell Tess, his wife, and will Trix have him?"
+                },
+                {
+                  "name": "Una",
+                  "text": "Does Henry still love her, and what would he do if they met?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch12",

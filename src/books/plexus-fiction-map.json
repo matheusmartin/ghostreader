@@ -7340,7 +7340,858 @@
           "id": "ch11",
           "number": "11",
           "title": "Chapter 11",
-          "length": 19333
+          "length": 19333,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "MacGregor, Henry's lawyer friend, is in love and asks him to dinner. There Henry remembers how George Marshall, once like his twin, hid that Una, the girl Henry loved, was engaged.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry may still love Una, and MacGregor says that he is wasting his time as a writer."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Herbie",
+                  "tag": "New"
+                },
+                {
+                  "name": "George Marshall"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Trix",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "George Marshall"
+              ],
+              "scenes": [
+                {
+                  "text": "{One night} MacGregor comes to [the speakeasy], in love with Trix, a divorcee. He asks Henry to dinner, to meet her and help with her children's stories. Tony Maurer, a cartoonist, promises Henry a book.",
+                  "with": [
+                    "MacGregor",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Two nights later}, at [Trix's home] in the Bronx, Henry invents a wild Goldilocks for the children. Once they are in bed, the talk turns to George Marshall, an old friend.",
+                  "with": [
+                    "Trix",
+                    "MacGregor",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{In his early twenties}, as Henry remembers, he visits George, who is recovering on [a farm] in New Jersey. With Herbie, George's young cousin, they play wild games of make-believe.",
+                  "with": [
+                    "Henry",
+                    "George Marshall",
+                    "Herbie"
+                  ]
+                },
+                {
+                  "text": "{Around midnight}, in [the big room upstairs], George asks about Una. Henry loves nobody else. George says that she loves him, and promises to try to make peace between them.",
+                  "with": [
+                    "Henry",
+                    "George Marshall",
+                    "Herbie"
+                  ]
+                },
+                {
+                  "text": "{The next evening}, at [the farmer's table], Henry invents a man of prayer. George's doubts enrage the old man, his uncle, until Herbie sings, prays and restores the peace.",
+                  "with": [
+                    "Henry",
+                    "George Marshall",
+                    "Herbie"
+                  ]
+                },
+                {
+                  "text": "{Later that night}, George sexually abuses Kitty, only a kid by his words, as Henry had; Henry keeps watch, then reproaches him. Near [the farmhouse] George admits Una's engagement. Henry never trusts him again.",
+                  "with": [
+                    "Henry",
+                    "George Marshall"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After the story}, at [Trix's home], MacGregor says that Henry is wasting his time, but may yet be a writer. Trix doubts that she should marry MacGregor, and Henry will not advise her.",
+                  "with": [
+                    "Trix",
+                    "MacGregor",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{An hour or so later}, on [the way home], Henry thinks of MacGregor, who complicates his life and can do nothing in peace, and of their nights at his parents' house.",
+                  "with": [
+                    "Henry"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Trix",
+                  "text": "A divorcee in the Bronx with two children; jovial and, says MacGregor, a fine cook. He wants to marry her; she is not so sure.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Una",
+                  "text": "Una Gifford, the girl Henry loved in his early twenties. She had married three days before he came back from the farm.",
+                  "tag": "New"
+                },
+                {
+                  "title": "George Marshall",
+                  "text": "Once like Henry's twin, last seen in his dream of the club. He hid Una's engagement; Henry still liked him, but never trusted him again."
+                },
+                {
+                  "title": "Herbie",
+                  "text": "George's young cousin on the farm. He worships George, and has a mad laugh and a gift for playing a part.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Tess",
+                  "tag": "New",
+                  "note": "MacGregor's wife"
+                },
+                {
+                  "name": "MacGregor",
+                  "note": "Lawyer friend"
+                },
+                {
+                  "name": "Trix",
+                  "tag": "New",
+                  "note": "Divorcee"
+                },
+                {
+                  "name": "Mona",
+                  "note": "His wife"
+                },
+                {
+                  "name": "Una",
+                  "tag": "New",
+                  "note": "Lost love"
+                },
+                {
+                  "name": "George Marshall",
+                  "note": "Lost twin"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "note": "Cartoonist"
+                }
+              ],
+              "links": [
+                {
+                  "from": "MacGregor",
+                  "to": "Tess",
+                  "label": "Hides Trix from her",
+                  "arrow": true
+                },
+                {
+                  "from": "MacGregor",
+                  "to": "Trix",
+                  "label": "Wants to marry her",
+                  "arrow": true
+                },
+                {
+                  "from": "MacGregor",
+                  "to": "Henry",
+                  "label": "Thinks he wastes time",
+                  "arrow": true
+                },
+                {
+                  "from": "Trix",
+                  "to": "Henry",
+                  "label": "Asks his advice",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Una",
+                  "label": "Maybe still loves her",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "George Marshall",
+                  "label": "Stopped trusting him",
+                  "arrow": true
+                },
+                {
+                  "from": "Tony Maurer",
+                  "to": "Henry",
+                  "label": "Promises a book",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Mona",
+                  "label": "Married"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The bedtime story",
+              "start": "Henry forgets how Goldilocks begins, so he tells it fast",
+              "groups": [
+                {
+                  "label": "The tale",
+                  "items": [
+                    "She hides in an enormous closet",
+                    "She reads about sin",
+                    "The bears roast and eat her",
+                    "Magic schnapps brings her back to life"
+                  ]
+                },
+                {
+                  "label": "The children",
+                  "items": [
+                    "They laugh at his mistakes",
+                    "The boy grows interested",
+                    "They howl with delight",
+                    "The girl claps when Goldilocks revives"
+                  ]
+                }
+              ],
+              "key": "The boy scoffed at first, but regrets the end"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "George, then and now",
+              "columns": [
+                "On the farm",
+                "Now, says MacGregor"
+              ],
+              "rows": [
+                [
+                  "Like a twin to Henry",
+                  "Harder to know than ever"
+                ],
+                [
+                  "Thinks it wonderful to be alive",
+                  "Hates his work and loathes his wife"
+                ],
+                [
+                  "Worships his mother and his aunt",
+                  "Leads a double life; bored by his children"
+                ],
+                [
+                  "Takes the lead in every game",
+                  "Goes his own way"
+                ]
+              ],
+              "key": "MacGregor: at home, you would not know him"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "On the farm",
+              "centre": [
+                "George Marshall"
+              ],
+              "nodes": [
+                {
+                  "name": "His mother",
+                  "note": "Not there"
+                },
+                {
+                  "name": "The aunt",
+                  "tag": "New",
+                  "note": "Farmer's wife"
+                },
+                {
+                  "name": "The old man",
+                  "tag": "New",
+                  "note": "Farmer, Methodist"
+                },
+                {
+                  "name": "Herbie",
+                  "tag": "New",
+                  "note": "Young cousin"
+                },
+                {
+                  "name": "Henry",
+                  "note": "Guest"
+                }
+              ],
+              "links": [
+                {
+                  "from": "George Marshall",
+                  "to": "His mother",
+                  "label": "Says she saved him",
+                  "arrow": true
+                },
+                {
+                  "from": "George Marshall",
+                  "to": "The aunt",
+                  "label": "Worships her",
+                  "arrow": true
+                },
+                {
+                  "from": "The old man",
+                  "to": "George Marshall",
+                  "label": "Calls him a doubter",
+                  "arrow": true
+                },
+                {
+                  "from": "Herbie",
+                  "to": "George Marshall",
+                  "label": "Worships him",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "George Marshall",
+                  "label": "Blesses his illness",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Taking the lead",
+              "centre": "One invents a part, the others follow",
+              "branches": [
+                {
+                  "title": "At the station",
+                  "note": "George as ticket clerk",
+                  "leaves": [
+                    "Henry asks about a coffin",
+                    "The window slams; they run"
+                  ]
+                },
+                {
+                  "title": "The escape",
+                  "note": "From an imagined enemy",
+                  "leaves": [
+                    "Inside the water tank",
+                    "Under the freight cars",
+                    "Home by the swamp"
+                  ]
+                },
+                {
+                  "title": "With strangers",
+                  "note": "They are taken in",
+                  "leaves": [
+                    "George on a tiny tricycle",
+                    "Herbie as a baby",
+                    "A woman seeks the constable"
+                  ]
+                },
+                {
+                  "title": "At the table",
+                  "note": "For the pious farmer",
+                  "leaves": [
+                    "Henry's man of prayer",
+                    "Herbie's hymn and prayer"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Morning on the farm",
+              "start": "A record of mad laughter follows Henry into his sleep",
+              "groups": [
+                {
+                  "label": "In his dream",
+                  "items": [
+                    "Everything on the farm laughs along",
+                    "Millions of nothings fit together",
+                    "It all makes extraordinary sense"
+                  ]
+                },
+                {
+                  "label": "As he wakes",
+                  "items": [
+                    "The farmyard noises become a symphony",
+                    "He hears early man's ancient song",
+                    "It tells of ease and abundance"
+                  ]
+                }
+              ],
+              "key": "Time is theirs, to fill or to leave empty"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two views of Una",
+              "columns": [
+                "George",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "Drop her for a while; it is a risk",
+                  "Would go back tomorrow, if George came too"
+                ],
+                [
+                  "She has the upper hand, and makes him dance",
+                  "She is the one he wants, whatever she is"
+                ],
+                [
+                  "There are plenty of others, perhaps better",
+                  "Could never forget her"
+                ],
+                [
+                  "Says that her other man is only a stopgap",
+                  "Is appalled that she might marry him"
+                ]
+              ],
+              "key": "Henry: George is too clear-headed ever to know love"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "The tale of Abercrombie",
+              "columns": [
+                "Henry builds it up",
+                "George pulls it down"
+              ],
+              "rows": [
+                [
+                  "A stranger knows his name and his trouble",
+                  "Was he not once in prison?"
+                ],
+                [
+                  "They pray, and a cattleman gives $100",
+                  "Did he not believe that he could fly?"
+                ],
+                [
+                  "He comes when Henry sends out a call",
+                  "Did he not claim to have two fathers?"
+                ],
+                [
+                  "The power, he says, is God's",
+                  "Henry believes anything and everything"
+                ]
+              ],
+              "key": "The farmer calls belief God-like; George wants it within reason"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "From hoax to prayer",
+              "start": "George's questions spoil Henry's pious tale",
+              "groups": [
+                {
+                  "items": [
+                    "The farmer calls George a doubter",
+                    "He says George's father has no faith",
+                    "George provokes him; he rages",
+                    "Herbie sings a hymn, prays and weeps"
+                  ]
+                }
+              ],
+              "key": "Moved, the farmer promises a bicycle and asks George's forgiveness"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How Henry loses Una",
+              "start": "Henry had an affair with a widow, much older than him",
+              "groups": [
+                {
+                  "label": "What stands between them",
+                  "items": [
+                    "It hurt Una's pride, says George",
+                    "Henry lacks the courage to confess"
+                  ]
+                },
+                {
+                  "label": "What George does",
+                  "items": [
+                    "Promises to try to help",
+                    "Says that Henry should see her himself",
+                    "Admits that she is engaged",
+                    "Hid it to spare him, he says"
+                  ]
+                }
+              ],
+              "key": "Henry hurries home; she had married three days before"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two friends compared",
+              "columns": [
+                "MacGregor",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "Calls himself a disillusioned old man",
+                  "Says that he is not getting old"
+                ],
+                [
+                  "Keen on nothing; wants to float along",
+                  "Knows what he would like to do"
+                ],
+                [
+                  "Henry has not even finished a first book",
+                  "Asks for time; may surprise him yet"
+                ],
+                [
+                  "With so little money, would be miserable",
+                  "Has a few cents, and does not worry"
+                ]
+              ],
+              "key": "The narrator: both are still in a prolonged adolescence"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Should Trix marry him?",
+              "start": "MacGregor wants to leave Tess, his wife, and marry Trix",
+              "groups": [
+                {
+                  "label": "What he wants",
+                  "items": [
+                    "A real home",
+                    "Someone to steady him",
+                    "Perhaps just a change"
+                  ]
+                },
+                {
+                  "label": "What is in the way",
+                  "items": [
+                    "He is not divorced yet",
+                    "Tess wants him to be a judge",
+                    "Divorce would rule that out"
+                  ]
+                },
+                {
+                  "label": "What Trix says",
+                  "items": [
+                    "She will not support him",
+                    "Right now he is a misfit"
+                  ]
+                }
+              ],
+              "key": "His schemes melt her; to Henry, she clutches at straws"
+            },
+            {
+              "type": "chart",
+              "chart": "cycle",
+              "label": "MacGregor, on and off",
+              "centre": "Smoking, drink",
+              "nodes": [
+                {
+                  "title": "Goes too far",
+                  "text": "Always to excess",
+                  "key": true
+                },
+                {
+                  "title": "Feels ill",
+                  "text": "Blames the cigarettes or the drink"
+                },
+                {
+                  "title": "Swears off",
+                  "text": "Sometimes for six or eight months"
+                },
+                {
+                  "title": "Starts again",
+                  "text": "More heavily than before"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "MacGregor, never at peace",
+              "centre": "He complicates life to make it easier",
+              "branches": [
+                {
+                  "title": "Later",
+                  "note": "He slaves, to be free",
+                  "leaves": [
+                    "Never knows free for what",
+                    "Always on the next move"
+                  ],
+                  "key": true
+                },
+                {
+                  "title": "At the beach",
+                  "note": "He cannot just float",
+                  "leaves": [
+                    "Brings law books",
+                    "Must race or play cards"
+                  ]
+                },
+                {
+                  "title": "Books",
+                  "note": "He will read them later",
+                  "leaves": [
+                    "Tomes wait for years",
+                    "Tries to sell them cheap"
+                  ]
+                },
+                {
+                  "title": "The dictionary",
+                  "note": "A promise to himself",
+                  "leaves": [
+                    "One page every night",
+                    "He knows it leads nowhere"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "A night with MacGregor",
+              "start": "He meets Henry by chance and proposes the theatre",
+              "groups": [
+                {
+                  "items": [
+                    "They rush out after a few minutes",
+                    "He tries to borrow in a bar",
+                    "He telephones people for money",
+                    "They call on an old girlfriend"
+                  ]
+                }
+              ],
+              "key": "At his parents' home he talks on; Henry wants sleep"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "MacGregor and Trix",
+                  "text": "He wants to marry her; Tess, his wife, suspects nothing. Henry rescues a bedtime story for her children by inventing it, fast. Tony Maurer promises him Decline of the West."
+                },
+                {
+                  "title": "The twin is lost",
+                  "text": "On a farm George, Henry and Herbie play at taking the lead: one invents, the others follow. George promises help with Una, but hid her engagement. She marries."
+                },
+                {
+                  "title": "Two friends",
+                  "text": "MacGregor says that Henry wastes his time, with no first book finished; Henry asks for time. He sees that MacGregor can do nothing in peace."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "MacGregor loves Trix, unknown to his wife, and asks Henry for help with her children's bedtime stories",
+                "Henry has lost the thread, so he invents the tale at top speed and wins the children",
+                "Talk of George Marshall wakes a memory: a farm, wild games, and a promise to help with Una",
+                "George had hidden Una's engagement, so Henry stops trusting him; he comes home to find her married",
+                "MacGregor says that Henry is wasting his time; Henry asks for time, and sees how restless MacGregor is"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "MacGregor turns up at the speakeasy, mellow, and pays for his drinks. He is in love with Trix, a divorcee with two children; Tess, his wife, thinks that he gambles. He cannot finish the bedtime stories he starts, so he wants Henry's help, and wants him to meet her. Tony Maurer joins them and promises Henry his copy of Decline of the West. Two nights later, half drunk, Henry gets Goldilocks wrong, so he races on and invents: the bears eat her, magic schnapps brings her back, and her father beats her for giving it away.",
+                "With the children in bed, the friends speak of George Marshall, a school principal who, MacGregor says, leads a double life and has sexually abused a pupil of 15. Henry remembers a farm in late autumn, where George was recovering from pneumonia. With Herbie they play ticket clerks, outlaws and madmen. George also takes Henry to Kitty, a country girl who, he says, is only a kid, and both men sexually abuse her.",
+                "One night George promises to try to win Una back for Henry. The next evening Henry tells the pious farmer of Abercrombie, an invented man of prayer; George's doubts start a quarrel, which Herbie ends with a hymn. Afterwards Henry warns George that he could get twenty years in prison, but George abuses Kitty again, while Henry keeps watch. Henry then says that he is thinking of her, not of George. George now declines to speak to Una, and admits that she is engaged. Henry leaves in the morning, and finds that she had married three days before.",
+                "MacGregor thinks it all for the best, and gives Henry and Mona two more years. He says that ideals end in disillusion, and that Henry is wasting his time. Trix doubts him, until his talk of schemes softens her. On the way home Henry thinks of MacGregor's restless habits, and of nights in his old room, where he read a page of the dictionary aloud."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Tells the children a story, remembers the farm and Una, and defends his wish to write"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Lawyer and Henry's friend for twenty years; in love with Trix, lazy by his own account, always restless"
+                },
+                {
+                  "name": "Trix",
+                  "text": "Trix Miranda, a jovial divorcee in the Bronx; asks Henry if she should marry MacGregor"
+                },
+                {
+                  "name": "Trix's children",
+                  "text": "A boy of five and a girl of about three and a half, no names given; they correct Henry's story"
+                },
+                {
+                  "name": "Tess",
+                  "text": "Told of: MacGregor's wife, busy with law work; he says that she suspects nothing, and wants him to be a judge"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "text": "Cartoonist and admirer of Mona; carries Decline of the West and promises it to Henry"
+                },
+                {
+                  "name": "Mona",
+                  "text": "At the speakeasy when MacGregor calls; he gives her and Henry two more years"
+                },
+                {
+                  "name": "George Marshall",
+                  "text": "In memory: leads the games, sexually abuses Kitty, hides Una's engagement; now a principal who, MacGregor says, abused a pupil"
+                },
+                {
+                  "name": "Herbie",
+                  "text": "In memory: George's young cousin; joins every game, and ends a quarrel with a hymn and a prayer"
+                },
+                {
+                  "name": "The aunt",
+                  "text": "In memory: sister of George's mother; kind and motherly, takes the boys' hymns for real devotion"
+                },
+                {
+                  "name": "The old man",
+                  "text": "In memory: her husband, a Methodist farmer; surly when he loses at cards, moved by tales of prayer"
+                },
+                {
+                  "name": "Kitty",
+                  "text": "In memory: only a kid, says George; he and Henry sexually abuse her, and he makes her promise silence"
+                },
+                {
+                  "name": "Una",
+                  "text": "In memory: Una Gifford, whom Henry loves; engaged for three months, and married when he comes back"
+                },
+                {
+                  "name": "Carnahan",
+                  "text": "Told of: the man Una is engaged to; George first calls him a mere stopgap"
+                },
+                {
+                  "name": "The widow",
+                  "text": "Told of: Henry's lover in his youth, old enough to be his mother, says MacGregor"
+                },
+                {
+                  "name": "George's parents",
+                  "text": "Told of: the mother who, he says, saved his life; the father who, says the farmer, has no faith"
+                },
+                {
+                  "name": "The spinster",
+                  "text": "In memory: a woman at the station who is alarmed by the baby carriage and goes for the constable"
+                },
+                {
+                  "name": "Abercrombie",
+                  "text": "Invented: a man of prayer with second sight, in the tale that Henry tells the farmer"
+                },
+                {
+                  "name": "Woodruff",
+                  "text": "Told of: he owes MacGregor a few dollars"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Told of: his business had twelve customers; the two friends once wrote a thousand letters for it"
+                },
+                {
+                  "name": "MacGregor's parents",
+                  "text": "Remembered: they dislike Henry, says MacGregor; their house in Greenpoint keeps their son's room as he left it"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Told of: he could take over the speakeasy for a few hours, says MacGregor, who would not trust him"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Taking the lead",
+                  "text": "On the farm, to invent a part or a story on the spot, so that the others must follow"
+                },
+                {
+                  "name": "Decline of the West",
+                  "text": "Philosophy of history that Tony Maurer calls prophetic; Henry has never heard of it"
+                },
+                {
+                  "name": "The ancient song",
+                  "text": "What Henry hears in the farmyard noises: ease, abundance and life without end"
+                },
+                {
+                  "name": "In Tune with the Infinite",
+                  "text": "The pious book that the farmer has been reading for over a year"
+                },
+                {
+                  "name": "Prolonged adolescence",
+                  "text": "The narrator's view of himself and MacGregor, even in their thirties"
+                },
+                {
+                  "name": "Everyone for himself",
+                  "text": "MacGregor's view: people stay what they are, so the more faith, the greater the disillusion"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; in the small hours, on Henry's way home from the Bronx to the speakeasy in Greenwich Village, where he lives."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; no one else is named. He thinks of MacGregor, his lawyer friend, after their evening at the home of Trix, a divorcee."
+                },
+                {
+                  "title": "What they want",
+                  "text": "MacGregor wants to marry Trix, but first needs a divorce. Trix will not support him. Henry wants time to become a writer."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "MacGregor's schemes softened Trix. Henry had told how George Marshall hid Una's engagement, and may still love her."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The writer",
+                  "text": "Will Henry prove MacGregor wrong and finish a first book?"
+                },
+                {
+                  "name": "MacGregor and Trix",
+                  "text": "Will he tell Tess, his wife, and will Trix have him?"
+                },
+                {
+                  "name": "Una",
+                  "text": "Does Henry still love her, and what would he do if they met?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch12",
