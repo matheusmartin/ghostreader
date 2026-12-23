@@ -3780,7 +3780,297 @@
           "id": "ch15",
           "number": "15",
           "title": "Chapter 15",
-          "length": 6121
+          "length": 6121,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "How does the outing in Sid Essen's car go, and what does Val tell him?",
+                  "a": "Val sweats with fear and vows never to drive again. Not to let him down, he says that he was not nervous, and that they reached Bluepoint."
+                },
+                {
+                  "q": "What happens before Sid Essen walks out, and what do his wife and son say of him?",
+                  "a": "A duet with his son goes badly, and his wife refuses him chess. He is alone too much, she says; he wants to live, says his son."
+                },
+                {
+                  "q": "From Chapter 13: Where is Stasia, by Mona's account, and what did Roland fail to do?",
+                  "a": "Probably in Africa, though in Chapter 12 Mona said Paris. Roland, she says, who took her to Vienna, did not send Stasia the money to leave. Mona has no news."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "The rent is paid, and Val and Mona are happy. At their first dinner with the family of Sid Essen, Val's shopkeeper friend, a neighbour, Mr Elfenbein, talks the evening away.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val now wants little beyond his days at home: for the moment, not even Europe."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mr Elfenbein",
+                  "tag": "New"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mrs Skolsky"
+                },
+                {
+                  "name": "Sid Essen"
+                },
+                {
+                  "name": "Mrs Essen",
+                  "tag": "New"
+                },
+                {
+                  "name": "The son",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Deep into the autumn}, [at home], all goes well. The rent is paid, Val writes a few pages a day, and he no longer minds where Mona has been.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{On his way in or out} of [the house], Val talks to Mrs Skolsky, the landlady, at times for half an hour. He is sure that she would refuse him nothing, but he only talks.",
+                  "with": [
+                    "Val",
+                    "Mrs Skolsky"
+                  ]
+                },
+                {
+                  "text": "{On the day of the outing} Val drives Mona in Sid Essen's car. On [the road] he sweats with fear, and vows never to drive again. He leaves the car half on the pavement.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{That evening}, at [the Essens' table], they first meet Sid Essen's wife and children. He drinks and swears, she reproves him, and Val sees that nothing is left between them.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Sid Essen",
+                    "Mrs Essen",
+                    "The son"
+                  ]
+                },
+                {
+                  "text": "{After dinner}, in [the parlour], Sid Essen and his son play a duet so badly that he stops. Later he goes for a walk. He is alone too much, says his wife.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Sid Essen",
+                    "Mrs Essen",
+                    "The son"
+                  ]
+                },
+                {
+                  "text": "{While he is out}, Mr Elfenbein, a neighbour and once an actor, comes to [the parlour] to meet them. Val hugs him. He picks parts for Mona, and praises her voice.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Mr Elfenbein",
+                    "Mrs Essen",
+                    "The son"
+                  ]
+                },
+                {
+                  "text": "{Once Sid Essen is back} in [the parlour], Mr Elfenbein laments that Jew and Gentile have lost the spirit. Be drunk on life, he says, not on the bottle. Sid Essen falls asleep.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Mr Elfenbein",
+                    "Sid Essen",
+                    "Mrs Essen"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On the way home}, in [the street], Mr Elfenbein suggests a title for Val's book, This Gentile World, and a pen name to go with it.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Mr Elfenbein"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Happy days",
+                  "text": "The rent is paid, and the quarrels over Stasia are over. Val writes, does not mind where Mona has been, and for now needs no Europe."
+                },
+                {
+                  "title": "The Essens",
+                  "text": "Val hates driving Sid Essen's car, but hides it from him. At dinner, he sees, nothing is left of the marriage. Sid Essen drinks and walks out."
+                },
+                {
+                  "title": "Mr Elfenbein",
+                  "text": "To this neighbour, once an actor, the old faith has given way to ethics and success: be drunk on life, not drink. His title for Val's book: This Gentile World."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "It is deep into the autumn, and everything goes smoothly for Val and Mona. They owe no rent. Val writes a few pages a day, reads in the park, goes to plays and plays chess. He can even tell his parents, at Thanksgiving, that he is paid to write a book: only half a lie. Full of thanks, he goes to Madison Square Garden to thank its walls for past joys. Collecting rents with Sid Essen, he meets the tenants, and one offers to lend him erotic books. He talks at length to Mrs Skolsky, the landlady.",
+                "Fit to drive alone, says Sid Essen, he takes Mona out in Sid Essen's car. Soaked in sweat, he gives up before Bluepoint, where he spent holidays as a boy. After a breakdown and a bump he leaves the car half in the gutter, glad to walk.",
+                "At dinner Sid Essen drinks and talks of fighters. When his wife suggests the parlour, he bangs the table. He breaks off a Haydn duet, and blames his son too. When his wife refuses him a game of chess, he goes for a walk. She speaks of him almost as if he were dead. The family and Mona discuss where to send him.",
+                "Mr Elfenbein calls, because he has heard that the couple are there. He jokes with Val about the Bible, and asks Mona what she last played in; she names four plays. A Jew who leaves his religion, he says, had better become a Christian; Val supposes that he means Mrs Essen. Sid Essen comes back with two stray cats, which his wife gets rid of. The visitor sings, and talks of rabbis, sin, Satan and the lion of Judah, drinking only Seltzer water by now. The patriarchs, he says, stood still and waited for God; now people hop about like frogs. It is good to sin once in a while, he says, but with open eyes. Sid Essen falls asleep. On the way home Mr Elfenbein says that he always wanted to write foolish novels, gives Val a title, and imitates the lion's growl."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; happy, a poor driver, and a delighted listener"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; happy too; tells him that he is not cut out for driving"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "The landlady; listens to Val, and has told Mr Elfenbein about him"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Val's friend, whom he calls Reb; lends the car, drinks at dinner, and falls asleep"
+                },
+                {
+                  "name": "Mrs Essen",
+                  "text": "Sid Essen's wife; fond of Mr Elfenbein, but distressed by his talk"
+                },
+                {
+                  "name": "The son",
+                  "text": "Plays the fiddle; makes signs behind Mr Elfenbein's back"
+                },
+                {
+                  "name": "The daughter",
+                  "text": "Shy; says that they want her father to visit Palestine"
+                },
+                {
+                  "name": "Mr Elfenbein",
+                  "text": "Neighbour, once an actor; from Transylvania, by his own word; makes harsh general remarks on Gentiles, women and homosexuals"
+                },
+                {
+                  "name": "The Customs inspector",
+                  "text": "A tenant of Sid Essen's; has a library of erotic books stolen from the docks"
+                },
+                {
+                  "name": "The truck driver",
+                  "text": "Helps Val when the car breaks down"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Only mentioned; Val and Mona no longer quarrel over her"
+                },
+                {
+                  "name": "Jacob Ben Ami",
+                  "text": "Actor, only talked of; Mr Elfenbein met him, and praises his voice"
+                },
+                {
+                  "name": "The holy man",
+                  "text": "Only in Mr Elfenbein's story; drank a bottle of vodka and talked of Satan for three hours"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The age of roller skates",
+                  "text": "Where Val says he belongs, not among the wizards of the mechanical age"
+                },
+                {
+                  "name": "One's own nonsense",
+                  "text": "What a man must cultivate, says a saying of Mr Elfenbein's village: not somebody else's"
+                },
+                {
+                  "name": "The Yiddish King Lear",
+                  "text": "Sid Essen's name for Mr Elfenbein"
+                },
+                {
+                  "name": "The lion of Judah",
+                  "text": "For Mr Elfenbein, still alive and awake; no drug can put it to sleep for good"
+                },
+                {
+                  "name": "This Gentile World",
+                  "text": "The title that Mr Elfenbein suggests for Val's book; apt, he says, even if it makes no sense"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "A night deep in the autumn, with Thanksgiving still to come. The dinner at the Essens' is over; Mr Elfenbein sees the couple home."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator; Mona, his wife; and Mr Elfenbein, the Essens' neighbour, once an actor, saying good night."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants his days to go on as they are, with a few pages each; he lacks only a bicycle. Mr Elfenbein wants to talk again."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "After a long speech on what Jew and Gentile have lost, Mr Elfenbein suggested a title for Val's book, This Gentile World, and a pen name."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's childhood",
+                  "text": "Will she ever talk of it to Val?"
+                },
+                {
+                  "name": "The novel",
+                  "text": "Can Val finish it, and will Pop keep the promise that Mona reports?"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "He wants to live, his son says. Will he find a way?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch16",
