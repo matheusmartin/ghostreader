@@ -9084,7 +9084,548 @@
           "id": "ch17",
           "number": "17",
           "title": "Chapter 17",
-          "length": 6072
+          "length": 6072,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry, who went on when Elsie begged him to stop, tells Rebecca, Arthur's wife, that he slept with Maude and another woman. He cannot begin to write. At dawn Mona wants to marry him at once.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Mona offers Henry a new life: marriage, no job and a place where he can write."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Arthur Raymond"
+                },
+                {
+                  "name": "Rebecca"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Towards noon on Monday} Henry telephones from [the office]. Mona was frantic about him all night, says Rebecca. He says that his child was ill; she laughs, but will stand by him.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Rebecca"
+                  ]
+                },
+                {
+                  "text": "{On the way home}, in [the subway], Henry thinks of the pyramids. They may be 60,000 years old or more, an Egyptologist told him. He no longer cares how Mona will react.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{That evening}, in [the empty apartment], Henry tells Rebecca that he slept with his wife and another woman. In Chapter 16 that woman, Elsie, begged him to stop, and he went on.",
+                  "with": [
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Before and during dinner} Rebecca says that he likes everything but does not love. Henry says that all run away in a crazy world, and have lost a vision. He cannot begin to write.",
+                  "with": [
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later in the talk} Rebecca attacks Mona's lies and guesses that her father is a rabbi. Henry knows almost nothing of Mona's past, and likes the mystery.",
+                  "with": [
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{After several hours} Arthur, Rebecca's husband, comes home. Henry stays a while longer, so that Arthur will not suspect anything.",
+                  "with": [
+                    "Arthur Raymond",
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Towards dawn on Tuesday} Mona comes home and hardly listens to Henry. She has been promised an understudy's role, she says, and the director and the leading actor love her.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{After a long pause} Mona asks about the divorce trial. It is this week, and she wants to marry right away. Henry agrees, and wants a place of their own.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Rebecca",
+                  "text": "Arthur Raymond's wife. She laughs at Henry's excuse, hears his account of the night and stands by him. She does not trust Mona."
+                },
+                {
+                  "title": "Mona",
+                  "text": "Lives with Henry, and acts. Sure that the stage will make her a new person, she wants to marry him and earn for both."
+                },
+                {
+                  "title": "Director and leading actor",
+                  "text": "Two men at Mona's theatre. Both are in love with her, she says, and the actor teaches her to walk, breathe and speak.",
+                  "tag": "New"
+                },
+                {
+                  "title": "The hotel clerk",
+                  "text": "A young man, once Mona's admirer. She calls him a fool, and says that he would buy her everything she needs.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The age of the pyramids",
+              "start": "The pyramids may be 60,000 years old",
+              "groups": [
+                {
+                  "label": "What Henry thinks",
+                  "items": [
+                    "All ideas about Egypt may be wrong",
+                    "What if he lived to be 150?",
+                    "Marriage itself might be gone by then"
+                  ]
+                }
+              ],
+              "key": "His night hardly matters, nor does how Mona takes it"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Liking and loving",
+              "columns": [
+                "Rebecca",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "He likes everything, but he does not love",
+                  "To love is only to like most of all"
+                ],
+                [
+                  "His love is too much, and out of focus",
+                  "He loves without distinction, as God does"
+                ],
+                [
+                  "He is faithless and truthful at once",
+                  "He says anything, yet in a way means it"
+                ]
+              ],
+              "key": "She likes him for it, but keeps him at a distance",
+              "caption": "What each says over the cooking and the meal"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Why the world is crazy",
+              "start": "Henry explains the world to Rebecca",
+              "groups": [
+                {
+                  "label": "What is wrong",
+                  "items": [
+                    "A pressure smothers people from birth",
+                    "They terrorise themselves",
+                    "They run from a million nameless things"
+                  ]
+                },
+                {
+                  "label": "What does not help",
+                  "items": [
+                    "Cures as insane as the evils",
+                    "Hope, a sign of impotence",
+                    "Courage, often for the wrong thing"
+                  ]
+                },
+                {
+                  "label": "What may help",
+                  "items": [
+                    "Stand still in the rush",
+                    "Keep your balance in the panic",
+                    "Get a grip on yourself"
+                  ]
+                }
+              ],
+              "key": "Whoever stands still may be able to act"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The lost third eye",
+              "start": "Once all people could see things whole",
+              "groups": [
+                {
+                  "label": "How it was lost, says Henry",
+                  "items": [
+                    "The mind came and absorbed that eye",
+                    "The world was seen in new ways",
+                    "Their egos grew: they became self-conscious",
+                    "Conceit and arrogance followed"
+                  ]
+                }
+              ],
+              "key": "The result is a blindness never known before"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Mind and vision",
+              "columns": [
+                "The mind",
+                "Vision"
+              ],
+              "rows": [
+                [
+                  "Sees only what it is told to see",
+                  "Looks just for the pleasure of looking"
+                ],
+                [
+                  "Tries to see the stars, misses what is near",
+                  "Comes when you stop trying to see"
+                ],
+                [
+                  "Grinds lenses for a clear sight someday",
+                  "Comes when the mind takes a holiday"
+                ],
+                [
+                  "Finds madness when it examines inspiration",
+                  "Makes grand sense, if you accept it"
+                ]
+              ],
+              "key": "Under the mess, Henry is sure, everything is marvellous",
+              "caption": "Two ways to see, as Henry tells Rebecca"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Talking and writing",
+              "columns": [
+                "When he talks",
+                "When he writes"
+              ],
+              "rows": [
+                [
+                  "He is not self-conscious, says Rebecca",
+                  "He is too self-conscious, he says"
+                ],
+                [
+                  "Ideas pour out for hours",
+                  "So much to say that he cannot start"
+                ],
+                [
+                  "Rebecca sees another Henry, and begs for more",
+                  "He has shown her nothing"
+                ],
+                [
+                  "She asks if he makes it up on the spot",
+                  "He fears that it is too personal, or rubbish"
+                ]
+              ],
+              "key": "He wants to open up, and does not know where to begin"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two views of Mona",
+              "columns": [
+                "Rebecca",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "She lies and pretends: no firm ground",
+                  "She is not false, only not sharply defined"
+                ],
+                [
+                  "There is no great mystery",
+                  "The mystery attracts him"
+                ],
+                [
+                  "Her father is probably a rabbi",
+                  "She will speak of it one day"
+                ],
+                [
+                  "She is theatrical, and slips away like a phantom",
+                  "She may be a new being, still growing"
+                ]
+              ],
+              "key": "Henry knows almost nothing about her past"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Bottom and top",
+              "columns": [
+                "At the bottom",
+                "At the top"
+              ],
+              "rows": [
+                [
+                  "From afar, all looks like one heap",
+                  "The great resemble one another"
+                ],
+                [
+                  "Close up, every bit is different",
+                  "The nearer to God, the more alike"
+                ],
+                [
+                  "People there stress what is the same",
+                  "People there see what differs"
+                ]
+              ],
+              "key": "Life builds pyramids; people are not all the same",
+              "caption": "Henry's answer to Rebecca, who lives in two worlds"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Mona's plans",
+              "start": "Mona comes home in love with herself",
+              "groups": [
+                {
+                  "label": "What she tells",
+                  "items": [
+                    "Promised the understudy's role",
+                    "Director and leading actor love her",
+                    "The actor is coaching her"
+                  ]
+                },
+                {
+                  "label": "What she needs",
+                  "items": [
+                    "A new outfit, to look the part",
+                    "The old man at the Ritz-Carlton?",
+                    "Or the clerk, a former admirer?"
+                  ]
+                },
+                {
+                  "label": "What she asks of Henry",
+                  "items": [
+                    "Hear her read: she is frightened too",
+                    "Marry her right away",
+                    "Quit his job and write"
+                  ]
+                }
+              ],
+              "key": "A new life for two, paid for by the stage"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Acting as reality",
+              "start": "Henry wonders what Rebecca would hear in Mona's words",
+              "groups": [
+                {
+                  "label": "How she lives",
+                  "items": [
+                    "What she thinks, she believes",
+                    "What she believes is real to her",
+                    "What is real, she acts on"
+                  ]
+                },
+                {
+                  "label": "What the theatre adds",
+                  "items": [
+                    "She learns to do it on purpose",
+                    "It shows her the limits of art",
+                    "Only free rein would make her fail"
+                  ]
+                }
+              ],
+              "key": "Acting is how she meets reality, not falsity"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The night, told twice",
+                  "text": "Henry says that his child was ill, but tells Rebecca, Arthur's wife, that he slept with Maude and another woman. That woman, Elsie, had begged him to stop."
+                },
+                {
+                  "title": "Talk, but no book",
+                  "text": "People lost a vision, a third eye, Henry says. He cannot begin to write: there is so much to say. On paper, unlike in talk, he is self-conscious."
+                },
+                {
+                  "title": "Mona and marriage",
+                  "text": "Rebecca distrusts Mona; Henry thinks that acting is her way of meeting reality. Mona wants to marry at once, and he agrees."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Henry says that his child was ill; Rebecca does not believe it",
+                "He slept with Maude and another woman, he says; that woman, Elsie, had begged him to stop",
+                "All run away, he says, so the world is crazy; the mind took away an older vision",
+                "There is so much to say that he cannot begin; on paper, unlike in talk, he is self-conscious",
+                "Rebecca distrusts Mona, whose mystery attracts Henry; at dawn Mona wants to marry at once, and he agrees"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "On Monday Henry telephones home from the office. Rebecca, Arthur Raymond's wife, says that Mona, at a rehearsal, telephoned all night, frantic. He says that his child was ill, and asks her to tell Mona so without a laugh. Rebecca laughs, but will stand by him. An Egyptologist's remark on the age of the pyramids makes his night seem so small that he no longer cares how Mona will react.",
+                "That evening Henry and Rebecca eat alone. He slept with his wife and another woman, he says. The text does not say whether he tells her that this woman, Elsie, begged him to stop, and that he went on. When he lists what he likes, she says that he likes everything but does not love. Crime and injustice are to him like the weather. The night, he says, felt as if a pressure had gone. She sees another Henry and calls him an actor in the real sense; he embraces her in tears and says that he loves her. He cannot start to write: there is so much to say. Does he write as he talks? No, he is too self-conscious.",
+                "Henry admits that he knows almost nothing of Mona's past. Rebecca guesses that her father is a rabbi: Mona denies so hotly that she is Jewish that Rebecca suspects it. The two have talked of it, to Henry's surprise. He would rather that she were.",
+                "Arthur comes home. Towards dawn Mona hardly listens to Henry. She talks of her promised role and the men who love her, but is a little frightened: he must hear her read, so that they do not see her ignorance. The trial is this week, and she wants to marry at once. She dislikes how he says yes: he need not, she says. He does want to, he says, and wants a place of their own."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; lies by telephone, gives Rebecca his account of the night, cannot begin to write, agrees to marry Mona"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur's wife; cooks for Henry, draws him out, asks about his writing and attacks Mona's pretences"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; comes home at dawn from a rehearsal, full of plans; wants to marry him"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Old friend and host; out for the evening; his return breaks into the talk"
+                },
+                {
+                  "name": "The Egyptologist",
+                  "text": "Wants a job as a night messenger; speaks of the age of the pyramids"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife until the divorce; her sudden change surprised him (spoken of only)"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "Was ill, in Henry's excuse (spoken of only)"
+                },
+                {
+                  "name": "The other woman",
+                  "text": "Unnamed here: Elsie, the landlord's daughter, who begged Henry to stop in Chapter 16; he went on (spoken of only)"
+                },
+                {
+                  "name": "The director",
+                  "text": "Has promised Mona a role and puts love notes in her pay envelopes, she says (spoken of only)"
+                },
+                {
+                  "name": "The leading actor",
+                  "text": "Coaches Mona, and is madly in love with her, she says (spoken of only)"
+                },
+                {
+                  "name": "The hotel clerk",
+                  "text": "Works at the Imperial Hotel; would pay for Mona's clothes, she says (spoken of only)"
+                },
+                {
+                  "name": "The man at the Ritz-Carlton",
+                  "text": "An old man who may buy Mona a new outfit (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The third eye",
+                  "text": "Henry's picture of a lost vision that let all people see things whole"
+                },
+                {
+                  "name": "The ideal universe",
+                  "text": "The world Henry made up at 15 or 16: no money, laws, police or schools, and himself as God"
+                },
+                {
+                  "name": "Grinding lenses",
+                  "text": "What artists, scientists and philosophers do, Henry says: prepare for a clear sight that never comes"
+                },
+                {
+                  "name": "The other side",
+                  "text": "What Henry should have suspected in Maude, whom he hated for being prudish and proper"
+                },
+                {
+                  "name": "Understudy",
+                  "text": "The role Mona says she has been promised, for the leading part in the next production"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Towards dawn on Tuesday, two days after the outing, in Arthur Raymond's apartment. The divorce trial is this week."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry and Mona, the woman he lives with, who hardly listened to his explanations of the night. Rebecca, Arthur's wife, does not hear them."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to marry Henry at once and conquer the stage. Henry wants a place of their own, and to write, but cannot begin."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Sure of success, Mona asked about the trial and proposed marriage. Henry agreed. She wants him to quit his job, because she will earn."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The marriage",
+                  "text": "Will the trial leave Henry free to marry Mona?"
+                },
+                {
+                  "name": "Job and book",
+                  "text": "Will Henry quit his job and begin to write?"
+                },
+                {
+                  "name": "Mona on the stage",
+                  "text": "Will the theatre keep its promises to Mona?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch18",

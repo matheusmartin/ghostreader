@@ -4705,7 +4705,270 @@
           "id": "ch17",
           "number": "17",
           "title": "Chapter 17",
-          "length": 6072
+          "length": 6072,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "How does Henry explain his night away, and what does he tell Rebecca, Arthur's wife?",
+                  "a": "He says that his child was ill. Rebecca doubts it, and he says that he slept with Maude and another woman. That woman, Elsie, had begged him to stop."
+                },
+                {
+                  "q": "Why does Rebecca distrust Mona, and how does Henry see Mona's acting?",
+                  "a": "Rebecca finds her full of lies and pretence. Henry likes the mystery, and thinks that acting is Mona's way of meeting reality."
+                },
+                {
+                  "q": "From Chapter 15: Where does Mona's money come from after the dance hall, and what does she hope for?",
+                  "a": "Rich old men spend money on her, only for her company, she says. She says that she hates it, so she wants to go on the stage."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry, who went on when Elsie begged him to stop, tells Rebecca, Arthur's wife, that he slept with Maude and another woman. He cannot begin to write. At dawn Mona wants to marry him at once.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Mona offers Henry a new life: marriage, no job and a place where he can write."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Arthur Raymond"
+                },
+                {
+                  "name": "Rebecca"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Towards noon on Monday} Henry telephones from [the office]. Mona was frantic about him all night, says Rebecca. He says that his child was ill; she laughs, but will stand by him.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Rebecca"
+                  ]
+                },
+                {
+                  "text": "{On the way home}, in [the subway], Henry thinks of the pyramids. They may be 60,000 years old or more, an Egyptologist told him. He no longer cares how Mona will react.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{That evening}, in [the empty apartment], Henry tells Rebecca that he slept with his wife and another woman. In Chapter 16 that woman, Elsie, begged him to stop, and he went on.",
+                  "with": [
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Before and during dinner} Rebecca says that he likes everything but does not love. Henry says that all run away in a crazy world, and have lost a vision. He cannot begin to write.",
+                  "with": [
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Later in the talk} Rebecca attacks Mona's lies and guesses that her father is a rabbi. Henry knows almost nothing of Mona's past, and likes the mystery.",
+                  "with": [
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{After several hours} Arthur, Rebecca's husband, comes home. Henry stays a while longer, so that Arthur will not suspect anything.",
+                  "with": [
+                    "Arthur Raymond",
+                    "Rebecca",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Towards dawn on Tuesday} Mona comes home and hardly listens to Henry. She has been promised an understudy's role, she says, and the director and the leading actor love her.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{After a long pause} Mona asks about the divorce trial. It is this week, and she wants to marry right away. Henry agrees, and wants a place of their own.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The night, told twice",
+                  "text": "Henry says that his child was ill, but tells Rebecca, Arthur's wife, that he slept with Maude and another woman. That woman, Elsie, had begged him to stop."
+                },
+                {
+                  "title": "Talk, but no book",
+                  "text": "People lost a vision, a third eye, Henry says. He cannot begin to write: there is so much to say. On paper, unlike in talk, he is self-conscious."
+                },
+                {
+                  "title": "Mona and marriage",
+                  "text": "Rebecca distrusts Mona; Henry thinks that acting is her way of meeting reality. Mona wants to marry at once, and he agrees."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "On Monday Henry telephones home from the office. Rebecca, Arthur Raymond's wife, says that Mona, at a rehearsal, telephoned all night, frantic. He says that his child was ill, and asks her to tell Mona so without a laugh. Rebecca laughs, but will stand by him. An Egyptologist's remark on the age of the pyramids makes his night seem so small that he no longer cares how Mona will react.",
+                "That evening Henry and Rebecca eat alone. He slept with his wife and another woman, he says. The text does not say whether he tells her that this woman, Elsie, begged him to stop, and that he went on. When he lists what he likes, she says that he likes everything but does not love. Crime and injustice are to him like the weather. The night, he says, felt as if a pressure had gone. She sees another Henry and calls him an actor in the real sense; he embraces her in tears and says that he loves her. He cannot start to write: there is so much to say. Does he write as he talks? No, he is too self-conscious.",
+                "Henry admits that he knows almost nothing of Mona's past. Rebecca guesses that her father is a rabbi: Mona denies so hotly that she is Jewish that Rebecca suspects it. The two have talked of it, to Henry's surprise. He would rather that she were.",
+                "Arthur comes home. Towards dawn Mona hardly listens to Henry. She talks of her promised role and the men who love her, but is a little frightened: he must hear her read, so that they do not see her ignorance. The trial is this week, and she wants to marry at once. She dislikes how he says yes: he need not, she says. He does want to, he says, and wants a place of their own."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; lies by telephone, gives Rebecca his account of the night, cannot begin to write, agrees to marry Mona"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur's wife; cooks for Henry, draws him out, asks about his writing and attacks Mona's pretences"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; comes home at dawn from a rehearsal, full of plans; wants to marry him"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Old friend and host; out for the evening; his return breaks into the talk"
+                },
+                {
+                  "name": "The Egyptologist",
+                  "text": "Wants a job as a night messenger; speaks of the age of the pyramids"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife until the divorce; her sudden change surprised him (spoken of only)"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "Was ill, in Henry's excuse (spoken of only)"
+                },
+                {
+                  "name": "The other woman",
+                  "text": "Unnamed here: Elsie, the landlord's daughter, who begged Henry to stop in Chapter 16; he went on (spoken of only)"
+                },
+                {
+                  "name": "The director",
+                  "text": "Has promised Mona a role and puts love notes in her pay envelopes, she says (spoken of only)"
+                },
+                {
+                  "name": "The leading actor",
+                  "text": "Coaches Mona, and is madly in love with her, she says (spoken of only)"
+                },
+                {
+                  "name": "The hotel clerk",
+                  "text": "Works at the Imperial Hotel; would pay for Mona's clothes, she says (spoken of only)"
+                },
+                {
+                  "name": "The man at the Ritz-Carlton",
+                  "text": "An old man who may buy Mona a new outfit (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The third eye",
+                  "text": "Henry's picture of a lost vision that let all people see things whole"
+                },
+                {
+                  "name": "The ideal universe",
+                  "text": "The world Henry made up at 15 or 16: no money, laws, police or schools, and himself as God"
+                },
+                {
+                  "name": "Grinding lenses",
+                  "text": "What artists, scientists and philosophers do, Henry says: prepare for a clear sight that never comes"
+                },
+                {
+                  "name": "The other side",
+                  "text": "What Henry should have suspected in Maude, whom he hated for being prudish and proper"
+                },
+                {
+                  "name": "Understudy",
+                  "text": "The role Mona says she has been promised, for the leading part in the next production"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Towards dawn on Tuesday, two days after the outing, in Arthur Raymond's apartment. The divorce trial is this week."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry and Mona, the woman he lives with, who hardly listened to his explanations of the night. Rebecca, Arthur's wife, does not hear them."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to marry Henry at once and conquer the stage. Henry wants a place of their own, and to write, but cannot begin."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Sure of success, Mona asked about the trial and proposed marriage. Henry agreed. She wants him to quit his job, because she will earn."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The marriage",
+                  "text": "Will the trial leave Henry free to marry Mona?"
+                },
+                {
+                  "name": "Job and book",
+                  "text": "Will Henry quit his job and begin to write?"
+                },
+                {
+                  "name": "Mona on the stage",
+                  "text": "Will the theatre keep its promises to Mona?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch18",
