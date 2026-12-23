@@ -874,7 +874,7 @@
                   ]
                 },
                 {
-                  "text": "{Later that evening} Val finds an envelope in Mona's bag, and she fights him for it. Scraps of it turn up in [the toilet], but he is sure the letter survives.",
+                  "text": "{After dinner that evening} Val finds an envelope in Mona's bag, and she fights him for it. Later, scraps of it turn up in [the toilet], but he is sure the letter survives.",
                   "with": [
                     "Stasia",
                     "Mona",
@@ -1083,8 +1083,8 @@
               "type": "text",
               "label": "Recap",
               "paragraphs": [
-                "An ambulance comes for Stasia, who lives with Val, the narrator, and Mona, his wife. Val sends it away. In a restaurant he shows the women the letter from Stasia's casket, so they attack him. Alone together, he and Mona vow love for ever. But she admits to worse than he imagined, and at home violets say that love must be shared.",
-                "Before Christmas the women let Ricardo, Mona's suitor, visit. He says that he will marry her. They treat him as a simpleton, but Val sees real love in him. He reminds Val of his old job, when Val's words had weight. Now they have none, so he asks why he has not learned to surrender as Ricardo does."
+                "Val, the narrator, sends away an ambulance for a crazy woman: Stasia, he guesses, who lives with him and Mona, his wife. In a restaurant he shows the women the letter from Stasia's casket, so they attack him. Alone, he and Mona vow love for ever. She admits to worse than he imagined, and at home violets say that love must be shared.",
+                "Before Christmas the women let Ricardo, Mona's suitor, visit. He says he will marry her. They treat him as a simpleton, but Val sees real love in him. He reminds Val of his old job, when Val's words had weight. Now they have none, so he asks why he has not learned to surrender as Ricardo does."
               ]
             },
             {
@@ -1093,7 +1093,7 @@
               "rows": [
                 {
                   "name": "The ambulance",
-                  "text": "It comes for Stasia, but Val sends it away. He guesses that Curley called it"
+                  "text": "It comes for a crazy woman: Stasia, Val guesses. He sends it away; Curley, he thinks, called it"
                 },
                 {
                   "name": "The letter",
@@ -1141,7 +1141,7 @@
               ],
               "scenes": [
                 {
-                  "text": "An ambulance comes to [the home] to fetch someone crazy. Val, alone there, sends it away. He guesses that Curley called it to rid him of Stasia.",
+                  "text": "An ambulance comes to [the home] to fetch a crazy woman: Stasia, Val guesses. Alone there, he sends it away. Curley, he thinks, called it to rid him of her.",
                   "with": [
                     "Val"
                   ]
@@ -1930,7 +1930,7 @@
               "rows": [
                 {
                   "name": "Tony's job",
-                  "text": "Will Tony send for Val, and will Val take the job?"
+                  "text": "Val has said yes: will Tony send for him, as he said?"
                 },
                 {
                   "name": "Europe",
@@ -2551,7 +2551,7 @@
                 },
                 {
                   "name": "The outline",
-                  "text": "On the day of Lindbergh's flight, Val types the story of his life with Mona until after midnight"
+                  "text": "News comes of Lindbergh's flight; Val types the story of his life with Mona until after midnight"
                 }
               ]
             },
@@ -2646,7 +2646,7 @@
                   ]
                 },
                 {
-                  "text": "{The day Lindbergh lands}, Val learns that Mona is off to Vienna. In despair he types at [the office] until long after midnight, and outlines the book of their life.",
+                  "text": "{The day news comes of Lindbergh's flight}, Val learns that Mona is off to Vienna. In despair he types at [the office] until long after midnight, and outlines the book of their life.",
                   "with": [
                     "Val"
                   ],
@@ -2688,7 +2688,7 @@
               "paragraphs": [
                 "Tony Marella, Val's old schoolmate, writes that the job is ready. Val, the narrator, sees that the three will never arrive in Paris together, so he tells Mona, his wife, and Stasia, her close friend, to sail first. He thinks that nobody will leave for months. They are relieved. Stasia practises French on him. He digs graves for a week. On Thursday, at the bottom of one, he has a sense of foreboding. At home the two are strangely gay. On Friday Mona says that she loves him, and asks for stockings, a brassière and violets. They sleep together, while Stasia twice interrupts. On Saturday Mona waves him off.",
                 "He comes back with the gifts to an empty home and a note. He sobs, and curses the two. The two Dutch sisters from upstairs give him schnapps, put him to bed, and say that Mona loves him and will come back. On Sunday he walks, but the ache only grows. At the office a cable asks for $50, and Tony lends it. The pain eases. Val moves in with his parents. When a second cable comes, an uncle pays. He enjoys the company of the gardener and of Paddy Mahoney, a bookkeeper. Tony, sick of the methods of his cronies, tells him his troubles, and says that Mona will be back.",
-                "On the day of Lindbergh's flight, Mona writes that she is on her way to Vienna with friends. Stasia is in North Africa with an Austrian writer. In despair Val types until long after midnight, and outlines the story of his life with Mona. He fears that it means the end of their love, but hopes that the book will win her back. The next evening he writes to tell her so, and finds that he has no address."
+                "On the day that news comes of Lindbergh's flight, a letter from Mona says that she is on her way to Vienna with friends. Stasia, she writes, is in North Africa with an Austrian writer. In despair Val types until long after midnight, and outlines the story of his life with Mona. He fears that it means the end of their love, but hopes that the book will win her back. The next evening he writes to tell her so, and finds that he has no address."
               ]
             },
             {
@@ -2706,7 +2706,7 @@
                 },
                 {
                   "name": "Stasia",
-                  "text": "Mona's close friend; learns French, sails with Mona, and goes off to North Africa"
+                  "text": "Mona's close friend; learns French, sails with Mona, and goes off to North Africa, Mona writes"
                 },
                 {
                   "name": "Tony Marella",
@@ -2795,7 +2795,7 @@
                 },
                 {
                   "title": "Who is there",
-                  "text": "Val, the narrator, and his parents, who took him in. Mona, his wife, is off to Vienna; Stasia, her friend, is in North Africa."
+                  "text": "Val, the narrator, and his parents, who took him in. Mona, his wife, writes that she is off to Vienna, and that Stasia, her friend, is in North Africa."
                 },
                 {
                   "title": "What they want",
@@ -3165,7 +3165,7 @@
               ],
               "scenes": [
                 {
-                  "text": "{On Thursday}, after a cable from Mona, Val waits for her at [the pier]. Neither she nor Stasia is on the boat, and he goes back to his room heavy at heart.",
+                  "text": "{On Thursday}, after a cable from Mona, Val waits for her at [the pier]. Neither she nor Stasia is aboard, and he returns sadly to a rented room, having left his parents' home.",
                   "with": [
                     "Val"
                   ],
@@ -3344,7 +3344,7 @@
                 },
                 {
                   "title": "Who is there",
-                  "text": "Val, the narrator, and Mona, his wife. Stasia, her close friend, stayed in Paris, says Mona, and has sent no word."
+                  "text": "Val, the narrator, and Mona, his wife. Stasia, her close friend, is still in Paris, says Mona, who wrote in Chapter 10 of North Africa."
                 },
                 {
                   "title": "What they want",
@@ -3508,7 +3508,7 @@
                   "key": true
                 },
                 {
-                  "text": "{At bedtime}, [at home], Val mentions that he saw MacGregor, a man they both know, that morning, unseen by him. Mona is glad: she does not want him to have their address.",
+                  "text": "{At bedtime}, [at home], Val mentions that he saw MacGregor, an old friend of his, that morning, unseen by him. Mona is glad: she does not want him to have their address.",
                   "with": [
                     "Val",
                     "Mona"
@@ -3620,7 +3620,7 @@
                 },
                 {
                   "name": "MacGregor",
-                  "text": "Seen by Val that morning; the chapter does not say why Mona wants to avoid him"
+                  "text": "Old friend of Val's; seen by him that morning; the chapter does not say why Mona wants to avoid him"
                 }
               ]
             },
@@ -3661,11 +3661,11 @@
                 },
                 {
                   "title": "Who is there",
-                  "text": "Val, the narrator, and Mona, his wife. Stasia, her close friend, is probably in Africa, says Mona, who has no news of her."
+                  "text": "Val, the narrator, and Mona, his wife. Stasia, her close friend, is probably in Africa, last heard of in Algiers, says Mona, who in Chapter 12 said Paris."
                 },
                 {
                   "title": "What they want",
-                  "text": "Val struggles to fit his thoughts into the novel. Mona wants him to work, and MacGregor, a man they know, not to have their address."
+                  "text": "Val struggles to fit his thoughts into the novel. Mona wants him to work, and MacGregor, an old friend of Val's, not to have their address."
                 },
                 {
                   "title": "What just happened",
@@ -3709,7 +3709,7 @@
               "label": "Recap",
               "paragraphs": [
                 "Val, the narrator, stops at the old house of Una, his first sweetheart, and the hurt is still alive. He thinks of Marco, who loved Mona, Val's wife, was scorned by her, and killed himself. Once heartless about it, Val now pities him: perhaps Marco loved as he once did.",
-                "Pop, Mona's rich admirer, praises the first fifty pages, she says, and will pay for Europe once the novel is complete. She wants it soon, but Val cannot say when. He tells her of his real book, the truth about them, but keeps back the notes. That night he vows to write it. His first book, about twelve messengers, left out the thousands he hired, too real for a novel."
+                "Pop, Mona's rich admirer, praises the first fifty pages, she says, and will pay for Europe once the novel is complete. Val cannot say when. He tells her of his real book, the truth about them, but keeps back the notes. That night he vows to write it: only the truth counts, he decides, not literature. His first book, about twelve messengers, left out thousands, too real for a novel."
               ]
             },
             {
@@ -3815,7 +3815,7 @@
                   "key": true
                 },
                 {
-                  "text": "{That night} Val vows to write the book of life, the truth and not literature. The thought keeps him awake: it seems overwhelming, but he is certain that it will flow.",
+                  "text": "{That night} Val decides that only the truth counts, not literature, so he vows to write the book of life. The thought keeps him awake: it seems overwhelming, but he is certain it will flow.",
                   "with": [
                     "Val"
                   ]
@@ -4032,7 +4032,7 @@
                 },
                 {
                   "name": "The duet",
-                  "text": "It goes so badly that Sid Essen flings down his fiddle; later he goes for a walk"
+                  "text": "Sid Essen flings down his fiddle; his wife refuses him chess, and he goes for a walk"
                 },
                 {
                   "name": "Mr Elfenbein",
@@ -4110,7 +4110,7 @@
                   ]
                 },
                 {
-                  "text": "{After dinner}, in [the parlour], Sid Essen and his son play a duet so badly that he stops. Later he goes for a walk. He is alone too much, says his wife.",
+                  "text": "{After dinner}, in [the parlour], Sid Essen and his son play a duet so badly that he stops. His wife refuses him chess; he goes for a walk. He is alone too much, she says.",
                   "with": [
                     "Val",
                     "Mona",
@@ -4323,7 +4323,7 @@
               "label": "Recap",
               "paragraphs": [
                 "Val, the narrator, does not know where his novel leads, but Pop, his wife's rich admirer, is pleased and pays. In the poor quarter nearby Val finds strange people at every step. He is too timid to use them, and keeps the novel polished. His walks derail it, because the talk of strangers goes on in his head.",
-                "Words, he learns, come to one who waits. But his own thoughts lie buried, because he hoards those of the masters and lacks courage. A writer creates nothing and books change nothing, he thinks, yet it is a grand life. While he copies the masters, he revolts: after the novel he wants vengeance on culture. His ideal reader is himself, not Pop."
+                "Words, he learns, come to one who waits. His own thoughts lie buried, because he hoards those of the masters and lacks courage. A writer creates nothing, only rearranges, and books change nothing, he thinks; yet it is a grand life. Copying the masters, he revolts: after the novel he wants vengeance on culture. His ideal reader is himself, not Pop."
               ]
             },
             {
@@ -5241,7 +5241,7 @@
                 },
                 {
                   "name": "The halt",
-                  "text": "God imagined everything, so Val's imaginary people seem a farce, and he stops typing"
+                  "text": "God imagined everything, so Val's imaginary people seem a farce; he halts, and stops hurrying"
                 },
                 {
                   "name": "The party",
@@ -5306,7 +5306,7 @@
                   ]
                 },
                 {
-                  "text": "{Back at the typewriter}, Val talks with God. His novel of imaginary people looks a farce, so he stops; in his mind it is finished anyway. One picture of the world chills him, another comforts.",
+                  "text": "{Back at the typewriter}, Val talks with God. His novel of imaginary people looks a farce; in his mind it is finished, so he stops hurrying. One picture of the world chills him, another comforts.",
                   "with": [
                     "Val"
                   ],
@@ -5353,7 +5353,7 @@
               "paragraphs": [
                 "Mrs Skolsky, the landlady, has told MacGregor that Val is out, so he lies in wait at the door. Val no longer wants to waste time on other men's problems. In his novel, he says, he has just concluded that nothing matters except to go on loving. MacGregor grants that none of their old circle has amounted to anything, but asks what that has to do with friendship. Val is close to forty and has published nothing, he adds. Val's lecture is harsh and at times crude. Guelda has refused MacGregor, he says; he will take the cabin next to hers and break her down, willing or not. Val wishes him luck. MacGregor asks for more of it, and would rather see Val lecture than write a novel. He calls after Val that they will meet in Paris; in hell, Val thinks.",
                 "Sid Essen would love to see Paris through Val's eyes. Embarrassed, Val talks of motors, stars and gravity, until he sees that his friend has something to say. Perhaps old friends had nothing to give, says Sid Essen. Val tells of a messenger who stole a chicken or vegetables for him. People close their hearts when someone begs, he says, so one should not make a beggar ask.",
-                "At the desk Val finds himself in easy talk with God, unlike the prayers for mercy of his worst days. The novel stops. He pictures the world as a web of forces in which nothing moves, and next as music. The memory of the party follows: a fiddler plays the song in his ear, he runs, and tries to speak to a worn-out horse. Beside the horrors of Europe's past his own pains seem small. He warns its people what is coming: visitors with insurance policies and ready opinions."
+                "At the desk Val finds himself in easy talk with God, unlike the prayers for mercy of his worst days. The novel halts, and he sees no need to hurry. He pictures the world as a web of forces in which nothing moves, and next as music. The memory of the party follows: a fiddler plays the song in his ear, he runs, and tries to speak to a worn-out horse. Beside the horrors of Europe's past his own pains seem small. He warns its people what is coming: visitors with insurance policies and ready opinions."
               ]
             },
             {
