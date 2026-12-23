@@ -793,7 +793,7 @@
                   ]
                 },
                 {
-                  "text": "{After more threats and jokes} Mara wants help now. Kronski offers her a loan of $300 and tells Henry to go home, and she agrees.",
+                  "text": "{After more threats} Mara wants help now. Kronski suggests work as a spy, but she earns more already, without the risk. He offers a $300 loan and tells Henry to go, and she agrees.",
                   "with": [
                     "Henry",
                     "Mara",
@@ -1301,14 +1301,14 @@
               ],
               "scenes": [
                 {
-                  "text": "{The morning after the quarrel}, at [home], breakfast is as usual. Neither mentions it again. Henry does what Maude, his wife, asks, but will not spend his life with her.",
+                  "text": "{The morning after the quarrel}, at [home], breakfast is as usual. The quarrel itself is never mentioned again. Henry does what Maude, his wife, asks, but will not spend his life with her.",
                   "with": [
                     "Henry",
                     "Maude"
                   ]
                 },
                 {
-                  "text": "{A week later}, outside [a theatre] opposite the dance hall, Henry asks Maude whether she would like to meet Mara. It hurts her, and he is sorry at once.",
+                  "text": "{A week later}, outside [a theatre] opposite the dance hall, Henry on an impulse asks Maude whether she would like to meet Mara. It hurts her, and he is sorry at once.",
                   "with": [
                     "Henry",
                     "Maude"
@@ -1380,7 +1380,7 @@
               "label": "What happens in full",
               "only": "pdf",
               "paragraphs": [
-                "The morning after the quarrel, life goes on as usual. Neither mentions it again. Henry does what Maude asks, but tells himself that he will not stay with her for life. A week later he takes her to a theatre opposite the dance hall and thinks only of Mara. As they leave, he asks whether Maude would like to meet her. It hurts her, and he is sorry at once. They sleep together that night, but such nights leave him depressed.",
+                "The morning after the quarrel, life goes on as usual. The quarrel itself is never mentioned again. Henry does what Maude asks, but tells himself that he will not stay with her for life. A week later he takes her to a theatre opposite the dance hall and thinks only of Mara. As they leave, he asks on an impulse whether Maude would like to meet her. It hurts her, and he is sorry at once. They sleep together that night, but such nights leave him depressed.",
                 "Stanley's plan shows no sign. Henry writes to Mara that they must find a way out soon or he will kill himself. She telephones on a hectic day and will not wait until evening. He leaves work for a den in the Village. It belongs to Carruthers, who is married. Mara tries to hide a drawing by Carruthers of Henry with a dagger through the heart. Carruthers was drunk, she says, and she looks after him. They sleep together, and Carruthers comes in. He offers drinks, mentions good news and drops it. If he cannot have her, he says, nobody else will.",
                 "Henry falls asleep on the floor. Later Mara tells him that she lay down with Carruthers to calm him, that Valerie quarrelled with her and left, and that the bread knife beside Henry was a joke. He suspects more. At four she admits that she has left home after a quarrel with her mother and stays at the den for now. Carruthers is sending her, Florrie and Hannah Bell to his cabin in the North woods, but is not going himself. He is afraid of Henry, she says. Henry would gladly poison him. She asks Henry to join them and promises to write every day. He walks home, wondering whether he is a fool to let her go."
               ]
@@ -1518,7 +1518,7 @@
               "items": [
                 {
                   "title": "Mara's promise",
-                  "text": "Carruthers, her admirer, is still in town, so Henry believes Mara. She writes that she wants to be his wife, but does not telephone on the Friday she promised."
+                  "text": "Carruthers, her admirer, is still in town, so Henry believes Mara. She wants to be his wife, she writes, and will be back and telephone on Friday. No call comes."
                 },
                 {
                   "title": "The happy husband",
@@ -1596,7 +1596,7 @@
                   ]
                 },
                 {
-                  "text": "{On Friday night}, the night she promised to be back, Henry waits at [Ulric's studio] until two. She does not telephone, and he goes home dejected.",
+                  "text": "{On Friday night}, when Mara promised to be back and to telephone, Henry waits at [Ulric's studio] until two. No call comes, and he goes home dejected.",
                   "with": [
                     "Henry",
                     "Ulric"
@@ -1666,7 +1666,7 @@
               "label": "What happens in full",
               "only": "pdf",
               "paragraphs": [
-                "A postcard comes from Mara, who is in Maine with Hannah and Florrie. Henry goes to the den at once, on a pretext, and finds Carruthers there, sober and cold, with the drawing of Henry stabbed on his wall. So Henry believes that Mara told the truth. Overjoyed, he sends her long letters and telegrams. Her first short letter does not mention his telegram, which makes him frantic. Another letter says that she is coming back and wants to be his wife. She will telephone Ulric's studio on Friday night. He waits until two, but no call comes.",
+                "A postcard comes from Mara, who is in Maine with Hannah and Florrie. Henry goes to the den at once, on a pretext, and finds Carruthers there, sober and cold, with the drawing of Henry stabbed on his wall. So Henry believes that Mara told the truth. Overjoyed, he sends her long letters and telegrams. Her first short letter does not mention his telegram, which makes him frantic. Another letter says that she is coming back and wants to be his wife. She will be back on Friday night and telephone Ulric's studio. He waits until two, but no call comes.",
                 "The next day MacGregor, out with his wife Tess in a new car, insists on taking him to Long Island. Ulric comes too. MacGregor respects him more when he hears what a magazine cover pays, and Tess buys his unfinished water colour for $20. Henry leaves no note for Mara. On the way MacGregor says that Henry dreams and lets his friends pay. On the beach Henry feels that Mara is back, and worries what she will think. At a roadhouse a young man celebrates a year of marriage with a long speech. Strangers mingle, sing and dance. Henry thinks of evangelists, and of a lonely country that believes itself united.",
                 "They drive home singing. MacGregor asks where Henry's books are. Ulric has seen a manuscript. MacGregor says he mocks Henry because he pities a born writer. As an artist, he would keep his ideas to himself. Ulric protests: nobody creates alone, and an artist must give back what he receives. MacGregor lacks faith and love of life, he says, and sees only the worm in everything. MacGregor takes it well. He has doubts, he admits, but has always thought Henry an artist and would change places with him."
               ]
@@ -2410,7 +2410,7 @@
                 },
                 {
                   "title": "The true self",
-                  "text": "At night Henry asks which self is true. Creation is play, he thinks, not work. Only as himself can he give anything of value, but he is afraid."
+                  "text": "At night Henry asks which self is true. Work is for dull people, he thinks; creation is play. Only as himself can he give anything valuable, but he is afraid."
                 }
               ]
             },
@@ -3305,7 +3305,7 @@
                 },
                 {
                   "title": "Harcourt",
-                  "text": "Jealous of his son, he had Nina dismissed, says O'Rourke. Monahan claims that women hardly get jobs at Mona's dance hall without sleeping with him."
+                  "text": "He has many dance halls and, jealous of his son, had Nina dismissed, says O'Rourke. Monahan claims that women hardly get jobs at Mona's dance hall without sleeping with him."
                 },
                 {
                   "title": "O'Rourke",
@@ -3963,7 +3963,7 @@
               ],
               "scenes": [
                 {
-                  "text": "Henry and Mona visit [Arthur Raymond's apartment] on Riverside Drive and meet Rebecca, his second wife. Arthur, who needs money, urges them to take the small room. Won over by his playing, Mona says yes.",
+                  "text": "Henry and Mona visit [Arthur Raymond's apartment] on Riverside Drive. Henry meets Rebecca, Arthur's second wife, and because of her decides to move. Mona, less keen until she hears Arthur play, says yes.",
                   "with": [
                     "Henry",
                     "Mona",
@@ -4032,7 +4032,7 @@
               "type": "steps",
               "label": "In detail",
               "steps": [
-                "Henry has met Rebecca, so he and Mona take a room in her husband Arthur's apartment",
+                "Because Henry has met Rebecca and Mona likes Arthur's playing, they take a room in the couple's apartment",
                 "Arthur teaches with patience but reads, Henry thinks, to conquer; he and Kronski quarrel about Freud every night",
                 "Knowledge without action is sterile, Henry thinks; about twenty years later Arthur lives through his son",
                 "Some ten years later Kronski, who wants to be an analyst, pays Henry to analyse him: no result",
@@ -4521,7 +4521,7 @@
                 },
                 {
                   "title": "The night at Maude's",
-                  "text": "Elsie, the landlord's daughter, joins them for sex. She begs Henry to stop; he goes on. Maude says she loves him; he does not answer. What can he tell Mona?"
+                  "text": "Elsie, the landlord's daughter, joins them for sex. She begs Henry to stop; he goes on. Maude says she loves him; he is silent. He worries what to tell Mona."
                 }
               ]
             },
@@ -4810,7 +4810,7 @@
                 },
                 {
                   "title": "Talk, but no book",
-                  "text": "People lost a vision, a third eye, Henry says. He cannot begin to write: there is so much to say. On paper, unlike in talk, he is self-conscious."
+                  "text": "People lost a vision, Henry says. He cannot begin to write: he has so much to say and is self-conscious. In talk he is not, Rebecca answers."
                 },
                 {
                   "title": "Mona and marriage",
@@ -6331,7 +6331,7 @@
                 },
                 {
                   "name": "Marcelle",
-                  "text": "Ned's girlfriend; sees a burlesque for the first time and likes the comedians"
+                  "text": "With Ned again, though she left him in Chapter 21; sees a burlesque for the first time and likes the comedians"
                 },
                 {
                   "name": "Cleo",
@@ -6405,7 +6405,7 @@
                 },
                 {
                   "title": "Who is there",
-                  "text": "Henry; Mona, his wife since this day; Ned, Ulric's brother; Marcelle, Ned's girlfriend; Cleo, the dancer, on the stage."
+                  "text": "Henry; Mona, his wife since this day; Ned, Ulric's brother; Marcelle, with Ned again; Cleo, the dancer, on the stage."
                 },
                 {
                   "title": "What they want",
@@ -6454,7 +6454,7 @@
               "items": [
                 {
                   "title": "In the cellar",
-                  "text": "A few years later Mona and her friend Hegoroboru leave Henry hungry, he says. He can hardly feel, so he plays rage and threatens Mona with a knife."
+                  "text": "A few years later Mona and her friend Hegoroboru leave Henry without food, heat or light, he says. He plays rage to stir almost dead feelings and hide the loss."
                 },
                 {
                   "title": "What he hears",
@@ -6512,7 +6512,7 @@
               ],
               "scenes": [
                 {
-                  "text": "{A few years later}, in [a cellar], Henry feels betrayed and humiliated: Mona and her friend Hegoroboru leave him hungry, he says. Playing the animal, he knocks them down and threatens Mona with a knife.",
+                  "text": "{A few years later}, in [a cellar], betrayed, he says, by Mona and her friend Hegoroboru, Henry sits without food, heat or light. Playing rage, he knocks them down and threatens Mona with a knife.",
                   "with": [
                     "Mona",
                     "Hegoroboru",
@@ -6552,14 +6552,14 @@
                   "key": true
                 },
                 {
-                  "text": "{Late at night}, in [a dark street], Henry knocks down and kicks a man who follows him. The man catches up, insults and hits him and aims a gun. Shots are fired; Henry is unhurt.",
+                  "text": "{Late at night}, in [a dark street by the river], Henry knocks down and kicks a man who follows him. The man catches up, insults and hits him and aims a gun. Shots miss Henry.",
                   "with": [
                     "Henry",
                     "The gunman"
                   ]
                 },
                 {
-                  "text": "{Back at home}, in [Hegoroboru's bed], Henry dreams that he is a dog: a man whips him, though he begs with his eyes for peace. The women wake him, full of blood and bruises.",
+                  "text": "{Back at home}, in [Hegoroboru's bed], Henry dreams that he is a dog: a man whips him, though he begs for peace. The women wake him, bloody and bruised; he recalls only the dream.",
                   "with": [
                     "Mona",
                     "Hegoroboru",
@@ -6722,7 +6722,7 @@
                 },
                 {
                   "name": "The bruises",
-                  "text": "The shots missed him, yet he wakes bloody and bruised. What happened to him?"
+                  "text": "Unhurt after the shots, he wakes bloody and bruised, and recalls only the dream. What caused the bruises?"
                 }
               ]
             }
