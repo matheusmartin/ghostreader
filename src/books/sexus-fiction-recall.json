@@ -5733,7 +5733,292 @@
           "id": "ch21",
           "number": "21",
           "title": "Chapter 21",
-          "length": 13161
+          "length": 13161,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why does Mona walk out, and what did Irma tell Henry about Arthur Raymond, her husband then?",
+                  "a": "She and Henry quarrel about marriage, on which she is more and more set. She needs proofs of his love, she says. Irma told him that Arthur raped her."
+                },
+                {
+                  "q": "How does Henry treat Marcelle, who gave the couple money, and why does she leave Ned?",
+                  "a": "He insults her, apologises, and she forgives him. She leaves Ned because he is not in love, she says: she wants love, not protection."
+                },
+                {
+                  "q": "From Chapter 19: How does Henry set the ghetto against the rest of New York, and what waits below the city?",
+                  "a": "Only the ghetto has the human touch; the rest is cold and insane. Below, he says, another race of men waits until everything falls into dust."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona walks out over marriage, but returns. They dream of Europe, then marry in Hoboken, and feel humiliated. Henry insults Marcelle, girlfriend of Ned, Ulric's brother; she forgives him, and leaves Ned.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry now believes that with Mona he can do what he cannot do alone."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Arthur Raymond"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Ned"
+                },
+                {
+                  "name": "Marcelle",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{After a quarrel} about marriage Mona leaves [Arthur Raymond's apartment]. Henry stays on the bed; Arthur meets her at the door. She dismisses him, says she needs proofs of Henry's love, and they have sex.",
+                  "with": [
+                    "Arthur Raymond",
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{In memory}, in [Arthur's basement], his playing shows Henry that he himself has only played at the piano. Irma, then Arthur's wife, shrinks from Arthur; later she tells Henry that he raped her.",
+                  "with": [
+                    "Arthur Raymond",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{About ten o'clock}, at [a grocery store] that serves meals, Joe Sabbatini, the owner, moves the couple away from a drunk detective. They sing with artists, and Joe praises Italy.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{That night}, [in bed], they dream aloud of Europe and the desert. Something quickens in Henry: with Mona, he believes, he can do what he cannot do alone.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Sixteen years later}, in [a cathedral in Naples], Henry feels at home. For a moment he is sad that Mona is not there, and he wonders about the seed of the night of the dream.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Soon after the night of the dream} Mona jumps off the train: he does not love her, she says. Henry fetches her back, and they marry in [Hoboken]. Both feel depressed and humiliated.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{The same day}, at [Ulric's studio], Marcelle, his brother Ned's girlfriend, gives them money. Mona cannot stop laughing. Henry tells Ned that he adores Mona and never did a better thing than marry her.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Ned",
+                    "Marcelle"
+                  ]
+                },
+                {
+                  "text": "{When the women are back} at [the studio], Henry insults Marcelle, then apologises. She forgives him, and leaves Ned, whom she has asked for a year to marry her: she wants love, not protection.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Ned",
+                    "Marcelle"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Proofs of love",
+                  "text": "Mona, more set on marrying since her father's death, walks out twice, from home and from the train. She wants to be sure that Henry loves her."
+                },
+                {
+                  "title": "Europe, then Hoboken",
+                  "text": "After a night of dreaming of Europe, Henry believes that with Mona he can do what he cannot alone. They marry in Hoboken, and feel humiliated."
+                },
+                {
+                  "title": "The wedding party",
+                  "text": "Henry tells Ned, Ulric's brother, that he adores Mona. He insults Marcelle, who gave them money. She forgives him, but leaves Ned."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Since her father's death Mona has been more and more set on marrying. After a quarrel she packs her things in brown paper and goes. Henry stays on the bed. Arthur Raymond, their host, who is in love with her, Henry thinks, calls him cold-blooded and meets her at the door. In those seconds Henry remembers their first meeting: Arthur, once a child prodigy, played so well that Henry saw he had only played at the piano. Irma, then Arthur's wife, shrank from him. Henry felt that Arthur was raping her, and later she told him that it was so.",
+                "Mona sends Arthur away. She needs proofs of love, she says, and they have sex. To Rebecca, Arthur's wife, Henry says that they will marry next week. That night, at a grocery store that serves meals, two policemen badger them, so Joe Sabbatini, the owner, takes them to a room full of artists, where all sing. In bed they dream of Europe, and Ulric's voice drops a seed in Henry. Sixteen years later, in a cathedral in Naples, he feels at home, and is sad for a moment that Mona is not there.",
+                "From the night of the dream things move fast. On the way to Hoboken Mona jumps off the train; Henry fetches her back. The ceremony is quick and bleak. In the train back he begins to say something, and hides it with a lie. She weeps in a telephone booth.",
+                "At Ulric's studio they find only Ned, his brother, who has six cents. Marcelle, his girlfriend, gives them money. Mona laughs and cannot stop. While Marcelle takes her out, Henry tells Ned that he adores Mona, and that Ned must make her happy, with lies if need be. He chews a drawing of Ulric's and says that he will get drunk on water. When the women return, he gives Mona his own praise of love as Ned's words. Marcelle calls him arrogant. He insults her crudely, without knowing why; Mona, on whom he had counted to stop him, stays quiet. He apologises. She forgives him: something is eating him up, she says. He is oversensitive like her father, she adds, who beat his wife and children when he was drunk. For a year she has asked Ned to marry her. Ned is not in love, she says, and she leaves him."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; marries Mona, tells Ned that he adores her, insults Marcelle and apologises"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Walks out, comes back, jumps off the train, marries Henry, weeps and laughs"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Their host; scolds Henry and brings Mona in; in memory, a brilliant pianist"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur's wife; comes to their bed, and speaks as if hurt"
+                },
+                {
+                  "name": "Irma",
+                  "text": "Arthur's wife at the time of the memory; later told Henry that Arthur raped her"
+                },
+                {
+                  "name": "Ed Gavarni",
+                  "text": "Friend who took Henry to Arthur and thought both of them geniuses (in memory)"
+                },
+                {
+                  "name": "Arthur's mother",
+                  "text": "Made her son perform as a child; he hates her (spoken of only)"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Henry's friend; in memory, Irma's lover after Arthur"
+                },
+                {
+                  "name": "Joe Sabbatini",
+                  "text": "Owner of the grocery store; praises Italy and wants to go home"
+                },
+                {
+                  "name": "Louis",
+                  "text": "Joe's brother, the cook; cares only that the food is good"
+                },
+                {
+                  "name": "The two policemen",
+                  "text": "A lieutenant and a drunk detective, who badger Henry at the table"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; away on the wedding day; his voice speaks in the dream of Europe"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Ulric's brother; receives the couple, and listens to Henry's speech"
+                },
+                {
+                  "name": "Marcelle",
+                  "text": "Ned's girlfriend; gives money, calms Mona, forgives Henry and leaves Ned"
+                },
+                {
+                  "name": "Marcelle's father",
+                  "text": "Drunk, he beat his wife and children, she says; a bookkeeper who wanted to be a minister (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The seed",
+                  "text": "The wish for Europe that quickens in Henry on the night of the dream"
+                },
+                {
+                  "name": "To lose her",
+                  "text": "Henry's words that please Mona: she is precious, and her return is a gift"
+                },
+                {
+                  "name": "Drunk on water",
+                  "text": "Henry's way to show Ned that he is exalted, not drunk on gin"
+                },
+                {
+                  "name": "The spiritual clock",
+                  "text": "Henry's picture of the soul: ecstasy at the top, drunkenness at the bottom"
+                },
+                {
+                  "name": "Response",
+                  "text": "What Henry wants from people, rather than appreciation: that they step out of their skins"
+                },
+                {
+                  "name": "Reflected happiness",
+                  "text": "What Ned feels, says Henry: it lasts only as long as Henry shines on him"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The day of the wedding in Hoboken, after the ceremony, over a meal at Ulric's studio."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; Mona, now married to him; Ned, Ulric's brother; Marcelle, Ned's girlfriend until now. Ulric, the painter, is away."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to be sure of Henry's love, and a place of their own. Both want to go to Europe. Marcelle wants love, not protection."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry insulted Marcelle and apologised. She forgave him, said that Ned is not in love with her, and left Ned."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The marriage",
+                  "text": "Does it hold in law, if Henry was perhaps not yet free?"
+                },
+                {
+                  "name": "Europe",
+                  "text": "How will Henry and Mona find the money to go?"
+                },
+                {
+                  "name": "A home",
+                  "text": "Will they leave Arthur's apartment for a place of their own?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch22",
