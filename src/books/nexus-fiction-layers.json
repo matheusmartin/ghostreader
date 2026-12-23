@@ -3257,7 +3257,308 @@
           "id": "ch13",
           "number": "13",
           "title": "Chapter 13",
-          "length": 5508
+          "length": 5508,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Val struggles at the machine; one easy evening Mona says that Stasia is probably in Africa."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "The machine",
+                  "text": "Val's thoughts race, and one word derails him, so a day gives a page or two at best. Some days pages pour out, but none belongs in the novel."
+                },
+                {
+                  "title": "Pop and trouble",
+                  "text": "Pop, her rich admirer, says Mona, loves her and wants her to finish; Val thinks he waits for her. Val, she says, looks for trouble but rises like a cork."
+                },
+                {
+                  "title": "Two stories",
+                  "text": "Val tells how, to join her, he went uneasily home with a man, pushed off his advances and stole money. Mona says that Roland failed Stasia, probably in Africa."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Val keep Mona and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Mona's family contradicts her stories",
+                    "Mona and Stasia sail without Val",
+                    "A dream gives Val back his heart",
+                    "Mona returns, and Val begins a novel"
+                  ]
+                }
+              ],
+              "key": "Few pages from Val; no news of Stasia, says Mona"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Sid Essen"
+                },
+                {
+                  "name": "The widow",
+                  "tag": "New"
+                },
+                {
+                  "name": "The decorator",
+                  "tag": "New"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Pop"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Day after day}, at [the machine], Val's thoughts race too fast to write down, or pages pour out that do not belong in the novel. On other days it flows, and is a joy.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{At dinner}, at [the table], Val talks of what he will write, never of what he has written. Mona tells of her day, and he pictures Pop, her rich admirer, waiting for her.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ],
+                  "off": [
+                    "Pop"
+                  ]
+                },
+                {
+                  "text": "{Years before}, Val tells Mona, he could not leave a poor widow. When the train passed [her flat], despair came over him, and he wanted to kill himself; that mood, he is sure, is over.",
+                  "with": [
+                    "Val",
+                    "The widow"
+                  ]
+                },
+                {
+                  "text": "{The day before that evening}, Val visits Sid Essen, his new friend, in [his huge, forlorn shop]. Sid Essen, who reads everything, presses gifts on him and offers to teach him to drive.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{On the warm evening}, [on the couch at home], Mona says that Pop is in love with her. Val recalls their bad time; she asks him to drop it, and says he looks for trouble.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{While Mona was away}, Val says, he told a decorator he would do anything for passage money. Uneasy, at [the man's home], he pushed off his advances and stole money. He could never have yielded.",
+                  "with": [
+                    "Val",
+                    "The decorator"
+                  ]
+                },
+                {
+                  "text": "{The same evening}, [at home], Mona says that Stasia is probably in Africa. Roland, who took Mona to Vienna, broke a promise, she says, to send Stasia money; Stasia may be dead.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{At bedtime}, [at home], Val mentions that he saw MacGregor, a man they both know, that morning, unseen by him. Mona is glad: she does not want him to have their address.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Val's thoughts race and one word derails him, so a day gives a page or two at best",
+                "Pop, says Mona, loves her and wants her to finish; Val thinks he waits for her",
+                "A calm evening recalls an old despair, tied to a widow's flat; Val is sure it is past",
+                "Val looks for trouble but rises like a cork, says Mona; he once sought money to join her",
+                "Stasia, says Mona, is probably in Africa; Roland, she says, broke his promise to send her money"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Val has filled the wall by his machine with words, pictures and titles, and has marked his Bible and his dictionary. Yet a single word sends him off into memories of concerts and of a dead friend. When Mona asks how the work goes, he wants to sob. At table he talks like a great novelist, but only of plans. While she tells of her day, he pictures Pop, patient as long as she lets him treat her well.",
+                "Some days he writes reams that do not belong in the novel; on others he mimics and clowns, and on others it flows, and he is happy. One warm evening, after a few excellent pages, he lies on the couch and talks. He tells Mona of a poor widow, of the despair that seized him whenever the train passed her flat, and of his first attempt to write there. He thinks that pity held him; Mona thinks that it was love.",
+                "He describes Sid Essen's shop, and the offer of a car once he can drive. Mona says that he is not meant to drive, and that a bicycle would stop his work. She says that Pop loves her. When Val half pities him in a rough word, she asks him not to talk that way. When Val brings up their bad time, she asks him to stop. He tells her how he tried to get the money to join her: he showed a man her photograph, said that he would do anything short of murder, went home with him though his heart sank, pushed off his advances, spent the night awake on a cot, and at dawn took about seven dollars from his pockets. He could never have given in, he says, even for her.",
+                "He asks about Stasia. Mona says that she is probably in Africa, and may be dead. She had agreed to sail with Roland if he sent Stasia money; he did not, she says, so she did not sail with him, and sent him back to find Stasia. She had no money then to cable about the delay. She tells of artists she met. Val notes the name of her hotel in Vienna, to see one day what name she signed. Still, he loves such talk, in which nothing has to be settled."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; struggles with the novel, and tells Mona of the widow and the decorator"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; asks how the work goes, and tells of Pop, Roland, Stasia and Vienna"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Only talked of; reads Proust, says Mona; Val imagines him waiting for her in hotels and cafés"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "The landlady; Val wonders what she would think of his pages"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Jewish shopkeeper; reads all day, plays chess with friends, and would lend Val his Buick"
+                },
+                {
+                  "name": "The widow",
+                  "text": "Only in Val's account; bought her furniture by weekly payments"
+                },
+                {
+                  "name": "The furniture collector",
+                  "text": "Only remembered; not unlike Sid Essen; let the widow pay a week later"
+                },
+                {
+                  "name": "Luke Ralston",
+                  "text": "Only remembered; a friend who sold woollens and sang German songs; died at 33"
+                },
+                {
+                  "name": "The decorator",
+                  "text": "Only in Val's account; an interior decorator, Val thinks; he never saw him again"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Only talked of; Mona last heard from her in Algiers"
+                },
+                {
+                  "name": "Roland",
+                  "text": "Only in Mona's account; paid freely for needy artists at her urging, not for her poor relatives"
+                },
+                {
+                  "name": "The Austrian",
+                  "text": "Only talked of; Stasia's friend, left with her in the desert, says Mona"
+                },
+                {
+                  "name": "Mona's uncle",
+                  "text": "Only talked of; Mona did not visit him in Vienna"
+                },
+                {
+                  "name": "Zadkine",
+                  "text": "Sculptor; the first artist whom Mona got to know, she says"
+                },
+                {
+                  "name": "Edgar Varèse",
+                  "text": "Composer whom Mona met; Val would adore him, she says"
+                },
+                {
+                  "name": "Marcel Duchamp",
+                  "text": "Met by Mona, who calls him the most civilised man she ever met"
+                },
+                {
+                  "name": "Reichel, Tihanyi and Michonze",
+                  "text": "Painters whom Mona met; Val has never heard of them"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Seen by Val that morning; the chapter does not say why Mona wants to avoid him"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The arsenal",
+                  "text": "Val's word for the lists, pictures and marked books that are to help him write"
+                },
+                {
+                  "name": "The not yet born",
+                  "text": "What Val has a gift for, he says: books that he intends, not books that he has made"
+                },
+                {
+                  "name": "The cork",
+                  "text": "Mona's image for Val: pushed to the bottom, he comes up again"
+                },
+                {
+                  "name": "Broken talk",
+                  "text": "The rambling talk that Val loves: nothing to settle, and often another answer in his mind"
+                },
+                {
+                  "name": "Reb",
+                  "text": "What Sid Essen asks Val to call him; at first Val cannot"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The end of a warm evening at home in Brooklyn, the day after Val's visit to Sid Essen's shop."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, and Mona, his wife. Stasia, her close friend, is probably in Africa, says Mona, who has no news of her."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val struggles to fit his thoughts into the novel. Mona wants him to work, and MacGregor, a man they know, not to have their address."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mona blamed Roland, who took her to Vienna, for leaving Stasia in Africa without money. Val noted her hotel, to check her name one day."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Stasia",
+                  "text": "Where is she, and will Roland find her and bring her home?"
+                },
+                {
+                  "name": "The novel",
+                  "text": "Can Val write pages that belong in the novel?"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Why does Mona not want him to have their address?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch14",
