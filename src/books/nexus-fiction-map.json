@@ -28,7 +28,7 @@
             {
               "type": "summary",
               "label": "In short",
-              "text": "Val, a husband whose books are unwritten, cannot trust what his wife, Mona, tells him. He admits he is jealous of her close friend Stasia, who weeps and stays the night.",
+              "text": "Val, the narrator, cannot trust what his wife, Mona, tells him. He admits he is jealous of her close friend Stasia, who weeps and stays the night.",
               "takeaway": {
                 "label": "Why it matters",
                 "text": "Val now has a rival, and neither woman gives him a story he can trust."
@@ -279,7 +279,7 @@
                 },
                 {
                   "title": "Dostoievsky as the measure",
-                  "text": "Mona calls Val, whose books are unwritten, another Dostoievsky. When he wants facts he turns bourgeois, and the spell breaks."
+                  "text": "Mona praises the books that Val has not written yet, and calls him another Dostoievsky. When he wants facts he turns bourgeois, and the spell breaks."
                 }
               ]
             },
@@ -289,7 +289,7 @@
               "items": [
                 {
                   "title": "Val",
-                  "text": "The narrator and Mona's husband. His books are unwritten. He doubts his wife's stories, and often watches her at work from the street."
+                  "text": "The narrator and Mona's husband. She praises his unwritten books. He doubts her stories, and often watches her at work from the street."
                 },
                 {
                   "title": "Mona",
@@ -416,7 +416,7 @@
               "text": "Val remembers John Stymer, a lawyer and customer of Val's father. Stymer planned to kill his wife, and wanted Val to go abroad with him and write his books, but Val refused.",
               "takeaway": {
                 "label": "Why it matters",
-                "text": "Stymer believes that Val can write, but Val has not begun."
+                "text": "In this memory Val has not yet begun to write, but Stymer believes that he can."
               }
             },
             {
@@ -514,7 +514,7 @@
               "rows": [
                 [
                   "Once found he had nothing to say",
-                  "Would like to write, has not begun"
+                  "Would like to write, has not yet begun"
                 ],
                 [
                   "Has never lived: he risked nothing",
@@ -653,7 +653,7 @@
                 },
                 {
                   "title": "Writing without knowing it",
-                  "text": "Val would like to write but has not begun. Stymer tells him that he writes all the time, unaware of it."
+                  "text": "In this memory Val would like to write but has not begun. Stymer tells him that he writes all the time, unaware of it."
                 },
                 {
                   "title": "The mind as a refuge",
@@ -704,7 +704,7 @@
               "only": "pdf",
               "paragraphs": [
                 "Val, the narrator, looks back to the days when he took suit samples to his father's customers. In bitter cold he called on John Stymer, a lawyer who seldom bought anything, because he wanted conversation.",
-                "One such day Stymer makes him wait, then orders a suit he does not need and takes Val to lunch. He says he hates himself and is all mind, even with his young lover, Belle. He tells Val, who has not begun to write, that he is writing all the time. He says that he is interested in Val, while Val is interested only in what he says.",
+                "One such day Stymer makes him wait, then orders a suit he does not need and takes Val to lunch. He says he hates himself and is all mind, even with his young lover, Belle. He tells Val, who has not yet begun to write, that he is writing all the time. He says that he is interested in Val, while Val is interested only in what he says.",
                 "They drive to Belle's house on Long Island, but the car keeps failing and it is dark when they arrive. On the way Stymer says he never wrote because he had never lived. Belle has left a note and gone, so the men stay.",
                 "In their beds Stymer says he has decided to kill his wife, who bores him, and that he dictated Belle's note. He asks Val to live abroad with him. Val, who mentions a wife of his own but not her name, refuses: he has his own plans, the scheme is vague and he would not want Stymer around for long. Out of curiosity he asks what Stymer wants of him: Val would write his books. Stymer talks until near dawn about Dostoievsky, the mind as a refuge and man as his own criminal. Talking softens him, so he almost feels he could write the books himself.",
                 "When Val wakes, Stymer has gone and left money and a note that tells him to forget it all. Val cannot. A few months later he hears that Stymer has died of a brain haemorrhage, and he stops worrying about the mind as a refuge."
@@ -6493,7 +6493,593 @@
           "id": "ch14",
           "number": "14",
           "title": "Chapter 14",
-          "length": 6787
+          "length": 6787,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Pop, Mona's rich admirer, admires the first fifty pages, she says, and will pay for Europe once the novel is done. Val tells her of a true book about them, but keeps back the notes.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Val now has two books before him: the novel for Pop, and the true one he vows to write."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Sid Essen"
+                },
+                {
+                  "name": "Marco",
+                  "tag": "New"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Val's boss",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Often} Val drops in at [the shop] of Sid Essen, his friend, where hardly a customer comes. Sid Essen always brings out a drink, and presses him to learn to drive.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{One Saturday}, in [the car], Val has a first lesson. Sid Essen collects rents from his run-down houses, and drives so fast that Val braces himself.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{On the way back}, Val stops at [181 Devoe Street], once the home of Una Gifford, his first sweetheart. Her family moved away years ago, he learns, and it still hurts.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{Walking home} along [his street], Val thinks of Marco, who loved Mona, was scorned by her, and killed himself. Val was heartless about it then; now he pities him.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "Marco"
+                  ]
+                },
+                {
+                  "text": "{At dinner}, [at home], Mona says that Pop, her rich admirer, admires the first fifty pages, and will pay for a year or two in Europe once the book is complete.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{After dinner}, at [the table], Val tells Mona of his real book, a huge one about the two of them. She pleads to see the notes; he refuses.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That night} Val vows to write the book of life, the truth and not literature. The thought keeps him awake: it seems overwhelming, but he is certain that it will flow.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{Years before}, at [the office], Val's boss wants no Jews, disabled people or former convicts as messengers, and the black ones gone. Val says yes, and fires none of them.",
+                  "with": [
+                    "Val",
+                    "Val's boss"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two hopeless loves",
+              "columns": [
+                "Marco, for Mona",
+                "Val, for Una"
+              ],
+              "rows": [
+                [
+                  "He told her of his love again and again",
+                  "He watched her windows and walked round the block"
+                ],
+                [
+                  "He hoped, maybe, for a miracle",
+                  "He wishes a Voice had told him it was hopeless"
+                ],
+                [
+                  "Perhaps he prayed each night",
+                  "He groaned and prayed each night"
+                ],
+                [
+                  "He killed himself",
+                  "It still hurts, he tells Sid Essen"
+                ]
+              ],
+              "key": "Maybe, Val thinks, Marco loved her as he loved Una"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Val's view of Marco",
+              "start": "Mona told Val that Marco was dead",
+              "groups": [
+                {
+                  "label": "When Marco died",
+                  "items": [
+                    "He asked what Marco was to him",
+                    "Marco was the type, he said",
+                    "Mona wept, and called him cruel",
+                    "He asked her who would be next"
+                  ]
+                },
+                {
+                  "label": "Now",
+                  "items": [
+                    "Val admits that he was heartless",
+                    "Marco asked only leave to love",
+                    "Only now he sees what Marco suffered"
+                  ]
+                }
+              ],
+              "key": "Poor Marco, he thinks, had too much heart"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Pop's promise",
+              "start": "Mona says that Pop has read fifty pages",
+              "groups": [
+                {
+                  "label": "What Pop says, by her account",
+                  "items": [
+                    "He finds them wonderful",
+                    "They recall Melville, Dreiser and Hearn",
+                    "He will pay, once it is complete",
+                    "A year or two in Europe"
+                  ]
+                },
+                {
+                  "label": "The difficulties",
+                  "items": [
+                    "Pop believes in her invalid mother",
+                    "She cannot answer him on grammar",
+                    "Val has no clear plan"
+                  ]
+                }
+              ],
+              "key": "Three months? Mona asks; Val does not know"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "The active dreamer",
+              "centre": "Val, an active dreamer",
+              "branches": [
+                {
+                  "title": "Roam the world",
+                  "note": "writing as he goes",
+                  "leaves": [
+                    "Asia, Africa, Peru, Tibet",
+                    "Away for good"
+                  ]
+                },
+                {
+                  "title": "Life before writing",
+                  "note": "life is a quest",
+                  "leaves": [
+                    "Few can say they lived",
+                    "Books: living at second hand"
+                  ],
+                  "key": true
+                },
+                {
+                  "title": "Home in any age",
+                  "note": "a little of everything",
+                  "leaves": [
+                    "The Renaissance",
+                    "A Chinese dynasty",
+                    "Aztecs and Egyptians"
+                  ]
+                },
+                {
+                  "title": "America is hollow",
+                  "note": "it kills all it touches",
+                  "leaves": [
+                    "Or is it inverted love?"
+                  ]
+                },
+                {
+                  "title": "Mona's view",
+                  "note": "he is never satisfied",
+                  "leaves": [
+                    "A thousand lives in one",
+                    "America: his words frighten her"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Novel and real book",
+              "columns": [
+                "The novel",
+                "The real book"
+              ],
+              "rows": [
+                [
+                  "As unreal as the land it comes from",
+                  "The truth about everyone, not just the two"
+                ],
+                [
+                  "What he has to do is not clear",
+                  "He has lived it, and can begin anywhere"
+                ],
+                [
+                  "For the two of them, says Mona, not for Pop",
+                  "A huge book about the two of them"
+                ],
+                [
+                  "To appear in Mona's name",
+                  "To be signed by the Creator, he tells himself"
+                ],
+                [
+                  "Fifty pages, seen by Pop",
+                  "Notes only, kept from Mona"
+                ]
+              ],
+              "key": "He promises Mona to finish the novel first"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The notes",
+              "start": "Mona pleads to see the notes for the real book",
+              "groups": [
+                {
+                  "label": "Why Val refuses",
+                  "items": [
+                    "He wants no comments",
+                    "Talk might stop him writing it",
+                    "Some things she must not know yet"
+                  ]
+                },
+                {
+                  "label": "What he does",
+                  "items": [
+                    "He says they are at his parents'",
+                    "She is not taken in",
+                    "She pretends to give up"
+                  ]
+                }
+              ],
+              "key": "In his book, he promises, she will never be forgotten"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Truth or literature?",
+              "start": "Why is Val so obsessed with truth?",
+              "groups": [
+                {
+                  "label": "What he answers",
+                  "items": [
+                    "There is only the truth",
+                    "Literature, says a voice, is something else",
+                    "He lets literature go"
+                  ]
+                },
+                {
+                  "label": "What follows that night",
+                  "items": [
+                    "The book looms larger and harder",
+                    "It seems overwhelming",
+                    "It will flow, once he begins"
+                  ]
+                }
+              ],
+              "key": "He will write the book of life"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "The messengers left out",
+              "centre": "Left out of Val's first book",
+              "branches": [
+                {
+                  "title": "Tobachnikov",
+                  "note": "a student of the Talmud",
+                  "leaves": [
+                    "A dying mother",
+                    "He needs a raise"
+                  ]
+                },
+                {
+                  "title": "Ali",
+                  "note": "a messenger by choice",
+                  "leaves": [
+                    "A very long letter",
+                    "How miracles are done"
+                  ]
+                },
+                {
+                  "title": "Strange talents",
+                  "leaves": [
+                    "Multiplies ten columns at once",
+                    "Reads the Cabala backwards"
+                  ]
+                },
+                {
+                  "title": "Alive, not fictitious",
+                  "note": "no place in a novel",
+                  "leaves": [
+                    "Riddled with disease",
+                    "They robbed and betrayed"
+                  ],
+                  "key": true
+                },
+                {
+                  "title": "Harm done",
+                  "note": "Val has to explain it",
+                  "leaves": [
+                    "One raped an elderly woman"
+                  ]
+                },
+                {
+                  "title": "Faces he still sees",
+                  "leaves": [
+                    "A lieutenant, his face mutilated",
+                    "A Greek scholar"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Where art grew",
+              "columns": [
+                "The Jewish streets",
+                "Val's Gentile world"
+              ],
+              "rows": [
+                [
+                  "Poor, with bedding full of lice",
+                  "Comfortable, with a church on every block"
+                ],
+                [
+                  "A son, a genius already, bound for Carnegie Hall",
+                  "He never met a genius there"
+                ],
+                [
+                  "Women's hands red from cold and scrubbing",
+                  "Calendars from the butcher, and hardly a bookshop"
+                ]
+              ],
+              "key": "Yet, walking there, he thought himself lucky to be a Gentile"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Una and Marco",
+                  "text": "Una's old house still hurts: she was Val's first sweetheart. He now pities Marco, who loved Mona, was scorned and killed himself; maybe Marco loved as he once did."
+                },
+                {
+                  "title": "Two books",
+                  "text": "Pop, says Mona, will pay for Europe once the novel is done; Val cannot say when. He tells her of a true book about them, and keeps back the notes."
+                },
+                {
+                  "title": "The book of life",
+                  "text": "Life comes first, says Val, then writing. He vows a book of truth, not literature. His first, about twelve messengers, left out thousands, too real for a novel."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Marco",
+                  "text": "A man who loved Mona and lived by selling jokes to magazines. As Val tells it, she scorned him and took his money, and he killed himself.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Una Gifford",
+                  "text": "Val's first sweetheart, last mentioned in Chapter 10. Her family went to Florida, says an elderly woman at the house."
+                },
+                {
+                  "title": "Val's boss",
+                  "text": "The man above Val when he hired and fired messengers, never named. Val calls him big shot, and could never make things clear to him.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Sid Essen",
+                  "text": "Val's friend, a Jewish shopkeeper. He also owns run-down houses, bets on horses, and says that he and his wife are unsuited."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "A drive with Sid Essen leads to Una's old house, where Val still feels the hurt",
+                "Val thinks that Marco perhaps loved Mona as he loved Una, and he pities him now",
+                "Pop, says Mona, will pay for Europe once the novel is complete, so she wants Val to hurry",
+                "Val tells her of a true book about them; talk might stop it, so he withholds the notes",
+                "Only the truth counts, he decides, so he will write the book of life, not literature"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Val often visits Sid Essen in his dark shop. One Saturday he takes a driving lesson. Sid Essen collects rents from houses let to black families, races along the speedway, and talks of food, bets and his wife: the two, he says, are unsuited. In Greenpoint Val asks to stop at the house of Una Gifford. An elderly woman says that the Giffords left years ago, for Florida. Tears well up. He will never get over it, he guesses, and could never write about it.",
+                "On the walk home he remembers Marco, who gave Mona all he earned, was mocked by her, and killed himself. Val had been cold, and had asked her who would be next.",
+                "Mona has wine and flowers ready: Pop, she says, admires the pages. She needs help with his questions, and admits that she never went to college, though she once told Val that she did. Pop, she says, has promised money for Europe, so she may have to let her invented mother die. Val wants to go everywhere, and calls America empty. He reads her a passage by Arthur Machen on the dream world of literature; she tells him to write in his own way.",
+                "He tells her of his real book. She is annoyed that he keeps the notes back, but moved when he promises that she will never be forgotten. Alone with his thoughts, he asks how long the peace will last, and vows to write the book of life.",
+                "He lies awake all night. The messengers he once hired pass before him: he had to explain them to a boss who wanted only respectable boys. After concerts he used to think not of the music but of them, and of the poor streets where they lived."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; visits Una's old house, tells Mona of his real book, and lies awake"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; tells of Pop's praise, urges him on, and pleads for the notes"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Jewish shopkeeper; gives Val a driving lesson, and tells him to write about Una some time"
+                },
+                {
+                  "name": "Sid Essen's wife",
+                  "text": "Only talked of; a superb cook and well-read, he says"
+                },
+                {
+                  "name": "Una Gifford",
+                  "text": "Only talked of; Val longs to see her once more"
+                },
+                {
+                  "name": "The elderly woman",
+                  "text": "Speaks to Val at 181 Devoe Street; knows of a neighbour who could tell him more"
+                },
+                {
+                  "name": "Marco",
+                  "text": "Only remembered; gave Mona gifts and every penny he earned"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Only talked of; Mona's rich admirer; sends a bottle of Chartreuse"
+                },
+                {
+                  "name": "Arthur Machen",
+                  "text": "Author of The Hill of Dreams, from which Val reads to Mona"
+                },
+                {
+                  "name": "Val's boss",
+                  "text": "Only remembered; wants a messenger force to be proud of"
+                },
+                {
+                  "name": "Ali",
+                  "text": "Only remembered; a Mohammedan messenger who said that he knew the secret of miracles"
+                },
+                {
+                  "name": "Tobachnikov",
+                  "text": "Only remembered; a messenger whose father peddles shoe laces"
+                },
+                {
+                  "name": "Iliad",
+                  "text": "Only remembered; an excellent musician, who played the fiddle for Val at the office"
+                },
+                {
+                  "name": "The Greek",
+                  "text": "Only remembered; a scholar whom Val liked, yet scorned"
+                },
+                {
+                  "name": "The lieutenant",
+                  "text": "Only remembered; stood at attention whenever he complained to Val"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The active dreamer",
+                  "text": "Val's word for himself, when Mona calls him a dreamer"
+                },
+                {
+                  "name": "Inverted love",
+                  "text": "What his hatred of America may be, Val says; he does not know"
+                },
+                {
+                  "name": "The real book",
+                  "text": "The huge book about himself and Mona, outlined while she was away (Chapter 10)"
+                },
+                {
+                  "name": "The book of life",
+                  "text": "The same book, as he vows to write it: the truth, signed by the Creator"
+                },
+                {
+                  "name": "The first book",
+                  "text": "Val's book about twelve messengers, a failure, he thinks now"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The night after a Saturday drive, at home in Brooklyn. Val lies awake, and his memories go back to his days as an employment manager."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone with his thoughts. Mona, his wife, talked with him earlier that evening."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants the novel finished, for Europe, and wants to see the notes. Val wants to roam the world, and to write the book of life."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val told Mona of a true book about them but kept the notes from her, because talk might stop it. He vowed to write it."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The novel",
+                  "text": "Can Val finish it, and will Pop keep the promise that Mona reports?"
+                },
+                {
+                  "name": "The notes",
+                  "text": "Will Mona find them?"
+                },
+                {
+                  "name": "The peace at home",
+                  "text": "How long will it last? Val asks himself again"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch15",
