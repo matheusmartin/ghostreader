@@ -4724,7 +4724,298 @@
           "id": "ch18",
           "number": "18",
           "title": "Chapter 18",
-          "length": 6575
+          "length": 6575,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "With the novel nearly done, Val doubts what Mona tells him, but longs for Europe all the same."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "MacGregor kept out",
+                  "text": "Prints like Val's brought Guelda round, says MacGregor, who wants to bring her to Val. Mona asks Mrs Skolsky, the landlady, to say that they are out, and Val agrees."
+                },
+                {
+                  "title": "Pop, by Mona's account",
+                  "text": "Pop has a publisher, or will publish the novel himself, says Mona. Val knows him only through her, and doubts it; perhaps Pop knows that she lives with a man."
+                },
+                {
+                  "title": "Longing for Europe",
+                  "text": "After ten peaceful days in Quebec, both want to leave for Europe. Ulric, who had been there, woke Val's longing. He says goodbye to New York, which he loathes."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Val keep Mona and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "Val vows to write a true book",
+                    "Val and Mona live in peace",
+                    "Val's own thoughts stay buried",
+                    "MacGregor and Sid Essen seek Val's help"
+                  ]
+                }
+              ],
+              "key": "Val puts his doubts aside, because he wants Europe"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Guelda"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Mrs Skolsky"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{A few days later} MacGregor rings [Val's home]. Guelda, the teacher he pursues, has come round, he says, thanks to Japanese prints like Val's, and wants to meet Val. Mona calls him a pest.",
+                  "with": [
+                    "Mona",
+                    "Val"
+                  ],
+                  "off": [
+                    "MacGregor"
+                  ]
+                },
+                {
+                  "text": "{In a cold spring}, while Pop is away, Val hitchhikes from [Paterson] to meet Mona in Montreal. He slips away from a preacher who wants to save him, and later rides with a professor.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{For ten days} in [Quebec], they eat, drink good wine and play chess: his most peaceful holiday ever. He will finish the novel like lightning, he says; so they can leave for Europe, Mona says.",
+                  "with": [
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{While they are away}, says Mrs Skolsky, the landlady, MacGregor shows Guelda [Val's room]. He sits in Val's chair and praises him. Guelda hardly says a word.",
+                  "with": [
+                    "Guelda",
+                    "MacGregor",
+                    "Mrs Skolsky"
+                  ]
+                },
+                {
+                  "text": "{On their return} to [Brooklyn], Mona asks Mrs Skolsky to keep MacGregor out; Val agrees. He has killed off all his friends, he says. To Mona he says that MacGregor would rape Guelda in Paris.",
+                  "with": [
+                    "Mrs Skolsky",
+                    "Mona",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{A few weeks before the novel is done}, Val doubts what Mona says of Pop. No word from Stasia: she is alive, he is sure. Perhaps she waits in Paris, and Mona hides her letters.",
+                  "with": [
+                    "Val"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{As he writes the last pages}, Val already strolls through Paris in his mind. He begs Europe not to deceive him, and remembers Ulric, the friend who woke his longing for it.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{One afternoon}, now or earlier, Val walks from [Fifth Avenue] to the Brooklyn Bridge, full of contempt and loathing for all he sees, the poor included. He says goodbye to it all, and nobody answers.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Prints like Val's please Guelda, MacGregor says; she wants to meet Val, so he wants to bring her",
+                "While Pop is away, Val and Mona go to Quebec; he promises to finish the novel fast",
+                "MacGregor has shown Guelda Val's room; Mona and Val have the landlady keep him out from now on",
+                "Val knows Pop only through Mona, doubts her account, and suspects hidden letters from Stasia",
+                "He puts such worries aside for Europe, a longing that Ulric woke, and says goodbye to New York"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "On the telephone Val calls MacGregor's news marvellous, and suggests Green Mansions as a present for Guelda. MacGregor would like to take her to Europe: a wonderful idea, says Val. Mona wants him turned away; that would not help, says Val, since he would come to see for himself.",
+                "Val takes his time on the road. A preacher tells him that God overlooks nothing: he once led the preacher to a ten-dollar bill, on a day when his family lay ill. At Pittsfield Val makes a detour to avoid him. Next day a professor of literature takes him almost to the border, where he dines with a poet who owns a petrol station. Quebec is frozen, but the hotel is cheerful: a waiter chooses the wines, and a bellhop talks of France.",
+                "Back home, Val calls MacGregor worse than a pest. If he ever got Guelda to Paris he would rape her, Val says; Mona wants to forget them both. They talk of the pair all through dinner. That night Val dreams of Guelda as a prostitute in Paris, who makes MacGregor's life unbearable.",
+                "Pop may go to Europe too, but Mona will give him the slip, she says. Val would find it worse to meet Stasia in Paris than MacGregor. He makes up a perfect Paris day, with a Frenchman who takes him to a haunt of writers. On his walk he passes the street of his father's shop and the Bowery, where Powys once spoke of the spirit of Europe. He despises the crowd and the poor of the Bowery, though he sees their misery. The walk may be now, or when Ulric spoke of Europe. The chapter ends in images: robots with Bible and rifle, the bridge, and a circus with Uncle Sam as its master."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; travels north, then nears the end of the novel, and dreams of Europe"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; plans the holiday, wants MacGregor kept out, and deals with Pop"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Old friend; rings, then calls with Guelda while Val is away"
+                },
+                {
+                  "name": "Guelda",
+                  "text": "Teacher whom MacGregor courts; hardly speaks during the visit"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "Landlady; gave the two visitors tea, and thinks well of Val"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Mona's rich admirer; only talked of; to holiday in Miami, and rich from the stock market, she says"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Mona's close friend; only thought of; no word from her"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Friend in Val's memory; makes pictures of fruit for the Saturday Evening Post"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old companion; only thought of; Val would love to take him to Europe"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Friend who keeps a shop; only named, as one who would not believe Val unsocial"
+                },
+                {
+                  "name": "The preacher",
+                  "text": "Gives Val a lift and wants to save him; has a wife and four children"
+                },
+                {
+                  "name": "The professor",
+                  "text": "Teaches literature; has written two textbooks"
+                },
+                {
+                  "name": "The poet",
+                  "text": "Friend of the professor; owns a petrol station near the border"
+                },
+                {
+                  "name": "The waiter",
+                  "text": "Chooses the wines in the Quebec hotel"
+                },
+                {
+                  "name": "The bellhop",
+                  "text": "Talks of France; Val and Mona go to Mass to please him"
+                },
+                {
+                  "name": "The Dutch friend",
+                  "text": "Once a messenger; in Val's memory; left for Europe with his American boss"
+                },
+                {
+                  "name": "John Cowper Powys",
+                  "text": "Writer whom Val has met; only named; lectured near Cooper Union"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Heimweh",
+                  "text": "A longing, for Val, for a kingdom beyond time and appearances; Ulric's words about Europe awoke it"
+                },
+                {
+                  "name": "Words turned round",
+                  "text": "How Val reads Mona: when Pop wants her to see Europe, he hears her ask Pop for it"
+                },
+                {
+                  "name": "The perfect Paris",
+                  "text": "The day, the Frenchman and the talk that Val makes up while he writes the last pages of the novel"
+                },
+                {
+                  "name": "No man's land",
+                  "text": "Val's name for Quebec: not America, and like France only in its cooking, says Mona"
+                },
+                {
+                  "name": "The man of the masses",
+                  "text": "To Val, a creature without will or judgement of its own, always in step"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Spring in Brooklyn; the novel's last pages. Val walks through New York one afternoon: now, or when Ulric, a friend, spoke of Europe."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone in the crowd. Mona, his wife, is not in the last scenes."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val and Mona want Europe once the novel is done. MacGregor, an old friend, wants to marry Guelda, a teacher hard to win, he says."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val put aside his doubts about Pop, Mona's rich admirer, and Stasia, her close friend, because he wants Europe. He loathes New York."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Stasia",
+                  "text": "Is she waiting in Paris, and does Mona hide her letters?"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Will he publish the novel, and will the money for Europe come?"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Will he stay away, once Mrs Skolsky says that they are out?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch19",
