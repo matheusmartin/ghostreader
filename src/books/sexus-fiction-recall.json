@@ -5500,7 +5500,234 @@
           "id": "ch20",
           "number": "20",
           "title": "Chapter 20",
-          "length": 1086
+          "length": 1086,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "What does Henry begin to think during Mona's week away, and how does she seem to him when she returns?",
+                  "a": "That she has left him. She comes to his office in black, and seems reborn, with the soul of her people: a queen, whom he worships."
+                },
+                {
+                  "q": "What does Henry read in Mona's glance at the office, and what does he remember of her words on the walk?",
+                  "a": "That she will take him out of this lowly world and enthrone him. Perhaps she told him everything, but he remembers not a word."
+                },
+                {
+                  "q": "From Chapter 18: What does Mr Eisenstein, the shop owner, tell Henry to do, and why?",
+                  "a": "Go to Mona, because something is wrong: Henry never met her father and has never been inside her home. He is marrying a people, not Mona alone."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "In seven days alone Henry begins to think that Mona has left him. She returns, in black and so changed that he worships her; friends feast, and to Henry the night is a marriage.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "In Mona's glance Henry reads that she will take him out of this lowly world and raise him up."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Rebecca"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{For seven days and nights} Henry is alone. Mona telephones twice, and sounds lost in grief. He remembers Mr Eisenstein's words, wonders if she has been reclaimed, and begins to think she has left him.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One day, towards closing time}, Mona steps out of the elevator at [the office], in black, with a mauve turban. A gulf seems to close as she throws herself into Henry's arms.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{After dinner} they walk hand in hand through [deserted streets]. Perhaps she tells him everything, but he remembers not a word: only the future counts, and his duty to protect her.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{When a bus comes along} they jump in and sit at the front of [the upper deck]. They are alone there, and have sex.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{That night}, at [Arthur Raymond's home], Kronski, Rebecca and Arthur's two sisters greet Mona, almost in tears. All dance, sing and drink; to Henry it is like a bridal feast.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Kronski",
+                    "Rebecca"
+                  ]
+                },
+                {
+                  "text": "{As they fall asleep} Henry murmurs to Mona that she is his wife. To him the night has been a marriage.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "The return",
+                  "text": "In seven days alone, Henry begins to think that Mona has left him. She comes to his office, changed, and throws herself into his arms."
+                },
+                {
+                  "title": "A queen",
+                  "text": "To Henry she is reborn, with the soul of her people. In her glance he reads that she will take him away and enthrone him."
+                },
+                {
+                  "title": "A marriage, to Henry",
+                  "text": "Perhaps she tells him everything, but he remembers not a word. Friends feast for her return, and to Henry the night is a marriage."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "For seven days and nights Henry is alone. Mona, the actress he lives with, telephones twice, but she sounds far away and lost in grief. He remembers the words of Mr Eisenstein, a shop owner, and wonders if she has been reclaimed. He begins to think that she has left him.",
+                "One day, towards closing time, she steps out of the elevator at his office, in black, with a mauve turban. She seems transformed. As she throws herself into his arms he feels a gulf between them close, as if she had leapt over it from a past that he does not know. To him she is reborn, as if with the soul of her people. They can hardly speak. Her glance goes over the office, stops at his desk and softens. She has not chosen him to sit among the lowly, he reads in it; she will take him away and enthrone him. This is the Mona of the dance floor, he thinks; now he worships her, and can hardly believe that she will accept the life he offers.",
+                "He remembers nothing of dinner but her face. They walk through deserted streets. Perhaps she tells him everything, but he remembers not a word. Only the future matters. It is his mission to cherish and protect her. A bus comes along; alone on the upper deck, they have sex.",
+                "At Arthur Raymond's home, Kronski, Rebecca, Arthur's two sisters and some friends greet Mona, almost in tears. They feast far into the night. To Henry it is like a bridal feast, and the bride has come back from the grave. The chapter tells of no wedding, but to him it is a marriage: the two are joined on the past's ashes. As they fall asleep he calls her his wife."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; alone for a week, worships Mona when she comes, and calls her his wife"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; telephones twice, comes back in black, and is greeted with great warmth"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend who lives in the same apartment; sings at the top of his voice at the feast"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur Raymond's wife; greets Mona warmly with the others"
+                },
+                {
+                  "name": "Arthur's two sisters",
+                  "text": "Renée and Jessica; at the feast"
+                },
+                {
+                  "name": "Some friends",
+                  "text": "Unnamed; at the feast"
+                },
+                {
+                  "name": "Mr Eisenstein",
+                  "text": "Owner of a dress shop; Henry remembers his words (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "The gulf",
+                  "text": "Henry's picture of the distance between him and Mona, which closes as she comes to him"
+                },
+                {
+                  "name": "The talisman",
+                  "text": "What the soul of her people seems to be, as Mona seems to offer it to him"
+                },
+                {
+                  "name": "The flower",
+                  "text": "Henry's picture of a human being, who grows and changes while you sleep"
+                },
+                {
+                  "name": "The seed",
+                  "text": "What he feels burst in his heart as he thinks of the future"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The night of Mona's return, after a week apart. The feast is at Arthur Raymond's home, where Henry and Mona have a room."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; Mona, the actress he lives with; Kronski, their friend; Rebecca, Arthur's wife; Arthur's two sisters; some friends."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to cherish and protect Mona. She wants to take him out of this lowly world, he reads in her glance."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Mona came back changed, and friends feasted for her return. To Henry it was a marriage, and he called her his wife."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The wedding",
+                  "text": "Is Henry free, and will he and Mona marry in law?"
+                },
+                {
+                  "name": "The office",
+                  "text": "Will Henry leave the telegraph company, now that Mona has seen him there?"
+                },
+                {
+                  "name": "Mona's past",
+                  "text": "What is the truth about Mona, if Henry forgets all that she perhaps told him?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch21",
