@@ -5204,7 +5204,289 @@
           "id": "ch19",
           "number": "19",
           "title": "Chapter 19",
-          "length": 6473
+          "length": 6473,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Can Val keep Mona and become a writer? Mona is his wife, and praises his unwritten books. Pop, her rich admirer, takes his novel for hers, she says, and pays. In Chapter 18 the novel neared its end, Val longed for Europe, and they shut out MacGregor, an old friend."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "MacGregor, an old friend, waits for Val, the narrator. Guelda, the teacher he pursues, has given him up, he says; he plans to break her down on a ship, willing or not. Val wishes him luck, but says they have nothing in common. He regrets the snub: he is just as weak, he thinks.",
+                "Sid Essen, a shopkeeper, brings a gift from his tenants, and will help if Val is stranded in Europe or stays longer. Val doubts that he has been his friend. At his desk he finds his novel a farce, finished in his mind, so he stops hurrying. Old wounds, like his love for Una Gifford, must wait. Europe will renew him, he thinks."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The lecture",
+                  "text": "MacGregor takes the easy way, says Val; both are failures, says MacGregor, who likes him all the same"
+                },
+                {
+                  "name": "The plan",
+                  "text": "MacGregor will take the cabin next to Guelda's and break her down, willing or not; Val wishes luck"
+                },
+                {
+                  "name": "The gift",
+                  "text": "The tenants have collected money for a present for Mona, and Val is near tears"
+                },
+                {
+                  "name": "The complaint",
+                  "text": "Val's old friends gave him crumbs, he says; a poor messenger stole food for him"
+                },
+                {
+                  "name": "The halt",
+                  "text": "God imagined everything, so Val's imaginary people seem a farce, and he stops typing"
+                },
+                {
+                  "name": "The party",
+                  "text": "Una Gifford sits out of reach while a girl sings of kisses, so Val runs out in tears"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Una Gifford"
+                },
+                {
+                  "name": "MacGregor"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Sid Essen"
+                }
+              ],
+              "focus": [
+                "Val",
+                "MacGregor"
+              ],
+              "scenes": [
+                {
+                  "text": "{One bright morning} MacGregor waits at [Val's door], and walks with him. Guelda, the teacher he pursues, has given him up for good, he says. They have nothing in common, says Val, harshly.",
+                  "with": [
+                    "MacGregor",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{Before they part}, Val, who said in Chapter 18 that MacGregor would rape Guelda, asks why he does not follow her. MacGregor plans to break her down at sea, willing or not. Val wishes luck.",
+                  "with": [
+                    "MacGregor",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On the way home} Val blames himself: he has snubbed a man in distress, though others once emptied their pockets for him. He is as weak, he thinks, as those he condemns.",
+                  "with": [
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{On his return} to [his steps], Sid Essen, calling the black tenants by a racist word, hands Val money they have collected, to buy Mona a gift. Val is near tears.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{Over coffee} in [the stationery shop], Sid Essen offers help if Val is stranded abroad. Friends gave crumbs, says Val, admitting arrogance; Jews, he says, see themselves in the distressed, his own people do not.",
+                  "with": [
+                    "Val",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{Back at the typewriter}, Val talks with God. His novel of imaginary people looks a farce, so he stops; in his mind it is finished anyway. One picture of the world chills him, another comforts.",
+                  "with": [
+                    "Val"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{At 18 or 19}, in his memory, Val is at [a party] given for him. MacGregor's girl sings of kisses; Una Gifford, whom he loves, sits far away. He runs out in tears.",
+                  "with": [
+                    "Una Gifford",
+                    "MacGregor",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{With the memory closed}, Val leaves his old wounds for later. In Europe, he thinks, he will grow a new body and soul, yet Americans like him have little to say to its people.",
+                  "with": [
+                    "Val"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "The one sin",
+                  "text": "Weakness, says Swami Vivekananda, whom Val quotes. Val preaches strength to MacGregor, and finds the weakness in himself."
+                },
+                {
+                  "title": "The arrow",
+                  "text": "Val wants to reach kindred spirits, but does not know who or where they are. He can find out only by letting the arrow fly."
+                },
+                {
+                  "title": "Old wounds",
+                  "text": "Val wants to tell them again in the spirit of play, and draw music from them. The time has not come, he decides."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Mrs Skolsky, the landlady, has told MacGregor that Val is out, so he lies in wait at the door. Val no longer wants to waste time on other men's problems. In his novel, he says, he has just concluded that nothing matters except to go on loving. MacGregor grants that none of their old circle has amounted to anything, but asks what that has to do with friendship. Val is close to forty and has published nothing, he adds. Val's lecture is harsh and at times crude. Guelda has refused MacGregor, he says; he will take the cabin next to hers and break her down, willing or not. Val wishes him luck. MacGregor asks for more of it, and would rather see Val lecture than write a novel. He calls after Val that they will meet in Paris; in hell, Val thinks.",
+                "Sid Essen would love to see Paris through Val's eyes. Embarrassed, Val talks of motors, stars and gravity, until he sees that his friend has something to say. Perhaps old friends had nothing to give, says Sid Essen. Val tells of a messenger who stole a chicken or vegetables for him. People close their hearts when someone begs, he says, so one should not make a beggar ask.",
+                "At the desk Val finds himself in easy talk with God, unlike the prayers for mercy of his worst days. The novel stops. He pictures the world as a web of forces in which nothing moves, and next as music. The memory of the party follows: a fiddler plays the song in his ear, he runs, and tries to speak to a worn-out horse. Beside the horrors of Europe's past his own pains seem small. He warns its people what is coming: visitors with insurance policies and ready opinions."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; judges MacGregor and himself, stops hurrying the novel, and looks to Europe"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Old friend; waits at the door, speaks of Guelda, and plans to break her down at sea, willing or not"
+                },
+                {
+                  "name": "Guelda",
+                  "text": "Teacher; only talked of; has given MacGregor up, he says, and spoke of a holiday in Paris"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Friend who keeps a shop; brings the gift, and offers help by cable"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; not seen; the tenants' gift is for her"
+                },
+                {
+                  "name": "The tenants",
+                  "text": "Black tenants of Sid Essen's; think the world of Val, he says, and collect money"
+                },
+                {
+                  "name": "Una Gifford",
+                  "text": "Val's first sweetheart; in his memory, at a party"
+                },
+                {
+                  "name": "The singer",
+                  "text": "MacGregor's girl at that time; loved him, though she knew that he was faithless"
+                },
+                {
+                  "name": "The fiddler",
+                  "text": "At the party; plays the song in Val's ear"
+                },
+                {
+                  "name": "George Marshall",
+                  "text": "Only named; once like a brother to Val and MacGregor, now settled down"
+                },
+                {
+                  "name": "Challacombe",
+                  "text": "Only talked of; Val believed in him, MacGregor could not bear him"
+                },
+                {
+                  "name": "The young messenger",
+                  "text": "Only remembered; stole food for Val, once he had left the telegraph company"
+                },
+                {
+                  "name": "Jim",
+                  "text": "Lift operator of Chapter 7, not named here; saw through Val, Val thinks"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "Landlady; only mentioned; said that Val was out"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The one sin",
+                  "text": "Weakness, by the word of Vivekananda, whom Val quotes to MacGregor and later to himself"
+                },
+                {
+                  "name": "To have a friend, be one",
+                  "text": "An old saying; Val finds friendship that simple, and doubts that he has lived by it"
+                },
+                {
+                  "name": "Two kinds of prayer",
+                  "text": "Begging for mercy in despair, and easy talk with God, often when life was cruel"
+                },
+                {
+                  "name": "Union",
+                  "text": "What the struggle, and the wish to reach others, may be for"
+                },
+                {
+                  "name": "Music from old wounds",
+                  "text": "To tell his sufferings over again as play, and draw music from them"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The same day, after the two meetings, at Val's typewriter at home. The journey to Europe is near."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, alone at his desk. Mona, his wife, is not seen in this chapter."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Val wants kindred spirits, and a new soul in Europe. MacGregor, an old friend, means to break down Guelda, the teacher who gave him up."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val stopped hurrying the novel, because it is finished in his mind. He recalled Una Gifford, his first sweetheart, and put his old wounds aside."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Europe",
+                  "text": "Will it give Val a new body and soul, and will he find kindred spirits?"
+                },
+                {
+                  "name": "The novel",
+                  "text": "Will Val write it to the end, now that he sees no hurry?"
+                },
+                {
+                  "name": "MacGregor and Guelda",
+                  "text": "Will he take the cabin next to hers, and carry out his plan against her will?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch20",
