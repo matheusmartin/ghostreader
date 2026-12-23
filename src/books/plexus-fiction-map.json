@@ -6412,7 +6412,929 @@
           "id": "ch10",
           "number": "10",
           "title": "Chapter 10",
-          "length": 10871
+          "length": 10871,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry and Mona open a secret speakeasy in Greenwich Village and live in it. He serves all night and writes only in his head, while Caccicacci's tale of a robot becomes a plea for love.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "The opening brings in money, but Henry has foreseen only worry, and no time to write."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Ulric"
+                },
+                {
+                  "name": "O'Mara"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Trevelyan",
+                  "tag": "New"
+                },
+                {
+                  "name": "Caccicacci",
+                  "tag": "New"
+                },
+                {
+                  "name": "Baronyi",
+                  "tag": "New"
+                },
+                {
+                  "name": "Spud Jason",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Caccicacci"
+              ],
+              "scenes": [
+                {
+                  "text": "{After the solstice} the couple turn [a basement flat] in Greenwich Village into a speakeasy, on money that Henry got from his mother with an invented story. Mona's friends help.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Trevelyan",
+                    "Caccicacci",
+                    "Baronyi"
+                  ]
+                },
+                {
+                  "text": "{On the opening night} [the speakeasy] takes some $500. MacGregor, Henry's lawyer friend, thinks it a stupid business for a man of his mind.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The next evening} Henry walks [the streets], thrilled and frightened by the cash on him. Mona keeps him out for an hour: Rothermel, her admirer, wants to speak to her alone, she says.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On the way back} with ice, in [a cab], Henry remembers sad Mr Meyer and his dying Aunt Millie. The memories remind him that he is still a writer.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{That night}, in [the speakeasy], Henry serves, and writes in his head. Ulric, his painter friend, asks him to keep Ned from drink; O'Mara, his old friend, wants all three to go South.",
+                  "with": [
+                    "Ulric",
+                    "Mona",
+                    "Henry",
+                    "O'Mara",
+                    "Trevelyan",
+                    "Caccicacci",
+                    "Baronyi"
+                  ]
+                },
+                {
+                  "text": "{Once Arthur Raymond is a regular}, Caccicacci tells, in [a corner], of a robot that torments its maker. He ends with a plea for faith and love, and leaves in confusion.",
+                  "with": [
+                    "Henry",
+                    "O'Mara",
+                    "Trevelyan",
+                    "Caccicacci",
+                    "Baronyi",
+                    "Spud Jason"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Straight after}, in [the same corner], Trevelyan says that his pregnant wife tried to strangle him last night, and that he has loathed her from the start.",
+                  "with": [
+                    "Henry",
+                    "O'Mara",
+                    "Trevelyan",
+                    "Baronyi",
+                    "Spud Jason"
+                  ]
+                },
+                {
+                  "text": "{At the end}, in [the speakeasy], Spud Jason, a painter, and Alameda, his lover, come to blows. Mona throws them out for good.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "O'Mara",
+                    "Trevelyan",
+                    "Baronyi",
+                    "Spud Jason"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Caccicacci",
+                  "text": "A clown who tells incredible stories. He poses as a Florentine, but has not seen Italy since he was two.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Trevelyan",
+                  "text": "An English writer with a past, who lives on money sent to him and drinks for free. He says that he loathes his pregnant wife.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Baronyi",
+                  "text": "He calls himself a publicity man. Nobody is more eager to help the speakeasy, and he wants a long talk with Henry.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Spud Jason",
+                  "text": "A gifted painter who is going to seed, close friend of Arthur Raymond. Alameda is his hot-tempered lover.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry",
+                "Mona"
+              ],
+              "nodes": [
+                {
+                  "name": "The child",
+                  "note": "In a photograph"
+                },
+                {
+                  "name": "O'Mara",
+                  "note": "Old friend"
+                },
+                {
+                  "name": "Ulric",
+                  "note": "Painter"
+                },
+                {
+                  "name": "Ned",
+                  "note": "Lost his job"
+                },
+                {
+                  "name": "Baronyi",
+                  "tag": "New",
+                  "note": "Publicity man"
+                },
+                {
+                  "name": "Marjorie",
+                  "note": "Former landlady"
+                },
+                {
+                  "name": "Rothermel",
+                  "note": "Admirer"
+                }
+              ],
+              "links": [
+                {
+                  "from": "O'Mara",
+                  "to": "Henry",
+                  "label": "Wants them down South",
+                  "arrow": true
+                },
+                {
+                  "from": "Ulric",
+                  "to": "Ned",
+                  "label": "Worries for him",
+                  "arrow": true
+                },
+                {
+                  "from": "Ned",
+                  "to": "Henry",
+                  "label": "Admires him",
+                  "arrow": true
+                },
+                {
+                  "from": "Baronyi",
+                  "to": "Henry",
+                  "label": "Wants a long talk",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "The child",
+                  "label": "Thinks of her",
+                  "arrow": true
+                },
+                {
+                  "from": "Marjorie",
+                  "to": "Mona",
+                  "label": "Offers them liquor",
+                  "arrow": true
+                },
+                {
+                  "from": "Rothermel",
+                  "to": "Mona",
+                  "label": "Wants talk, Mona says",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Life underground",
+              "centre": "A speakeasy that is also their home",
+              "branches": [
+                {
+                  "title": "Secrecy",
+                  "leaves": [
+                    "Hide marriage and address",
+                    "Alone, Henry ignores the bell",
+                    "No cars parked outside"
+                  ],
+                  "note": "Detectives, collectors, lovers",
+                  "key": true
+                },
+                {
+                  "title": "Henry's work",
+                  "leaves": [
+                    "Waits, cooks and cleans",
+                    "Empties the garbage"
+                  ],
+                  "note": "Manager in name only"
+                },
+                {
+                  "title": "Three small rooms",
+                  "leaves": [
+                    "Windows curtained and closed",
+                    "Smoke that never clears"
+                  ],
+                  "note": "Little light or air"
+                },
+                {
+                  "title": "The icebox",
+                  "leaves": [
+                    "Caviar on black bread",
+                    "Strawberries in sour cream"
+                  ],
+                  "note": "A great pleasure to him"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "What each expects",
+              "columns": [
+                "Mona",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "To retire in a few months",
+                  "Nothing but worry"
+                ],
+                [
+                  "A house in the country",
+                  "No time to write, hardly any to walk"
+                ],
+                [
+                  "Protection from Rothermel's powerful friends",
+                  "Police close by; hush money seems natural"
+                ],
+                [
+                  "Forgets the takings; banking can wait",
+                  "Sees himself run to the bank daily"
+                ]
+              ],
+              "key": "Henry: only going through with it bursts the bubble"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Who comes",
+              "centre": "The company at the speakeasy",
+              "branches": [
+                {
+                  "title": "Mona's circle",
+                  "leaves": [
+                    "Cedric Ross, with a monocle",
+                    "Roberto, a rich student, supposedly",
+                    "George Innes, artist and fencer"
+                  ],
+                  "note": "They help to set up"
+                },
+                {
+                  "title": "Her old lovers",
+                  "leaves": [
+                    "Carruthers treats everyone",
+                    "Harris, in a Rolls-Royce"
+                  ],
+                  "note": "Neither knows the other"
+                },
+                {
+                  "title": "Henry's friends",
+                  "leaves": [
+                    "MacGregor, Ulric, Ned, O'Mara",
+                    "Steve Romero, with office news"
+                  ],
+                  "note": "Like his old club"
+                },
+                {
+                  "title": "The arguers",
+                  "leaves": [
+                    "Arthur Raymond's gang",
+                    "Caccicacci and Trevelyan"
+                  ],
+                  "note": "Things turn dramatic",
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "timeline",
+              "label": "A day turned upside down",
+              "items": [
+                {
+                  "when": "Almost four",
+                  "text": "The couple get up; Henry spends an hour and a half on the mess"
+                },
+                {
+                  "when": "At moonrise",
+                  "text": "He sets out for a morning walk"
+                },
+                {
+                  "when": "In the dark",
+                  "text": "He counts $543.69; it makes him dizzy with joy, and a bit afraid",
+                  "key": true
+                },
+                {
+                  "when": "Dinner hour",
+                  "text": "He comes home for breakfast, but Mona says that Rothermel is inside, so he eats at a lunch wagon"
+                },
+                {
+                  "when": "An hour later",
+                  "text": "Mona sends him for ice; the ice man will not deliver it again, so he hires a cab"
+                },
+                {
+                  "when": "Eight o'clock",
+                  "text": "His day's work begins"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Memories in the cab",
+              "start": "With ice beside him, Henry remembers his boyhood",
+              "groups": [
+                {
+                  "label": "Mr Meyer",
+                  "items": [
+                    "His young wife, Katie, soon dies",
+                    "A year later he marries her mother",
+                    "He vanishes, with only Katie's photograph",
+                    "Suicide, all think; solitary grief, thinks Henry"
+                  ]
+                },
+                {
+                  "label": "Aunt Millie",
+                  "items": [
+                    "She is dying of cancer",
+                    "Henry plays her all his pieces",
+                    "She thinks him a genius"
+                  ]
+                },
+                {
+                  "label": "The nightingale",
+                  "items": [
+                    "It sang at the Meyers', he believes",
+                    "He is sure he recited verses there",
+                    "Impossible there, says his mother"
+                  ]
+                }
+              ],
+              "key": "Henry feels that he is still a writer"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Writing while he serves",
+              "start": "The constant work leaves Henry free to think",
+              "groups": [
+                {
+                  "items": [
+                    "He studies faces, gestures and tones",
+                    "He catches a phrase as he passes",
+                    "He rounds it into a page",
+                    "He answers other people's questions, silently"
+                  ]
+                }
+              ],
+              "key": "Another big book grows, but only in his head"
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "The gang of regulars",
+              "centre": [
+                "Arthur Raymond"
+              ],
+              "nodes": [
+                {
+                  "name": "Jim Driscoll",
+                  "tag": "New",
+                  "note": "Wrestler"
+                },
+                {
+                  "name": "Trevelyan",
+                  "tag": "New",
+                  "note": "English writer"
+                },
+                {
+                  "name": "Caccicacci",
+                  "tag": "New",
+                  "note": "Storyteller"
+                },
+                {
+                  "name": "Alameda",
+                  "tag": "New",
+                  "note": "Spud's lover"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Spud Jason",
+                  "tag": "New",
+                  "note": "Brings customers"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "note": "Mona's admirer"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Arthur Raymond",
+                  "to": "Jim Driscoll",
+                  "label": "Adores him",
+                  "arrow": true
+                },
+                {
+                  "from": "Trevelyan",
+                  "to": "Arthur Raymond",
+                  "label": "Welcomes his gang",
+                  "arrow": true
+                },
+                {
+                  "from": "Caccicacci",
+                  "to": "Arthur Raymond",
+                  "label": "Welcomes his gang",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Alameda",
+                  "label": "Detests her",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Spud Jason",
+                  "label": "Dislikes him",
+                  "arrow": true
+                },
+                {
+                  "from": "Arthur Raymond",
+                  "to": "Spud Jason",
+                  "label": "Friend, and target",
+                  "arrow": true
+                },
+                {
+                  "from": "Tony Maurer",
+                  "to": "Arthur Raymond",
+                  "label": "Leaves when he comes",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The tale of Picodiribibi",
+              "start": "Caccicacci invents a scholar who builds a tireless robot",
+              "groups": [
+                {
+                  "label": "What the robot does",
+                  "items": [
+                    "Learns sums, stars, crafts and music",
+                    "Recites without pause",
+                    "Beats guests and baffles scholars"
+                  ]
+                },
+                {
+                  "label": "What the maker feels",
+                  "items": [
+                    "Jealous of its tireless perfection",
+                    "Unable to destroy twenty years' work",
+                    "Afraid that it will haunt him dead"
+                  ]
+                }
+              ],
+              "key": "He consults the Pope, dies violently, and it disappears"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Robots then, machines now",
+              "columns": [
+                "The maker and his robot",
+                "Man and his machines"
+              ],
+              "rows": [
+                [
+                  "Built to do every chore",
+                  "Invented to spare us work"
+                ],
+                [
+                  "Leaves its maker no peace",
+                  "Bring more work, sickness and death"
+                ],
+                [
+                  "Its maker took God's powers",
+                  "Man tried to steal God's secret"
+                ],
+                [
+                  "He cannot get rid of it",
+                  "We cannot escape their tyranny"
+                ]
+              ],
+              "key": "Caccicacci: we are now slaves to what should serve us"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What Caccicacci pleads for",
+              "start": "Why do people wear out, when their elements last for ever?",
+              "groups": [
+                {
+                  "label": "What is missing",
+                  "items": [
+                    "Faith; so the desire to live dies",
+                    "From birth we are taught death"
+                  ]
+                },
+                {
+                  "label": "What cannot save us",
+                  "items": [
+                    "Knowledge: nobody asks what for",
+                    "Power: it makes victims of us"
+                  ]
+                },
+                {
+                  "label": "What could",
+                  "items": [
+                    "Faith, or acceptance, even of evil",
+                    "Love would change the world at once"
+                  ]
+                }
+              ],
+              "key": "Let us become fully alive, as the robot never was"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Caccicacci's hidden peoples",
+              "columns": [
+                "The androids",
+                "The Masters of Tibet"
+              ],
+              "rows": [
+                [
+                  "Made by wizards; they have no souls",
+                  "Men far superior to us"
+                ],
+                [
+                  "Escaped from their makers",
+                  "Chose their exile"
+                ],
+                [
+                  "Ageless, and immune to disease",
+                  "Ageless too, and immune to disease"
+                ],
+                [
+                  "Have perhaps taken another road",
+                  "Have found the road back"
+                ]
+              ],
+              "key": "Caccicacci: only degrees of consciousness part us from the Masters"
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "Trevelyan on his wife",
+              "centre": "The marriage, as Trevelyan tells it",
+              "branches": [
+                {
+                  "title": "Why he married",
+                  "leaves": [
+                    "Another man left her pregnant",
+                    "He admires her poems"
+                  ],
+                  "note": "Out of pity"
+                },
+                {
+                  "title": "Her moods",
+                  "leaves": [
+                    "Knits, rocks and hums",
+                    "Speaks a cat language",
+                    "Bored by jokes, hates laughter"
+                  ],
+                  "note": "He cannot bear them"
+                },
+                {
+                  "title": "Her senses",
+                  "leaves": [
+                    "Studies a petal at length",
+                    "Hears a leaf fall",
+                    "Looks right through him"
+                  ],
+                  "note": "Sharper than a cat's"
+                },
+                {
+                  "title": "Hatred",
+                  "leaves": [
+                    "He has treated her abominably",
+                    "She tried to strangle him",
+                    "He could kill her sometimes"
+                  ],
+                  "note": "He loathed her at once",
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "How the fight starts",
+              "start": "Spud Jason says that such talk will give Alameda ideas",
+              "groups": [
+                {
+                  "items": [
+                    "He pokes her in the ribs",
+                    "She slaps his face hard",
+                    "He twists her arm, pulls her hair",
+                    "She lifts an empty bottle"
+                  ]
+                }
+              ],
+              "key": "Mona throws both out, and tells them to stay away"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "A secret speakeasy",
+                  "text": "The couple live in it. Henry got the money from his mother with a false story. Mona dreams of a country house; he foresees worry."
+                },
+                {
+                  "title": "A book in his head",
+                  "text": "The opening brings over $500. Memories in a cab remind Henry that he is a writer; as he serves, he writes in his head."
+                },
+                {
+                  "title": "The robot",
+                  "text": "In Caccicacci's tale a robot torments its maker; machines enslave us too, he says. Faith and love, he pleads, would make us fully alive."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Henry gets money from his mother with an invented story, so the couple can open a secret speakeasy",
+                "Henry foresees no time to write; the opening brings over $500, but MacGregor, a lawyer, scoffs",
+                "Memories remind him that he is a writer; while he serves, he writes in his head",
+                "Caccicacci's robot torments its maker; machines enslave us too, he says, and only faith and love could help",
+                "Spud Jason, a painter, and his lover Alameda fight, so Mona throws them out"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "After the solstice Henry and Mona open a speakeasy in a basement flat in Greenwich Village, and live in it. Henry got the money from his mother with a story that makes him blush. Few may know that they live there, or that they are married. Mona dreams of a country house; Henry expects worry and no writing. The opening brings in over $500. Carruthers, an old lover of Mona, treats everyone, while MacGregor scoffs.",
+                "The next day they get up at almost four. Henry walks about with the cash, thrilled and nervous, but cannot have his breakfast at home, because Mona says that Rothermel wants to speak to her alone. In a cab with a block of ice he remembers Mr Meyer, who lost his young wife, married her mother and vanished, and his Aunt Millie, who thought him a genius as she lay dying. He feels that he is still a writer. That night he serves, looks at his daughter's photograph, and shapes what he overhears into pages in his head. Ulric asks him to watch over Ned, who has lost his job through drink. O'Mara wants the three of them to go South.",
+                "Arthur Raymond, who loves a quarrel, becomes a regular with his friends. Caccicacci tells of Picodiribibi, a tireless robot whose maker cannot destroy it. The tale turns into a plea: machines enslave us, he says, knowledge will not save us, and only faith and love could make us fully alive. He leaves, embarrassed. Trevelyan says that he loathes his wife, a pregnant poet, and that she tried to strangle him the night before. They have slept together about three times, he says, and each time she begged him to be quick. Spud Jason and Alameda come to blows, and Mona throws them out."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Manager in name; waits, cooks and cleans, carries the cash, and writes in his head"
+                },
+                {
+                  "name": "Mona",
+                  "text": "His wife; dreams of a country house, receives Rothermel, and throws out Spud Jason and Alameda"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Told of: gives the money for the speakeasy, on a story that Henry invented"
+                },
+                {
+                  "name": "Caccicacci",
+                  "text": "Storyteller who poses as a Florentine; invents Picodiribibi and pleads for love"
+                },
+                {
+                  "name": "Trevelyan",
+                  "text": "English writer who lives on money sent to him; tells of his hated wife"
+                },
+                {
+                  "name": "Trevelyan's wife",
+                  "text": "Told of: a poet, seven months pregnant, by another man, he says; no name given"
+                },
+                {
+                  "name": "Baronyi",
+                  "text": "Self-styled publicity man; offers to help with the ice, and helps with a sandwich"
+                },
+                {
+                  "name": "Cedric Ross",
+                  "text": "Fop with a monocle who pretends to be a pathobiologist; a discarded lover of Mona"
+                },
+                {
+                  "name": "Roberto de Sundra",
+                  "text": "Student from Chile, said to be very rich; one of Mona's lovers, in Henry's words"
+                },
+                {
+                  "name": "George Innes",
+                  "text": "Artist and superb fencer, who takes opium at times; wants a word with Henry"
+                },
+                {
+                  "name": "Jim Driscoll",
+                  "text": "Wrestler who once studied to be an organist; Arthur Raymond's idol"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "Old lover of Mona; spends about $100 on drinks for everyone at the opening"
+                },
+                {
+                  "name": "Harris",
+                  "text": "Old lover of Mona, who once paid a great sum to be her first; comes in a Rolls-Royce"
+                },
+                {
+                  "name": "MacGregor",
+                  "text": "Henry's old friend; scoffs at the speakeasy, and leaves his card as a lawyer"
+                },
+                {
+                  "name": "Steve Romero",
+                  "text": "Friend last seen at the Italian evening; comes with his wife and brings news of the old office"
+                },
+                {
+                  "name": "Spivak, Hymie and Costigan",
+                  "text": "Told of: Spivak moved to South Dakota, Hymie sells insurance, Costigan has consumption"
+                },
+                {
+                  "name": "Rothermel",
+                  "text": "Mona's admirer, whom Henry has yet to see; comes to speak to her alone, she says"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend; praises Henry's gift for finding life interesting, and worries about Ned"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Friend of Henry who has lost his job through drink"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend, back from the South; wants a bed, and wants the three to go there"
+                },
+                {
+                  "name": "Marjorie",
+                  "text": "The couple's former landlady; offers liquor from her own stock and cheers up the company"
+                },
+                {
+                  "name": "Manuel Siegfried and Tony Maurer",
+                  "text": "Admirers of Mona who leave when Arthur Raymond's gang arrives"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Loves to argue, and to end an argument with a wrestling hold"
+                },
+                {
+                  "name": "Spud Jason",
+                  "text": "Gifted painter going to seed, a good cook who lends freely; thrown out"
+                },
+                {
+                  "name": "Alameda",
+                  "text": "Spud Jason's lover; slaps him, lifts a bottle, and is thrown out"
+                },
+                {
+                  "name": "The child",
+                  "text": "Henry's daughter, seen in a photograph that he has pasted up in the kitchen"
+                },
+                {
+                  "name": "Mr and Mrs Meyer",
+                  "text": "Remembered: friends of Henry's parents; she was the mother of his first wife, Katie"
+                },
+                {
+                  "name": "Aunt Millie",
+                  "text": "Remembered: sister of Henry's father, for whom he played the piano as she lay dying"
+                },
+                {
+                  "name": "The ice man",
+                  "text": "Surly Pole with a cellar near Abingdon Square, who will not deliver a third time"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The underground life",
+                  "text": "Running a speakeasy and living in it, in secret"
+                },
+                {
+                  "name": "Fratres Semper",
+                  "text": "The password for new customers, taken from the motto of Henry's old club"
+                },
+                {
+                  "name": "Picodiribibi",
+                  "text": "Robot that its maker can neither bear nor destroy; Henry calls its inventor a storyteller too"
+                },
+                {
+                  "name": "Faith and acceptance",
+                  "text": "To Caccicacci, what people live by; evil accepted at face value loses its power"
+                },
+                {
+                  "name": "The Masters",
+                  "text": "In Caccicacci's words, ageless men in Tibet, whom only a deeper consciousness can reach"
+                },
+                {
+                  "name": "Fully alive",
+                  "text": "What Caccicacci wants people to become; neither the robot nor anyone now is so"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Some time after the solstice, no date given, during opening hours at the speakeasy in Greenwich Village, where the couple live."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, Mona and regulars such as Trevelyan, the English writer. Caccicacci, the storyteller, has left."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants a house in the country. Henry wants to write some day. O'Mara, his old friend, wants all three to go South."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Spud Jason, a painter, and Alameda, his lover, came to blows, so Mona threw them out and told them to stay away."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The speakeasy",
+                  "text": "Can it make the couple rich, and escape the police?"
+                },
+                {
+                  "name": "The writing",
+                  "text": "Will Henry put on paper what he now writes only in his head?"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Can Henry keep Ned, who has lost his job, away from drink?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch11",
