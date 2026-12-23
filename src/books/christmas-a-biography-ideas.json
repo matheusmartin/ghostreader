@@ -60,8 +60,8 @@
                       "text": "Christmas is said to run from nativity to church, family and commerce. But every Christmas is different, and religion is ultimately a small element."
                     },
                     {
-                      "title": "Memory breeds legends",
-                      "text": "Memory blends many Christmases into one perfect day, so we believe legends that are untrue, such as Prince Albert bringing the tree to Britain."
+                      "title": "Memory and wishes breed legends",
+                      "text": "Memory makes one perfect day of many. We believe what we would like to be true; Prince Albert bringing the tree is a legend."
                     },
                     {
                       "title": "Two common assumptions",
@@ -634,7 +634,7 @@
                       "Feasts for all who can afford them"
                     ],
                     [
-                      "Gambling at Saturnalia",
+                      "Gambling at Saturnalia and the Kalends",
                       "Dice and cards allowed at the holiday"
                     ],
                     [
@@ -1037,7 +1037,7 @@
                     {
                       "when": "Over time",
                       "title": "Sir Christmas",
-                      "text": "The two titles merge, and the Tudor court's Lord of Misrule comes to be known by this name",
+                      "text": "The titles Bean King and Lord of Misrule merge. At the Tudor court the Lord of Misrule comes to be called this",
                       "key": true
                     }
                   ]
@@ -6743,7 +6743,7 @@
                   "label": "Recap",
                   "paragraphs": [
                     "At Christmas 1914 soldiers on both sides of the front stopped fighting for a day or two. Mostly they gathered their dead. The generals never let it happen again. But the truce gave rise to a belief: Christmas halts whatever is wrong in the world.",
-                    "Shops made traditions too. Eaton's, a Canadian chain, began the Santa parade in Toronto, and Macy's, a New York store, followed. The parade was a faint echo of the old street carnival, now ordered and made to sell, though it did not look like a sale. At home women managed the day, and repeated rituals turned bought goods into emotion. Kwanzaa, created in 1966, is about family too, and family means children."
+                    "Shops made traditions too. Eaton's, a Canadian chain, began the Santa parade in Toronto, and Macy's, a New York store, followed. The parade was a faint echo of the old street carnival, now ordered and made to sell, though it did not look like a sale. At home women managed the day, and repeated rituals turned bought goods into emotion. Kwanzaa, created in 1966, is about family and community, and here too family means children."
                   ],
                   "only": "app"
                 },
@@ -7253,7 +7253,7 @@
                     ],
                     [
                       "A Jewish holiday",
-                      "A holiday of African-American identity"
+                      "A holiday of African-American identity, family and community"
                     ],
                     [
                       "Candles are lit",
@@ -7426,8 +7426,8 @@
                   "type": "text",
                   "label": "Recap",
                   "paragraphs": [
-                    "Coca-Cola did not invent the red-suited Santa, but it spread him, because its advertisements ran for decades in many places. Rudolph, a store chain's invention of 1939, came to seem old too. In war, both sides rewrote Christmas for their cause. The Nazis had to teach people supposedly pagan customs, because they were new.",
-                    "Yet Germans, Americans and Britons had all grown used to a hybrid Christmas that felt their own. Radio, film and television sped this up: they spread new habits and made them feel old. Versions of A Christmas Carol lost their fear. It's a Wonderful Life, a dark film of 1946, failed at first and was loved later, when it looked nostalgic."
+                    "Coca-Cola did not invent the red-suited Santa, but it spread him, because its advertisements ran for decades in many places. Rudolph, a store chain's invention of 1939, came to seem old too. In war, both sides rewrote Christmas for their cause. The Nazi Christmas was secular, and its supposedly pagan customs were so new that they had to be taught.",
+                    "Yet Germans, Americans and Britons had grown used to a hybrid Christmas that felt their own. Radio, film and television sped this up: they spread new habits and made them feel old. Versions of A Christmas Carol lost their fear. It's a Wonderful Life, a dark film of 1946, failed at first and was loved later, when it looked nostalgic."
                   ],
                   "only": "app"
                 },
@@ -7456,7 +7456,7 @@
                     },
                     {
                       "title": "Politics rewrites Christmas",
-                      "text": "Both sides in the war use the holiday, and public trees become political. The Nazis have to teach their supposedly ancient customs, because they are new."
+                      "text": "Both sides in the war use the holiday, and public trees become political. The Nazi Christmas is secular; its supposedly ancient customs must be taught."
                     },
                     {
                       "title": "Media speed up the hybrid",
