@@ -38,8 +38,9 @@ Each book has one of four types. The type is what you come back to the book for:
 | **Ideas** | What the author claims, and why | *Sapiens* |
 | **How-to** | What to do, and when | *Atomic Habits* |
 
-The books in this table are examples of the types. The library has one book now: *Nexus* by Yuval Noah
-Harari, an Ideas guide to every chapter.
+The books in this table are examples of the types. The library has five books now, each with a guide to
+every chapter: *Sexus*, *Plexus* and *Nexus* by Henry Miller (Fiction), and *Nexus* by Yuval Noah Harari and
+*Christmas: A Biography* by Judith Flanders (Ideas).
 
 ### How it does it
 
@@ -65,7 +66,7 @@ flowchart LR
 
 | Tap a book, then swipe up | Swipe up: next screen | Swipe left: next chapter |
 |:---:|:---:|:---:|
-| <img src="docs/images/open.gif" width="240" alt="A tap on Nexus in the library opens its cover; a swipe up goes to the Prologue"> | <img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"> | <img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"> |
+| <img src="docs/images/open.gif" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"> | <img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"> | <img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"> |
 
 Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
 
@@ -91,15 +92,25 @@ Swipe down or right to go back. On a computer, use the arrow keys or the mouse w
 
 ### Follow a story
 
-| Who is where | What happens | Relations now |
-|:---:|:---:|:---:|
-| <img src="docs/images/scenes.png" width="240" alt="Chapter 3 of Pride and Prejudice: one line for each person; the lines meet in a numbered band when the people share a scene"> | <img src="docs/images/what-happens.png" width="240" alt="The text of scenes 3 to 5, with the same numbers as the bands"> | <img src="docs/images/relations.png" width="240" alt="Elizabeth in the centre, with labelled links to her family and Mr Darcy; an arrow from Mr Bingley to Jane says Admires her"> |
-
-| The story so far | Places on a map |
+| Who is where | What happens |
 |:---:|:---:|
-| <img src="docs/images/story-so-far.png" width="240" alt="The question of the story, one point from each earlier chapter, then the point of this chapter"> | <img src="docs/images/story-map.png" width="240" alt="A map of England with four numbered places, from Oxford to Derbyshire"> |
+| <img src="docs/images/scenes.png" width="240" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene"> | <img src="docs/images/what-happens.png" width="240" alt="The text of the next scenes, with the same numbers as the bands"> |
 
-These five are a sample of a Fiction guide, *Pride and Prejudice*. It is not in the library.
+| Relations now | Places on a map |
+|:---:|:---:|
+| <img src="docs/images/relations.png" width="240" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer"> | <img src="docs/images/story-map.png" width="240" alt="A map of the American East Coast with seven numbered places, from Asheville to New York"> |
+
+### Choose a style for a story
+
+| Map: diagrams | Recap: words |
+|:---:|:---:|
+| <img src="docs/images/style-map.png" width="240" alt="The Map style: a diagram of what holds Henry back from writing"> | <img src="docs/images/style-recap.png" width="240" alt="The Recap style: the key moments of the chapter, one line or two each"> |
+
+| Recall: questions | Layers: short, then detailed |
+|:---:|:---:|
+| <img src="docs/images/style-recall.png" width="240" alt="The Recall style: three questions; a tap shows the answer"> | <img src="docs/images/style-layers.png" width="240" alt="The Layers style: the chapter in three points, before the detail"> |
+
+The same chapter in each style. You choose the style in the menu.
 
 ### Hold a finger still for the menu
 
@@ -116,8 +127,7 @@ this screen**.
   <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF: the cover with the contents, and two pages of Chapter 1">
 </p>
 
-The other pictures show *Nexus*, an Ideas guide. A Fiction guide has four styles, which you choose in the menu:
-**Map** (diagrams), **Recap** (words), **Recall** (questions) and **Layers** (short, then detailed).
+The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 
 ## Add a book
 
@@ -175,7 +185,7 @@ diagrams."
 | You want to | Write |
 |---|---|
 | Set the type yourself | "Add this book as How-to, standard." |
-| Write one chapter again | "Write Chapter 5 of Nexus again, with 6 diagrams at most." (attach the book) |
+| Write one chapter again | "Write Chapter 5 of Nexus by Harari again, with 6 diagrams at most." (attach the book) |
 | Stop a long job | "Stop after this chapter." The skill gives you a zip of its notes |
 | Continue it in a new session | "Continue Sapiens." (attach the zip and the same book) |
 
