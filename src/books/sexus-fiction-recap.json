@@ -4026,7 +4026,321 @@
           "id": "ch14",
           "number": "14",
           "title": "Chapter 14",
-          "length": 11978
+          "length": 11978,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "Before this chapter",
+              "text": "Henry, a telegraph company man, wants to leave his old life and become a writer. He has parted from Maude, his wife, and lives in the Bronx with Mona, a dance-hall girl. In Chapter 13 a dream of Una, an old love, led to memories of Carlotta, whom he left."
+            },
+            {
+              "type": "text",
+              "label": "Recap",
+              "paragraphs": [
+                "Henry has met Rebecca, the wife of Arthur Raymond, an old friend, so he and Mona take a small room in their apartment on Riverside Drive. Kronski, a doctor friend, moves in too. Mona has given up the dance hall. Arthur and Kronski quarrel about Freud every night, which makes Henry think that knowledge without action is sterile.",
+                "About twenty years later Arthur has left one road after another and lives through his son. Some ten years after the move Kronski wants to become an analyst, so he pays Henry to analyse him. Nothing comes of it, but the sessions convince Henry that whoever forgets himself becomes a healer, and that nobody can have guarantees."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Key moments",
+              "rows": [
+                {
+                  "name": "The visit",
+                  "text": "Mona is not keen to move until she hears Arthur play; she says yes for them both"
+                },
+                {
+                  "name": "The quarrel about Freud",
+                  "text": "Arthur jabs and Kronski slips away, night after night, in Henry and Mona's small room"
+                },
+                {
+                  "name": "The spiritual gangster",
+                  "text": "Henry calls Arthur a little bully; Arthur says that Henry has no loyalties and cannot be trusted"
+                },
+                {
+                  "name": "The talks with Rebecca",
+                  "text": "While she cooks or irons, Henry finds the give and take that Arthur misses in him"
+                },
+                {
+                  "name": "Arthur in the street",
+                  "text": "About twenty years later he talks mostly of his son; Henry, disgusted, gives him a false address"
+                },
+                {
+                  "name": "The couch",
+                  "text": "Some ten years after Riverside Drive, Kronski pays ten dollars, and cannot begin at first"
+                }
+              ]
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Rebecca",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "tag": "New"
+                },
+                {
+                  "name": "Kronski"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Kronski"
+              ],
+              "scenes": [
+                {
+                  "text": "Henry and Mona visit [Arthur Raymond's apartment] on Riverside Drive and meet Rebecca, his second wife. Arthur, who needs money, urges them to take the small room. Won over by his playing, Mona says yes.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Arthur Raymond",
+                    "Rebecca",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{A few days later} they live in [the apartment], among pupils and friends at all hours. Arthur repeats a phrase a hundred times. With pupils he is patient. Mona has given up the dance hall.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Arthur Raymond",
+                    "Rebecca",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{Night after night}, in [Henry and Mona's small room], Arthur and Kronski quarrel about Freud. Knowledge without action is sterile, Henry thinks.",
+                  "with": [
+                    "Henry",
+                    "Arthur Raymond",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{Once} Henry calls Arthur a little bully, because he picks fights to show off. Arthur tells him that he has no loyalties: he is a spiritual gangster, not to be trusted.",
+                  "with": [
+                    "Henry",
+                    "Arthur Raymond"
+                  ]
+                },
+                {
+                  "text": "{While she cooks or irons}, Rebecca talks with Henry about simple things. It is the give and take that Arthur misses in Henry, and Arthur envies their ease.",
+                  "with": [
+                    "Henry",
+                    "Rebecca"
+                  ]
+                },
+                {
+                  "text": "{About twenty years later}, in [the street], Arthur talks mostly of his son. He has left one road after another. Henry gives him a false address.",
+                  "with": [
+                    "Henry",
+                    "Arthur Raymond"
+                  ]
+                },
+                {
+                  "text": "{Some ten years after Riverside Drive}, in [New York], Kronski sends Henry former patients. He wants to be an analyst too, so he asks Henry, who falsely claims to have been analysed, to analyse him.",
+                  "with": [
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{The next morning}, on [the couch], Kronski must pay before he speaks. The great talker cannot begin at first. Henry refuses to discuss anything and stops on the hour.",
+                  "with": [
+                    "Henry",
+                    "Kronski"
+                  ],
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Remember",
+              "items": [
+                {
+                  "title": "Arthur Raymond",
+                  "text": "Henry's friend, a gifted teacher. Henry thinks that he reads to conquer, unchanged by books, unlike Roy Hamilton, another friend. He does not trust Henry."
+                },
+                {
+                  "title": "Rebecca",
+                  "text": "Arthur's second wife, earthy and direct. Mona takes to her as to a lost sister, and Henry talks with her with ease."
+                },
+                {
+                  "title": "What heals",
+                  "text": "Henry's idea: whoever forgets himself becomes a healer. There is no security, so each must live his own drama."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "paragraphs": [
+                "Kronski tells Henry of rooms to let in the apartment of Arthur Raymond, an old friend, on Riverside Drive. On a visit Henry meets Rebecca, Arthur's second wife, and because of her decides to leave Dr Onirifick's house. Mona, less keen, agrees when she hears Arthur play. Kronski takes the larger room, Henry and Mona the small one.",
+                "Mona has given up the dance hall and looks for work in the theatre. At night Arthur and Kronski quarrel about Freud. Arthur sometimes breaks the limbs of bigger men by jujitsu. Henry calls him a little bully; Arthur calls Henry a spiritual gangster. Arthur praises Rebecca's mind, but makes light of her opinions. Henry talks with her with ease, and thinks of real talk as a kind of marriage.",
+                "About twenty years later Henry meets Arthur in the street. Arthur has given up music and talks mostly of his son. Henry, disgusted, escapes, though the Arthur who failed is as dear to him as the young man he idolised. He remembers him at his best, at the ring; one bout, as Arthur retold it, led Henry to write a prose poem.",
+                "Some ten years after Riverside Drive, Kronski, hurt in a car accident, has given up his practice. He sends Henry former patients, and asks for analysis himself. He knows how analysis works, but cannot do it. Henry demands ten dollars a session. He wants to break Kronski's pride, use up his money and make him earn his living again. He cannot see Kronski helping others as an analyst; the successful ones recovered first. The result is nothing, as Kronski expected.",
+                "The sessions make Henry think that everyone could be saved. To heal is to forget oneself. There is no security, and nobody can do the healing for another. He ends with a call to leave the past, sing and dare."
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; moves to Riverside Drive; some ten years later plays the analyst, and feels that he becomes a healer"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; has given up the dance hall; looks for work in the theatre"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Old friend, musician and teacher; quarrels with Kronski; does not trust Henry; about twenty years later has given up music"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur's second wife, Rebecca Valentine; always prefers the truth, Henry feels; talks to him with ease"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend, a doctor; takes the larger room; some ten years later, Henry's patient"
+                },
+                {
+                  "name": "Kronski's wife",
+                  "text": "Lives in the larger room; every conversation with her dies"
+                },
+                {
+                  "name": "Renée",
+                  "text": "Arthur's younger sister, about 19, with a voice like a nightingale; opens the door"
+                },
+                {
+                  "name": "Jessica",
+                  "text": "Arthur's older sister, an actress; often stays the night"
+                },
+                {
+                  "name": "Rebecca's mother",
+                  "text": "Always in and out of the apartment, and always in sorrow"
+                },
+                {
+                  "name": "Irma",
+                  "text": "Arthur's first wife, who later worked with Henry at the telegraph company (in memory)"
+                },
+                {
+                  "name": "Roy Hamilton",
+                  "text": "Henry's friend, who may take a year or two over a small book (spoken of only)"
+                },
+                {
+                  "name": "Arthur's son",
+                  "text": "About twenty years later at college, in the football team; carries all his father's hopes (spoken of only)"
+                },
+                {
+                  "name": "Jack Dempsey",
+                  "text": "A champion; Arthur runs up to him at a railway station to shake his hand (in memory)"
+                },
+                {
+                  "name": "Earl Caddock and Strangler Lewis",
+                  "text": "Wrestlers; Arthur expects Lewis to win, but shouts for Caddock (in memory)"
+                },
+                {
+                  "name": "The dentist",
+                  "text": "Admires Henry's prose poem; becomes a friend while treating his teeth; Henry vanishes when the bill comes (in memory)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "Cockroach Hall",
+                  "text": "The household's name for Dr Onirifick's house, which Henry and Mona now leave"
+                },
+                {
+                  "name": "Spiritual gangster",
+                  "text": "Arthur's name for Henry: friendly on the surface, but hard inside and without loyalties"
+                },
+                {
+                  "name": "Psychoanalysis",
+                  "text": "The method of Freud in Vienna, about which Arthur and Kronski quarrel"
+                },
+                {
+                  "name": "The man of a thousand holds",
+                  "text": "Earl Caddock, a wrestler with a frail, godlike body, close to Arthur's ideal"
+                },
+                {
+                  "name": "Artificial limbs",
+                  "text": "What a good analyst gives a badly hurt mind, rather than crutches; those who master them can help others"
+                },
+                {
+                  "name": "The Piscean malingerers",
+                  "text": "People whose self dissolves whenever the analyst tries to take hold of it"
+                },
+                {
+                  "name": "The gospelers",
+                  "text": "Lesser figures who preach and convert, because they are not equal to the highest task"
+                },
+                {
+                  "name": "Adept",
+                  "text": "One who has adapted himself to life itself: for Henry, the highest adjustment"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "Some time after the move, in Arthur Raymond's apartment on Riverside Drive. The chapter itself ends in Henry's later thoughts on healing."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry and Mona in the small room; Kronski, a doctor friend, and his wife in the larger; Arthur, a music teacher, and Rebecca, his wife."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants work in the theatre. Arthur needs money, but is too proud to say so."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry met Rebecca, so he and Mona moved. Mona gave up the dance hall. Arthur and Kronski quarrel nightly: knowledge without action, Henry thinks."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona and the theatre",
+                  "text": "Will Mona, who has left the dance hall, find work in the theatre?"
+                },
+                {
+                  "name": "The dance hall",
+                  "text": "What made Mona give up the dance hall?"
+                },
+                {
+                  "name": "Henry's book",
+                  "text": "When will Henry begin the book that he wants to write?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch15",
