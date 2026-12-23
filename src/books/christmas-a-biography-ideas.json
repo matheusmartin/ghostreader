@@ -6698,7 +6698,685 @@
           "id": "ch11",
           "number": "11",
           "title": "Chapter 11",
-          "length": 3408
+          "length": 3408,
+          "sections": [
+            {
+              "title": "Before this chapter",
+              "screens": [
+                {
+                  "type": "list",
+                  "label": "Before this chapter",
+                  "rows": [
+                    {
+                      "name": "When Mince Pies Reign",
+                      "text": "Today's Christmas is a hybrid, mixed by mass media; the usual story is doubtful, because every Christmas differs"
+                    },
+                    {
+                      "name": "Chapters 1–3",
+                      "text": "Feasting and role reversal outlived church rules and bans; the golden age of open house is a legend"
+                    },
+                    {
+                      "name": "Chapters 4–6",
+                      "text": "The street carnival thrived; nostalgia remade the past; children gained ground; New York made Santa"
+                    },
+                    {
+                      "name": "Chapters 7–8",
+                      "text": "Shop windows became shows; women and children took the centre; gifts were wrapped; street parades were tamed"
+                    },
+                    {
+                      "name": "Chapter 9",
+                      "text": "Christmas stayed secular at its centre; religion was added to shopping; new customs soon became goods"
+                    },
+                    {
+                      "name": "Chapter 10",
+                      "text": "In the USA customs mixed into a hybrid; Chanukah answered Christmas; Britain's rich and poor shared aims"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Recap",
+              "screens": [
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "At Christmas 1914 soldiers on both sides of the front stopped fighting for a day or two. Mostly they gathered their dead. The generals never let it happen again. But the truce gave rise to a belief: Christmas halts whatever is wrong in the world.",
+                    "Shops made traditions too. Eaton's, a Canadian chain, began the Santa parade in Toronto, and Macy's, a New York store, followed. The parade was a faint echo of the old street carnival, now ordered and made to sell, though it did not look like a sale. At home women managed the day, and repeated rituals turned bought goods into emotion. Kwanzaa, created in 1966, is about family too, and family means children."
+                  ],
+                  "only": "app"
+                },
+                {
+                  "type": "text",
+                  "label": "Recap",
+                  "paragraphs": [
+                    "Film, television and radio made new traditions, which at once seemed old. War made one too. War and Christmas were already linked before 1914. A newspaper asked readers to send chocolates to soldiers in the Boer War, and its success led to a fund in Princess Mary's name. In the first winter of World War I German soldiers hung lights along their trenches, and both sides sang. On Christmas Day men came out, trench by trench. Unspoken rules held: the dead could be collected, nobody strengthened a position, and a shot counted as an attack only if both sides agreed that it was one. The commanders feared that friendliness would weaken duty and hold back future bloodshed, so the fighting resumed. The truce's fame lasted, and with it the belief that Christmas stops the world's troubles. Religion had little part in it.",
+                    "In the stores two traditions came together: the Christmas of the street and the Christmas of homes and children. Religion had little part here either: in 1936 Lord and Taylor, a New York store, refused religious music for its windows. Windows became civic events, and in Britain the lights of a whole street replaced them. Inside, children told Santa their wishes. At Macy's, says David Sedaris, a humourist who worked there as an elf, the way out led to the cash registers. The parade was less open about its purpose. Eaton's in Toronto began it; Gimbel's in Philadelphia, Hudson's in Detroit and Macy's followed. In Montreal it drew between a quarter and a third of the population. Shops also had the date of Thanksgiving changed, to have more weeks to sell.",
+                    "Christmas Clubs, savings accounts at US banks, worked like the parade and like gift wrap: they made a commercial act look uncommercial. Of the old role reversal only odd cases were left, as in the British army, where officers serve the men their Christmas meal. Children were now the focus, and women organised, shopped, wrapped and cooked. Families repeated the same acts each year, so cheap things gained feeling. Kwanzaa, a holiday of African-American identity, was created to coincide with Christmas. Its purpose is spiritual, but it too has its goods for sale. All these holidays centre on children, and Christmas Day at home perhaps needs someone there to watch."
+                  ],
+                  "only": "pdf"
+                }
+              ]
+            },
+            {
+              "title": "In short",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "In short",
+                  "items": [
+                    {
+                      "title": "Peace becomes a Christmas belief",
+                      "text": "In 1914 men stop fighting for a day or two and mostly gather the dead. But people come to believe Christmas halts the world's troubles."
+                    },
+                    {
+                      "title": "Commerce gets an uncommercial aura",
+                      "text": "Store parades faintly echo the old street carnival, but are ordered to sell goods. Like Christmas Clubs and gift wrap, they cover the commerce."
+                    },
+                    {
+                      "title": "Ritual turns purchases into emotion",
+                      "text": "Women manage the day and children are its focus. Families repeat the same acts each year, so bought goods gain feeling."
+                    },
+                    {
+                      "title": "Takeaway",
+                      "text": "Modern Christmas makes new traditions: show covers the commerce, and family ritual turns bought things into emotion."
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Key moments",
+              "screens": [
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "The chapter at a glance",
+                  "centre": "New traditions of a modern Christmas",
+                  "branches": [
+                    {
+                      "title": "The inviolable Christmas",
+                      "note": "troubles stop for the day",
+                      "leaves": [
+                        "The truce of 1914",
+                        "No second truce",
+                        "Its fame: Blackadder"
+                      ]
+                    },
+                    {
+                      "title": "Stores stage Christmas",
+                      "note": "windows, lights, Santa",
+                      "leaves": [
+                        "Selfridge's, then Oxford Street",
+                        "Inside: Santa at Macy's"
+                      ]
+                    },
+                    {
+                      "title": "The store parade",
+                      "note": "faint echo of the carnival",
+                      "leaves": [
+                        "Eaton's, Toronto",
+                        "Macy's, New York",
+                        "Thanksgiving's date moved"
+                      ]
+                    },
+                    {
+                      "title": "The uncommercial aura",
+                      "note": "a sale seems none",
+                      "leaves": [
+                        "Parades",
+                        "Christmas Clubs",
+                        "Gift wrap (Ch 7)"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Purchases become emotion",
+                      "note": "through repeated ritual",
+                      "leaves": [
+                        "Grandmother's dishes",
+                        "The neon Santa",
+                        "The same films"
+                      ]
+                    },
+                    {
+                      "title": "Family at the centre",
+                      "note": "family means children",
+                      "leaves": [
+                        "Women manage the day",
+                        "Nativity plays",
+                        "Kwanzaa"
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "The argument",
+                  "start": "What new traditions does modern life give Christmas?",
+                  "groups": [
+                    {
+                      "label": "In wartime",
+                      "items": [
+                        "Many soldiers stop fighting at Christmas 1914",
+                        "The generals never let it happen again",
+                        "Yet people believe Christmas halts all troubles"
+                      ]
+                    },
+                    {
+                      "label": "In the shops",
+                      "items": [
+                        "Stores stage windows, lights and parades",
+                        "Parades echo the street carnival, to sell",
+                        "The show makes the sale look uncommercial"
+                      ]
+                    },
+                    {
+                      "label": "At home",
+                      "items": [
+                        "Women manage a day centred on children",
+                        "Families repeat the same rituals",
+                        "Repetition turns purchases into emotion"
+                      ]
+                    }
+                  ],
+                  "key": "A belief in peace, cover for commerce, feeling for goods"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Gifts for the soldiers",
+                  "start": "War and Christmas are linked, not only by the truce",
+                  "groups": [
+                    {
+                      "label": "Britain",
+                      "items": [
+                        "Readers send chocolates to the Boer War",
+                        "Success leads to Princess Mary's fund",
+                        "Each man gets tobacco or sweets",
+                        "Rations and ammunition wait for the gifts"
+                      ]
+                    },
+                    {
+                      "label": "Germany",
+                      "items": [
+                        "Newspapers promote gifts of love, Liebesgaben",
+                        "A picture shows officers receiving them",
+                        "It shows no mud, rats or lice"
+                      ]
+                    }
+                  ],
+                  "key": "Royalty heads the British fund, but private money pays for it",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The Christmas truce",
+                  "items": [
+                    {
+                      "when": "December 23rd 1914",
+                      "text": "At Messines in Belgium, Bavarian soldiers hang lights along their trenches; such decorations remind the enemy of the holiday"
+                    },
+                    {
+                      "when": "Christmas Eve",
+                      "text": "British airmen drop a pudding at Lille and get rum in return; elsewhere Germans sing by candlelight and the British cheer"
+                    },
+                    {
+                      "when": "Christmas Day",
+                      "text": "Trench by trench, men come out: they gather the dead, and swap food, drink, badges and buttons",
+                      "key": true
+                    },
+                    {
+                      "when": "Boxing Day",
+                      "text": "More of the same, though commanders on both sides are uneasy"
+                    },
+                    {
+                      "when": "Soon after",
+                      "text": "After a day or two in all, the fighting starts again, sometimes after a warning to the other side"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Men and commanders",
+                  "columns": [
+                    "The men",
+                    "The commanders"
+                  ],
+                  "rows": [
+                    [
+                      "See a chance to stop the killing for a while",
+                      "Fear that friendliness will hold back future bloodshed"
+                    ],
+                    [
+                      "Talk to the enemy and swap souvenirs",
+                      "Fear that men will forget sacrifice and duty"
+                    ],
+                    [
+                      "Some warn the enemy before they fire again",
+                      "Make sure that there is never another truce"
+                    ]
+                  ],
+                  "key": "To the commanders, the Christmas spirit is treason"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "The truce remembered",
+                  "columns": [
+                    "The picture",
+                    "The facts"
+                  ],
+                  "rows": [
+                    [
+                      "Christmas brings the world's troubles to a halt",
+                      "Local truces of a day or two, never repeated"
+                    ],
+                    [
+                      "The two sides play football",
+                      "Nearly all the reports are second-hand"
+                    ]
+                  ],
+                  "key": "The fame lasts: Blackadder, a 1989 comedy, need not explain it"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "From windows to lights",
+                  "start": "Shop windows become civic events, with bands and speeches",
+                  "groups": [
+                    {
+                      "label": "In the USA",
+                      "items": [
+                        "Windows are crucial to advertising",
+                        "Suburbs and shopping centres draw people away",
+                        "In malls, displays turn inwards"
+                      ]
+                    },
+                    {
+                      "label": "In Britain",
+                      "items": [
+                        "Selfridge's windows in London draw crowds",
+                        "All of Oxford Street takes over",
+                        "Turning on the lights becomes a ritual"
+                      ]
+                    }
+                  ],
+                  "key": "Windows matter less; Britain's street lights seem free of commerce"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Displays for child and adult",
+                  "columns": [
+                    "For the child",
+                    "For the adult"
+                  ],
+                  "rows": [
+                    [
+                      "Circuses, Alice in Wonderland, Disney characters",
+                      "Dickens, Grandma Moses, colonial scenes"
+                    ],
+                    [
+                      "Children receive most of the presents",
+                      "Nostalgia for childhood or simpler times, real or imagined"
+                    ]
+                  ],
+                  "key": "Inside the store, everything centres on Santa"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "The store parade grows",
+                  "items": [
+                    {
+                      "when": "1905",
+                      "text": "Eaton's, a Canadian chain, advertises Santa's train to its Toronto store, and invites customers to meet him at the station"
+                    },
+                    {
+                      "when": "By 1911",
+                      "text": "Santa's short trip to the store takes two days and winds round the city"
+                    },
+                    {
+                      "when": "1919",
+                      "text": "Santa arrives by plane, and cinemas show the film"
+                    },
+                    {
+                      "when": "1920",
+                      "text": "Gimbel's, a Philadelphia store, starts a parade in a city that already has the custom"
+                    },
+                    {
+                      "when": "1924",
+                      "text": "Macy's, a New York store, has Tony Sarg, a puppeteer, direct a parade to advertise its windows",
+                      "key": true
+                    },
+                    {
+                      "when": "1952 and 1959",
+                      "text": "The Toronto parade is televised, and Macy's follows"
+                    }
+                  ]
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Window or parade?",
+                  "columns": [
+                    "The window",
+                    "The parade"
+                  ],
+                  "rows": [
+                    [
+                      "People only look",
+                      "People take part: in Winnipeg 350 children compete for places"
+                    ],
+                    [
+                      "Cameras cannot pick out the detail",
+                      "Shown in cinemas, later on television"
+                    ],
+                    [
+                      "Interest in Macy's windows declines",
+                      "Even the back of a crowd sees giant balloons"
+                    ]
+                  ],
+                  "key": "Macy's parade is meant to advertise the windows, but outshines them"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "How commerce is covered",
+                  "columns": [
+                    "The commerce",
+                    "What covers it"
+                  ],
+                  "rows": [
+                    [
+                      "A department store wants to sell",
+                      "A parade of children's entertainment and patriotism"
+                    ],
+                    [
+                      "Macy's opens the Christmas shopping season",
+                      "The parade is named after Thanksgiving, possibly for this reason"
+                    ],
+                    [
+                      "Banks take savings, mostly at lower interest",
+                      "A Christmas Club keeps the money apart"
+                    ],
+                    [
+                      "A present is bought",
+                      "Wrapping, as in Chapter 7"
+                    ]
+                  ],
+                  "key": "Each gives a commercial act an uncommercial aura"
+                },
+                {
+                  "type": "chart",
+                  "chart": "timeline",
+                  "label": "Saving for Christmas",
+                  "items": [
+                    {
+                      "when": "Earlier, in Britain",
+                      "text": "People pay small sums into informal goose clubs or coal clubs, often in a pub, for a Christmas luxury"
+                    },
+                    {
+                      "when": "1910",
+                      "text": "US banks take up the idea"
+                    },
+                    {
+                      "when": "By 1912",
+                      "text": "More than 800 banks have joined in"
+                    },
+                    {
+                      "when": "The Depression",
+                      "text": "At its height more than 12m people, 10% of the population, have a Christmas Club account",
+                      "key": true
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Who decides Thanksgiving?",
+                  "start": "Macy's parade ends with Santa, who opens the shopping season",
+                  "groups": [
+                    {
+                      "label": "The date",
+                      "items": [
+                        "1939: only three weeks to shop",
+                        "Shops and chambers of commerce campaign",
+                        "1941: it becomes the fourth Thursday"
+                      ]
+                    },
+                    {
+                      "label": "The parade's hour",
+                      "items": [
+                        "Religious and patriotic groups complain",
+                        "Macy's moves the parade to the afternoon",
+                        "It clashes with football",
+                        "It returns to the morning"
+                      ]
+                    }
+                  ],
+                  "key": "Shopping and sport win; religion does not"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Who runs Christmas?",
+                  "columns": [
+                    "Before",
+                    "After"
+                  ],
+                  "rows": [
+                    [
+                      "1880s: pictures show men bringing presents home",
+                      "1900s: pictures show women shopping and decorating"
+                    ],
+                    [
+                      "Men organise the turkey, as Scrooge did",
+                      "Women plan, wrap and cook"
+                    ],
+                    [
+                      "Adults trade places, as British officers still serve their men",
+                      "Children are the focus; the army custom is an exception"
+                    ]
+                  ],
+                  "key": "Women manage the day and carry its emotional focus"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Purchases become emotion",
+                  "start": "Christmas dinner draws together bought goods and family customs",
+                  "groups": [
+                    {
+                      "label": "Things",
+                      "items": [
+                        "Good dishes were once grandmother's",
+                        "A cheap neon Santa recalls a honeymoon"
+                      ]
+                    },
+                    {
+                      "label": "The order of the day",
+                      "items": [
+                        "Presents on the Eve or the Day",
+                        "Turkey or beef, lunch or dinner"
+                      ]
+                    },
+                    {
+                      "label": "Habits",
+                      "items": [
+                        "The same films every year",
+                        "A father's yearly jokes"
+                      ]
+                    }
+                  ],
+                  "key": "Repetition turns cash purchases into emotion"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Private and communal rituals",
+                  "columns": [
+                    "Private",
+                    "Communal"
+                  ],
+                  "rows": [
+                    [
+                      "In Germany couples become engaged on Christmas Eve",
+                      "Radio stations give them an hour, with wedding music"
+                    ],
+                    [
+                      "The family matters more and more",
+                      "In English-speaking countries small children perform nativity plays"
+                    ]
+                  ],
+                  "key": "Both develop in the 1920s and 1930s",
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "compare",
+                  "label": "Chanukah and Kwanzaa",
+                  "columns": [
+                    "Chanukah",
+                    "Kwanzaa"
+                  ],
+                  "rows": [
+                    [
+                      "A minor festival that grows because Christmas is near",
+                      "Created in 1966 to coincide with Christmas"
+                    ],
+                    [
+                      "A Jewish holiday",
+                      "A holiday of African-American identity"
+                    ],
+                    [
+                      "Candles are lit",
+                      "Red, black and green candles in a kinara"
+                    ]
+                  ],
+                  "key": "Like Christmas, both are spiritual in purpose and commercial in effect"
+                },
+                {
+                  "type": "chart",
+                  "chart": "mindmap",
+                  "label": "Kwanzaa",
+                  "centre": "Kwanzaa: family and community",
+                  "branches": [
+                    {
+                      "title": "Seven principles",
+                      "note": "one for each day",
+                      "leaves": [
+                        "Unity, self-determination",
+                        "Collective responsibility",
+                        "Cooperative economics",
+                        "Purpose, creativity, faith"
+                      ],
+                      "key": true
+                    },
+                    {
+                      "title": "Candles",
+                      "note": "as in other midwinter holidays",
+                      "leaves": [
+                        "Red, black and green",
+                        "Together: people, struggle, deliverance",
+                        "A holder called a kinara"
+                      ]
+                    },
+                    {
+                      "title": "Goods for sale",
+                      "note": "sold at trade fairs",
+                      "leaves": [
+                        "Cards, books, mugs",
+                        "Straw mats, drinking cups",
+                        "Kente cloth"
+                      ]
+                    },
+                    {
+                      "title": "Food",
+                      "note": "from the African diaspora",
+                      "leaves": [
+                        "Caribbean",
+                        "South America",
+                        "Africa",
+                        "North America"
+                      ]
+                    }
+                  ],
+                  "only": "pdf"
+                },
+                {
+                  "type": "chart",
+                  "chart": "flow",
+                  "label": "Family means children",
+                  "start": "What matters most on Christmas Day?",
+                  "groups": [
+                    {
+                      "label": "A British survey, 1988",
+                      "items": [
+                        "Just over half say family",
+                        "18% say watching children celebrate"
+                      ]
+                    },
+                    {
+                      "label": "A grandmother, to a sociologist",
+                      "items": [
+                        "She feels almost obliged to come",
+                        "The children need someone to watch them"
+                      ]
+                    }
+                  ],
+                  "key": "Perhaps each home is a small parade that needs spectators"
+                }
+              ]
+            },
+            {
+              "title": "Where it stands",
+              "screens": [
+                {
+                  "type": "points",
+                  "label": "Where it stands",
+                  "items": [
+                    {
+                      "title": "The question",
+                      "text": "What is the real story of the Christmas we celebrate today?"
+                    },
+                    {
+                      "title": "Established so far",
+                      "text": "A hybrid wrapped in legends: secular at its centre, it outlived bans; print and commerce remade it, and in the USA many customs mixed."
+                    },
+                    {
+                      "title": "This chapter adds",
+                      "text": "Modern life makes new traditions. The truce makes Christmas seem inviolable; parades hide commerce; ritual turns purchases into emotion."
+                    },
+                    {
+                      "title": "Where it stops",
+                      "text": "In Christmas, Chanukah and Kwanzaa alike, family means children. Perhaps Christmas customs at home need someone to watch them."
+                    }
+                  ]
+                },
+                {
+                  "type": "list",
+                  "label": "Still open",
+                  "rows": [
+                    {
+                      "name": "The making of the hybrid",
+                      "text": "How did different countries' customs become one holiday recognised across the globe?"
+                    },
+                    {
+                      "name": "Santa and commerce",
+                      "text": "Did Santa bring commerce to Christmas, or did he help to hide it?"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch12",
