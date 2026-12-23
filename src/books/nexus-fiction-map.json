@@ -5453,7 +5453,536 @@
           "id": "ch12",
           "number": "12",
           "title": "Chapter 12",
-          "length": 5582
+          "length": 5582,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Mona comes back to her husband, Val, without Stasia, her close friend. She says that Pop, a rich admirer, will pay for a novel that he takes for hers, so Val is to write it.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "By Mona's account the offer that gets Val writing rests on a lie: she passes off his work as hers."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Tony"
+                },
+                {
+                  "name": "Val"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "tag": "New"
+                },
+                {
+                  "name": "Sid Essen",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Val",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{On Thursday}, after a cable from Mona, Val waits for her at [the pier]. Neither she nor Stasia is on the boat, and he goes back to his room heavy at heart.",
+                  "with": [
+                    "Val"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{On Saturday}, after a second cable, Mona lands. Stasia, she says, is still in Paris. In [Val's rented room] they are lovers again, and Mona talks on and on of Paris.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Soon after}, Tony, his chief, sees that Val will leave. Hardly a week later they say goodbye. Tony hopes that Val will settle down and write.",
+                  "with": [
+                    "Tony",
+                    "Val"
+                  ]
+                },
+                {
+                  "text": "{In the good days that follow}, in [their new rooms in Brooklyn], Mona cooks, and they play new records. Mrs Skolsky, the landlady, is delighted to house a writer.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Mrs Skolsky"
+                  ]
+                },
+                {
+                  "text": "{One day} Mona tells Val that Pop, a rich admirer, will pay for a novel by her. She says that she has shown him Val's work as her own. Val says that he can try.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{On an evening walk}, in [a corner store], they make a new friend, Sid Essen, a Jewish shopkeeper. He takes them for Jews, which warms Val: among Jews, he says afterwards, he feels at home.",
+                  "with": [
+                    "Val",
+                    "Mona",
+                    "Sid Essen"
+                  ]
+                },
+                {
+                  "text": "{On the way home} Mona says she has no word from Stasia and feels she has lost her. She calls it more than love; to Val love is all. Fearing a quarrel, he drops it.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{Later that evening}, [at home], Val says that he writes in his head but not at the machine. Mona tells him to put his excitement in the book.",
+                  "with": [
+                    "Val",
+                    "Mona"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Paris and America, to Mona",
+              "columns": [
+                "America",
+                "Paris"
+              ],
+              "rows": [
+                [
+                  "To be broke is ugly",
+                  "To be broke is romantic"
+                ],
+                [
+                  "Val cannot both work and write",
+                  "A writer writes, and puts nothing off"
+                ],
+                [
+                  "Only with Ulric does he talk of what he likes",
+                  "He would make friends in any café"
+                ],
+                [
+                  "Life is meagre",
+                  "Val will blossom and write"
+                ]
+              ],
+              "key": "So they must work and save for two or three years there"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The familiar pattern",
+              "start": "Mona lands with a few cents in her purse",
+              "groups": [
+                {
+                  "label": "What she soon provides",
+                  "items": [
+                    "New rooms on a beautiful street",
+                    "A month's rent, paid in advance",
+                    "A typewriter and a full larder"
+                  ]
+                },
+                {
+                  "label": "Where the money comes from",
+                  "items": [
+                    "Val is not to ask, she says",
+                    "There will be more when needed",
+                    "Everyone is glad to help, she says",
+                    "Val takes \"everyone\" to mean \"someone\""
+                  ]
+                }
+              ],
+              "key": "Next, Val knows, she will want his job gone"
+            },
+            {
+              "type": "chart",
+              "chart": "cycle",
+              "label": "Pop's offer, by Mona's account",
+              "centre": "Week by week",
+              "nodes": [
+                {
+                  "title": "Val writes",
+                  "text": "A few pages a week"
+                },
+                {
+                  "title": "Mona shows Pop",
+                  "text": "She says the work is hers",
+                  "key": true
+                },
+                {
+                  "title": "Pop pays",
+                  "text": "A handsome sum each week"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Mona, as Pop knows her",
+              "columns": [
+                "What she says she told Pop",
+                "What Val knows"
+              ],
+              "rows": [
+                [
+                  "The work he has read is hers",
+                  "Val wrote it"
+                ],
+                [
+                  "She lives with her invalid mother",
+                  "She lives with Val in Brooklyn"
+                ],
+                [
+                  "She was married, and is divorced",
+                  "She is Val's wife"
+                ]
+              ],
+              "key": "She gave Pop her stage name, she says"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two views of Pop",
+              "columns": [
+                "Mona's account",
+                "Val's guesses"
+              ],
+              "rows": [
+                [
+                  "He believes that she can write",
+                  "Perhaps he sees through her"
+                ],
+                [
+                  "He tests whether she can keep at it",
+                  "Perhaps the test is only pretended"
+                ],
+                [
+                  "He pays for the writing",
+                  "So that she takes his money more easily"
+                ],
+                [
+                  "He somewhat repels her, she hints",
+                  "Perhaps he hopes gratitude makes her his lover"
+                ]
+              ],
+              "key": "Val puts doubts aside: he thinks she does it for him"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Mona on herself",
+              "start": "Val asks whether she might be a writer too",
+              "groups": [
+                {
+                  "label": "What Mona says",
+                  "items": [
+                    "She has no real talent",
+                    "She acted to impress her parents",
+                    "She was terrified of every role",
+                    "She is always making believe"
+                  ]
+                },
+                {
+                  "label": "What Val thinks",
+                  "items": [
+                    "Even this honesty is acting",
+                    "She belittles or magnifies herself",
+                    "It disarms the other person"
+                  ]
+                }
+              ],
+              "key": "To Val, she makes believe that she only makes believe"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Where does Val belong?",
+              "start": "Sid Essen takes Val for a Jew",
+              "groups": [
+                {
+                  "label": "With Jews",
+                  "items": [
+                    "The mistake warms Val",
+                    "He often passes for a Jew",
+                    "Among Jews he feels at home"
+                  ]
+                },
+                {
+                  "label": "In America, says Mona",
+                  "items": [
+                    "He gets on with other peoples",
+                    "With his own he is an outcast",
+                    "He was made for another world"
+                  ]
+                },
+                {
+                  "label": "Asked about Mona",
+                  "items": [
+                    "Val says that she is not Jewish",
+                    "Her brother said she is (Ch 9)"
+                  ]
+                }
+              ],
+              "key": "Mona: finish the novel and leave, for Paris first"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two views on Stasia",
+              "columns": [
+                "Mona",
+                "Val"
+              ],
+              "rows": [
+                [
+                  "She may never hear from her again",
+                  "Stasia will turn up one day"
+                ],
+                [
+                  "Stasia was another person in Europe",
+                  "He doubts that she really changed"
+                ],
+                [
+                  "She only wanted her happy and free",
+                  "All who are in love say that"
+                ],
+                [
+                  "It was much more than love",
+                  "Nothing is more than love"
+                ]
+              ],
+              "key": "Val drops the subject, for fear of a quarrel"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "What stops Val?",
+              "start": "After the walk, Val feels that he could really write",
+              "groups": [
+                {
+                  "label": "In his head",
+                  "items": [
+                    "He writes like a madman",
+                    "He has millions of words there"
+                  ]
+                },
+                {
+                  "label": "What gets in the way",
+                  "items": [
+                    "At the machine he is a clod",
+                    "He wants to imitate authors he loves",
+                    "Sometimes he doubts that he can write"
+                  ]
+                },
+                {
+                  "label": "What he wants",
+                  "items": [
+                    "To smash things, and be himself",
+                    "Every word an arrow",
+                    "To write for madmen or angels"
+                  ]
+                }
+              ],
+              "key": "Mona: write as you are; put it in the book"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Mona comes back alone",
+                  "text": "Stasia, she says, stayed in Paris and sends no word. Val, she says, will write there. She pays for new rooms and wants his job gone; soon he leaves it."
+                },
+                {
+                  "title": "Pop's offer",
+                  "text": "By Mona's account Pop, a rich admirer, will pay weekly for a novel and see it published. He thinks, she says, that she writes; Val is to write it."
+                },
+                {
+                  "title": "Pretending and writing",
+                  "text": "Mona says she has no talent and only makes believe; to Val, that is acting. A clod at the machine, he writes in his head and wants to imitate authors."
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Pop",
+                  "text": "Mona's rich admirer, about fifty, known only from what she says. He is in the fur trade, she thinks, and loves music.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Sid Essen",
+                  "text": "Jewish shopkeeper whose shop on Myrtle Avenue has few customers left. Lonely, says Mona. He likes Val's fondness for things Jewish.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mrs Skolsky",
+                  "text": "The landlady, a Jewish widow who used to teach. She loves art, hopes to write, and brings Val pie and strudel.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mona",
+                  "text": "Val's wife, back from Paris. She calls herself an actress, cooks for Val, and says that she passes off his work to Pop as hers."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Mona comes back from Paris without Stasia, sure that Val belongs there and will write there",
+                "She pays for new rooms, will not say how, and wants his job gone; soon he leaves it",
+                "She says that Pop, a rich admirer, will pay for her novel; Val is to write it",
+                "Sid Essen, a Jewish shopkeeper with few customers, makes Val feel at home; Stasia is a sore subject",
+                "To Mona the novel leads to Paris, but Val writes in his head, not at the machine"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "A cable tells Val, the narrator, that Mona's boat will arrive on Thursday. His mother hopes only that he will keep his job. He rents a room and waits at the pier, but Mona is not on the boat. A second cable names Saturday, and she lands, with gifts and without Stasia. She praises Paris without end. Val asks few questions: she is back, and that is enough.",
+                "Mona wants Val to give up his job, write, and go back to Paris with her. She has come home with a few cents, yet soon pays for fine rooms in Brooklyn, and will not say how. Tony lets Val go with good wishes. The days are happy: Mona cooks, they play records, and they walk in the evening. Val wonders how long it will last.",
+                "One day she tells him of Pop, who, she says, believes that she can write and will pay for a novel. She keeps part of the offer back. Val agrees to try. Later he laughs at her tales of what she tells Pop about \"her\" work, and guesses at Pop's motives, and at what she gives him in return. When she says that she only makes believe, he thinks that she is acting even then.",
+                "On a walk they meet Sid Essen, who invites them to his shop and his home. Afterwards Val goes on about Jews, and Mona asks for another subject. He says that among them he feels at home. They dream of travel. She feels that she has lost Stasia, who, she says, called her too possessive. At home Val tells her about the novel, in which he bears her uncle's name. He wants to smash things, not to please publishers. Mona tells him not to waste himself in talk."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Val",
+                  "text": "Narrator; leaves his job and works on a novel; Sid Essen calls him Mr Miller"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Val's wife; back from Paris, she runs the home and, she says, deals with Pop"
+                },
+                {
+                  "name": "Stasia",
+                  "text": "Only talked of; still in Paris, by Mona's word, though Chapter 10 last had her in North Africa; not explained"
+                },
+                {
+                  "name": "Tony",
+                  "text": "Val's chief; expects him to leave, and hopes that he will write"
+                },
+                {
+                  "name": "Val's mother",
+                  "text": "Hopes that he will not give up his job now that Mona is coming back"
+                },
+                {
+                  "name": "Pop",
+                  "text": "Only talked of; by Mona's account he pays her, and believes that she lives with an invalid mother"
+                },
+                {
+                  "name": "Mrs Skolsky",
+                  "text": "Landlady; lets Val hear synagogue singers, whom he adores"
+                },
+                {
+                  "name": "Sid Essen",
+                  "text": "Keeps a men's clothes shop; leaves his chess game to talk, and wants them to meet his family"
+                },
+                {
+                  "name": "The store owner",
+                  "text": "Perhaps the Abe whom Sid Essen asks for cigars; plays chess with him, and serves cigarettes and ice cream"
+                },
+                {
+                  "name": "The Austrian",
+                  "text": "Only talked of; always with Stasia, says Mona, who is scornful of him"
+                },
+                {
+                  "name": "Mona's uncle",
+                  "text": "Only talked of; lives in Vienna; Val uses his name for himself in the novel"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Only named; the one friend with whom Val talks of the things he likes"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Indian summer",
+                  "text": "Val's words for the good days with Mona in the new rooms"
+                },
+                {
+                  "name": "The chameleon",
+                  "text": "Val's word for himself: he wants to imitate every author he falls in love with"
+                },
+                {
+                  "name": "Sleep-walking books",
+                  "text": "The many books that Val has written only in his head"
+                },
+                {
+                  "name": "More than love",
+                  "text": "Mona's words for what she felt for Stasia; Val answers that love is all"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "An evening in the good days after Mona's return, in the new rooms in Brooklyn, after a walk."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Val, the narrator, and Mona, his wife. Stasia, her close friend, stayed in Paris, says Mona, and has sent no word."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants Val to finish the novel, and both to save, to go to Paris. Val wants to write as himself, not for publishers."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Val told Mona how he struggles at the machine, and what he wants of the novel. He grew excited, so she told him to write it down."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The good life",
+                  "text": "How long will the good days with Mona last?"
+                },
+                {
+                  "name": "Pop's offer",
+                  "text": "What part of the offer has Mona not yet told Val?"
+                },
+                {
+                  "name": "The novel",
+                  "text": "Can Val write at the machine as he writes in his head?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch13",
