@@ -11725,7 +11725,616 @@
           "id": "ch22",
           "number": "22",
           "title": "Chapter 22",
-          "length": 8358
+          "length": 8358,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "On the evening of the wedding Henry, Mona, Ned and Marcelle watch Cleo, a burlesque dancer. As she dances, Henry pictures Osmanli, an agitator who thought himself free and finds in death that he never was.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Henry can hardly believe that he married Mona this very day."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Ned"
+                },
+                {
+                  "name": "Marcelle"
+                },
+                {
+                  "name": "Cleo",
+                  "tag": "New"
+                },
+                {
+                  "name": "Osmanli",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Cleo"
+              ],
+              "scenes": [
+                {
+                  "text": "{In earlier days} Henry often waits at [the Houston Street Burlesk] to borrow a few pennies. The show reminds people of what they want to escape, he says. He despises the crowd he sits among.",
+                  "with": [
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On the evening of the wedding} the two couples see Cleo at [the burlesque theatre]. Mona and Marcelle, there for the first time, like the comedians.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Ned",
+                    "Marcelle",
+                    "Cleo"
+                  ]
+                },
+                {
+                  "text": "{During the intermission}, on [an iron stairway], Ned complains of Marcelle and wants to be an art director again. Hurt pride drives him, says Henry, not ambition: he could marry and be happy.",
+                  "with": [
+                    "Henry",
+                    "Ned"
+                  ]
+                },
+                {
+                  "text": "{At 10:23} Cleo starts her second dance on [the stage]. Henry thinks of Africa, where, as he pictures it, the whole tribe dances. Cleo dances alone, and nobody may respond.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Ned",
+                    "Marcelle",
+                    "Cleo"
+                  ]
+                },
+                {
+                  "text": "{As she dances}, in [the dark theatre], Henry doubts everything except the power of suggestion. In theory all are free and equal, he thinks. Above all, he can hardly believe that he married this day.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Ned",
+                    "Marcelle",
+                    "Cleo"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{At the same hour}, as Henry tells it, Osmanli, a paid agitator, stands on [the steps of the Hotel Astor]. A hidden self urges him to end his life, and he obeys.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Osmanli"
+                  ]
+                },
+                {
+                  "text": "{Minutes later}, in Henry's story, a man runs past Osmanli in [a dark street], with a policeman behind. Osmanli runs too, without knowing why, and a bullet kills him.",
+                  "with": [
+                    "Henry"
+                  ],
+                  "off": [
+                    "Osmanli"
+                  ]
+                },
+                {
+                  "text": "{Dying}, in Henry's story, Osmanli is back in [the kitchen] where his wife left him. Feeling free, he raped his maid and later murdered, or imagined it. He was never free. Cleo's dance ends.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Ned",
+                    "Marcelle",
+                    "Cleo"
+                  ],
+                  "off": [
+                    "Osmanli"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Cleo",
+                  "text": "Dancer, the star of the Houston Street Burlesk. She dances twice a night. To Henry she is alone, cut off from human society.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Osmanli",
+                  "text": "As Henry tells it, a Turk under an invented name, paid by a church organisation to speak against Communism and stir up riots.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Ned",
+                  "text": "Ulric's brother. Once an art director in advertising, he has been out of luck for five or six years and wants to be on top again."
+                },
+                {
+                  "title": "Marcelle",
+                  "text": "Ned's girlfriend. In Chapter 21 she left him; here she is with him, the break goes unmentioned, and he complains that she turns up at odd hours."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "mindmap",
+              "label": "The show",
+              "centre": "What the burlesque show offers",
+              "branches": [
+                {
+                  "title": "Home and mother",
+                  "note": "the audience weeps",
+                  "leaves": [
+                    "A white-haired lavatory attendant",
+                    "Her son: the electric chair"
+                  ]
+                },
+                {
+                  "title": "The flag",
+                  "note": "always applause",
+                  "leaves": [
+                    "A singer wrapped in it",
+                    "Unfurled after a shot"
+                  ]
+                },
+                {
+                  "title": "The comedians",
+                  "note": "they kill the censor",
+                  "leaves": [
+                    "Baggy trousers, a telephone",
+                    "A magic apparatus for sale"
+                  ]
+                },
+                {
+                  "title": "The audience",
+                  "note": "a mirror",
+                  "leaves": [
+                    "Always the same faces",
+                    "Henry's name: Identity House"
+                  ]
+                },
+                {
+                  "title": "Cleo",
+                  "note": "twice a night",
+                  "key": true,
+                  "leaves": [
+                    "At 10:23 exactly",
+                    "Eight and a half minutes"
+                  ]
+                }
+              ],
+              "caption": "Home, flag and audience remind people of what they want to escape, says Henry"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two kinds of appetite",
+              "columns": [
+                "The rich man",
+                "The poor man"
+              ],
+              "rows": [
+                [
+                  "Loves a restaurant full of smells",
+                  "Feels sick at the smell of his supper"
+                ],
+                [
+                  "Walks the dog to work up an appetite",
+                  "Would kick the sick dog, out of mercy"
+                ],
+                [
+                  "Wants to be a little hungry",
+                  "Is always hungry, for all that he craves"
+                ]
+              ],
+              "key": "Nobody notices the poor, says Henry: the show goes on",
+              "caption": "What Henry thinks as he looks into the flats across the street"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two views of Ned",
+              "columns": [
+                "Ned",
+                "Henry"
+              ],
+              "rows": [
+                [
+                  "He has another unique idea to sell",
+                  "He only wants back what he has lost"
+                ],
+                [
+                  "Clothes, drink and luck hold him back",
+                  "He failed, and learns nothing from it"
+                ],
+                [
+                  "Marcelle drains him of ideas",
+                  "He could marry and be happy"
+                ],
+                [
+                  "He wants to be on top again",
+                  "A ditchdigger would earn more respect"
+                ]
+              ],
+              "key": "Hurt pride drives Ned, says Henry, not ambition"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Hunger and the dance",
+              "start": "Cleo's dance takes Henry, in his mind, to Africa",
+              "groups": [
+                {
+                  "label": "Hunger",
+                  "items": [
+                    "Two snakes fight to the death",
+                    "From hunger, not from hatred",
+                    "Hunger rules in the midst of plenty"
+                  ]
+                },
+                {
+                  "label": "The dance",
+                  "items": [
+                    "Sex is a second hunger",
+                    "The dance expresses it",
+                    "Spirit works through instinct"
+                  ]
+                }
+              ],
+              "key": "The dance lifts man above mere reproduction",
+              "caption": "Africa as Henry pictures it"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two kinds of dance",
+              "columns": [
+                "In Africa",
+                "In the big city"
+              ],
+              "rows": [
+                [
+                  "The tribe dances",
+                  "One dancer, alone"
+                ],
+                [
+                  "Not personal: holy and indecent at once",
+                  "Only suggestive movements are left"
+                ],
+                [
+                  "A ritual of man's own invention",
+                  "The law forbids any response"
+                ],
+                [
+                  "Man rises out of the animal world",
+                  "The spectator sits as if in chains"
+                ]
+              ],
+              "key": "Cleo is cut off from human society",
+              "caption": "As Henry sees it"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "If Cleo danced elsewhere",
+              "start": "The same dance, in another place",
+              "options": [
+                {
+                  "title": "In the street",
+                  "text": "She would be arrested"
+                },
+                {
+                  "title": "In a private house",
+                  "text": "She would be raped and maimed"
+                },
+                {
+                  "title": "In Carnegie Hall",
+                  "text": "She would cause a revolution"
+                },
+                {
+                  "title": "Here, beside a church",
+                  "text": "In the dark, she fills the box office",
+                  "key": true
+                }
+              ],
+              "caption": "In theory, says Henry, all here are free, equal and cultured"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The power of suggestion",
+              "start": "Cleo reminds Henry of a dressmaker's model",
+              "groups": [
+                {
+                  "label": "The torso",
+                  "items": [
+                    "The model has no arms or legs",
+                    "A side-show woman has no legs",
+                    "Cleo is just as cut off"
+                  ]
+                },
+                {
+                  "label": "The audience",
+                  "items": [
+                    "Cleo takes on their desires",
+                    "She drains them",
+                    "She leaves them as stuffed torsos"
+                  ]
+                },
+                {
+                  "label": "Henry's doubts",
+                  "items": [
+                    "Is he in a theatre at all?",
+                    "Are these people free and equal?",
+                    "Only suggestion is certain"
+                  ]
+                }
+              ],
+              "key": "He can hardly believe that he married today"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two sides of Osmanli",
+              "columns": [
+                "On the soap box",
+                "On the hotel steps"
+              ],
+              "rows": [
+                [
+                  "At noon, in Union Square",
+                  "Every night, for a few minutes"
+                ],
+                [
+                  "Raves like a fanatic",
+                  "Is calm, cool and well dressed"
+                ],
+                [
+                  "Stirs up riots, accuses innocent people",
+                  "Despises the people he can sway"
+                ],
+                [
+                  "Has every argument against Communism",
+                  "Loves music, flowers and words"
+                ],
+                [
+                  "Wraps himself in the American flag",
+                  "Believes in no party and no faith"
+                ]
+              ],
+              "key": "Under all the masks he had always found a vacuum",
+              "caption": "As Henry tells it"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The hidden self",
+              "start": "Osmanli feels freer than ever",
+              "groups": [
+                {
+                  "label": "What he discovers",
+                  "items": [
+                    "He has been arguing about suicide",
+                    "With a self he does not know",
+                    "It urges him to die at once"
+                  ]
+                },
+                {
+                  "label": "What he does",
+                  "items": [
+                    "He begs for time, then obeys",
+                    "He throws away all that he has",
+                    "He runs when others run"
+                  ]
+                }
+              ],
+              "key": "A bullet kills him; for a moment all is clear",
+              "caption": "As Henry tells it"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Free, or never free?",
+              "columns": [
+                "What he believed",
+                "What he sees in death"
+              ],
+              "rows": [
+                [
+                  "His wife left, so he was free to act",
+                  "He was powerless, so he felt free"
+                ],
+                [
+                  "He killed his dog",
+                  "The dog is alive and barks"
+                ],
+                [
+                  "He raped the maid, and later murdered",
+                  "Real or not? He cannot get up to see"
+                ],
+                [
+                  "He roamed the world for ten years",
+                  "He could never move from the spot"
+                ]
+              ],
+              "key": "He reaches his own identity only in death",
+              "caption": "As Henry tells it"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "Hurt pride",
+                  "text": "Ned, Ulric's brother, wants to be an art director again. Hurt pride drives him, says Henry: he could marry, lead an ordinary life and be happy."
+                },
+                {
+                  "title": "Cleo, the dancer, alone",
+                  "text": "In Africa, as Henry pictures it, the tribe dances. Cleo dances alone, in the dark by a church, for the box office, though in theory, he says, all are free."
+                },
+                {
+                  "title": "Never free",
+                  "text": "In Henry's story Osmanli, an agitator, felt free when his wife left, raped his maid and murdered. Dying, he sees that he was never free. Was any of it real?"
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "On the evening of the wedding the two couples see Cleo dance at the Houston Street Burlesk",
+                "Ned wants his old post back, but Henry says that hurt pride drives him, not ambition",
+                "Cleo dances alone and nobody may respond, though in theory, thinks Henry, all are free and equal",
+                "He doubts everything except the power of suggestion, above all that he married this day",
+                "As Cleo ends, Osmanli, the agitator in Henry's story, dies: he felt free because he was powerless"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Cleo is the star of the Houston Street Burlesk, which the Minsky Brothers run beside a Catholic church. Out of work, Henry often waited there to borrow a few pennies, because it was warm inside. He describes the smell, the ushers, the women and the audience with contempt; he often felt like shooting at the audience, he says, and wonders that nobody has shot the white-haired woman who plays the mother. The show, he says, reminds people of what they want to escape.",
+                "On the evening of the wedding he is there with Mona, Ned and Marcelle. The women have never seen a burlesque, and like the comedians. Cleo's body reminds Henry of a dressmaker's model of his childhood, and of a woman from Vienna, born without legs, whom he met in a side show; he imagined carrying her off to rape her. In the intermission he and Ned look from an iron stairway into the flats of the poor. Ned has an advertising idea, but nobody listens now that he is no art director. Marcelle drains him, he says, though he likes her. Henry answers that hurt pride drives him, and that, if he cannot have his old place back, he will make everybody around him miserable.",
+                "At 10:23 Cleo dances again. Henry pictures Africa as a place of hunger, and of a dance that belongs to the tribe. Cleo dances alone; to approach her would count as a crime as great as to rape the woman from the side show. In theory all are free and equal, yet she dances in a dark house beside a church. She seems to drain the audience. He doubts that he is in a theatre, and above all that he married this day, for the third time, as he puts it.",
+                "At the same hour, as he tells it, Osmanli stands on the steps of the Hotel Astor. He is paid to attack Communism and stir up riots. A self that he does not know urges him to end his life. He obeys, throws away his money, watch and ring, begins to run when a man and a policeman run, and is shot. In death he is back at the table where his wife told him that she had never loved him. He had felt free to act: he killed his dog, raped his maid, took a train and later committed a few murders. But the dog is alive and barks. He was never free, and cannot tell what was real. His flight from the loss of his wife has led him back to her image. He reaches his identity in death, and Cleo's dance ends."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; married this day; scolds Ned, watches Cleo and tells the story of Osmanli"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Henry's wife since this day; sees a burlesque for the first time; is deep in talk with Marcelle after the intermission"
+                },
+                {
+                  "name": "Ned",
+                  "text": "Ulric's brother; once an art director; talks with Henry on the iron stairway"
+                },
+                {
+                  "name": "Marcelle",
+                  "text": "Ned's girlfriend; sees a burlesque for the first time and likes the comedians"
+                },
+                {
+                  "name": "Cleo",
+                  "text": "The dancer; performs before the intermission and again at 10:23"
+                },
+                {
+                  "name": "The Minsky Brothers",
+                  "text": "Owners of the theatre, from Minsk; Henry calls them enterprising (spoken of only)"
+                },
+                {
+                  "name": "The white-haired woman",
+                  "text": "Works in the ladies' room; plays the mother in the sentimental numbers"
+                },
+                {
+                  "name": "The woman from Vienna",
+                  "text": "Born without legs; Henry talked with her in a side show, and imagined carrying her off to rape her (in memory)"
+                },
+                {
+                  "name": "Osmanli",
+                  "text": "A paid agitator, as Henry tells it; obeys a voice that urges him to die, and is shot"
+                },
+                {
+                  "name": "Osmanli's wife",
+                  "text": "In Henry's story, told him that she had never loved him, and left (in his memory)"
+                },
+                {
+                  "name": "Osmanli's maid",
+                  "text": "In Henry's story, raped by Osmanli after his wife left, as he remembers it"
+                },
+                {
+                  "name": "The running man",
+                  "text": "In Henry's story, runs past Osmanli with a policeman behind him"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "Identity House",
+                  "text": "Henry's name for the theatre: to see how you look, you look at your neighbour"
+                },
+                {
+                  "name": "The censor",
+                  "text": "The ghost at the edge of the mind that every good comedian kills, says Henry"
+                },
+                {
+                  "name": "The silent law",
+                  "text": "Common consent, which makes sex a furtive act, allowed only with the approval of the Church"
+                },
+                {
+                  "name": "Cut off",
+                  "text": "What Cleo is, to Henry: as shut out of human society as the woman from Vienna"
+                },
+                {
+                  "name": "The labyrinth",
+                  "text": "Where a man ends who gives up his vision; death is the only way out"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The evening of the wedding day, after 10:23, at the Houston Street Burlesk, as Cleo's second dance ends."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry; Mona, his wife since this day; Ned, Ulric's brother; Marcelle, Ned's girlfriend; Cleo, the dancer, on the stage."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Ned wants to be an art director again, and time alone. Henry tells him that he could lead a modest, happy life instead."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Cleo's dance ended at the moment when Osmanli, the agitator in Henry's story, died and saw that he had never been free."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Ned and Marcelle",
+                  "text": "She left him, yet is at the show with him. Will they stay together?"
+                },
+                {
+                  "name": "The marriage",
+                  "text": "Will it feel real to Henry, who can hardly believe in it?"
+                },
+                {
+                  "name": "The old life",
+                  "text": "Will Henry quit his job and write, as Mona wants?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch23",
