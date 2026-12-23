@@ -4203,7 +4203,298 @@
           "id": "ch15",
           "number": "15",
           "title": "Chapter 15",
-          "length": 9518
+          "length": 9518,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In one line",
+              "text": "Henry pities and shields Mona, but doubts her account of a rape, which she insists is true."
+            },
+            {
+              "type": "points",
+              "label": "In three points",
+              "items": [
+                {
+                  "title": "Mona and Rebecca",
+                  "text": "They pass for sisters, but Rebecca, Arthur's wife, stands firm, while company exposes Mona. Henry covers her gaps, feels pity for the first time and loves her more."
+                },
+                {
+                  "title": "The confessions",
+                  "text": "Mona tells of a cinema owner who sexually abused her at 15, and a rape at 17, after which Carruthers, an admirer, helped her. Henry doubts the rape; she insists."
+                },
+                {
+                  "title": "Money and health",
+                  "text": "Old men spend money on Mona for her company, she says; she hopes for the stage. Henry's tests are negative and he recovers. He promises Maude, his wife, a picnic."
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "The argument so far",
+              "start": "Can Henry leave his old life and become a writer?",
+              "groups": [
+                {
+                  "items": [
+                    "At Mona's bedside Henry examines his love",
+                    "O'Rourke links Harcourt to Mona's dance hall",
+                    "Henry dreams of Una and remembers Carlotta",
+                    "Henry and Mona move to Arthur Raymond's"
+                  ]
+                }
+              ],
+              "key": "Henry loves Mona more for the weakness that she hides"
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Arthur Raymond"
+                },
+                {
+                  "name": "Rebecca"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Maude"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "In [Arthur's apartment] Mona cannot win over Rebecca, his wife, who will not play her game. Arthur champions Mona and Henry champions Rebecca, while Kronski goads them all.",
+                  "with": [
+                    "Arthur Raymond",
+                    "Rebecca",
+                    "Mona",
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{One morning, soon after the move}, in [the shower], Henry finds signs of what he fears is a venereal disease. He suspects Mona, who laughs, grows angry and denies it.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{A week later}, in [bed], Mona says that a stranger beat and raped her at 17. She was terrified. Henry suspects that it was recent, or no rape. She insists that it is true.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The same night} Mona tells of a cinema owner who sexually abused her when she was 15. Talk of money at home, she says, had driven her to take a job with him.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On two visits} to [a young doctor], whom Kronski has chosen, Henry and Mona have blood tests. All are negative, but the doctor proposes an operation for Henry.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Between the two visits} Henry tells [Maude], his wife, all about it. She is sure that Mona is to blame.",
+                  "with": [
+                    "Henry",
+                    "Maude"
+                  ]
+                },
+                {
+                  "text": "{One night in the next week}, in [bed], Mona says that rich old men spend money on her, only for her company. Henry says that he is not angry, only sorry.",
+                  "key": true,
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{On the morning set for the hospital} the signs are gone. From [a phone booth] Henry cancels the operation and rings Maude, who asks for a picnic on Sunday. He agrees.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ],
+                  "off": [
+                    "Maude"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "In detail",
+              "steps": [
+                "Strong company exposes Mona's pretences; Henry covers for her, pities her and loves her more",
+                "Henry fears a disease and questions Mona; she denies it, but soon confesses night after night",
+                "She tells of sexual abuse at 15 and a rape at 17; Henry doubts the rape, she insists",
+                "She needs money, so she lets rich old men spend it on her, for her company, she says",
+                "The tests are negative and the signs go, so Henry cancels the operation and promises Maude a picnic"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "People take Mona and Rebecca, Arthur Raymond's wife, for sisters, but inwardly they have nothing in common. Rebecca, a rabbi's daughter from southern Russia, never denies that she is Jewish. Mona has long said that she comes from New Hampshire and went to college at Wellesley. The company exposes her, so Henry secretly helps her to fill the gaps. He pities her, and loves her more. Arthur thinks that Henry neglects Mona, and Henry that Arthur undervalues Rebecca. At night Arthur talks through their door.",
+                "Soon after the move Henry fears a venereal disease. Mona denies that she has one. A week later she begins to confess. She says that at 17 a stranger beat and raped her, that two other men in the car assaulted her too, and that she was terrified. It left her with an illness, she says, but Carruthers, her older admirer, took her to his doctor, who cured her. Henry suspects that it was recent, or no rape at all. She insists that it is true, and reproaches him: he asked for everything and now does not believe her.",
+                "She also tells how at 15, driven by talk of money at home, she took a job with a cinema owner, who sexually abused her. It was a crime against a child, though neither she nor Henry calls it one.",
+                "The blood tests are negative, but a young doctor proposes an operation. Maude blames Mona. One night Mona speaks of rich old men who spend money on her, only for her company, she says. She wants to go on the stage. Henry says that he is only sorry. On the morning set for the hospital he is well, cancels the operation, rings Maude and agrees to take her and the child to the country on Sunday."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "The narrator; shields Mona; doubts her account of the rape, though she insists; fears a disease and recovers"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with Henry; confesses at night; will not go back to the dance hall; wants to act"
+                },
+                {
+                  "name": "Rebecca",
+                  "text": "Arthur's wife; taken for Mona's sister; will not play Mona's game; Henry's champion, as he is hers"
+                },
+                {
+                  "name": "Arthur Raymond",
+                  "text": "Old friend; tries to convert Henry; champions Mona; talks through the door at night"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Doctor friend; referee and goad of the battle; chooses the doctor"
+                },
+                {
+                  "name": "Kronski's wife",
+                  "text": "Goes to bed early; reproaches him every night for neglecting her"
+                },
+                {
+                  "name": "Maude",
+                  "text": "Henry's wife; sure that Mona is to blame; sounds tender on the telephone and asks for a picnic"
+                },
+                {
+                  "name": "The young doctor",
+                  "text": "Not very sure of himself; finds nothing, but proposes an operation"
+                },
+                {
+                  "name": "Henry's daughter",
+                  "text": "Is to come on the picnic (spoken of only)"
+                },
+                {
+                  "name": "Carruthers",
+                  "text": "Married, older admirer of Mona; helped her at 17 and wanted to marry her, she says (spoken of only)"
+                },
+                {
+                  "name": "Carruthers's wife",
+                  "text": "An invalid, whom he would not leave, says Mona (spoken of only)"
+                },
+                {
+                  "name": "The driver",
+                  "text": "Beat and raped Mona at 17, she says; two other men in the car assaulted her too (spoken of only)"
+                },
+                {
+                  "name": "Florrie",
+                  "text": "Mona's friend; lent her clothes after the attack, she says (spoken of only)"
+                },
+                {
+                  "name": "The cinema owner",
+                  "text": "Sexually abused Mona when she was 15, by her account (spoken of only)"
+                },
+                {
+                  "name": "The laundry owner",
+                  "text": "Over 80; asks only to spend his money on Mona, she says (spoken of only)"
+                },
+                {
+                  "name": "The shoe manufacturer",
+                  "text": "Lives at the Ritz Carlton, where Mona sometimes eats with him (spoken of only)"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "rows": [
+                {
+                  "name": "Arthur's river",
+                  "text": "Henry's picture of Arthur's endless talk, from which he shelters as if behind Niagara Falls"
+                },
+                {
+                  "name": "The Palace of Time and the River",
+                  "text": "Henry's name for Arthur's apartment, after the title of a novel by Thomas Wolfe"
+                },
+                {
+                  "name": "Crumbs of truth",
+                  "text": "What women, Henry thinks, let out little by little, wrapped in lies, when the listener is not hurt"
+                },
+                {
+                  "name": "The four-cornered battle",
+                  "text": "The contest among Henry, Mona, Arthur and Rebecca, with Kronski as referee and goad"
+                }
+              ],
+              "only": "pdf"
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "The morning when Henry was due at the hospital. He is in a phone booth; he still lives in Arthur Raymond's apartment."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry, on the telephone to Maude, his wife. Mona, the woman he lives with, was with him when he woke."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Mona wants to go on the stage and never go back to the dance hall. Maude wants Henry to come on Sunday."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "Henry's signs of illness vanished, so he cancelled the operation. He rang Maude and agreed to a picnic with her and the child."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "Mona's stories",
+                  "text": "Will Henry come to believe what Mona tells him about her past?"
+                },
+                {
+                  "name": "The old men",
+                  "text": "Can Mona go on the stage and do without the old men's money?"
+                },
+                {
+                  "name": "Maude and Henry",
+                  "text": "What does Maude hope for from the picnic on Sunday?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch16",
