@@ -8919,7 +8919,624 @@
           "id": "ch13",
           "number": "13",
           "title": "Chapter 13",
-          "length": 9818
+          "length": 9818,
+          "screens": [
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "Henry hides at his parents' home to write. An article on words pays for a room with Mona, but they go hungry and he sells little. O'Mara's telegram draws them South.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "A great dictionary editor says that Henry has the makings of a writer, yet nothing appears under his name."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "Dr Vizetelly",
+                  "tag": "New"
+                },
+                {
+                  "name": "Gerald Miller",
+                  "tag": "New"
+                },
+                {
+                  "name": "Curley",
+                  "tag": "New"
+                },
+                {
+                  "name": "Henry's mother"
+                },
+                {
+                  "name": "Henry's father"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Mrs Henniker",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "{Every day} Henry writes at [his parents' home], and hides in the clothes closet when visitors come. By phone Mona, who lives with her family, cannot believe that he writes all day.",
+                  "with": [
+                    "Henry's mother",
+                    "Henry's father",
+                    "Henry"
+                  ],
+                  "off": [
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One morning} he tries his luck at [a magazine's office]. Gerald Miller, an editor, offers $250 for an article about words, and perhaps a job. At home Henry cannot write a word.",
+                  "with": [
+                    "Gerald Miller",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{The next morning}, at [the dictionary's office], Dr Vizetelly, its editor, tells him that he has all the makings of a writer. Henry weeps with joy: he has seen his true father.",
+                  "with": [
+                    "Dr Vizetelly",
+                    "Henry"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{Over a month later} he is paid, but the article is never printed and no job follows. The money gets the couple a room on [Hancock Street], where Mrs Henniker, the landlady, pries.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Mrs Henniker"
+                  ]
+                },
+                {
+                  "text": "{When they are desperate} they walk to [his parents' house] to eat. Henry says that he has sold stories. His mother wants him to take a job; his father asks for time.",
+                  "with": [
+                    "Henry's mother",
+                    "Henry's father",
+                    "Henry",
+                    "Mona"
+                  ]
+                },
+                {
+                  "text": "{One night}, in [their room], Curley, a young friend, tells of a killer called Butch, says that he would kill his own stepfather, and reports that Tony Maurer has killed himself.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Curley"
+                  ]
+                },
+                {
+                  "text": "{After O'Mara's telegram} about a job in North Carolina, Mona doubts him but borrows $50. They leave [Hancock Street] to hitch-hike, and Henry invents a book commission for Mrs Henniker.",
+                  "with": [
+                    "Henry",
+                    "Mona",
+                    "Mrs Henniker"
+                  ]
+                },
+                {
+                  "text": "{Late one afternoon} they sit on a rock above [Harper's Ferry]. Henry is moved by John Brown, who fought slavery there. Mona is disgusted with the journey; both feel desolate, for different reasons.",
+                  "with": [
+                    "Henry",
+                    "Mona"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Who they are",
+              "items": [
+                {
+                  "title": "Dr Vizetelly",
+                  "text": "Editor-in-chief of a famous dictionary. He gives Henry an hour of advice and his blessing, and Henry sees his true father in him.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Gerald Miller",
+                  "text": "An editor of a five-cent magazine, who shares Henry's surname. He calls Henry a born writer, and orders an article about words.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Mrs Henniker",
+                  "text": "The couple's landlady, curious widow of a rich saloon keeper. If they admitted their hunger, Henry would have to write the stories she wants.",
+                  "tag": "New"
+                },
+                {
+                  "title": "Curley",
+                  "text": "A young friend who sometimes helps with the rent. He met Butch, a wanted killer, and says that he would kill his own stepfather.",
+                  "tag": "New"
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "network",
+              "label": "Relations now",
+              "centre": [
+                "Henry"
+              ],
+              "nodes": [
+                {
+                  "name": "Henry's mother",
+                  "note": "Puts him up"
+                },
+                {
+                  "name": "Henry's father",
+                  "note": "Tailor"
+                },
+                {
+                  "name": "Mr Cohen",
+                  "tag": "New",
+                  "note": "Keeps a store"
+                },
+                {
+                  "name": "Dr Vizetelly",
+                  "tag": "New",
+                  "note": "Dictionary editor"
+                },
+                {
+                  "name": "O'Mara",
+                  "note": "North Carolina"
+                },
+                {
+                  "name": "Curley",
+                  "tag": "New",
+                  "note": "Young friend"
+                },
+                {
+                  "name": "Mrs Henniker",
+                  "tag": "New",
+                  "note": "Landlady"
+                },
+                {
+                  "name": "Mona",
+                  "note": "His wife"
+                }
+              ],
+              "links": [
+                {
+                  "from": "Henry's mother",
+                  "to": "Henry",
+                  "label": "Says find a job",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry's father",
+                  "to": "Henry",
+                  "label": "Trusts him",
+                  "arrow": true
+                },
+                {
+                  "from": "Mr Cohen",
+                  "to": "Henry",
+                  "label": "Talks of books",
+                  "arrow": true
+                },
+                {
+                  "from": "Henry",
+                  "to": "Dr Vizetelly",
+                  "label": "Sees a true father",
+                  "arrow": true
+                },
+                {
+                  "from": "O'Mara",
+                  "to": "Henry",
+                  "label": "Calls him South",
+                  "arrow": true
+                },
+                {
+                  "from": "Curley",
+                  "to": "Henry",
+                  "label": "Tells of Butch",
+                  "arrow": true
+                },
+                {
+                  "from": "Mrs Henniker",
+                  "to": "Henry",
+                  "label": "Pries",
+                  "arrow": true
+                },
+                {
+                  "from": "Mona",
+                  "to": "Henry",
+                  "label": "Doubts and helps",
+                  "arrow": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "An article about words",
+              "start": "Gerald Miller sees that Henry loves words, and offers $250",
+              "groups": [
+                {
+                  "items": [
+                    "His favourite subject leaves him tongue-tied",
+                    "So he asks Dr Vizetelly for help",
+                    "The article takes a month or more",
+                    "Far too long; he cuts out half"
+                  ]
+                }
+              ],
+              "key": "Paid, judged too good and never printed; no job follows"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Two parents, one writer",
+              "columns": [
+                "His mother",
+                "His father"
+              ],
+              "rows": [
+                [
+                  "Asks for shorter stories, to be paid sooner",
+                  "Curious, or at least pretends to be"
+                ],
+                [
+                  "Take a job, and write on the side",
+                  "Give him time"
+                ],
+                [
+                  "Asks how they will live meanwhile",
+                  "Hints that he would lend what he could"
+                ],
+                [
+                  "Says that he may never succeed",
+                  "Predicts a best-seller, though he knows the lies"
+                ]
+              ],
+              "key": "Henry longs to help his father, whose business is ruined"
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "What Henry says and hides",
+              "columns": [
+                "He says",
+                "The truth"
+              ],
+              "rows": [
+                [
+                  "To his mother: he is writing about numismatics",
+                  "He is finishing The Failure, a self-portrait"
+                ],
+                [
+                  "To his parents: he has just sold two stories",
+                  "It is a lie; he names magazines at random"
+                ],
+                [
+                  "To Mrs Henniker: they live on past sales",
+                  "They borrow the rent, and are always hungry"
+                ],
+                [
+                  "To Mrs Henniker: a book on the Cherokee Indians",
+                  "They are off to O'Mara on borrowed money"
+                ]
+              ],
+              "key": "Even a hack, he thinks, must keep up a front"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "Stories to order",
+              "start": "Mona wins an order for half a dozen magazine stories",
+              "groups": [
+                {
+                  "items": [
+                    "Henry writes two, with great effort",
+                    "He reworks the magazine's own old stories",
+                    "The magazine is delighted",
+                    "He tires of it; Mona says no"
+                  ]
+                }
+              ],
+              "key": "The editor courts Mona, and pays five times as much"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "One night, two stories",
+              "start": "Curley brings two stories in one night",
+              "groups": [
+                {
+                  "label": "Butch",
+                  "items": [
+                    "A killer hunted by the whole nation",
+                    "Plans each step, as an author would",
+                    "Yet he tells Curley about himself"
+                  ]
+                },
+                {
+                  "label": "Tony Maurer",
+                  "items": [
+                    "Has killed himself; nobody knows why",
+                    "A late-city man, at home everywhere",
+                    "Henry was too shy to befriend him"
+                  ]
+                }
+              ],
+              "key": "Henry dreams them into one man, and writes a tale"
+            },
+            {
+              "type": "chart",
+              "chart": "branches",
+              "label": "Criminal or hero?",
+              "start": "Curley says he'd kill his stepfather",
+              "options": [
+                {
+                  "title": "Curley",
+                  "text": "He would be doing the world a service"
+                },
+                {
+                  "title": "Mona",
+                  "text": "A hero is judged by how he behaves"
+                },
+                {
+                  "title": "Henry",
+                  "text": "A hero does not care about getting away",
+                  "key": true
+                }
+              ]
+            },
+            {
+              "type": "chart",
+              "chart": "compare",
+              "label": "Henry, Mona and the journey",
+              "columns": [
+                "Henry",
+                "Mona"
+              ],
+              "rows": [
+                [
+                  "Defends O'Mara, with a sinking feeling",
+                  "Thinks that O'Mara is only lonely"
+                ],
+                [
+                  "Suggests that she ask a perfume seller",
+                  "Refuses; next morning borrows $50 from her"
+                ],
+                [
+                  "Wants to hitch-hike, to save the money",
+                  "Agrees: they will see more of the country"
+                ],
+                [
+                  "Cannot tear himself away from Harper's Ferry",
+                  "Dislikes the towns, the people and the meals"
+                ]
+              ],
+              "key": "Both feel desolate there, for different reasons"
+            },
+            {
+              "type": "chart",
+              "chart": "flow",
+              "label": "John Brown in Henry's eyes",
+              "start": "He and his men, 22 in all, take Harper's Ferry against slavery",
+              "groups": [
+                {
+                  "items": [
+                    "He will not compromise",
+                    "Yet he shows the enemy consideration",
+                    "So he is taken, tried and executed"
+                  ]
+                }
+              ],
+              "key": "He would have freed even the slaves of the machine"
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "A blessing and a cheque",
+                  "text": "Stuck on an article about words, Henry visits Dr Vizetelly, a dictionary editor, who says he has the makings of a writer. The article is paid for, never printed."
+                },
+                {
+                  "title": "Hungry on Hancock Street",
+                  "text": "The money reunites the couple in a room. They hide their hunger, and Henry invents sales. His mother wants him to take a job; his father says give him time."
+                },
+                {
+                  "title": "Out of a dream",
+                  "text": "Curley, a young friend, tells of a killer and of Tony Maurer's suicide. Henry dreams them into one man and writes a tale. O'Mara then calls him South."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "label": "The logic",
+              "steps": [
+                "Without money, Henry and Mona live apart with their families; he writes all day, which she cannot believe",
+                "Dr Vizetelly gives him advice and faith; the article's $250 buys a room with Mona",
+                "Money melts; Mona wins magazine orders, Henry reworks old stories, and the editor courts Mona and pays more",
+                "Sick of hack work, he writes of a killer; dreaming of him and Tony Maurer brings new courage",
+                "O'Mara's wire cuts this short: on a borrowed $50 they head South, unsure that his job is real"
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "Short of money, Henry goes back to his parents, on the street of early sorrows, and Mona to her family. He writes all day at the front window, and ducks into the clothes closet when a visitor comes. Mona, full of doubts and jealousy, cannot believe that he is writing. He makes friends with Mr Cohen, a storekeeper who once wanted to write; his mother is shocked, because Cohen is a Jew.",
+                "One morning he takes his manuscripts to a magazine. Gerald Miller, an editor, offers $250 for an article about words, and hands him $20. Henry finds nothing to say, so he calls on Dr Vizetelly, the editor of a dictionary, whose advice and faith in him make him weep. The article takes a month or more. It is paid for, but never printed, and no job follows.",
+                "The couple take a room on Hancock Street. Mrs Henniker, the landlady, offers him cakes and tales from her life. They are always hungry, and never admit it to her. They borrow, or walk to his parents for a meal, where he claims to have sold stories. Back alimony piles up. Mona wins orders from Scurrilous Stories; Henry reworks its old stories, then gives up, and its editor pays Mona more. By her account he asks only for half an hour in a public place.",
+                "Curley tells them of Butch, a killer he met in Central Park, and argues with them about crime. He also says that Tony Maurer has killed himself. Sick of the magazine work, Henry writes a story about a killer. He dreams of the two men as one, and turns the dream into a tale, which gives him courage for bolder ones. O'Mara wires that a big job waits in North Carolina. On $50 from a perfume seller they hitch-hike to Harper's Ferry, where Henry honours John Brown; both feel desolate, for different reasons."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Writes at his parents' home, then on Hancock Street; sells one article; sets off for the South"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Lives with her family, then with Henry; wins the magazine orders and borrows the $50"
+                },
+                {
+                  "name": "Henry's mother",
+                  "text": "Hides him from visitors, asks for shorter stories, and wants him to take a job"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "A tailor with hardly any customers; stays cheerful, and says to give Henry time"
+                },
+                {
+                  "name": "Mr Cohen",
+                  "text": "New storekeeper round the corner; reads in five languages, and once wanted to be a writer"
+                },
+                {
+                  "name": "Tony Marella",
+                  "text": "Old schoolmate; is running for alderman in another district, says the local newspaper"
+                },
+                {
+                  "name": "The Grogan brothers",
+                  "text": "Told of: former neighbours, a colonel and a rear-admiral, of whom the street is proud"
+                },
+                {
+                  "name": "Gerald Miller",
+                  "text": "Magazine editor; orders the article about words, and gives Henry $20 from his pocket"
+                },
+                {
+                  "name": "Dr Vizetelly",
+                  "text": "Dictionary editor; gives Henry an hour, some pamphlets and his blessing"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Told of: the painter friend whose voice Henry recalls, reciting a passage about snow over Ireland"
+                },
+                {
+                  "name": "Mrs Henniker",
+                  "text": "Landlady; brings food, tells her past, and keeps asking if they are hungry"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Friend who sometimes comes to the rescue with the rent"
+                },
+                {
+                  "name": "Curley",
+                  "text": "Young friend; sometimes helps with the rent; tells of Butch and Tony Maurer"
+                },
+                {
+                  "name": "The magazine editor",
+                  "text": "Runs Scurrilous Stories; pays Mona five times as much once he courts her"
+                },
+                {
+                  "name": "Butch",
+                  "text": "Told of: a killer with a price on his head, who talks to Curley in Central Park"
+                },
+                {
+                  "name": "Curley's stepfather",
+                  "text": "Told of: Curley hates him, and says that he stole his mother's love"
+                },
+                {
+                  "name": "Tony Maurer",
+                  "text": "Told of: the cartoonist has killed himself; Henry wishes that he had known him better"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend, now in North Carolina; wires of a boom and a big job"
+                },
+                {
+                  "name": "The perfume girl",
+                  "text": "Works in a department store; lends Mona $50, and is hard to shake off"
+                },
+                {
+                  "name": "John Brown",
+                  "text": "Enemy of slavery, executed long ago; Henry reveres him at Harper's Ferry"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The Failure",
+                  "text": "The self-portrait in words that Henry is finishing; he does not tell his mother about it"
+                },
+                {
+                  "name": "The family skeleton",
+                  "text": "Henry's name for himself, hidden in the clothes closet from his parents' visitors"
+                },
+                {
+                  "name": "The true father",
+                  "text": "What Henry sees in Dr Vizetelly, the first learned man to win his trust and admiration"
+                },
+                {
+                  "name": "Criminal and hero",
+                  "text": "Henry's distinction: the hero of a book does not care if he gets away with his crime"
+                },
+                {
+                  "name": "The late-city man",
+                  "text": "Spengler's type, rootless and at home in any civilisation; Henry's example is Tony Maurer"
+                },
+                {
+                  "name": "Potential friends",
+                  "text": "People quite unlike himself, whom Henry wants as friends but never comes close to"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; late one afternoon, on a rock above Harper's Ferry, on the road to North Carolina."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry and Mona, his wife. O'Mara, the old friend who called them, waits in North Carolina."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry means to join O'Mara, though he doubts the job, and wants to write. Mona finds nothing to like on the journey."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "O'Mara wired of a big job, so they borrowed $50, left their room and hitch-hiked. John Brown's story moves Henry; both feel desolate."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "O'Mara's job",
+                  "text": "Is there real work for Henry in North Carolina?"
+                },
+                {
+                  "name": "The writing",
+                  "text": "Will a story of his ever appear under his own name?"
+                },
+                {
+                  "name": "The back alimony",
+                  "text": "Will the debt to Maude put Henry in jail?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch14",
