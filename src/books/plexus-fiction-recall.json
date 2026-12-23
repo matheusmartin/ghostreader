@@ -4400,7 +4400,328 @@
           "id": "ch14",
           "number": "14",
           "title": "Chapter 14",
-          "length": 5779
+          "length": 5779,
+          "screens": [
+            {
+              "type": "quiz",
+              "label": "Try to remember",
+              "questions": [
+                {
+                  "q": "Why do Henry and Mona stay in Asheville without a job, and who keeps them going?",
+                  "a": "The boom is over, but Henry is relieved: he wants to write, and O'Mara has a little money. Mr Rawlins, who believes his tall tales, feeds them on credit."
+                },
+                {
+                  "q": "How do Henry and Mona leave Asheville, and who helps them on the road?",
+                  "a": "In debt, they sneak away at dawn. Henry's father has no money. A couple take them in, a policeman finds them a hotel, and a lawyer gives them $20."
+                },
+                {
+                  "q": "From Chapter 12: What does Fletcher, the broke artist, tell Henry in Jacksonville?",
+                  "a": "That he is an artist and should go back to New York. On the train Henry is sure of it, but knows that he has yet to prove it."
+                }
+              ]
+            },
+            {
+              "type": "summary",
+              "label": "In short",
+              "text": "The job that called them South does not exist, and in Asheville Henry can hardly write. Poor and in debt, he and Mona sneak away, and strangers help them back to New York.",
+              "takeaway": {
+                "label": "Why it matters",
+                "text": "Kronski, an old friend, tells Henry to stop writing for magazines and write a book."
+              }
+            },
+            {
+              "type": "scenes",
+              "label": "Who is where",
+              "people": [
+                {
+                  "name": "O'Mara"
+                },
+                {
+                  "name": "Henry's father"
+                },
+                {
+                  "name": "Mona"
+                },
+                {
+                  "name": "Henry"
+                },
+                {
+                  "name": "Kronski"
+                },
+                {
+                  "name": "Mr Rawlins",
+                  "tag": "New"
+                },
+                {
+                  "name": "Matthews",
+                  "tag": "New"
+                },
+                {
+                  "name": "The kind couple",
+                  "tag": "New"
+                }
+              ],
+              "focus": [
+                "Henry",
+                "Mona"
+              ],
+              "scenes": [
+                {
+                  "text": "In [Asheville] O'Mara has no job, only a cabin. {At night} Mona says the guide, a silent lad, is feeling her leg. Henry doubts her, but stays alert. At daybreak, hot and scratching, they leave.",
+                  "with": [
+                    "O'Mara",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{For weeks} they live on credit in [Asheville]. Mr Rawlins, a restaurant owner, feeds them, sure that Henry is a man of letters. Matthews, a lumber man, takes them for drives. Henry hardly writes.",
+                  "with": [
+                    "Mr Rawlins",
+                    "Matthews",
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{One day} they seek out Henry's old schoolfriend at a college in [South Carolina], but he left the day before. The veteran who drives them back wants to be paid, then weeps.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Two days later} Kronski and his wife reach [Asheville] with $50. He tells Henry to write a book and go to France. Mona wants to leave with them; Henry insists on staying.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Kronski"
+                  ]
+                },
+                {
+                  "text": "{At dawn, weeks later}, discouraged and in debt, they sneak away. In [Durham] a telegram from Henry's father says that he has no money to send. Henry could weep for him.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ],
+                  "off": [
+                    "Henry's father"
+                  ],
+                  "key": true
+                },
+                {
+                  "text": "{That evening} a couple in a car pick them up. Told the whole truth, they take them home to [a little town], and give them food, their own bed and a few dollars.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "The kind couple"
+                  ]
+                },
+                {
+                  "text": "{The next night}, in [Richmond], they eat but cannot pay. A policeman finds them a hotel. Sure that Ulric, a painter friend, will not answer Henry's wire, they leave by the window at dawn.",
+                  "with": [
+                    "Mona",
+                    "Henry"
+                  ]
+                },
+                {
+                  "text": "{Around midnight}, with $20 from a lawyer who drove them to Washington, they are back in [New York]. Henry feels trapped again. Kronski lets them stay one night only.",
+                  "with": [
+                    "Mona",
+                    "Henry",
+                    "Kronski"
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Key points",
+              "items": [
+                {
+                  "title": "No job, few words",
+                  "text": "There is no job. Relieved, Henry stays to write, but in the heat, amid an apathy that he says feeds his own, he finishes two stories. They live on credit."
+                },
+                {
+                  "title": "Kronski speaks up",
+                  "text": "Their old friend brings $50. He tells Henry to quit magazine work, write a book and go to France. Mona agrees on France and wants to leave; Henry will not."
+                },
+                {
+                  "title": "Home on kindness",
+                  "text": "In debt, they sneak away. Henry's father has no money, but a couple, a policeman and a lawyer help. In New York Henry feels trapped; Kronski gives them one night."
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "label": "What happens in full",
+              "only": "pdf",
+              "paragraphs": [
+                "In Asheville O'Mara has no job for them: the land boom is over. Henry is relieved. O'Mara has put a little money aside, enough for a few weeks, so Henry stays to write. O'Mara offers a cabin in the hills. It is filthy and full of vermin. In the night Mona wakes Henry twice; she is sure, she says, that their guide, a silent lad, is feeling her leg. Henry says that she imagines it, but stays alert. At daybreak, hot and scratching, they decide to leave.",
+                "Mr Rawlins, a restaurant owner, takes Henry for a man of letters, lends him a typewriter and feeds them. Matthews, a lumber man, drives them about and always pays. Yet the writing will not come. On a trip to South Carolina they look for Henry's old schoolfriend, a pianist, who has just left. The veteran who drives them back shouts for payment, then weeps.",
+                "Kronski and his wife arrive with $50. He says that Henry belongs in France, not in the South, and should write a book. Mona wants to go back with them; Henry refuses. He finishes one more story, then has no ideas. Weeks later, discouraged and still in debt, they sneak away at dawn.",
+                "Henry's father wires that he has not a cent. A couple who live by wrecked cars give them a meal, their own bed and some money, which soon vanishes, purse and all. In Richmond they eat, then say that they cannot pay. A policeman puts them up in a hotel, and they leave by the window. A lawyer drives them to Washington and gives them $20. In New York the subway tells Henry that he is trapped again. Kronski lets them stay for one night."
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Everyone in this chapter",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "Henry",
+                  "text": "Tries to write in Asheville, finishes two stories, and goes home in debt"
+                },
+                {
+                  "name": "Mona",
+                  "text": "Dislikes the South from the start; wants to go back with Kronski"
+                },
+                {
+                  "name": "O'Mara",
+                  "text": "Old friend with a little money saved and no job to offer; later in low spirits"
+                },
+                {
+                  "name": "The guide",
+                  "text": "Silent lad who takes them up to the cabin by mule and lies on its floor; Mona says that he feels her leg"
+                },
+                {
+                  "name": "The mountain family",
+                  "text": "A patriarch and over a dozen children; sell them a big breakfast among flies"
+                },
+                {
+                  "name": "Mr Rawlins",
+                  "text": "Restaurant owner, once an English teacher; admires Henry and is eager to read him"
+                },
+                {
+                  "name": "The landlord and his wife",
+                  "text": "Let them a cheap room, and never mention the money they owe"
+                },
+                {
+                  "name": "Matthews",
+                  "text": "Lumber man from West Virginia; drives them about, and talks for hours on the porch"
+                },
+                {
+                  "name": "The old schoolfriend",
+                  "text": "Pianist; teaches music at a small college, and left the day before they came"
+                },
+                {
+                  "name": "The German teacher",
+                  "text": "Remembered: teased the schoolfriend, but was taken by him"
+                },
+                {
+                  "name": "The dean",
+                  "text": "Old lady at the college who gives them tea and scones with bad grace"
+                },
+                {
+                  "name": "The veteran",
+                  "text": "Driver hurt in the war, whose wife left him for his best friend"
+                },
+                {
+                  "name": "Kronski",
+                  "text": "Old friend; brings $50 and advice, and later gives them a bed for one night"
+                },
+                {
+                  "name": "Kronski's wife",
+                  "text": "Comes with him to Asheville"
+                },
+                {
+                  "name": "Henry's father",
+                  "text": "Wires that he has not a cent in the bank"
+                },
+                {
+                  "name": "The kind couple",
+                  "text": "He is from Alabama, she from Arkansas; they give up their own bed"
+                },
+                {
+                  "name": "The restaurant owner",
+                  "text": "Greek in Richmond who calls the police when they cannot pay"
+                },
+                {
+                  "name": "The policeman",
+                  "text": "Answers for them to the owner, sends a wire to New York, and finds them a hotel"
+                },
+                {
+                  "name": "Ulric",
+                  "text": "Painter friend whom Henry wires for money; they do not wait for an answer"
+                },
+                {
+                  "name": "The lawyer",
+                  "text": "Drives them to Washington; once tried to be a writer himself"
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Terms",
+              "only": "pdf",
+              "rows": [
+                {
+                  "name": "The Seven Great Joys",
+                  "text": "A song about Mary's joys that Henry sings through the chapter; its refrain calls people out of the wilderness"
+                },
+                {
+                  "name": "A lost Paradise",
+                  "text": "Asheville to Henry: Cherokee land, still a Paradise for anyone with a clear conscience"
+                },
+                {
+                  "name": "The vacuum",
+                  "text": "The South as Henry feels it: heat, apathy and never a word about art"
+                },
+                {
+                  "name": "Two kinds of heat",
+                  "text": "One warms and gives life; the other saps strength, courage and even the wish to live"
+                },
+                {
+                  "name": "A man of letters",
+                  "text": "What Mr Rawlins takes Henry for, thanks to Henry's tall tales of his books"
+                },
+                {
+                  "name": "The treadmill",
+                  "text": "Henry's word for New York on his return: pale, worn people, and the two of them trapped again"
+                }
+              ]
+            },
+            {
+              "type": "points",
+              "label": "Where it stands",
+              "items": [
+                {
+                  "title": "When and where",
+                  "text": "No date given; a few months after they went South, past midnight, at Kronski's place in the Bronx, New York."
+                },
+                {
+                  "title": "Who is there",
+                  "text": "Henry and Mona, his wife, on cots. Kronski, their old friend, has let them in for one night only."
+                },
+                {
+                  "title": "What they want",
+                  "text": "Henry wants to write, but may look for a job in earnest. Mona wanted to leave the South, and thinks well of going abroad."
+                },
+                {
+                  "title": "What just happened",
+                  "text": "In debt and discouraged, they sneaked away from Asheville. Strangers helped them home, where Henry feels trapped again."
+                }
+              ]
+            },
+            {
+              "type": "list",
+              "label": "Still open",
+              "rows": [
+                {
+                  "name": "The book",
+                  "text": "Will Henry write a book, as Kronski urges?"
+                },
+                {
+                  "name": "A home",
+                  "text": "Where will Henry and Mona live after this one night?"
+                },
+                {
+                  "name": "The right place",
+                  "text": "Henry is drawn to Waynesville and Spain; Kronski says France. Where does he belong?"
+                }
+              ]
+            }
+          ]
         },
         {
           "id": "ch15",
