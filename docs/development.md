@@ -120,7 +120,7 @@ src/
     reader.js          read mode: the stage, the slide between screens, moves
     hud.js             the "where am I" indicator
     menu.js            the one menu for the whole app
-    book-menu.js       the reader's part of the menu: library, contents, PDF, share
+    book-menu.js       the reader's part of the menu: library, contents, PDF
     theme-screen.js    the theme screen
     check.js           the screen check (#/check/<book>)
   screens/render.js    one renderer per screen type; fit to screen
@@ -133,7 +133,7 @@ src/
     svg.js             shared SVG helpers
     bookmap.js         the book map on the cover
   print/print.js       the PDF: the book on A4 pages
-  lib/                 DOM helpers, SVG sanitiser, PDF link and its colours, share, full screen and wake lock,
+  lib/                 DOM helpers, SVG sanitiser, PDF link and its colours, full screen and wake lock,
                        settings storage, theme choice (scheme.js)
   styles/              tokens.css and themes.css (docs/design.md), and one file per area of the app
 scripts/

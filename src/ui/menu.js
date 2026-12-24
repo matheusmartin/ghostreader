@@ -25,7 +25,6 @@ import { themeScreen, themeInUse } from './theme-screen.js';
  * @property {() => MenuPart[]} [actions]
  *   Each part is built when the menu opens, so it shows the state at that time.
  * @property {() => MenuPart[]} [sections]
- * @property {() => void} [closed] The menu closed.
  */
 
 const DEFAULT_PAGE = {
@@ -142,7 +141,6 @@ export function closeMenu() {
   el.classList.remove('open');
   el.hidden = true;
   document.documentElement.classList.remove('menu-open');
-  page.closed?.();
 }
 
 function toggleMenu() {
