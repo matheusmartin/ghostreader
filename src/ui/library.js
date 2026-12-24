@@ -6,7 +6,7 @@ import { loadAllBooks } from '../data/books.js';
 import { guideLabel } from '../screens/render.js';
 import { pdfLink } from '../lib/pdf.js';
 import { onUpdateReady } from '../pwa.js';
-import { HOLD_HELP, openMenu, useMenu } from './menu.js';
+import { openMenu, useMenu } from './menu.js';
 
 /**
  * @typedef {object} LibraryOptions
@@ -20,33 +20,23 @@ import { HOLD_HELP, openMenu, useMenu } from './menu.js';
  */
 export function renderLibrary(root, opts) {
   const grid = h('div', { class: 'lib-grid', 'aria-busy': 'true' });
-  // The one pointer to the menu. When a new version waits, it says so: the update is in the menu.
-  const hint = h('button', { type: 'button', class: 'lib-hint', onclick: () => openMenu() });
-  const syncHint = () => {
-    hint.replaceChildren(
-      onUpdateReady.ready
-        ? h('span', null, h('b', null, 'Update ready.'), ' Hold anywhere for the menu.')
-        : h('span', null, h('b', null, 'Hold'), ' anywhere for the menu: theme, full screen and more.'),
-    );
-  };
+  // Only when a new version waits: opens the menu, which has the update.
+  const update = h('button', { type: 'button', class: 'lib-update', onclick: () => openMenu() }, 'Update ready');
+  const syncUpdate = () => { update.hidden = !onUpdateReady.ready; };
   const el = h('div', { class: 'library' },
     h('header', { class: 'lib-head' },
       h('h1', null, 'Ghostreader'),
-      hint,
+      update,
     ),
     grid,
   );
   root.append(el);
-  syncHint();
-  const offUpdate = onUpdateReady.subscribe(syncHint);
+  syncUpdate();
+  const offUpdate = onUpdateReady.subscribe(syncUpdate);
 
   const offMenu = useMenu({
     label: 'Library',
     title: 'Ghostreader',
-    help: [
-      ['Tap a book', 'Read it'],
-      HOLD_HELP,
-    ],
   });
 
   let alive = true;

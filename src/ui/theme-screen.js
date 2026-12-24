@@ -48,7 +48,6 @@ const text = () => s('tp', ...head(),
 
 const cover = () => s('tp tp-middle',
   s('tp-cover', s('tp-label', 'Ideas'), s('tp-book', 'Nexus'), 'A Brief History of Information Networks from the Stone Age to AI', h('b', null, 'Yuval Noah Harari')),
-  s('tp-sub tp-hint', 'Swipe up to begin'),
 );
 
 /* ---- the screen ---------------------------------------------------------------------------------- */

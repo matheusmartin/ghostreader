@@ -93,8 +93,7 @@ flowchart LR
 - **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
   file, and `lib/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
   browser), the reader gets the file in Paper's colours.
-- **No personal data.** `lib/storage.js` keeps two settings: the theme and whether the gesture
-  hint was shown. Do not add a reading place, highlights or notes.
+- **No personal data.** `lib/storage.js` keeps one setting: the theme. Do not add a reading place, highlights or notes.
 
 In development, "Download PDF" opens the print view (`#/print/<id>`), because the PDF file does not exist
 yet. The print view shows the theme in use.

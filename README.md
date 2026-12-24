@@ -26,8 +26,8 @@ read, swipe through it, and continue the book.
 - **It follows the book.** A guide has the book's own parts and chapters, in the book's order.
 - **It has no spoilers.** No screen tells you what happens after its chapter.
 - **It has only the book's content.** A guide has no opinions, no quotations and nothing from other sources.
-- **It keeps no personal data.** The app does not record what you read. It stores two settings on your
-  device: the theme, and whether you saw the gesture hint.
+- **It keeps no personal data.** The app does not record what you read. It stores one setting on your
+  device: the theme.
 
 Each book has one of four types. The type is what you come back to the book for:
 

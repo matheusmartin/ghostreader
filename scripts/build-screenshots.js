@@ -214,10 +214,9 @@ async function finger(page) {
 
 const framed = (png, width) => sharp(png).removeAlpha().extend({ top: width, bottom: width, left: width, right: width, background: BORDER });
 
-/** Opens an address in a new phone-sized window, with the gesture hint already seen. */
+/** Opens an address in a new phone-sized window. */
 async function open(browser, base, hash, scale) {
   const context = await browser.newContext({ viewport: SIZE, deviceScaleFactor: scale, hasTouch: true, isMobile: true, colorScheme: 'light' });
-  await context.addInitScript(() => localStorage.setItem('ghostreader:hint-seen', '1'));
   const page = await context.newPage();
   await page.goto(`${base}${hash}`);
   await page.waitForSelector(hash === '#/' ? '.bc-open' : '.reader');

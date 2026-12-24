@@ -6,7 +6,7 @@ import { h } from '../lib/dom.js';
 import { guideLabel } from '../screens/render.js';
 import { pdfLink } from '../lib/pdf.js';
 import { shareLink } from '../lib/share.js';
-import { closeMenu, HOLD_HELP } from './menu.js';
+import { closeMenu } from './menu.js';
 
 /**
  * @import { Plan, PlanScreen } from '../model/plan.js'
@@ -101,11 +101,6 @@ export function bookMenu(plan, actions) {
       shareButton(),
     ],
     sections: () => [toc()],
-    help: [
-      ['Swipe up · down', 'Next · previous screen'],
-      ['Swipe left · right', 'Next · previous chapter'],
-      HOLD_HELP,
-    ],
     closed: () => clearTimeout(shareTimer),
   };
 }

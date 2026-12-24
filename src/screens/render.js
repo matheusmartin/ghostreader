@@ -81,7 +81,6 @@ function cover(body, ctx) {
       b.edition ? h('p', { class: 'cover-edition' }, b.edition) : null,
     ),
     bookMap(ctx.plan, { onPick: (ch) => ctx.jump(ch.first) }),
-    h('p', { class: 'hint' }, 'Swipe up to begin'),
   );
 }
 
@@ -239,7 +238,6 @@ export function renderBlock(body, s, opts = {}) {
             return h('li', null, button, answer);
           }),
         ),
-        h('p', { class: 'hint' }, 'Tap a question to see the answer'),
       );
       break;
 

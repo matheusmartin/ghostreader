@@ -2,8 +2,6 @@
 
 .screen-body > .label { margin-bottom: -.3em; }
 
-.hint { text-align: center; color: var(--muted); font-size: .85em; }
-
 /* ---- cover ------------------------------------------------------------------------------------ */
 
 .jacket {
