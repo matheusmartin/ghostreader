@@ -107,7 +107,8 @@ with its number only (titles can spoil). Use this for guides that stop before th
 
 - `label` and `title` are optional. Together they make the kicker: "Part I · Human Networks".
   Use the book's own labels and titles. Front and back matter outside the book's parts (a
-  prologue, an epilogue) go in a part without `label` and `title`; its kicker is the book's title.
+  prologue, an epilogue) go in a part without `label` and `title`, and so do all the chapters of a book that has no parts.
+  The book map and the contents show no name for such a part. The chapter screens show the book's title as its kicker.
 - There is no colour field. The whole book uses one colour scheme; chapters are told apart only by
   the breaks in the progress strip ([design.md](design.md)).
 
@@ -124,7 +125,8 @@ with its number only (titles can spoil). Use this for guides that stop before th
   which marked the guide-made overview pages of earlier versions.
 - `title`: the real title. An untitled chapter is "Chapter 7". Never invent a title.
 - `length`: the real length (words or pages). The book map sizes chips by length only when every
-  chapter has one; never estimate.
+  chapter has one; never estimate. All chips have one scale. The longest part fills one row, or more rows if
+  its chapters are too short to compare in one. A very short chapter gets a minimum width.
 - `sections` is a list of `{ "title", "screens" }`: the five sections ([Book types](#book-types)). A chapter not written yet has
   `"screens": []` or no screens.
 - Every written chapter ends with the resume screens: a

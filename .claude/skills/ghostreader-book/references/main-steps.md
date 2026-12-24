@@ -127,7 +127,7 @@ python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
   the book in one page, where you stopped).
 - **Part labels from the book.** Use the book's own part labels and titles ("Part I", "Human
   Networks"). A prologue or epilogue outside the book's parts goes in a part with no `label` and
-  no `title` (the app shows the book's title as its kicker). Never invent a label such as
+  no `title` (the book map and the contents show no name for it). Never invent a label such as
   "Overview", "Opening" or "Closing". There is no colour field: the whole book uses one colour
   scheme.
 - **The book file's frame**: write the book file now, with every part and chapter and no screens;

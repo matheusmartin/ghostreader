@@ -108,7 +108,7 @@ function cover(book, plan) {
       h('h2', { class: 'label' }, 'Contents'),
       plan.parts.map((part) =>
         h('div', { class: 'pc-part' },
-          h('h3', { class: 'pc-kicker' }, part.kicker),
+          part.label || part.title ? h('h3', { class: 'pc-kicker' }, part.kicker) : null,
           h('ol', null,
             contentsRows(part).map(({ number, title, later }) =>
               h('li', { class: later ? 'later' : '' },
