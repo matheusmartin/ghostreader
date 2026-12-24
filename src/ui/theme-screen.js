@@ -1,4 +1,4 @@
-// The theme screen, opened from the menu's Theme row and drawn over the menu:
+// The theme screen, opened from the menu's Theme button and drawn over the menu:
 //
 //   strip    one gradient of the themes' base colours. It and the list move together.
 //   list     every theme as a small page of a book, in the theme's own colours, in rainbow order
@@ -14,9 +14,6 @@ const PAGE_WIDTH = 390;
 const PAGE_HEIGHT = 640;
 
 const NAMES = new Map(SCHEMES.map((s) => [s.id, s.name]));
-
-/** The name of the theme in use, for the menu's row. @returns {string} */
-export const themeInUse = () => NAMES.get(schemeInUse());
 
 /* ---- the sample pages ---------------------------------------------------------------------------- */
 

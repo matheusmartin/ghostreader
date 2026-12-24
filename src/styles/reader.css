@@ -141,9 +141,10 @@ html.menu-open, html.menu-open body { overflow: hidden; }
   max-height: 88%;
   max-width: 40rem;
   margin: 0 auto;
+  isolation: isolate; /* .menu-top stays under the theme screen */
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 18px calc(var(--safe-r) + 20px) calc(var(--safe-b) + 20px) calc(var(--safe-l) + 20px);
+  padding: 0 calc(var(--safe-r) + 20px) calc(var(--safe-b) + 20px) calc(var(--safe-l) + 20px);
   border-radius: 20px 20px 0 0;
   background: var(--paper);
   box-shadow: 0 -8px 30px rgb(0 0 0 / .18);
@@ -155,11 +156,37 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 .menu.open .menu-backdrop { opacity: 1; }
 .menu.open .menu-sheet { transform: none; }
 
+/* The title and the buttons stay in view: the menu opens at the current chapter, far down the contents. */
+.menu-top { position: sticky; top: 0; z-index: 1; padding: 18px 0 12px; background: var(--paper); }
 .menu-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
 .menu-head .label { font-size: .68rem; }
 .menu-title { font-size: 1.5rem; line-height: 1.1; margin-top: 4px; }
 .menu-author { color: var(--muted); font-size: .9rem; }
-.menu-actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 6px; }
+/* A small sign with a 44 px touch area, in the corner of the sheet. */
+.menu-close { flex: none; display: grid; place-items: center; width: 44px; height: 44px; margin: -8px -11px 0 0; color: var(--muted); }
+.menu-actions { display: flex; gap: 8px; margin-top: 16px; }
+.menu-tile {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 72px;
+  padding: 10px 6px;
+  border: 1px solid var(--line);
+  border-radius: var(--r);
+  background: var(--card);
+  color: var(--ink);
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  text-decoration: none;
+}
+.menu-tile .icon { flex: none; color: var(--acc-text); }
+.menu-tile:active { transform: scale(.97); }
 
 /* Long press, on every screen: a ring fills under the finger, then the menu opens (ui/menu.js, input/gestures.js). */
 .hold-ring {
@@ -183,22 +210,6 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .hold-ring.on .fill { animation: none; stroke-dashoffset: 0; }
 }
-
-.theme-row {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  min-height: 60px;
-  margin-top: 14px;
-  padding: 8px 14px;
-  border: 1px solid var(--line);
-  border-radius: var(--r);
-  background: var(--card);
-}
-.theme-row b { flex: none; }
-.theme-now { flex: 1; min-width: 0; text-align: right; font-size: .9rem; color: var(--muted); }
-.theme-row svg { flex: none; }
 
 .toc-part { margin-top: 18px; }
 .toc-part h3 { font-size: .66rem; margin-bottom: 4px; }

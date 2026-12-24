@@ -30,7 +30,7 @@ Rules:
 
 ## Themes
 
-156 themes, in `src/styles/themes.css`. The menu's Theme row opens the theme screen
+156 themes, in `src/styles/themes.css`. The menu's Theme button opens the theme screen
 (`src/ui/theme-screen.js`): every theme as a small page of a book, in rainbow order. The order goes by
 one base colour for each theme: its page colour if the page is colourful, else its accent; themes
 without a colour come last. So a touch of green gives green pages and dark pages with a green accent.

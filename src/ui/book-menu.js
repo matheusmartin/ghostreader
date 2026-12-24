@@ -4,7 +4,8 @@
 import { h } from '../lib/dom.js';
 import { guideLabel } from '../screens/render.js';
 import { pdfLink } from '../lib/pdf.js';
-import { closeMenu } from './menu.js';
+import { icon } from './icons.js';
+import { closeMenu, menuTile } from './menu.js';
 
 /**
  * @import { Plan, PlanScreen } from '../model/plan.js'
@@ -29,6 +30,12 @@ export function bookMenu(plan, actions) {
   const pick = (index) => {
     closeMenu();
     actions.jump(index);
+  };
+
+  const pdfTile = () => {
+    const link = pdfLink(b, 'Download PDF', 'menu-tile');
+    link.prepend(icon('download'));
+    return link;
   };
 
   const toc = () => {
@@ -73,8 +80,8 @@ export function bookMenu(plan, actions) {
     title: b.title,
     sub: b.author,
     actions: () => [
-      h('button', { type: 'button', class: 'btn primary', onclick: () => { closeMenu(); actions.library(); } }, 'Library'),
-      pdfLink(b, 'Download PDF'),
+      menuTile('library', 'Library', () => { closeMenu(); actions.library(); }),
+      pdfTile(),
     ],
     sections: () => [toc()],
   };

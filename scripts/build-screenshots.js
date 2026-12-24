@@ -98,7 +98,7 @@ const GIFS = {
   theme: [() => chart('ch5', 'flow'), async (f) => {
     await f.wait(1000);
     await f.hold(1000);
-    await f.tap('.theme-row', 1100);
+    await f.tap('.menu-theme', 1100);
     const target = '.ts-card:has(.ts-name:text-is("Nord"))';
     await f.scroll('.ts-list', target, 10, 90);
     await f.tap(target, 1300);

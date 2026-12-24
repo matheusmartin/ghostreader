@@ -121,6 +121,7 @@ src/
     hud.js             the "where am I" indicator
     menu.js            the one menu for the whole app
     book-menu.js       the reader's part of the menu: library, contents, PDF
+    icons.js           the menu's icons
     theme-screen.js    the theme screen
     check.js           the screen check (#/check/<book>)
   screens/render.js    one renderer per screen type; fit to screen
