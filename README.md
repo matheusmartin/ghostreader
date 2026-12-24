@@ -1,3 +1,5 @@
+<img src="docs/images/logo.png" alt="Ghostreader logo" width="424">
+
 # Ghostreader
 
 You stop reading a book for some weeks. When you open it again, you do not remember who did what, or

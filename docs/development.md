@@ -46,7 +46,7 @@ npx playwright install chromium
 | `npm run build` | `npm run check`, then the production build in `dist/`, and one PDF per book in `dist/pdf/` |
 | `npm run build:pdf` | Only the PDFs (after a build). For one book: `npm run build:pdf -- <id>` |
 | `npm run preview` | Serve the production build, service worker included |
-| `npm run build:icons` | Draw the app icon and write every icon file in `public/icons/` |
+| `npm run build:icons` | Draw the app icon and write every icon file in `public/icons/`, and the README's logo, `docs/images/logo.png` |
 | `npm run build:screenshots` | Make the README's pictures in `docs/images/`. For some of them: `npm run build:screenshots -- menu theme` |
 
 To build without PDFs:
@@ -140,7 +140,7 @@ src/
 scripts/
   build-pdfs.js        dist/ → dist/pdf/<book>.pdf with Chromium
   check-screens.js     every screen of every book at three sizes
-  build-icons.js       one drawing → public/icons/ (SVG and PNG)
+  build-icons.js       one drawing → public/icons/ (SVG and PNG), and the logo → docs/images/logo.png
   build-screenshots.js the README's pictures → docs/images/ (PNG)
 tests/                 unit tests (Vitest)
 .claude/skills/ghostreader-book/   the skill that writes the books
@@ -184,7 +184,8 @@ for t in fiction true-story ideas how-to; do for r in main chapter check; do pyt
 
 ### Update the README's pictures
 
-The pictures are in `docs/images/`. `scripts/build-screenshots.js` makes them from the app. Make new ones when
+The pictures are in `docs/images/`. `npm run build:icons` makes the logo, and `scripts/build-screenshots.js`
+makes the others from the app. Make new ones when
 a screen in them changes. For example, after a change to the menu:
 
 ```bash
