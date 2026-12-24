@@ -2,9 +2,9 @@
 // Makes the README's pictures in docs/images/ from the app itself, on a Vite dev server.
 //
 //   npm run build:screenshots                  every picture
-//   npm run build:screenshots -- menu theme    only these (the names in STILLS and GIFS, or pdf)
+//   npm run build:screenshots -- menu theme    only these (the names in STILLS and MOVING, or pdf)
 //
-// To add a picture: add an entry to STILLS (one screen) or GIFS (a series of actions), run the
+// To add a picture: add an entry to STILLS (one screen) or MOVING (a series of actions), run the
 // script with its name, and show the file in README.md. `pdf` needs a build (npm run build) and
 // poppler-utils (pdftoppm).
 //
@@ -67,7 +67,7 @@ const STILLS = {
 };
 
 /** Moving pictures: name → first address and the actions. `f` is the finger (see finger()). */
-const GIFS = {
+const MOVING = {
   open: [() => '#/', async (f) => {
     await f.wait(1300);
     await f.tap('.book-card:has-text("Harari") .bc-open', 1600);
@@ -223,16 +223,18 @@ async function still(browser, base, name) {
   await page.context().close();
 }
 
-async function gif(browser, base, name) {
-  const [start, act] = GIFS[name];
-  const page = await open(browser, base, start(), 1);
+/** Animated WebP, not GIF: GitHub puts a GIF in its own player, which does not shrink to the width of
+ * a phone. The size is the same as a still's. */
+async function moving(browser, base, name) {
+  const [start, act] = MOVING[name];
+  const page = await open(browser, base, start(), 2);
   const f = await finger(page);
   await act(f);
   await page.context().close();
-  const pages = await Promise.all(f.frames.map(({ png }) => framed(png, 1).png().toBuffer()));
+  const pages = await Promise.all(f.frames.map(({ png }) => framed(png, 2).png().toBuffer()));
   await sharp(pages, { join: { animated: true } })
-    .gif({ delay: f.frames.map(({ ms }) => ms), loop: 0, colours: name === 'theme' ? 256 : 128, dither: 0 })
-    .toFile(join(out, `${name}.gif`));
+    .webp({ delay: f.frames.map(({ ms }) => ms), loop: 0, quality: 80, effort: 4 })
+    .toFile(join(out, `${name}.webp`));
 }
 
 /** Two pages of the built PDF, one above the other, each in another theme: the cover and the start of
@@ -266,7 +268,7 @@ async function pdf(browser, app) {
   }
 }
 
-const all = [...Object.keys(STILLS), ...Object.keys(GIFS), 'pdf'];
+const all = [...Object.keys(STILLS), ...Object.keys(MOVING), 'pdf'];
 const asked = process.argv.slice(2);
 const unknown = asked.filter((n) => !all.includes(n));
 if (unknown.length) {
@@ -286,7 +288,7 @@ const worker = async () => {
     try {
       if (name === 'pdf') await pdf(browser, app);
       else if (STILLS[name]) await still(browser, app, name);
-      else await gif(browser, app, name);
+      else await moving(browser, app, name);
       console.log(`${name}: done`);
     } catch (e) {
       failed++;

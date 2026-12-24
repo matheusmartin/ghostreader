@@ -49,16 +49,16 @@ flowchart LR
     <th width="50%" align="center">Swipe up: next screen</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/open.gif" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"></td>
-    <td width="50%" align="center"><img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"></td>
+    <td width="50%" align="center"><img src="docs/images/open.webp" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"></td>
+    <td width="50%" align="center"><img src="docs/images/screen.webp" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"></td>
   </tr>
   <tr>
     <th width="50%" align="center">Swipe left: next chapter</th>
     <th width="50%" align="center">Hold a finger still: menu</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"></td>
-    <td width="50%" align="center"><img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"></td>
+    <td width="50%" align="center"><img src="docs/images/chapter.webp" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"></td>
+    <td width="50%" align="center"><img src="docs/images/menu.webp" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"></td>
   </tr>
 </table>
 
@@ -155,7 +155,7 @@ Screen** in Safari on an iPhone or iPad.
     <th width="50%" align="center">The PDF has the same colours</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"></td>
+    <td width="50%" align="center"><img src="docs/images/theme.webp" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"></td>
     <td width="50%" align="center"><img src="docs/images/pdf.png" width="240" alt="Two pages of the Nexus PDF, each in another theme: the cover with the contents, and the first page of Chapter 1"></td>
   </tr>
 </table>
