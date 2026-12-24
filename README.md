@@ -13,7 +13,6 @@ computer, and offline
 - [Overview](#overview)
 - [Use the app](#use-the-app)
 - [Add a book](#add-a-book)
-- [Documentation](#documentation)
 
 ## Overview
 
