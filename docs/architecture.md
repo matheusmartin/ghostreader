@@ -37,7 +37,7 @@ colours, and [content-format.md](content-format.md) the book files.
 | `services/` | `model`, `data`, browser APIs | Swipe and long press, keys, the address, the theme in use, storage, the PDF download, full screen |
 | `app/` | all the layers above, and Preact | The components, their CSS, and the start of the app |
 
-Put logic in `model/` when you can: there, a test needs no browser. For example, `model/scene-layout.js` finds the place
+Put logic in `model/` when you can: there, a test needs no browser. For example, `model/SceneLayout.js` finds the place
 of each line and name of a scenes chart, and `app/charts/SceneChart.jsx` only draws them.
 
 **The platform.** The app gets the browser through one object, `Platform` (`src/app/Platform.js`): the address, the
@@ -50,21 +50,21 @@ The UI tests use `testing/FakePlatform.js`. For example, a test sets `platform.b
 
 ```mermaid
 flowchart LR
-    J["src/books/*.json"] --> V["model/validate.js<br/>check the format"]
-    V --> P["model/plan.js<br/>flat list of screens"]
+    J["src/books/*.json"] --> V["model/Validate.js<br/>check the format"]
+    V --> P["model/Plan.js<br/>flat list of screens"]
     P --> R["app/screens/<br/>+ app/charts/"]
     R --> A["app/pages/ReaderPage.jsx<br/>the app"]
-    V --> PP["model/print-plan.js<br/>chapters and blocks of the PDF"]
+    V --> PP["model/PrintPlan.js<br/>chapters and blocks of the PDF"]
     PP --> PR["app/pages/PrintPage.jsx<br/>+ app/screens/ and app/charts/"]
     PR --> PDF["scripts/build-pdfs.js<br/>the PDF, in Paper's colours"]
-    PDF --> T["services/pdf-colours.js<br/>the PDF in the reader's theme"]
+    PDF --> T["services/PdfColours.js<br/>the PDF in the reader's theme"]
 ```
 
 - **A book is data.** The app checks each file when it loads it. A broken file shows an error tile in the
   library, and the other books still work.
-- **One flat list.** `model/plan.js` turns parts, chapters and sections into one list of screens. A swipe
+- **One flat list.** `model/Plan.js` turns parts, chapters and sections into one list of screens. A swipe
   up is the next item in the list.
-- **One screen, one address.** The routes are in `src/model/route.js`, and `src/app/App.jsx` shows the page:
+- **One screen, one address.** The routes are in `src/model/Route.js`, and `src/app/App.jsx` shows the page:
 
   | Address | Shows |
   |---|---|
@@ -76,52 +76,52 @@ flowchart LR
 
 - **The reader moves the screens itself.** `app/pages/ScreenSlider.js` places the screens and runs the animations. It
   knows nothing of Preact: `ReaderPage.jsx` renders the screens that it names, and gives it their elements.
-- **A screen must fit.** `fitScreen()` (`app/screens/fit.js`) makes the type of a full screen up to 28% smaller. In development, a
+- **A screen must fit.** `fitScreen()` (`app/screens/Fit.js`) makes the type of a full screen up to 28% smaller. In development, a
   screen that still does not fit has a red line at the bottom.
 - **Always from the network.** The app has no service worker and keeps no files, so it does not open offline. If the
   books do not load, the library says so. You can still install it: `public/manifest.webmanifest`. Earlier versions had
   a service worker: `public/sw.js` removes it from the browsers that still have it. Do not delete that file.
 - **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
-  file, and `services/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
+  file, and `services/PdfColours.js` changes its colours to the theme in use, in the browser. If that fails (an old
   browser), the reader gets the file in Paper's colours.
-- **No personal data.** `services/storage.js` keeps one setting: the theme. Do not add a reading place, highlights or notes.
+- **No personal data.** `services/Storage.js` keeps one setting: the theme. Do not add a reading place, highlights or notes.
 
 In development, "Download PDF" opens the print view (`#/print/<id>`), because the PDF file does not exist
 yet. The print view shows the theme in use.
 
 ## Project structure
 
-The test of a file is next to it. Example: `src/model/lint.test.js` tests `src/model/lint.js`.
-Two tests have the name of their subject: `model/plan-expand.test.js` (how one block becomes many screens) and
-`model/chart-rules.test.js` (the rules of the charts, in `validate.js` and `lint.js`).
+The test of a file is next to it. Example: `src/model/Lint.test.js` tests `src/model/Lint.js`.
+Two tests have the name of their subject: `model/PlanExpand.test.js` (how one block becomes many screens) and
+`model/ChartRules.test.js` (the rules of the charts, in `Validate.js` and `Lint.js`).
 
 ```
 src/
   books/               the book files (docs/content-format.md)
   model/
-    format.js          the book format: JSDoc types, and the lists of types, screens and charts
-    validate.js        checks a book file and lists every problem
-    lint.js            writing rules for book files: limits, style, spelling, spoilers
-    plan.js            book → flat list of screens with part, chapter and section; navigation
-    print-plan.js      book → chapters and blocks of the PDF
-    route.js           the addresses
-    text.js            the marks in a text: **bold**, {when}, [where]; typographic quotes
-    schemes.js         the list of the themes, and the theme for a saved choice
-    scene-layout.js    the places of the lines and names of a scenes chart
-    network-layout.js  the places of the names and links of a cast map or a concept map
-    svg-text.js        text width, line breaks and boxes for the SVG charts
-    book-map.js        the sizes of the chapters on the book map
-    pdf-file.js        the address and the name of a book's PDF
-  data/books.js        finds and loads the book files; opens old links to style files
+    Format.js          the book format: JSDoc types, and the lists of types, screens and charts
+    Validate.js        checks a book file and lists every problem
+    Lint.js            writing rules for book files: limits, style, spelling, spoilers
+    Plan.js            book → flat list of screens with part, chapter and section; navigation
+    PrintPlan.js       book → chapters and blocks of the PDF
+    Route.js           the addresses
+    Text.js            the marks in a text: **bold**, {when}, [where]; typographic quotes
+    Schemes.js         the list of the themes, and the theme for a saved choice
+    SceneLayout.js     the places of the lines and names of a scenes chart
+    NetworkLayout.js   the places of the names and links of a cast map or a concept map
+    SvgText.js         text width, line breaks and boxes for the SVG charts
+    BookMap.js         the sizes of the chapters on the book map
+    PdfFile.js         the address and the name of a book's PDF
+  data/Books.js        finds and loads the book files; opens old links to style files
   services/
-    gestures.js        swipe (axis lock, drag, commit or spring back) and long press
-    keys.js            keyboard and wheel
-    address.js         the address of the browser tab
-    device.js          full screen, wake lock, vibration, reduced motion
-    storage.js         the settings on the device
-    scheme.js          the theme in use
-    pdf.js             the PDF download, and pdf-colours.js its colours
-    sanitize.js        removes scripts from the SVG of a figure
+    Gestures.js        swipe (axis lock, drag, commit or spring back) and long press
+    Keys.js            keyboard and wheel
+    Address.js         the address of the browser tab
+    Device.js          full screen, wake lock, vibration, reduced motion
+    Storage.js         the settings on the device
+    Scheme.js          the theme in use
+    Pdf.js             the PDF download, and PdfColours.js its colours
+    Sanitise.js        removes scripts from the SVG of a figure
   app/
     main.jsx           start
     App.jsx            the page of the address, the hold ring and the menu
@@ -149,12 +149,14 @@ scripts/
 
 - Prettier gives the format: 120 characters, single quotes.
 - Each exported function has a JSDoc with the types of its parameters and of its result.
+- The names of the files in `src/` are in PascalCase, as in `SceneLayout.js`. The CSS files that have no component
+  (`tokens.css`, `themes.css`, `base.css`) are in lowercase, and `main.jsx` too.
 - A component is a function in a file with its name. `Menu.jsx` has the component `Menu`, and small parts that only it
   uses.
 - The look of a component is in the CSS file with its name, next to it. The component imports it as its last import, so
   its rules come after the rules of the components in it. `main.jsx` imports the tokens, the themes and the base first.
-- A component gets the browser from `platform`, not from a service. The exceptions are the input (`gestures.js`,
-  `keys.js`) and `sanitize.js`.
+- A component gets the browser from `platform`, not from a service. The exceptions are the input (`Gestures.js`,
+  `Keys.js`) and `Sanitise.js`.
 - Use a type cast only where TypeScript cannot know the type. Example: the element that `querySelector` finds.
 - Prettier does not change `index.html`, `src/app/themes.css` (their theme lists), the book files and the Markdown
   files.

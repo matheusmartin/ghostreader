@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { linkEnd } from './network-layout.js';
+import { linkEnd } from './NetworkLayout.js';
 
 describe('network chart: where a link leaves a node', () => {
   const pill = { x: 100, y: 100, w: 80, h: 24 };

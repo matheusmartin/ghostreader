@@ -3,7 +3,7 @@ import './Bars.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { BarsChart } from '../../model/format.js'
+ * @import { BarsChart } from '../../model/Format.js'
  */
 
 /**

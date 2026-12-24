@@ -1,13 +1,13 @@
 // x/y chart: items placed on two axes, or a scatter plot of real numbers, laid out for the design width. It reports the
 // collisions that it cannot avoid in data-overlap, for the screen check.
 
-import { clamp, overlaps, textWidth, wrap } from '../../model/svg-text.js';
-import { root, s } from './svg.js';
+import { clamp, overlaps, textWidth, wrap } from '../../model/SvgText.js';
+import { root, s } from './Svg.js';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { XYChart } from '../../model/format.js'
- * @import { Box } from '../../model/svg-text.js'
+ * @import { XYChart } from '../../model/Format.js'
+ * @import { Box } from '../../model/SvgText.js'
  */
 
 const LEAF_FS = 11;

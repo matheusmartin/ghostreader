@@ -1,10 +1,10 @@
 // The Platform of the browser. Only main.jsx uses it: the UI tests use a fake (testing/FakePlatform.js).
 
-import { loadAllBooks, loadBook, resolveBookId } from '../data/books.js';
-import { currentHash, goBack, goToHash, noteHash, onHashChange, replaceHash } from '../services/address.js';
-import { enterFullscreen, keepAwake, prefersReducedMotion, vibrate } from '../services/device.js';
-import { downloadPdf } from '../services/pdf.js';
-import { getSchemeChoice, schemeInUse, setScheme } from '../services/scheme.js';
+import { loadAllBooks, loadBook, resolveBookId } from '../data/Books.js';
+import { currentHash, goBack, goToHash, noteHash, onHashChange, replaceHash } from '../services/Address.js';
+import { enterFullscreen, keepAwake, prefersReducedMotion, vibrate } from '../services/Device.js';
+import { downloadPdf } from '../services/Pdf.js';
+import { getSchemeChoice, schemeInUse, setScheme } from '../services/Scheme.js';
 
 /** @import { Platform } from './Platform.js' */
 

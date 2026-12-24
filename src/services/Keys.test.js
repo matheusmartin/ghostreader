@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { moveForKey } from './keys.js';
+import { moveForKey } from './Keys.js';
 
 describe('keys', () => {
   /** @type {(key: string, shiftKey?: boolean) => ReturnType<typeof moveForKey>} */

@@ -11,7 +11,7 @@
 //   threads chart   → one chart per 18 chapters, then the thread list when threads have a text
 // Screens and sections marked `only: "pdf"` are left out.
 
-/** @import { Book, Chapter, ListScreen, Only, ScenesScreen, Screen, Section, ThreadsChart } from './format.js' */
+/** @import { Book, Chapter, ListScreen, Only, ScenesScreen, Screen, Section, ThreadsChart } from './Format.js' */
 
 /**
  * A part of a scenes block, shown as a numbered list: scenes[from] to scenes[to - 1].

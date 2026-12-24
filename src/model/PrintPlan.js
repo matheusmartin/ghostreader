@@ -1,11 +1,11 @@
 // The content of the PDF: the chapters with a block for it, the rows of the contents, and the numbers of the quiz
 // questions. app/pages/PrintPage.jsx shows it.
 
-import { buildPlan, chapterBlocks } from './plan.js';
+import { buildPlan, chapterBlocks } from './Plan.js';
 
 /**
- * @import { Book, Chapter, QuizScreen, Screen, Section } from './format.js'
- * @import { Plan, PlanPart } from './plan.js'
+ * @import { Book, Chapter, QuizScreen, Screen, Section } from './Format.js'
+ * @import { Plan, PlanPart } from './Plan.js'
  */
 
 /**

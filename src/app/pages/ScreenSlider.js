@@ -9,14 +9,14 @@
 // element after the next render: `mounted` places it, and starts the slide that waits for it. This is before the
 // browser paints, so no frame shows a half-made state.
 
-import { nextChapter, nextScreen, prevChapter, prevScreen } from '../../model/plan.js';
-import { shouldCommit } from '../../services/gestures.js';
-import { fitScreen } from '../screens/fit.js';
+import { nextChapter, nextScreen, prevChapter, prevScreen } from '../../model/Plan.js';
+import { shouldCommit } from '../../services/Gestures.js';
+import { fitScreen } from '../screens/Fit.js';
 
 /**
- * @import { Plan, PlanScreen } from '../../model/plan.js'
- * @import { Axis } from '../../services/gestures.js'
- * @import { Move } from '../../services/keys.js'
+ * @import { Plan, PlanScreen } from '../../model/Plan.js'
+ * @import { Axis } from '../../services/Gestures.js'
+ * @import { Move } from '../../services/Keys.js'
  */
 
 /**

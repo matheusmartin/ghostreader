@@ -3,13 +3,13 @@
 //   breadcrumb  number · part · chapter title · section, and screen n of N in the chapter
 
 import { useRef } from 'preact/hooks';
-import { contentChapters } from '../../model/plan.js';
+import { contentChapters } from '../../model/Plan.js';
 import { Label } from './Label.jsx';
 import './Hud.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Plan, PlanChapter, PlanScreen } from '../../model/plan.js'
+ * @import { Plan, PlanChapter, PlanScreen } from '../../model/Plan.js'
  */
 
 /**

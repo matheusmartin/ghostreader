@@ -2,13 +2,13 @@
 // (`testing/FakePlatform.js`).
 
 /**
- * @import { LoadedBook } from '../data/books.js'
- * @import { Book } from '../model/format.js'
- * @import { SchemeChoice } from '../model/schemes.js'
+ * @import { LoadedBook } from '../data/Books.js'
+ * @import { Book } from '../model/Format.js'
+ * @import { SchemeChoice } from '../model/Schemes.js'
  */
 
 /**
- * The address of the browser tab after `#`. See `model/route.js`.
+ * The address of the browser tab after `#`. See `model/Route.js`.
  * @typedef {object} Address
  * @property {() => string} hash The address now, from `#`. Example: `#/read/nexus-summary`.
  * @property {(hash: string) => void} go Goes to an address. The Back button then comes back.

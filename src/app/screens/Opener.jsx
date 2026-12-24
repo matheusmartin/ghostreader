@@ -3,7 +3,7 @@ import './Opener.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { PlanChapter } from '../../model/plan.js'
+ * @import { PlanChapter } from '../../model/Plan.js'
  * @import { ScreenContext } from './Screen.jsx'
  */
 

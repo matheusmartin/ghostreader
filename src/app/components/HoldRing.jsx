@@ -1,7 +1,7 @@
 // Hold a finger still anywhere, on every screen: a ring fills under it, then the menu opens.
 
 import { useContext, useLayoutEffect, useRef } from 'preact/hooks';
-import { attachHold, HOLD_TIME } from '../../services/gestures.js';
+import { attachHold, HOLD_TIME } from '../../services/Gestures.js';
 import { MenuContext } from '../MenuHost.js';
 import './HoldRing.css';
 

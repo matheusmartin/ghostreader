@@ -4,7 +4,7 @@ import './SceneList.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { SceneListScreen } from '../../model/plan.js'
+ * @import { SceneListScreen } from '../../model/Plan.js'
  */
 
 /**

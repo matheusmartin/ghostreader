@@ -6,14 +6,14 @@
 //   answers     the answers of every "Test yourself", by chapter
 //
 // scripts/build-pdfs.js opens #/print/<book> in Chromium and saves it as dist/pdf/<book>.pdf.
-// That file has Paper's colours; services/pdf.js changes them to the reader's theme at the download.
+// That file has Paper's colours; services/Pdf.js changes them to the reader's theme at the download.
 // In a browser, the pages show the reader's theme, and the toolbar's button opens the print dialog ("Save as PDF").
 
 import { useLayoutEffect, useMemo } from 'preact/hooks';
-import { guideLabel } from '../../model/format.js';
-import { threadList } from '../../model/plan.js';
-import { buildPrintPlan, contentsRows } from '../../model/print-plan.js';
-import { PRINT_WIDTH } from '../charts/widths.js';
+import { guideLabel } from '../../model/Format.js';
+import { threadList } from '../../model/Plan.js';
+import { buildPrintPlan, contentsRows } from '../../model/PrintPlan.js';
+import { PRINT_WIDTH } from '../charts/Widths.js';
 import { BookMap } from '../components/BookMap.jsx';
 import { Button } from '../components/Button.jsx';
 import { Caption } from '../components/Figure.jsx';
@@ -29,9 +29,9 @@ import './PrintPage.css';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { Book, QuizScreen } from '../../model/format.js'
- * @import { Plan } from '../../model/plan.js'
- * @import { PrintBlock, PrintChapter } from '../../model/print-plan.js'
+ * @import { Book, QuizScreen } from '../../model/Format.js'
+ * @import { Plan } from '../../model/Plan.js'
+ * @import { PrintBlock, PrintChapter } from '../../model/PrintPlan.js'
  * @import { Platform } from '../Platform.js'
  */
 

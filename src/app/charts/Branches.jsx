@@ -3,7 +3,7 @@ import './Branches.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { BranchesChart } from '../../model/format.js'
+ * @import { BranchesChart } from '../../model/Format.js'
  */
 
 /**

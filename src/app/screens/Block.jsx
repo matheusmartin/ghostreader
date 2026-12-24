@@ -1,4 +1,4 @@
-import { PHONE_WIDTH } from '../charts/widths.js';
+import { PHONE_WIDTH } from '../charts/Widths.js';
 import { ChartBlock } from './ChartBlock.jsx';
 import { FigureBlock } from './FigureBlock.jsx';
 import { Points } from './Points.jsx';
@@ -11,7 +11,7 @@ import { Summary } from './Summary.jsx';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Screen } from '../../model/format.js'
+ * @import { Screen } from '../../model/Format.js'
  */
 
 /**

@@ -4,8 +4,8 @@ import { render } from 'preact';
 import './tokens.css';
 import './themes.css';
 import './base.css';
-import { forgetOldData } from '../services/storage.js';
-import { startScheme } from '../services/scheme.js';
+import { forgetOldData } from '../services/Storage.js';
+import { startScheme } from '../services/Scheme.js';
 import { App } from './App.jsx';
 import { browserPlatform } from './BrowserPlatform.js';
 

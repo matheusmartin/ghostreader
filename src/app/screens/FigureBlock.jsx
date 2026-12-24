@@ -1,11 +1,11 @@
 import { useLayoutEffect, useMemo, useRef } from 'preact/hooks';
-import { sanitizeSvg } from '../../services/sanitize.js';
+import { sanitiseSvg } from '../../services/Sanitise.js';
 import { Caption, Figure } from '../components/Figure.jsx';
 import { Label } from '../components/Label.jsx';
 
 /**
  * @import { JSX } from 'preact'
- * @import { FigureScreen } from '../../model/format.js'
+ * @import { FigureScreen } from '../../model/Format.js'
  */
 
 /**
@@ -16,7 +16,7 @@ import { Label } from '../components/Label.jsx';
  */
 export function FigureBlock({ screen }) {
   const box = useRef(/** @type {HTMLDivElement | null} */ (null));
-  const svg = useMemo(() => sanitizeSvg(screen.svg), [screen.svg]);
+  const svg = useMemo(() => sanitiseSvg(screen.svg), [screen.svg]);
   // The clean element goes in as it is. A second parse of its text could change what the sanitiser checked.
   useLayoutEffect(() => {
     if (!svg) return;

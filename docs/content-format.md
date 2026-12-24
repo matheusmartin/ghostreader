@@ -4,7 +4,7 @@ A book is one JSON file in `src/books/`. The file name is the book id: `src/book
 has `"id": "nexus-summary"`. Add a file, run `npm run validate`, and the book is in the library after
 the next build. The same file makes the app's screens and the book's A4 PDF.
 
-The JSDoc types in `src/model/format.js` are the exact definition. This page explains them. The
+The JSDoc types in `src/model/Format.js` are the exact definition. This page explains them. The
 ghostreader-book skill (`.claude/skills/ghostreader-book/`) writes these files: it says which
 screens each book type uses and how to choose a chart.
 
@@ -154,7 +154,7 @@ The PDF is built with the app (`npm run build` writes `dist/pdf/<id>.pdf`; see [
 One screen holds one piece of information. If a screen is too full, the app makes its type up to
 28 % smaller; in development, a screen that still does not fit gets a red line at the bottom.
 Split it into two screens instead. `npm run check:screens` checks every screen at three phone and
-tablet sizes, and `npm run validate` checks word and item limits (`src/model/lint.js`).
+tablet sizes, and `npm run validate` checks word and item limits (`src/model/Lint.js`).
 PDF-only blocks have looser limits.
 
 Text fields accept `**bold**`. Straight quotes become typographic quotes.

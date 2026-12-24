@@ -4,13 +4,13 @@
 // opens it at several phone sizes and prints the report.
 
 import { useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { fitScreen } from '../screens/fit.js';
+import { fitScreen } from '../screens/Fit.js';
 import { Screen } from '../screens/Screen.jsx';
 import './ReaderPage.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Plan, PlanScreen } from '../../model/plan.js'
+ * @import { Plan, PlanScreen } from '../../model/Plan.js'
  */
 
 /**

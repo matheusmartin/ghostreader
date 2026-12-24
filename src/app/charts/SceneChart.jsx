@@ -1,13 +1,13 @@
-// The scene chart ("who is where") of Fiction and True story. model/scene-layout.js explains it and gives the layout.
+// The scene chart ("who is where") of Fiction and True story. model/SceneLayout.js explains it and gives the layout.
 
-import { BAND_H, SCENE_LH, sceneLayout, tagW } from '../../model/scene-layout.js';
-import { root, s } from './svg.js';
+import { BAND_H, SCENE_LH, sceneLayout, tagW } from '../../model/SceneLayout.js';
+import { root, s } from './Svg.js';
 import { TagPill } from './TagPill.jsx';
 import './SceneChart.css';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { ScenesScreen } from '../../model/format.js'
+ * @import { ScenesScreen } from '../../model/Format.js'
  */
 
 /**

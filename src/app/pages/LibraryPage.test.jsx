@@ -1,6 +1,6 @@
 import { cleanup, render, screen } from '@testing-library/preact';
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { BOOK } from '../testing/book.js';
+import { BOOK } from '../testing/Book.js';
 import { FakePlatform } from '../testing/FakePlatform.js';
 import { LibraryPage } from './LibraryPage.jsx';
 

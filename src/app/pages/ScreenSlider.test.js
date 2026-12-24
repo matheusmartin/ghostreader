@@ -1,6 +1,6 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { buildPlan } from '../../model/plan.js';
-import { BOOK } from '../testing/book.js';
+import { buildPlan } from '../../model/Plan.js';
+import { BOOK } from '../testing/Book.js';
 import { ScreenSlider } from './ScreenSlider.js';
 
 const SIZE = 1000;

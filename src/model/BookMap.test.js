@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { chipShares } from './book-map.js';
+import { chipShares } from './BookMap.js';
 
 /** @param {...(number | undefined)} lengths */
 const part = (...lengths) => ({ chapters: lengths.map((length) => ({ length })) });

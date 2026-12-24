@@ -4,7 +4,7 @@ import './Matrix.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { MatrixChart } from '../../model/format.js'
+ * @import { MatrixChart } from '../../model/Format.js'
  */
 
 /**

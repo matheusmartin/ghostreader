@@ -1,13 +1,13 @@
 // Mind map: a topic with its concepts and the book's examples, laid out for the design width. It reports the collisions
 // that it cannot avoid in data-overlap, for the screen check.
 
-import { clamp, wrap } from '../../model/svg-text.js';
-import { lines, root, s } from './svg.js';
+import { clamp, wrap } from '../../model/SvgText.js';
+import { lines, root, s } from './Svg.js';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { MindmapChart } from '../../model/format.js'
- * @import { Box } from '../../model/svg-text.js'
+ * @import { MindmapChart } from '../../model/Format.js'
+ * @import { Box } from '../../model/SvgText.js'
  */
 
 const TITLE_FS = 12;

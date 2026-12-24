@@ -4,7 +4,7 @@
 // Chromium writes each colour in a PDF as "r g b rg" (fill) or "r g b RG" (line), in compressed
 // streams. Here each stream is opened, Paper's colours are replaced by the theme's, and the file's
 // table of offsets is written again. This works only while every token has its own colour in the
-// built PDF: src/services/pdf-colours.test.js checks that.
+// built PDF: src/services/PdfColours.test.js checks that.
 
 /** Every colour token that a page can use (app/tokens.css). */
 export const TOKENS = [

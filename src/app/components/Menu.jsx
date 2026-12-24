@@ -6,7 +6,7 @@
 //   sections    the page's own sections (a book: contents)
 
 import { useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { moveForKey } from '../../services/keys.js';
+import { moveForKey } from '../../services/Keys.js';
 import { useMenu } from '../MenuHost.js';
 import { Icon } from './Icon.jsx';
 import { Label } from './Label.jsx';

@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest';
-import { validateBook } from './validate.js';
-import { lintBook } from './lint.js';
+import { validateBook } from './Validate.js';
+import { lintBook } from './Lint.js';
 
-/** @import { Book } from './format.js' */
+/** @import { Book } from './Format.js' */
 
 /** @param {object} chart */
 const bookWith = (chart) => ({

@@ -1,6 +1,6 @@
 // The book format: what a content author (person or Claude) writes in src/books/<id>.json.
 // A book file holds the book's own content only: no reader highlights, notes or other personal data.
-// docs/content-format.md describes every field with examples; model/validate.js checks a file.
+// docs/content-format.md describes every field with examples; model/Validate.js checks a file.
 //
 // Hierarchy:  Book → Part → Chapter → Section (optional) → Screen
 //   Part     a part or volume of the book ("Part I · Human Networks"); a book without parts has one.

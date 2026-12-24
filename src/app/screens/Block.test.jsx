@@ -1,9 +1,9 @@
 import { cleanup, render } from '@testing-library/preact';
 import { afterEach, describe, expect, it } from 'vitest';
-import { PHONE_WIDTH, PRINT_WIDTH } from '../charts/widths.js';
+import { PHONE_WIDTH, PRINT_WIDTH } from '../charts/Widths.js';
 import { Block } from './Block.jsx';
 
-/** @import { Book, Chapter, Screen } from '../../model/format.js' */
+/** @import { Book, Chapter, Screen } from '../../model/Format.js' */
 
 afterEach(cleanup);
 

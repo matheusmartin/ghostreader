@@ -1,5 +1,5 @@
 // What the app keeps on the device. No personal data: no reading place, no progress, no notes.
-// Kept: one setting, the theme (services/scheme.js).
+// Kept: one setting, the theme (services/Scheme.js).
 
 const PREFIX = 'ghostreader:';
 

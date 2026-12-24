@@ -180,7 +180,7 @@ npm run check:screens -- <guide>
 npm run build
 ```
 
-- `validate`: the format (`src/model/validate.js`) and the writing rules (`src/model/lint.js`):
+- `validate`: the format (`src/model/Validate.js`) and the writing rules (`src/model/Lint.js`):
   word and item limits, sentence case, British spelling, Mr without a point, no quotations, no
   spoiler words, scene marks, ring links, the resume screens, no "and then". Every line names the
   field to fix.

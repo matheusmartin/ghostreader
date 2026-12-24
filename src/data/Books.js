@@ -1,9 +1,9 @@
 // The library: every src/books/<id>.json file is a book. Drop a file in that folder and it
 // appears in the library after the next build. Each file loads only when needed.
 
-import { validateBook } from '../model/validate.js';
+import { validateBook } from '../model/Validate.js';
 
-/** @import { Book } from '../model/format.js' */
+/** @import { Book } from '../model/Format.js' */
 
 const files = import.meta.glob('../books/*.json', { import: 'default' });
 

@@ -1,6 +1,6 @@
 import { cleanup, createEvent, fireEvent, render, screen } from '@testing-library/preact';
 import { afterEach, describe, expect, it } from 'vitest';
-import { BOOK } from '../testing/book.js';
+import { BOOK } from '../testing/Book.js';
 import { FakePlatform } from '../testing/FakePlatform.js';
 import { PdfTile } from './PdfTile.jsx';
 

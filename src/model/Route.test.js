@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseRoute, readHash } from './route.js';
+import { parseRoute, readHash } from './Route.js';
 
 describe('routes', () => {
   it('parses library and reader addresses', () => {

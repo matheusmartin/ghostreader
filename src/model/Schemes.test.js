@@ -1,8 +1,8 @@
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { readScheme, resolveScheme } from './schemes.js';
+import { readScheme, resolveScheme } from './Schemes.js';
 
-/** @import { SchemeChoice } from './schemes.js' */
+/** @import { SchemeChoice } from './Schemes.js' */
 
 describe('theme', () => {
   /** @type {[saved: string | null, choice: SchemeChoice, light: string, dark: string][]} */

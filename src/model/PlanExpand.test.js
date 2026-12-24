@@ -1,9 +1,9 @@
 // The plan's handling of the PDF-only marks and of blocks that become several screens.
 
 import { describe, expect, it } from 'vitest';
-import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } from './plan.js';
+import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } from './Plan.js';
 
-/** @import { Book, ScenesScreen, ThreadsChart } from './format.js' */
+/** @import { Book, ScenesScreen, ThreadsChart } from './Format.js' */
 
 /**
  * @param {number} words

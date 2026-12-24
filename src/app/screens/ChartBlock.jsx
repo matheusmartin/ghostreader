@@ -4,7 +4,7 @@ import { Label } from '../components/Label.jsx';
 
 /**
  * @import { JSX } from 'preact'
- * @import { ChartScreen } from '../../model/format.js'
+ * @import { ChartScreen } from '../../model/Format.js'
  */
 
 /**

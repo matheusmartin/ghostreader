@@ -1,6 +1,6 @@
 import { useCallback, useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { buildPlan, locate } from '../model/plan.js';
-import { parseRoute, readHash } from '../model/route.js';
+import { buildPlan, locate } from '../model/Plan.js';
+import { parseRoute, readHash } from '../model/Route.js';
 import { HoldRing } from './components/HoldRing.jsx';
 import { Menu } from './components/Menu.jsx';
 import { MenuContext, MenuHost } from './MenuHost.js';
@@ -11,8 +11,8 @@ import { ReaderPage } from './pages/ReaderPage.jsx';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Book } from '../model/format.js'
- * @import { Plan, PlanScreen } from '../model/plan.js'
+ * @import { Book } from '../model/Format.js'
+ * @import { Plan, PlanScreen } from '../model/Plan.js'
  * @import { Platform } from './Platform.js'
  */
 

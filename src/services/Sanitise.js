@@ -23,7 +23,7 @@ const DROP = new Set([
  * @param {string} source
  * @returns {SVGSVGElement | null}
  */
-export function sanitizeSvg(source) {
+export function sanitiseSvg(source) {
   const doc = new DOMParser().parseFromString(source, 'image/svg+xml');
   const svg = doc.documentElement;
   if (svg.nodeName.toLowerCase() !== 'svg' || doc.querySelector('parsererror')) return null;

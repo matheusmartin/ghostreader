@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { lintBook } from './lint.js';
+import { lintBook } from './Lint.js';
 
 /**
  * A book with these screens. A test can give a book with mistakes, so nothing here has a strict type.

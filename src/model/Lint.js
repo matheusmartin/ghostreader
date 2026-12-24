@@ -1,4 +1,4 @@
-// Content checks for a valid book (run validate.js first). Each problem is "<path>: <message>".
+// Content checks for a valid book (run Validate.js first). Each problem is "<path>: <message>".
 // They enforce the writing rules of the ghostreader-book skill that a program can check:
 //
 //   limits      words per field and items per block, strict for phone screens (one screen must
@@ -18,7 +18,7 @@
 //
 // `npm run validate` fails on any problem in a bundled book.
 
-/** @import { Book, BookType, Chapter, NetworkChart, Only, ScenesScreen, Screen } from './format.js' */
+/** @import { Book, BookType, Chapter, NetworkChart, Only, ScenesScreen, Screen } from './Format.js' */
 
 /** @typedef {[app: number, pdf: number]} Limit */
 

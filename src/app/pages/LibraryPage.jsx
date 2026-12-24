@@ -9,7 +9,7 @@ import './LibraryPage.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { LoadedBook } from '../../data/books.js'
+ * @import { LoadedBook } from '../../data/Books.js'
  * @import { Platform } from '../Platform.js'
  */
 

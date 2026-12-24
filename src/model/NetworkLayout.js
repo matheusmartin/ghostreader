@@ -8,11 +8,11 @@
 // app/charts/Network.jsx draws it.
 // A link starts and ends outside the name and the note under it, so it never crosses its own note.
 
-import { clamp, overlaps, outOf, textWidth } from './svg-text.js';
+import { clamp, overlaps, outOf, textWidth } from './SvgText.js';
 
 /**
- * @import { Box } from './svg-text.js'
- * @import { NetworkChart } from './format.js'
+ * @import { Box } from './SvgText.js'
+ * @import { NetworkChart } from './Format.js'
  */
 
 /**

@@ -4,7 +4,7 @@ import './Steps.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { StepsScreen } from '../../model/format.js'
+ * @import { StepsScreen } from '../../model/Format.js'
  */
 
 /**

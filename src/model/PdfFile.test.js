@@ -1,7 +1,7 @@
 import { expect, it } from 'vitest';
-import { pdfFile } from './pdf-file.js';
+import { pdfFile } from './PdfFile.js';
 
-/** @import { Book } from './format.js' */
+/** @import { Book } from './Format.js' */
 
 /** @type {Book} */
 const book = { format: 1, id: 'nexus', type: 'ideas', title: 'Nexus', author: 'Yuval Noah Harari', parts: [] };

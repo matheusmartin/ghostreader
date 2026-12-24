@@ -4,12 +4,12 @@
 // label; if no part has one, the chips use the full width. Chapters not written yet are dashed and show only their number,
 // because titles can spoil. In the reader the map is also a table of contents: tap a chip.
 
-import { chipNumber, chipShares } from '../../model/book-map.js';
+import { chipNumber, chipShares } from '../../model/BookMap.js';
 import './BookMap.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Plan, PlanChapter } from '../../model/plan.js'
+ * @import { Plan, PlanChapter } from '../../model/Plan.js'
  */
 
 /**

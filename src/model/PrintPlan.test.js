@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { buildPrintPlan, contentsRows } from './print-plan.js';
+import { buildPrintPlan, contentsRows } from './PrintPlan.js';
 
-/** @import { Book, Chapter, Screen } from './format.js' */
+/** @import { Book, Chapter, Screen } from './Format.js' */
 
 /** @type {(n: number, screens?: Screen[]) => Chapter} */
 const chapter = (n, screens = []) => ({ id: `c${n}`, number: String(n), title: `Title ${n}`, screens });

@@ -1,13 +1,13 @@
 // The thread tracker of Fiction and True story: one row per story thread, one column per chapter. Small dot: the thread
 // appears; large dot: a major development.
 
-import { NAME_FS } from '../../model/scene-layout.js';
-import { textWidth } from '../../model/svg-text.js';
-import { root, s } from './svg.js';
+import { NAME_FS } from '../../model/SceneLayout.js';
+import { textWidth } from '../../model/SvgText.js';
+import { root, s } from './Svg.js';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { ThreadsChart } from '../../model/format.js'
+ * @import { ThreadsChart } from '../../model/Format.js'
  */
 
 /**

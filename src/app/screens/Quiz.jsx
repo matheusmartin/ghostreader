@@ -5,7 +5,7 @@ import './Quiz.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { QuizScreen } from '../../model/format.js'
+ * @import { QuizScreen } from '../../model/Format.js'
  */
 
 /**

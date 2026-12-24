@@ -7,7 +7,7 @@ import './Screen.css';
 
 /**
  * @import { JSX, Ref } from 'preact'
- * @import { Plan, PlanScreen } from '../../model/plan.js'
+ * @import { Plan, PlanScreen } from '../../model/Plan.js'
  */
 
 /**

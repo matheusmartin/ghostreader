@@ -1,10 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { labelBox, sceneLayout, styledRuns, wrapRuns } from './scene-layout.js';
-import { validateBook } from './validate.js';
+import { labelBox, sceneLayout, styledRuns, wrapRuns } from './SceneLayout.js';
+import { validateBook } from './Validate.js';
 
 /**
- * @import { ScenesScreen } from './format.js'
- * @import { LabelBox, SceneLayout } from './scene-layout.js'
+ * @import { ScenesScreen } from './Format.js'
+ * @import { LabelBox, SceneLayout } from './SceneLayout.js'
  */
 
 /**

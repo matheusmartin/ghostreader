@@ -1,11 +1,11 @@
-// The colours of a downloaded PDF (src/services/pdf-colours.js).
+// The colours of a downloaded PDF (src/services/PdfColours.js).
 
 import { readFileSync } from 'node:fs';
 import { deflateSync, inflateSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
-import { hexColour, parseColour, recolour, recolourPdf, SOURCE_ACC_FG, TOKENS } from './pdf-colours.js';
+import { hexColour, parseColour, recolour, recolourPdf, SOURCE_ACC_FG, TOKENS } from './PdfColours.js';
 
-/** @import { ColourMap, Rgb } from './pdf-colours.js' */
+/** @import { ColourMap, Rgb } from './PdfColours.js' */
 
 /** @param {string} name */
 const read = (name) =>

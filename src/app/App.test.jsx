@@ -1,7 +1,7 @@
 import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/preact';
 import { afterEach, describe, expect, it } from 'vitest';
 import { App } from './App.jsx';
-import { BOOK } from './testing/book.js';
+import { BOOK } from './testing/Book.js';
 import { FakePlatform } from './testing/FakePlatform.js';
 
 afterEach(cleanup);

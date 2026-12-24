@@ -4,7 +4,7 @@ import './Prose.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { TextScreen } from '../../model/format.js'
+ * @import { TextScreen } from '../../model/Format.js'
  */
 
 /**

@@ -5,7 +5,7 @@
 //   one theme (a tap on the list)  three larger pages and one button to use it
 
 import { useLayoutEffect, useRef, useState } from 'preact/hooks';
-import { SCHEMES, STRIP } from '../../model/schemes.js';
+import { SCHEMES, STRIP } from '../../model/Schemes.js';
 import { Button } from './Button.jsx';
 import { Icon } from './Icon.jsx';
 import { ComparisonPage, CoverPage, PAGE_HEIGHT, PAGE_WIDTH, TextPage } from './ThemeSample.jsx';

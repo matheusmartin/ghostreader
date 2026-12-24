@@ -19,7 +19,7 @@ import { XY } from './XY.jsx';
 
 /**
  * @import { JSX } from 'preact'
- * @import { ChartScreen } from '../../model/format.js'
+ * @import { ChartScreen } from '../../model/Format.js'
  */
 
 /** @typedef {ChartScreen['chart']} ChartKind */

@@ -4,7 +4,7 @@ import './Compare.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { CompareChart } from '../../model/format.js'
+ * @import { CompareChart } from '../../model/Format.js'
  */
 
 /**

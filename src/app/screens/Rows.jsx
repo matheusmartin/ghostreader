@@ -4,7 +4,7 @@ import './Rows.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { ListScreen } from '../../model/format.js'
+ * @import { ListScreen } from '../../model/Format.js'
  */
 
 /**

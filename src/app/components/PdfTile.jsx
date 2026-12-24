@@ -1,12 +1,12 @@
 import { useState } from 'preact/hooks';
-import { printHash } from '../../model/route.js';
-import { pdfFile } from '../../model/pdf-file.js';
+import { printHash } from '../../model/Route.js';
+import { pdfFile } from '../../model/PdfFile.js';
 import { Icon } from './Icon.jsx';
 import './MenuTile.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Book } from '../../model/format.js'
+ * @import { Book } from '../../model/Format.js'
  * @import { Platform } from '../Platform.js'
  */
 

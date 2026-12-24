@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { richRuns, sceneTextRuns } from './text.js';
+import { richRuns, sceneTextRuns } from './Text.js';
 
 describe('richRuns', () => {
   it('splits the text at the bold marks and sets the quotes', () => {

@@ -158,4 +158,4 @@ session does. Put the steps in the task list, with one task for each chapter.
 | `references/writing-style.md` | step 6: The Economist style, short form |
 | `scripts/extract_book.py` | step 2 (`--help`) |
 | `scripts/map.py` | a map of real places (`--help`; data in `assets/geo/`, Natural Earth, public domain) |
-| `src/model/lint.js` | the exact limits the validator applies |
+| `src/model/Lint.js` | the exact limits the validator applies |

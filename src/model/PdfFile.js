@@ -1,8 +1,8 @@
 // The built PDF of a book: pdf/<book>.pdf (scripts/build-pdfs.js).
 
-import { TYPE_NAMES } from './format.js';
+import { TYPE_NAMES } from './Format.js';
 
-/** @import { Book } from './format.js' */
+/** @import { Book } from './Format.js' */
 
 /**
  * The attributes of a link that downloads the file.

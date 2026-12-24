@@ -3,7 +3,7 @@ import './Timeline.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { TimelineChart } from '../../model/format.js'
+ * @import { TimelineChart } from '../../model/Format.js'
  */
 
 /**

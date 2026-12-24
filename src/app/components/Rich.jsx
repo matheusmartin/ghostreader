@@ -1,8 +1,8 @@
-import { richRuns, sceneTextRuns } from '../../model/text.js';
+import { richRuns, sceneTextRuns } from '../../model/Text.js';
 
 /**
  * @import { JSX } from 'preact'
- * @import { SceneRun } from '../../model/text.js'
+ * @import { SceneRun } from '../../model/Text.js'
  */
 
 /**

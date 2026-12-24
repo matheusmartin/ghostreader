@@ -7,10 +7,10 @@
 // Wide (the PDF): the scene text is on the left of each band. Narrow (a phone): a number at each
 // band, and the text on the next screens.
 
-import { smartQuotes } from './text.js';
-import { textWidth } from './svg-text.js';
+import { smartQuotes } from './Text.js';
+import { textWidth } from './SvgText.js';
 
-/** @import { ScenesScreen } from './format.js' */
+/** @import { ScenesScreen } from './Format.js' */
 
 export const NAME_FS = 12;
 const TAG_FS = 7.5;

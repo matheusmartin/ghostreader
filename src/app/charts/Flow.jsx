@@ -4,7 +4,7 @@ import './Flow.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { FlowChart } from '../../model/format.js'
+ * @import { FlowChart } from '../../model/Format.js'
  */
 
 /**

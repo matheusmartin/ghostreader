@@ -1,6 +1,6 @@
 // A small book for the UI tests.
 
-/** @import { Book, Chapter } from '../../model/format.js' */
+/** @import { Book, Chapter } from '../../model/Format.js' */
 
 /**
  * @param {number} n

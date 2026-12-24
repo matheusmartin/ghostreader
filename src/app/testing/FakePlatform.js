@@ -1,11 +1,11 @@
 // The platform of the UI tests: no browser history, no files, no saved theme and no motion.
 
-import { validateBook } from '../../model/validate.js';
+import { validateBook } from '../../model/Validate.js';
 
 /**
- * @import { LoadedBook } from '../../data/books.js'
- * @import { Book } from '../../model/format.js'
- * @import { SchemeChoice } from '../../model/schemes.js'
+ * @import { LoadedBook } from '../../data/Books.js'
+ * @import { Book } from '../../model/Format.js'
+ * @import { SchemeChoice } from '../../model/Schemes.js'
  * @import { Address, Books, Platform, ThemeSetting } from '../Platform.js'
  */
 

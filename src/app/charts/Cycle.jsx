@@ -1,12 +1,12 @@
 // Cycle: a loop that feeds itself, drawn as SVG.
 
-import { inside, overlaps, wrap } from '../../model/svg-text.js';
-import { lines, root, s } from './svg.js';
+import { inside, overlaps, wrap } from '../../model/SvgText.js';
+import { lines, root, s } from './Svg.js';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { CycleChart } from '../../model/format.js'
- * @import { Box } from '../../model/svg-text.js'
+ * @import { CycleChart } from '../../model/Format.js'
+ * @import { Box } from '../../model/SvgText.js'
  */
 
 const TITLE_FS = 12;

@@ -4,8 +4,8 @@
 
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { LAYER_MAX } from '../model/svg-text.js';
-import { SCHEMES as PICKER, REPLACED, readScheme } from '../model/schemes.js';
+import { LAYER_MAX } from '../model/SvgText.js';
+import { SCHEMES as PICKER, REPLACED, readScheme } from '../model/Schemes.js';
 
 const css = readFileSync('src/app/themes.css', 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 

@@ -2,9 +2,9 @@
 // input: swipes, keys and the wheel.
 
 import { useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from 'preact/hooks';
-import { guideLabel } from '../../model/format.js';
-import { attachSwipe } from '../../services/gestures.js';
-import { attachKeys, attachWheel } from '../../services/keys.js';
+import { guideLabel } from '../../model/Format.js';
+import { attachSwipe } from '../../services/Gestures.js';
+import { attachKeys, attachWheel } from '../../services/Keys.js';
 import { BookContents } from '../components/BookContents.jsx';
 import { Hud } from '../components/Hud.jsx';
 import { MenuTile } from '../components/MenuTile.jsx';
@@ -16,8 +16,8 @@ import './ReaderPage.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Plan, PlanScreen } from '../../model/plan.js'
- * @import { Move } from '../../services/keys.js'
+ * @import { Plan, PlanScreen } from '../../model/Plan.js'
+ * @import { Move } from '../../services/Keys.js'
  * @import { Platform } from '../Platform.js'
  * @import { ScreenContext } from '../screens/Screen.jsx'
  * @import { Slide } from './ScreenSlider.js'

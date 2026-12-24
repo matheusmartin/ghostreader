@@ -1,10 +1,10 @@
-// Checks a book file against the format in format.js. Returns every problem found, with its path,
+// Checks a book file against the format in Format.js. Returns every problem found, with its path,
 // so an author can fix a whole file in one pass. `npm run validate` runs it on every bundled book,
-// together with the content checks of lint.js.
+// together with the content checks of Lint.js.
 
-import { BOOK_TYPES, CHART_KINDS, SCREEN_TYPES } from './format.js';
+import { BOOK_TYPES, CHART_KINDS, SCREEN_TYPES } from './Format.js';
 
-/** @import { Book } from './format.js' */
+/** @import { Book } from './Format.js' */
 
 /**
  * An object of the file, before the check: its fields can have any value.

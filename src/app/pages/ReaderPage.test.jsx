@@ -1,13 +1,13 @@
 import { cleanup, fireEvent, render, screen, within } from '@testing-library/preact';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { buildPlan } from '../../model/plan.js';
+import { buildPlan } from '../../model/Plan.js';
 import { Menu } from '../components/Menu.jsx';
 import { MenuContext, MenuHost } from '../MenuHost.js';
-import { BOOK } from '../testing/book.js';
+import { BOOK } from '../testing/Book.js';
 import { FakePlatform } from '../testing/FakePlatform.js';
 import { ReaderPage } from './ReaderPage.jsx';
 
-/** @import { PlanScreen } from '../../model/plan.js' */
+/** @import { PlanScreen } from '../../model/Plan.js' */
 
 afterEach(cleanup);
 

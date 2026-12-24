@@ -1,5 +1,5 @@
-import { tagWidth } from '../../model/network-layout.js';
-import { s } from './svg.js';
+import { tagWidth } from '../../model/NetworkLayout.js';
+import { s } from './Svg.js';
 import './TagPill.css';
 
 /** @import { JSX } from 'preact' */

@@ -5,7 +5,7 @@ import './Points.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { PointsScreen } from '../../model/format.js'
+ * @import { PointsScreen } from '../../model/Format.js'
  */
 
 /**

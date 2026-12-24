@@ -4,7 +4,7 @@ import './Summary.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { SummaryScreen } from '../../model/format.js'
+ * @import { SummaryScreen } from '../../model/Format.js'
  */
 
 /**

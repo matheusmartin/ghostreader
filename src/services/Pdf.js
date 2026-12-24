@@ -1,12 +1,12 @@
 // The download of a book's PDF. It is built at deploy time (scripts/build-pdfs.js), in the colours of Paper. In another
 // theme, the app changes them before it saves the file.
 
-import { pdfFile } from '../model/pdf-file.js';
-import { colourMap, recolourPdf } from './pdf-colours.js';
+import { pdfFile } from '../model/PdfFile.js';
+import { colourMap, recolourPdf } from './PdfColours.js';
 
 /**
- * @import { Book } from '../model/format.js'
- * @import { PdfFile } from '../model/pdf-file.js'
+ * @import { Book } from '../model/Format.js'
+ * @import { PdfFile } from '../model/PdfFile.js'
  */
 
 /**

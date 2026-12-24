@@ -1,12 +1,12 @@
 // Layers: nested levels, drawn as SVG circles.
 
-import { LAYER_MAX, wrap } from '../../model/svg-text.js';
-import { root, s } from './svg.js';
+import { LAYER_MAX, wrap } from '../../model/SvgText.js';
+import { root, s } from './Svg.js';
 import './Layers.css';
 
 /**
  * @import { ComponentChildren, JSX } from 'preact'
- * @import { LayersChart } from '../../model/format.js'
+ * @import { LayersChart } from '../../model/Format.js'
  */
 
 const TITLE_FS = 12;

@@ -1,9 +1,9 @@
-// The theme in use: the saved choice, and the theme on the page. The list of the themes is in model/schemes.js.
+// The theme in use: the saved choice, and the theme on the page. The list of the themes is in model/Schemes.js.
 
-import { readScheme, resolveScheme } from '../model/schemes.js';
-import { getSetting, setSetting } from './storage.js';
+import { readScheme, resolveScheme } from '../model/Schemes.js';
+import { getSetting, setSetting } from './Storage.js';
 
-/** @import { SchemeChoice } from '../model/schemes.js' */
+/** @import { SchemeChoice } from '../model/Schemes.js' */
 
 const SETTING = 'scheme';
 const darkQuery = () => matchMedia('(prefers-color-scheme: dark)');

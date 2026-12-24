@@ -4,7 +4,7 @@ import { Label } from '../components/Label.jsx';
 
 /**
  * @import { JSX } from 'preact'
- * @import { ScenesScreen } from '../../model/format.js'
+ * @import { ScenesScreen } from '../../model/Format.js'
  */
 
 /** What the marks of the scene chart mean: on a phone (numbered bands) and in the PDF (scene text). */

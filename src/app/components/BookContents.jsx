@@ -3,7 +3,7 @@ import './BookContents.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Plan, PlanChapter, PlanScreen } from '../../model/plan.js'
+ * @import { Plan, PlanChapter, PlanScreen } from '../../model/Plan.js'
  */
 
 /**

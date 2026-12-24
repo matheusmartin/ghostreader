@@ -1,13 +1,13 @@
-// Network: who or what connects to whom: the cast map or a concept map. model/network-layout.js gives the layout.
+// Network: who or what connects to whom: the cast map or a concept map. model/NetworkLayout.js gives the layout.
 
-import { networkLayout, tagWidth } from '../../model/network-layout.js';
-import { root, s } from './svg.js';
+import { networkLayout, tagWidth } from '../../model/NetworkLayout.js';
+import { root, s } from './Svg.js';
 import { TagPill } from './TagPill.jsx';
 import './Network.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { NetworkChart } from '../../model/format.js'
+ * @import { NetworkChart } from '../../model/Format.js'
  */
 
 /**

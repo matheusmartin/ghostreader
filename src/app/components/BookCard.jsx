@@ -1,11 +1,11 @@
-import { guideLabel } from '../../model/format.js';
+import { guideLabel } from '../../model/Format.js';
 import { Label } from './Label.jsx';
 import { Tag } from './Tag.jsx';
 import './BookCard.css';
 
 /**
  * @import { JSX } from 'preact'
- * @import { Book } from '../../model/format.js'
+ * @import { Book } from '../../model/Format.js'
  */
 
 /**
