@@ -1,0 +1,80 @@
+.chart-matrix {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+
+/* Every row uses the columns of the grid (subgrid), so a column is never narrower than its longest
+   word: a long heading or label takes the room it needs, and the other columns give it up. The gap
+   keeps headings that fill their columns apart. */
+.mx-grid {
+  display: grid;
+  grid-template-columns: minmax(min-content, 1.5fr) repeat(var(--cols, 3), minmax(min-content, 1fr));
+  column-gap: 0.3em;
+}
+
+.mx-row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+  min-height: 2.6em;
+  padding: 0 0.4em;
+  border-bottom: 1px solid var(--hair);
+}
+
+.mx-headrow {
+  min-height: 0;
+  padding-bottom: 0.4em;
+  border-bottom: 1px solid var(--line);
+  align-items: end;
+}
+
+.mx-head {
+  text-align: center;
+  font-size: 0.74em;
+  font-weight: 700;
+  color: var(--acc-text);
+  line-height: 1.2;
+}
+
+.mx-label {
+  font-weight: 700;
+  font-size: 0.95em;
+  line-height: 1.25;
+  padding: 0.4em 0;
+}
+
+.mx-row.focus {
+  background: var(--tint);
+  border-radius: var(--r-chip);
+  border-bottom-color: transparent;
+}
+
+.mx-cell {
+  justify-self: center;
+}
+
+.mx-cell.yes {
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.mx-row.focus .mx-cell.yes {
+  background: var(--acc);
+}
+
+.mx-cell.no {
+  width: 0.8em;
+  height: 2px;
+  border-radius: 1px;
+  background: var(--faint);
+}
+
+.mx-key {
+  padding: 0.8em 1em;
+  text-align: center;
+  line-height: 1.3;
+}

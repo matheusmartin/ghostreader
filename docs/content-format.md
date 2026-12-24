@@ -4,7 +4,7 @@ A book is one JSON file in `src/books/`. The file name is the book id: `src/book
 has `"id": "nexus-summary"`. Add a file, run `npm run validate`, and the book is in the library after
 the next build. The same file makes the app's screens and the book's A4 PDF.
 
-The JSDoc types in `src/model/format.js` are the exact definition. This page explains them. The
+The JSDoc types in `src/model/Format.js` are the exact definition. This page explains them. The
 ghostreader-book skill (`.claude/skills/ghostreader-book/`) writes these files: it says which
 screens each book type uses and how to choose a chart.
 
@@ -154,7 +154,7 @@ The PDF is built with the app (`npm run build` writes `dist/pdf/<id>.pdf`; see [
 One screen holds one piece of information. If a screen is too full, the app makes its type up to
 28 % smaller; in development, a screen that still does not fit gets a red line at the bottom.
 Split it into two screens instead. `npm run check:screens` checks every screen at three phone and
-tablet sizes, and `npm run validate` checks word and item limits (`src/model/lint.js`).
+tablet sizes, and `npm run validate` checks word and item limits (`src/model/Lint.js`).
 PDF-only blocks have looser limits.
 
 Text fields accept `**bold**`. Straight quotes become typographic quotes.
@@ -354,7 +354,7 @@ below) fixes where its label goes when the automatic place collides with an arro
 ```
 
 - Draw for a phone: `viewBox` about 340 wide. The figure fills the free height of the screen.
-- Use the app's diagram classes (`src/styles/figures.css`): shapes `bx` (white box), `bt` (tint
+- Use the app's diagram classes (`src/app/components/Figure.css`): shapes `bx` (white box), `bt` (tint
   box), `bn` (grey, negative), `bi` (ink), `k` (the one key element), lines `ln`, `la`, arrows `ar`,
   `ara`; text `t1`, `t2`, `t3`, `t4` (small grey), `tn`, `ta`, `tb`, `tw` (white), `c` (centred),
   `e` (right-aligned). Maps from the skill's `map.py` use `sea`, `land` and `pin`.

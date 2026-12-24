@@ -1,0 +1,18 @@
+.tag {
+  display: inline-block;
+  font-size: 0.62em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1;
+  padding: 0.35em 0.6em 0.3em;
+  border-radius: 99px;
+  background: var(--ink);
+  color: var(--paper);
+  vertical-align: middle;
+}
+
+.tag.grey {
+  background: var(--line);
+  color: var(--ink);
+}

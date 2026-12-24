@@ -1,0 +1,49 @@
+.scene-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
+
+.scene {
+  display: grid;
+  grid-template-columns: 1.9em 1fr;
+  gap: 0.7em;
+  align-items: start;
+}
+
+.scene-n {
+  display: grid;
+  place-items: center;
+  width: 1.75em;
+  height: 1.75em;
+  border-radius: 50%;
+  border: 1.5px solid var(--mark);
+  font-size: 0.9em;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.key-scene .scene-n {
+  background: var(--acc);
+  border-color: var(--acc);
+  color: var(--on-acc);
+}
+
+.scene-text {
+  font-size: 1.05em;
+  line-height: 1.42;
+  color: var(--body);
+}
+
+.scene-text .when {
+  color: var(--acc-text);
+}
+
+.scene-text .where {
+  color: var(--ink);
+}
+
+.key-scene .scene-text {
+  color: var(--ink);
+}

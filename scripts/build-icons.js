@@ -30,7 +30,11 @@ const WORD = '#0f9488'; // the logo's word: the teal of part 1, darker
 
 // Chip widths per row (part); 12 px between chips, 34 px between rows. The grid is 320 x 248,
 // centred on the 512 grid, so its corners stay inside Android's safe circle (radius 205).
-const ROWS = [[92, 60, 144], [132, 76, 88], [70, 110, 116]];
+const ROWS = [
+  [92, 60, 144],
+  [132, 76, 88],
+  [70, 110, 116],
+];
 const CURRENT_CHIP = [1, 1];
 
 function chipColour(r, c) {
@@ -39,7 +43,13 @@ function chipColour(r, c) {
   return TO_COME;
 }
 
-/** The chips. mono: one colour, with chapters to come at lower alpha. scale: around the centre. */
+/**
+ * The chips.
+ * @param {object} [options]
+ * @param {boolean} [options.mono] True for one colour: the chapters to come have a lower alpha.
+ * @param {number} [options.scale] The size, from the centre.
+ * @returns {string}
+ */
 function chips({ mono = false, scale = 1 } = {}) {
   const t = scale === 1 ? '' : ` transform="translate(256 256) scale(${scale}) translate(-256 -256)"`;
   let s = `<g${t}>`;
@@ -65,8 +75,10 @@ const tile = (rx) =>
 const svg = (body, comment = '') =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">\n${comment}  ${body}\n</svg>\n`;
 
-const ICON = svg(tile(112) + chips(),
-  '  <!-- A book map: one row per part, one chip per chapter. Made by scripts/build-icons.js. -->\n');
+const ICON = svg(
+  tile(112) + chips(),
+  '  <!-- A book map: one row per part, one chip per chapter. Made by scripts/build-icons.js. -->\n',
+);
 const FULL = svg(tile(0) + chips());
 const MASKABLE = svg(tile(0) + chips({ scale: 0.9 }));
 const MONO = svg(chips({ mono: true, scale: 0.9 }));
@@ -88,9 +100,14 @@ async function png(source, size, file) {
   await page.setViewportSize({ width: size, height: size });
   await page.setContent(
     `<html><body style="margin:0;background:transparent">` +
-    source.replace('<svg ', `<svg width="${size}" height="${size}" style="display:block" `) + `</body></html>`,
+      source.replace('<svg ', `<svg width="${size}" height="${size}" style="display:block" `) +
+      `</body></html>`,
   );
-  await page.screenshot({ path: join(out, file), omitBackground: true, clip: { x: 0, y: 0, width: size, height: size } });
+  await page.screenshot({
+    path: join(out, file),
+    omitBackground: true,
+    clip: { x: 0, y: 0, width: size, height: size },
+  });
   console.log(`build-icons: ${file}  ${size} px`);
 }
 await png(ICON, 192, 'icon-192.png');
@@ -103,8 +120,8 @@ await png(MONO, 512, 'icon-monochrome-512.png');
 await page.setViewportSize({ width: 1400, height: 360 });
 await page.setContent(
   `<html><body style="margin:0;background:transparent"><div id="logo" style="display:inline-flex;align-items:center;` +
-  `gap:40px;height:360px;padding:0 20px;font:600 150px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-3px;` +
-  `color:${WORD}">${ICON.replace('<svg ', '<svg width="320" height="320" ')}<span>Ghostreader</span></div></body></html>`,
+    `gap:40px;height:360px;padding:0 20px;font:600 150px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-3px;` +
+    `color:${WORD}">${ICON.replace('<svg ', '<svg width="320" height="320" ')}<span>Ghostreader</span></div></body></html>`,
 );
 await page.locator('#logo').screenshot({ path: join(root, 'docs/images/logo.png'), omitBackground: true });
 console.log('build-icons: docs/images/logo.png');

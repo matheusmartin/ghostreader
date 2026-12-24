@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds one A4 PDF per book: dist/pdf/<book>.pdf. Run after `vite build` (npm run build does).
 // It serves dist/, opens #/print/<book> in Chromium (Playwright) and saves each page as a PDF, in
-// the colours of Paper. The app changes them to the reader's theme (src/lib/pdf-colours.js).
+// the colours of Paper. The app changes them to the reader's theme (src/services/PdfColours.js).
 //
 //   node scripts/build-pdfs.js            every book in src/books
 //   node scripts/build-pdfs.js nexus-summary
@@ -12,7 +12,7 @@
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { preview } from 'vite';
-import { SOURCE_ACC_FG } from '../src/lib/pdf-colours.js';
+import { SOURCE_ACC_FG } from '../src/services/PdfColours.js';
 
 if (process.env.SKIP_PDF) {
   console.log('build-pdfs: SKIP_PDF is set, no PDFs built');
@@ -26,7 +26,10 @@ if (!existsSync(join(dist, 'index.html'))) {
   process.exit(2);
 }
 
-const all = readdirSync(join(root, 'src/books')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort();
+const all = readdirSync(join(root, 'src/books'))
+  .filter((f) => f.endsWith('.json'))
+  .map((f) => f.slice(0, -5))
+  .sort();
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all;
 
 let chromium;
@@ -37,13 +40,19 @@ try {
   process.exit(2);
 }
 
-const server = await preview({ root, logLevel: 'silent', preview: { port: 4317, strictPort: false, host: '127.0.0.1', open: false } });
+const server = await preview({
+  root,
+  logLevel: 'silent',
+  preview: { port: 4317, strictPort: false, host: '127.0.0.1', open: false },
+});
 const base = server.resolvedUrls?.local[0];
 let browser;
 try {
   browser = await chromium.launch();
 } catch (e) {
-  console.error(`build-pdfs: cannot start Chromium (${e.message.split('\n')[0]}). Run \`npx playwright install chromium\`, or set SKIP_PDF=1.`);
+  console.error(
+    `build-pdfs: cannot start Chromium (${e.message.split('\n')[0]}). Run \`npx playwright install chromium\`, or set SKIP_PDF=1.`,
+  );
   await server.close();
   process.exit(2);
 }

@@ -1,0 +1,33 @@
+/* Design tokens (docs/design.md). The system began as the book-infographic skill's print design.
+   Colour has a meaning: accent = focus · ink = text · tint = summary and entities ·
+   grey = ordinary · faint = inactive, away or still to come. */
+
+:root {
+  /* Helvetica first: Linux maps it to Liberation Sans and Windows to Arial, both with Helvetica's
+     widths, so charts measured with Helvetica metrics (src/model/SvgText.js) fit everywhere. */
+  --font: Helvetica, 'Helvetica Neue', Arial, 'Liberation Sans', 'Nimbus Sans', system-ui, sans-serif;
+
+  --r: 14px;
+  --r-chip: 8px;
+
+  /* Safe areas: the app draws under the status bar and the home indicator. */
+  --safe-t: env(safe-area-inset-top, 0px);
+  --safe-r: env(safe-area-inset-right, 0px);
+  --safe-b: env(safe-area-inset-bottom, 0px);
+  --safe-l: env(safe-area-inset-left, 0px);
+
+  /* Height of the reader's indicator under the top safe area. */
+  --hud-h: calc(26px + 3.2rem);
+}
+
+/* The colours of each theme are in themes.css:
+   --paper page · --card cards · --ink, --body, --muted text · --faint, --line, --hair lines ·
+   --neg, --neg-line negative side · --mark data marks · --ink-box ink shapes · --on-acc text on
+   accent and ink shapes · --acc shapes · --acc-text small accent text · --acc-fg accent as large text.
+   --tint, the light fill, and --sea, the sea of a map, are computed where the theme is set.
+   src/services/PdfColours.js lists every token: add a new one there too, or the PDF keeps Paper's colour. */
+:root,
+[data-scheme] {
+  --tint: color-mix(in srgb, var(--acc) var(--tint-mix), var(--paper));
+  --sea: color-mix(in srgb, var(--acc) 5%, var(--card));
+}

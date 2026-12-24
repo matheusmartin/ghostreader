@@ -1,0 +1,79 @@
+.toc-part {
+  margin-top: 18px;
+}
+
+.toc-part h3 {
+  font-size: 0.66rem;
+  margin-bottom: 4px;
+}
+
+.toc-part ol {
+  list-style: none;
+}
+
+.toc-ch > button,
+.toc-ch.later {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 0;
+  border-bottom: 1px solid var(--hair);
+}
+
+.toc-num {
+  min-width: 2.2em;
+  font-weight: 700;
+  color: var(--acc-fg);
+  font-variant-numeric: tabular-nums;
+}
+
+.toc-title {
+  flex: 1;
+  font-weight: 700;
+}
+
+.toc-ch.later {
+  color: var(--muted);
+}
+
+.toc-ch.later .toc-num {
+  color: var(--muted);
+}
+
+.toc-ch.later .toc-title {
+  font-weight: 400;
+  font-size: 0.9rem;
+}
+
+.toc-ch.current > button {
+  color: var(--acc-text);
+}
+
+.toc-ch.current > button::after {
+  content: 'You are here';
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.toc-sections {
+  list-style: none;
+  margin: 0 0 6px calc(2.2em + 12px);
+}
+
+.toc-sections button {
+  display: block;
+  width: 100%;
+  min-height: 40px;
+  padding: 9px 0;
+  font-size: 0.9rem;
+  color: var(--body);
+  border-bottom: 1px solid var(--hair);
+}
+
+.toc-sections li.current button {
+  color: var(--acc-text);
+  font-weight: 700;
+}

@@ -1,0 +1,35 @@
+.steps {
+  list-style: none;
+  counter-reset: step;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85em;
+}
+
+.steps li {
+  counter-increment: step;
+  display: grid;
+  grid-template-columns: 2em 1fr;
+  gap: 0.75em;
+  align-items: start;
+  font-size: 1.08em;
+  line-height: 1.38;
+}
+
+.steps li::before {
+  content: counter(step);
+  display: grid;
+  place-items: center;
+  width: 1.75em;
+  height: 1.75em;
+  margin-top: -0.12em;
+  border-radius: 50%;
+  background: var(--acc);
+  color: var(--on-acc);
+  font-weight: 700;
+  font-size: 0.95em;
+}
+
+.steps li:last-child {
+  font-weight: 700;
+}

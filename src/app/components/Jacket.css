@@ -1,0 +1,44 @@
+.jacket {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35em;
+  padding: 1.4em 1.3em 1.3em;
+  border-radius: var(--r);
+  background: var(--tint);
+}
+
+.jacket-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6em;
+}
+
+.cover-title {
+  font-size: 3em;
+  line-height: 1;
+  letter-spacing: -0.025em;
+  margin-top: 0.35em;
+  overflow-wrap: anywhere;
+}
+
+.cover-title.long {
+  font-size: 2.2em;
+}
+
+.cover-sub {
+  font-size: 1.05em;
+  color: var(--body);
+  line-height: 1.3;
+}
+
+.cover-author {
+  font-size: 1.2em;
+  font-weight: 700;
+  margin-top: 0.5em;
+}
+
+.cover-edition {
+  font-size: 0.9em;
+  color: var(--muted);
+}

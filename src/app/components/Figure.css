@@ -1,0 +1,226 @@
+.figure {
+  width: 100%;
+}
+
+.cap {
+  font-size: 0.82em;
+  color: var(--muted);
+  line-height: 1.35;
+  margin-top: -0.4em;
+}
+
+/* Draw for a phone: viewBox about 340 wide; text sizes below are in viewBox units.               */
+.figure svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  font-family: var(--font);
+}
+
+/* A hand-made figure takes all the free height of its screen, and keeps its proportions. */
+.svg-figure {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+}
+
+.svg-figure svg {
+  height: 100%;
+}
+
+.figure svg * {
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.figure svg .bx {
+  fill: var(--card);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.figure svg .bt {
+  fill: var(--tint);
+  stroke: var(--acc);
+  stroke-width: 1;
+  stroke-opacity: 0.55;
+}
+
+.figure svg .k {
+  fill: var(--acc);
+  stroke: var(--acc);
+  stroke-width: 1;
+}
+
+.figure svg .bn {
+  fill: var(--neg);
+  stroke: var(--neg-line);
+  stroke-width: 1;
+}
+
+.figure svg .bi {
+  fill: var(--ink-box);
+  stroke: var(--ink-box);
+  stroke-width: 1;
+}
+
+.figure svg .bg {
+  fill: none;
+  stroke: var(--faint);
+  stroke-width: 1;
+  stroke-dasharray: 3 4;
+}
+
+.figure svg .band {
+  fill: var(--tint);
+}
+
+.figure svg .ln {
+  fill: none;
+  stroke: var(--line);
+  stroke-width: 1.3;
+}
+
+.figure svg .la {
+  fill: none;
+  stroke: var(--acc);
+  stroke-width: 1.6;
+  stroke-opacity: 0.8;
+}
+
+.figure svg .ar {
+  fill: none;
+  stroke: var(--muted);
+  stroke-width: 1.4;
+  stroke-opacity: 0.7;
+  marker-end: url(#arw);
+}
+
+.figure svg .ara {
+  fill: none;
+  stroke: var(--acc);
+  stroke-width: 1.5;
+  stroke-opacity: 0.8;
+  marker-end: url(#arw);
+}
+
+.figure svg .dash {
+  stroke-dasharray: 2 5;
+}
+
+.figure svg .yes {
+  fill: var(--acc);
+}
+
+.figure svg .past {
+  fill: var(--mark);
+}
+
+.figure svg .later {
+  fill: none;
+  stroke: var(--faint);
+  stroke-width: 1;
+}
+
+.figure svg text {
+  fill: var(--ink);
+  font-size: 12px;
+}
+
+.figure svg .t1 {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.figure svg .t3 {
+  font-size: 13px;
+}
+
+.figure svg .t2 {
+  font-size: 12px;
+  fill: var(--body);
+}
+
+.figure svg .tn {
+  font-size: 12px;
+  fill: var(--muted);
+  font-style: italic;
+}
+
+.figure svg .tb {
+  font-weight: 700;
+}
+
+.figure svg .tw {
+  fill: var(--on-acc);
+}
+
+.figure svg .ta {
+  fill: var(--acc-text);
+  font-weight: 700;
+}
+
+.figure svg .off {
+  fill: var(--muted);
+}
+
+.figure svg .c {
+  text-anchor: middle;
+}
+
+.figure svg .e {
+  text-anchor: end;
+}
+
+/* Same classes as hand-made figures, plus these. Text sizes are in viewBox units (CSS px at the   */
+/* design width: 340 on a phone, 640 in the PDF).                                                  */
+.figure svg .t4 {
+  font-size: 10px;
+  fill: var(--muted);
+}
+
+.figure svg .tw.t4 {
+  fill: var(--on-acc);
+}
+
+.figure svg .rail {
+  fill: none;
+  stroke: var(--hair);
+  stroke-width: 1.2;
+}
+
+.figure svg .rail.dash {
+  stroke-dasharray: 2 4;
+}
+
+.figure svg .ln.strong {
+  stroke: var(--muted);
+  stroke-width: 1.6;
+}
+
+.figure svg .name {
+  fill: var(--ink);
+}
+
+.figure svg.map {
+  overflow: hidden;
+}
+
+.figure svg .sea {
+  fill: var(--sea);
+  stroke: var(--line);
+  stroke-width: 1;
+}
+
+.figure svg .land {
+  fill: var(--neg);
+  stroke: var(--paper);
+  stroke-width: 0.6;
+}
+
+.figure svg .pin {
+  stroke: var(--paper);
+  stroke-width: 1.4;
+}

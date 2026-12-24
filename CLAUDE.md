@@ -1,14 +1,34 @@
 # Ghostreader
 
-A web app that shows guides to books. What it does: `README.md`. How to change it: `docs/development.md`.
+A web app that shows guides to books. What it does: `README.md`.
+
+- `docs/development.md` gives the commands, the common changes and the deploy.
+- `docs/architecture.md` gives the technology, the layers, the files and the code conventions.
+- `docs/design.md` gives the colours and the themes.
+- `docs/content-format.md` gives the format of the book files.
 
 ## The same pattern as Trackula
 
-The repository `matheusmartin/trackula` is organised in the same way: the README's logo, sections and pictures,
-`docs/development.md` for the developer detail, one more file in `docs/` for each other subject, the pictures in
-`docs/images/`, `scripts/build-screenshots.js`, and the sections "Keep the documentation true", "README.md" and
-"Pictures" of this file. Keep it so. If you change this pattern here, make the same change in Trackula if the
-session has that repository; if not, say in your last message that Trackula needs it.
+The repository `matheusmartin/trackula` is organised in the same way. Keep it so:
+
+- **The documentation:** the logo, the sections and the pictures of the README, `docs/development.md` for the developer
+  detail, `docs/architecture.md` for the code, one more file in `docs/` for each other subject, and the pictures in
+  `docs/images/`. This file has the same sections in both.
+- **The code:** Preact, a strict type check, a `Platform` with a fake for the UI tests, and four layers: `model`,
+  `data`, `services` and `app`. `src/app/` has `pages/`, `components/` and `charts/`, one CSS file for each component,
+  and `tokens.css`, `themes.css` and `base.css`.
+- **The tools:** the names of the npm scripts, the versions of the packages, the rules of ESLint and Prettier, the tests
+  next to the code, `ci.yml`, and `deploy.yml` with the Content Security Policy.
+- **The text:** British spelling and Simplified Technical English.
+
+These differences are on purpose:
+
+- Only the README of Ghostreader has a section "How it does it".
+- Ghostreader has `src/app/screens/`, one component for each type of screen in a book.
+- Each app has its own files in `docs/` for its subjects, and its own scripts for its content.
+
+If you change this pattern here, make the same change in Trackula if the session has that repository. If not, say in your
+last message that Trackula needs it.
 
 ## Keep the documentation true
 
@@ -18,9 +38,10 @@ commit or pull request as the change, without being asked. Before you finish, go
 | You changed | Update |
 |---|---|
 | Something a reader sees or does: a screen, a gesture, the menu, a theme, the PDF | `README.md` and its pictures (below) |
-| A command, a dependency, a file's purpose, a route, the build or the deploy | `docs/development.md` |
+| A command, the build or the deploy | `docs/development.md` |
+| A file's purpose, a layer, a package, a route or a convention | `docs/architecture.md` |
 | A field, a screen type, a chart type or a limit of the book files | `docs/content-format.md`, and the skill's `references/` |
-| A colour, a colour rule or a theme | `docs/design.md`; the number of themes is also in `README.md` |
+| A colour, a colour rule or a theme | `docs/design.md` |
 | The app icon or its colours | the icon files, and the logo of `README.md` (below) |
 | The skill: inputs, effort levels, prompts, steps | its `SKILL.md` and `references/`, and "Add a book" in `README.md` |
 | The books in the library | the sentence about the library in the opening text, `README.md` |
@@ -66,3 +87,61 @@ except the logo. Never make or edit one by hand.
 Look at every new picture before you commit it. Check that it shows what its paragraph and its `alt` text say,
 and that no menu or animation is half open. Commit only the pictures that needed a change. The script also
 reports pictures that the README does not show, and pictures that are missing.
+
+## Standards
+
+- Follow *Clean Code* by Robert C. Martin.
+- Prettier gives the format: the maximum line length is 120, with single quotes. See `.prettierrc.json`. Run
+  `npm run format`; do not format by hand.
+- Write all JSDoc, comments and commit messages in ASD-STE100 Simplified Technical English, as in `README.md`.
+  - The JSDoc of a boolean starts with "True if", "True while" or a similar phrase, not with "Whether".
+    Example: "True if a released drag moves to the neighbour screen."
+  - A JSDoc can have more than one short sentence before its first blank line, as STE text does.
+- Use British spelling in the text for the user, the documentation, the comments and the names in the code. The words of
+  CSS and of the browser keep their own spelling. Example: `style={{ color: colour }}`.
+- The names of the files in `src/` are in PascalCase. Example: `SceneLayout.js`.
+- Each exported function, class and component has a JSDoc with the types of its parameters and of its return value. A
+  private function has the types that TypeScript cannot find itself. TypeScript checks them (`npm run typecheck`). Do
+  not write `.ts` files.
+- `npm run check` must pass: ESLint, Prettier, the type check, the tests and the build. Without Chromium, use
+  `SKIP_PDF=1 npm run check`.
+- Text for the user never uses `toString()` of a number when the format matters. Use `toLocaleString('en-GB')`.
+  Example: 12500 is "12,500".
+- Use `null` for "no value", not `undefined`. Only an optional field, prop or parameter that is missing is `undefined`.
+
+## Dependencies between layers
+
+ESLint checks these rules (`no-restricted-imports` in `eslint.config.js`).
+
+- `src/model/` uses no other layer, no package and no browser API. You can test it in Node.js. Put logic here when you
+  can.
+- `src/data/` can use `model`.
+- `src/services/` can use `model` and `data`, and the browser APIs.
+- `src/app/` can use all the layers above and Preact. It gets the browser parts through `Platform`, so the UI tests
+  can use a fake.
+- If you add a layer or a package, add it to this list and to `docs/architecture.md`. Preact is the only package that
+  the app uses at run time.
+- Give each package an exact version in `package.json`, and commit `package-lock.json`.
+
+## UI
+
+- Use Preact function components and hooks. Follow `docs/design.md`: use the tokens of `tokens.css` and `themes.css`,
+  not fixed colours. `base.css` gives the base look of the HTML elements; a component sets the rest in the CSS file with
+  its name, next to it.
+- Each icon button has a `title` (a tooltip) and an `aria-label`.
+- The app works with a mouse, with touch and with the keyboard. The keyboard focus is visible.
+
+## Tests
+
+- The tests of `<Name>.js` are in `<Name>.test.js` in the same folder. Example: `src/model/Lint.test.js` tests
+  `src/model/Lint.js`. A UI test is in `src/app/` and ends with `.test.jsx`.
+- The UI tests use Testing Library (`@testing-library/preact`) and `FakePlatform`. Find elements by their role and their
+  name.
+- A new service and a new component have tests.
+- When you change code that has tests, change or add tests in the same commit.
+
+## Commits
+
+- Use Conventional Commits: `type(scope): summary`. Types: `feat`, `fix`, `refactor`, `test`, `docs`, `style`, `chore`.
+  Scopes: `ui`, `books`, `skill`. Example: `feat(ui): show the chapter in the menu`.
+- Write the summary in lowercase, in the imperative.

@@ -1,0 +1,11 @@
+/* Text on the rings is ink: grey is too weak on the deeper ones. */
+.figure svg.layers text:not(.tw) {
+  fill: var(--ink);
+}
+
+.figure svg .lay {
+  fill: var(--acc);
+  stroke: var(--acc);
+  stroke-opacity: 0.35;
+  stroke-width: 1;
+}

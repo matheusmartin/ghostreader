@@ -9,25 +9,37 @@
   },
   "scripts": {
     "dev": "vite --host",
-    "build": "npm run check && vite build && node scripts/build-pdfs.js",
+    "build": "vite build && node scripts/build-pdfs.js",
     "build:pdf": "node scripts/build-pdfs.js",
     "build:icons": "node scripts/build-icons.js",
     "build:screenshots": "node scripts/build-screenshots.js",
     "check:screens": "node scripts/check-screens.js",
     "preview": "vite preview --host",
-    "check": "eslint .",
     "test": "vitest run",
-    "validate": "vitest run tests/books.test.js"
+    "test:watch": "vitest",
+    "validate": "vitest run src/data/Books.test.js",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write . && eslint --fix .",
+    "typecheck": "tsc -p tsconfig.json",
+    "check": "npm run lint && npm run typecheck && npm test && npm run build"
   },
   "devDependencies": {
+    "@babel/core": "7.29.13",
     "@eslint/js": "10.0.1",
+    "@preact/preset-vite": "2.10.6",
+    "@testing-library/preact": "3.2.6",
     "eslint": "10.17.0",
+    "eslint-plugin-jsdoc": "65.4.8",
     "globals": "17.15.1",
+    "happy-dom": "21.0.4",
     "playwright": "1.63.0",
+    "prettier": "3.10.1",
     "sharp": "0.35.6",
+    "typescript": "6.0.3",
     "vite": "8.4.5",
-    "vite-plugin-pwa": "2.0.0",
-    "vitest": "5.0.5",
-    "workbox-window": "7.4.1"
+    "vitest": "5.1.0"
+  },
+  "dependencies": {
+    "preact": "10.29.8"
   }
 }

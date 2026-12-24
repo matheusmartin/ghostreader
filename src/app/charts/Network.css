@@ -1,0 +1,8 @@
+.figure svg .tl {
+  font-size: 10.5px;
+  fill: var(--body);
+}
+
+.figure svg .link-label .bx {
+  stroke: var(--line);
+}

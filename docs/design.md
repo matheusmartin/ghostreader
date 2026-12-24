@@ -1,6 +1,6 @@
 # Colour system
 
-All colours are tokens in `src/styles/themes.css`, one block for each theme. `tests/colours.test.js`
+All colours are tokens in `src/app/themes.css`, one block for each theme. `src/app/themes.test.js`
 reads that file and checks every contrast rule below in every theme, so `npm test` fails if an edit breaks one.
 
 ## Roles
@@ -26,12 +26,12 @@ Rules:
 - **Contrast** (WCAG 2): text 4.5:1 on the page, on cards and on tints, and body text 7:1 on the page;
   shapes and data marks 3:1.
 - **Rings of a layers chart** lie on each other, so their accent adds up. It stays at 27% or less
-  (`LAYER_MAX` in `src/charts/loops.js`), and the text on them is ink.
+  (`LAYER_MAX` in `src/model/SvgText.js`), and the text on them is ink.
 
 ## Themes
 
-156 themes, in `src/styles/themes.css`. The menu's Theme button opens the theme screen
-(`src/ui/theme-screen.js`): every theme as a small page of a book, in rainbow order. The order goes by
+156 themes, in `src/app/themes.css`. The menu's Theme button opens the theme screen
+(`src/app/components/ThemeScreen.jsx`): every theme as a small page of a book, in rainbow order. The order goes by
 one base colour for each theme: its page colour if the page is colourful, else its accent; themes
 without a colour come last. So a touch of green gives green pages and dark pages with a green accent.
 Each three themes, one row on a phone, run from light to dark. The strip at the top is the same
@@ -56,9 +56,9 @@ Where the colours come from:
 
 **A new theme must look different.** Two themes are too similar when both the page and the accent are
 nearly the same. Compare a new theme with its neighbours on the theme screen before you add it. It
-needs an entry in `src/lib/scheme.js`, beside the themes with the same base colour; a block in
-`themes.css`; its id in `index.html`; and a line in the tables below. When a theme goes, add it to
-`REPLACED` in `scheme.js` and in `index.html`, so a saved choice moves to its replacement.
+needs an entry in `src/model/Schemes.js`, beside the themes with the same base colour; a block in
+`themes.css`; its id in `public/theme.js`; and a line in the tables below. When a theme goes, add it to
+`REPLACED` in `Schemes.js` and in `public/theme.js`, so a saved choice moves to its replacement.
 
 ### Light pages
 
@@ -254,6 +254,6 @@ scene, the conclusion) in the accent colour, everything else in ink and grey, na
 Data charts (bars, story threads) have no key element; their caption says what the marks mean.
 A downloaded PDF has the colours of the theme in use: the page to its edges, text, charts and footer.
 The build makes one PDF for each book, in Paper's colours, and the app replaces them at the download
-(`src/lib/pdf-colours.js`). So in Paper every token needs its own colour, and a new token needs an entry in
-`TOKENS` in that file; `tests/pdf-colours.test.js` checks both. A colour that is not a token does not change:
+(`src/services/PdfColours.js`). So in Paper every token needs its own colour, and a new token needs an entry in
+`TOKENS` in that file; `src/services/PdfColours.test.js` checks both. A colour that is not a token does not change:
 always use a token, alone or mixed with `transparent`.

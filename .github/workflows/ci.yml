@@ -1,0 +1,35 @@
+# Checks each pull request: ESLint, Prettier, the type check, the tests and the build. See CLAUDE.md.
+# A push to main gets the same checks from deploy.yml, before the deploy.
+name: CI
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+# One run for each branch. A newer push cancels the older run.
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: npm ci
+
+      # ESLint, Prettier, the type check, the tests and the build.
+      - name: Check
+        run: npm run check
+        env:
+          # The PDFs need Chromium. deploy.yml builds them.
+          SKIP_PDF: 1

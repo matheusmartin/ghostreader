@@ -4,27 +4,21 @@
     <meta charset="utf-8" />
     <!-- viewport-fit=cover: draw under the notch and the home indicator; the CSS keeps text in the safe area. -->
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <!-- The deploy (.github/workflows/deploy.yml) replaces the next line with the Content Security Policy. Only the
+         deployed app has it. -->
+    <!-- content-security-policy -->
+
     <meta name="description" content="Read books with charts, infographics and summaries." />
     <meta name="theme-color" content="#fafafa" />
-    <!-- Theme before the first paint, so it never flashes. Same rules as src/lib/scheme.js. -->
-    <script>
-      (function () {
-        var ok = ['riso-pink', 'rose-garden', 'crowd-pink', 'blossom-trip', 'cosmetic', 'dawn', 'wada-seashell', 'peach', 'adobe', 'paperback-orange', 'kraft', 'harvest', 'wada-cinnamon', 'geometric', 'meditation', 'beige-home', 'apricot-ink', 'city-ride', 'rose-pine-dawn', 'salmon-press', 'flexoki-light', 'solarized-light', 'gruvbox-light-hard', 'gruvbox-light', 'legal-pad', 'wada-sulphur', 'everforest-light', 'warm', 'kanagawa-lotus', 'eiffel', 'rubric', 'sunflower', 'gruvbox-light-soft', 'wada-olive-buff', 'matcha', 'herbarium', 'sweet-lime', 'iplastic', 'sage-plum', 'wanderluxe', 'invest', 'wada-cobalt-green', 'watermelon', 'atom-light', 'celeste', 'mountain-scape', 'lagoon', 'plant-shop', 'sky-fitness', 'breakers', 'wada-kingfisher', 'market', 'language-lab', 'taxi', 'campus', 'doctor', 'metaverse', 'venice', 'flight-lilac', 'lazy', 'base16-tomorrow-light', 'lavender-field', 'orchid', 'bubblegum', 'paperback-cerise', 'wine', 'project-alpha', 'volcano', 'red', 'birds-of-paradise', 'ember', 'terracotta-night', 'espresso-libre', 'mint-chocolate', 'amber-phosphor', 'olive-grove', 'moss', 'paperback-green', 'pine-forest', 'green-phosphor', 'monoindustrial', 'mountain-scape-night', 'resort', 'midnight-ocean', 'solarized-dark', 'mariana', 'petrol-coral', 'wada-slate', 'social-kit', 'storm', 'invest-night', 'cobalt', 'everforest-dark', 'slate-ember', 'aurora', 'gadget', 'night-owl', 'ayu-dark', 'wada-indigo', 'national-park', 'neon-racer', 'blackboard', 'creativity', 'tomorrow-night-blue', 'catppuccin-macchiato', 'trail', 'ayu-mirage', 'dracula', 'one-dark', 'spacecadet', 'nord', 'julie-night', 'paper-plane', 'blueprint', 'playlist', 'violet-bank', 'vinyl', 'fitness-pink', 'language-lab-night', 'night-flight', 'pastels-on-dark', 'synthwave', 'twilight', 'midnight-bank', 'polyglot', 'catppuccin-mocha', 'helpline', 'tokyo-night', 'rose-pine', 'all-hallows-eve', 'paperback-purple', 'plum', 'dusk', 'amy', 'black-on-white', 'paper', 'one-light', 'catppuccin-latte', 'quiet', 'mac-classic', 'e-ink', 'magicwb-amiga', 'dashboard', 'gruvbox-dark-soft', 'gruvbox-dark', 'monokai-bright', 'monokai', 'gruvbox-dark-hard', 'atom-dark', 'messenger', 'graphite', 'kanagawa-dragon', 'flexoki-dark', 'neon-stats', 'night', 'yellow-on-black'], c = 'auto';
-        // Themes of earlier versions, and the theme that replaces each.
-        var replaced = { 'ayu-light': 'gruvbox-light', 'base16-tomorrow-dark': 'tokyo-night', 'idle': 'paper', 'sixteen': 'atom-light', 'slush-and-poppies': 'taxi', 'sunburst': 'yellow-on-black', 'zenburnesque': 'dashboard' };
-        // 'ghostwriter:scheme': the app's old name; src/lib/storage.js moves it to the new key.
-        try { c = localStorage.getItem('ghostreader:scheme') || localStorage.getItem('ghostwriter:scheme') || 'auto'; } catch (e) {}
-        c = c.split(' ')[0];
-        if (replaced.hasOwnProperty(c)) c = replaced[c];
-        if (ok.indexOf(c) < 0) c = matchMedia('(prefers-color-scheme: dark)').matches ? 'dusk' : 'paper';
-        document.documentElement.setAttribute('data-scheme', c);
-      })();
-    </script>
+    <!-- The theme before the first paint, so it never flashes. Not a module: the browser runs it before it draws. -->
+    <script src="theme.js"></script>
     <!-- iPhone and iPad: full screen when opened from the home screen. -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Ghostreader" />
+    <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
     <title>Ghostreader</title>
@@ -33,13 +27,21 @@
     <!-- Arrow head for SVG figures (classes ar, ara). It takes the colour of the line. -->
     <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
       <defs>
-        <marker id="arw" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <marker
+          id="arw"
+          viewBox="0 0 10 10"
+          refX="9"
+          refY="5"
+          markerWidth="7"
+          markerHeight="7"
+          orient="auto-start-reverse"
+        >
           <path d="M0,0 L10,5 L0,10 z" fill="context-stroke" />
         </marker>
       </defs>
     </svg>
     <div id="app"></div>
     <noscript>Ghostreader needs JavaScript.</noscript>
-    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/app/main.jsx"></script>
   </body>
 </html>

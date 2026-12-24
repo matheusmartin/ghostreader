@@ -1,0 +1,47 @@
+.screen {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  padding: calc(var(--safe-t) + var(--hud-h) + 10px) calc(var(--safe-r) + 24px) calc(var(--safe-b) + 20px)
+    calc(var(--safe-l) + 24px);
+  background: var(--paper);
+  will-change: transform;
+  contain: layout paint;
+}
+
+.screen[data-type='cover'] {
+  padding-top: calc(var(--safe-t) + 26px);
+}
+
+.screen[data-type='end'] {
+  padding-top: calc(var(--safe-t) + 26px);
+}
+
+.screen-body {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  max-width: 36rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* browsers without "safe" */
+  justify-content: safe center;
+  gap: 1.1em;
+  overflow: hidden;
+  font-size: calc(1rem * var(--fit, 1));
+}
+
+/* In development, a screen that is still too full after fitting gets a red edge. */
+.screen.overfull::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 3px;
+  background: #d33;
+}
+
+/* Screen content. Every size is in em of .screen-body, so fitScreen() can scale a full screen. */
+.screen-body > .label {
+  margin-bottom: -0.3em;
+}
