@@ -44,121 +44,61 @@ flowchart LR
 Tap a book in the library to open it at its cover. Swipe up for the next screen, or left for the next
 chapter. Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
 
-<table>
-  <tr>
-    <th width="50%" align="center">Tap a book</th>
-    <th width="50%" align="center">Swipe up to start</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/library.png" width="240" alt="The library: a card for each book"></td>
-    <td width="50%" align="center"><img src="docs/images/cover.png" width="240" alt="The cover of Nexus by Yuval Noah Harari, with a map of its chapters"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/library.png" width="150" alt="The library: a card for each book">
+  <img src="docs/images/cover.png" width="150" alt="The cover of Nexus by Yuval Noah Harari, with a map of its chapters">
+</p>
 
 Each chapter starts with a list of its sections. They first remind you of the earlier chapters, then take
 you through this one: a recap, the main points, the key moments, and where the book stands at the end.
 
-<table>
-  <tr>
-    <th width="50%" align="center">1. The sections</th>
-    <th width="50%" align="center">2. Before this chapter</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/opener.png" width="240" alt="The first screen of Chapter 5, with its five sections"></td>
-    <td width="50%" align="center"><img src="docs/images/before.png" width="240" alt="One line for each earlier chapter"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">3. Recap</th>
-    <th width="50%" align="center">4. In short</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/recap.png" width="240" alt="The chapter in two paragraphs"></td>
-    <td width="50%" align="center"><img src="docs/images/in-short.png" width="240" alt="Three main points and the takeaway"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">5. Key moments</th>
-    <th width="50%" align="center">6. Where it stands</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/mind-map.png" width="240" alt="A mind map of the chapter, the first of its diagrams"></td>
-    <td width="50%" align="center"><img src="docs/images/where-it-stands.png" width="240" alt="The question, established so far, this chapter adds, where it stops"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/opener.png" width="150" alt="The first screen of Chapter 5, with its five sections">
+  <img src="docs/images/before.png" width="150" alt="One line for each earlier chapter">
+  <img src="docs/images/recap.png" width="150" alt="The chapter in two paragraphs">
+  <img src="docs/images/in-short.png" width="150" alt="Three main points and the takeaway">
+</p>
+
+<p align="center">
+  <img src="docs/images/mind-map.png" width="150" alt="A mind map of the chapter, the first of its diagrams">
+  <img src="docs/images/where-it-stands.png" width="150" alt="The question, established so far, this chapter adds, where it stops">
+</p>
 
 The key moments are diagrams. Each one has the form that suits the idea: a timeline for events, a loop for
 a cause that feeds itself, a matrix for a comparison of many things.
 
-<table>
-  <tr>
-    <th width="50%" align="center">Timeline</th>
-    <th width="50%" align="center">Comparison</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/timeline.png" width="240" alt="A timeline from the Stone Age to 1960"></td>
-    <td width="50%" align="center"><img src="docs/images/compare.png" width="240" alt="Chernobyl and Three Mile Island compared, row by row"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Loop</th>
-    <th width="50%" align="center">Matrix</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/cycle.png" width="240" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement"></td>
-    <td width="50%" align="center"><img src="docs/images/matrix.png" width="240" alt="Six examples in a table of three kinds of reality"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Choices</th>
-    <th width="50%" align="center">Numbers</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/branches.png" width="240" alt="Three ways to tell a founding story"></td>
-    <td width="50%" align="center"><img src="docs/images/bars.png" width="240" alt="A bar chart of child survival, from Goethe's family to Germany in 2020"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/timeline.png" width="150" alt="A timeline from the Stone Age to 1960">
+  <img src="docs/images/compare.png" width="150" alt="Chernobyl and Three Mile Island compared, row by row">
+  <img src="docs/images/cycle.png" width="150" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement">
+  <img src="docs/images/matrix.png" width="150" alt="Six examples in a table of three kinds of reality">
+</p>
+
+<p align="center">
+  <img src="docs/images/branches.png" width="150" alt="Three ways to tell a founding story">
+  <img src="docs/images/bars.png" width="150" alt="A bar chart of child survival, from Goethe's family to Germany in 2020">
+</p>
 
 A story has its own diagrams. They show who is together in each scene, what happens there, how the people
 relate to each other now, and where the places are.
 
-<table>
-  <tr>
-    <th width="50%" align="center">Who is where</th>
-    <th width="50%" align="center">What happens</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/scenes.png" width="240" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene"></td>
-    <td width="50%" align="center"><img src="docs/images/what-happens.png" width="240" alt="The text of the next scenes, with the same numbers as the bands"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Relations now</th>
-    <th width="50%" align="center">Places on a map</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/relations.png" width="240" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer"></td>
-    <td width="50%" align="center"><img src="docs/images/story-map.png" width="240" alt="A map of the American East Coast with seven numbered places, from Asheville to New York"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/scenes.png" width="150" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene">
+  <img src="docs/images/what-happens.png" width="150" alt="The text of the next scenes, with the same numbers as the bands">
+  <img src="docs/images/relations.png" width="150" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer">
+  <img src="docs/images/story-map.png" width="150" alt="A map of the American East Coast with seven numbered places, from Asheville to New York">
+</p>
 
 For everything else, hold a finger still on any screen, or press Esc on a computer. The menu changes the
 theme. In a book, it also takes you to any section and downloads the PDF in the colours of your theme. For
 a light page to print, pick a light theme first.
 
-<table>
-  <tr>
-    <th width="50%" align="center">Hold a finger still</th>
-    <th width="50%" align="center">Choose one of 156 themes</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/menu.png" width="240" alt="The menu of a book: Library, Download PDF, Theme, and the contents"></td>
-    <td width="50%" align="center"><img src="docs/images/theme.png" width="240" alt="The theme screen: a small page in each theme, and a strip of colours at the top"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Read in your theme</th>
-    <th width="50%" align="center">Download the PDF in your theme</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/new-theme.png" width="240" alt="A diagram of Chapter 5 in the Nord theme"></td>
-    <td width="50%" align="center"><img src="docs/images/pdf.png" width="240" alt="Two pages of the Nexus PDF, each in another theme: the cover with the contents, and the first page of Chapter 1"></td>
-  </tr>
-</table>
+<p align="center">
+  <img src="docs/images/menu.png" width="150" alt="The menu of a book: Library, Download PDF, Theme, and the contents">
+  <img src="docs/images/theme.png" width="150" alt="The theme screen: a small page in each theme, and a strip of colours at the top">
+  <img src="docs/images/new-theme.png" width="150" alt="A diagram of Chapter 5 in the Nord theme">
+  <img src="docs/images/pdf.png" width="150" alt="Two pages of the Nexus PDF, each in another theme: the cover with the contents, and the first page of Chapter 1">
+</p>
 
 To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
 Screen** in Safari on an iPhone or iPad.
