@@ -7,6 +7,9 @@ const bookWith = (chart) => ({
   parts: [{ id: 'p', chapters: [{ id: 'c', number: '01', title: 'One', screens: [{ type: 'chart', ...chart }] }] }],
 });
 
+/** A problem of a screen: these tests leave out the five sections of a chapter. */
+const aboutScreens = (p) => !/^parts\[0\]\.chapters\[0\]: /.test(p);
+
 const mindmap = {
   chart: 'mindmap', centre: 'Stories link strangers',
   branches: [
@@ -28,7 +31,7 @@ describe('mind map', () => {
   it('accepts a topic with concepts and their examples', () => {
     const { errors, book } = validateBook(bookWith(mindmap));
     expect(errors).toEqual([]);
-    expect(lintBook(book)).toEqual([]);
+    expect(lintBook(book).filter(aboutScreens)).toEqual([]);
   });
 
   it('needs two branches, unique titles and at most one key', () => {
@@ -50,7 +53,7 @@ describe('x/y chart', () => {
   it('accepts positions 0–4 on the book\'s two dimensions', () => {
     const { errors, book } = validateBook(bookWith(xy));
     expect(errors).toEqual([]);
-    expect(lintBook(book)).toEqual([]);
+    expect(lintBook(book).filter(aboutScreens)).toEqual([]);
   });
 
   it('keeps scale positions within 0–4 and arrows to known items', () => {

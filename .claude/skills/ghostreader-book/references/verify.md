@@ -32,7 +32,7 @@ check.
 python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py names <guide>
 ```
 
-Every capitalised word and every figure from 11 up on a chapter's screens, in every file of the guide,
+Every capitalised word and every figure from 11 up on a chapter's screens
 must be in the book's text up to and including that chapter. For each line it reports:
 
 - an outside fact (a name, place or number the book does not give) → remove it;
@@ -44,14 +44,13 @@ must be in the book's text up to and including that chapter. For each line it re
 ## 3 and 4 · Claims and must carry (fresh eyes)
 
 For each chapter, start a subagent with only these: the chapter's text files, its fact sheet,
-the ledger up to it, and the guide's text for the chapter, in every file of the guide:
+the ledger up to it, and the guide's text for the chapter:
 
 ```bash
 python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py text <guide> --only <chapter-id>
 ```
 
-(It prints every screen of that chapter, app-only and PDF-only ones too. Fiction: once for each
-`--style`. The ledger holds what the earlier chapters established.) Ask it to:
+(It prints every screen of that chapter, app-only and PDF-only ones too. The ledger holds what the earlier chapters established.) Ask it to:
 
 1. Split every sentence, item, chart label and quiz answer into single claims, and mark each
    **supported** (give the paragraph), **inferred** (a feeling, motive, cause or judgement the
@@ -62,9 +61,8 @@ python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py text <guide> -
    fact sheet's Relations or Examples. A relation marked `shown` or `joined` is supported when its
    passages, read together, show it: judge what they mean, not whether they use a linking word. A
    link drawn as the author's that belongs to a view the book only reports is unsupported.
-2. For each must-carry item, quote where the guide carries it **in each style** (style, screen),
-   or say "missing in <style>". Recall and Layers show only the main chart: a fact in another
-   Map chart is missing there (`references/styles.md`, "Must carry in every style").
+2. For each must-carry item, quote where the guide carries it (the screen),
+   or say "missing".
 3. Check "Where it stands" and "Still open" against the ledger: the state at the chapter's end,
    nothing from later chapters, every name with a role.
 4. Read the chapter's text against the fact sheet's outline: name each passage whose point or job
@@ -83,28 +81,21 @@ events; give those the closest look.
 (Effort `light` and `standard`: only the test at the end, `references/effort.md`.)
 
 The direct test of the app's goal: can a reader who has only the guide answer what a returning
-reader needs? For True story, Ideas and How-to, the one file at the last chapter of each part and at the end;
-for Fiction, the Map file at the last chapter of each part and every other style at the
-last written chapter:
+reader needs? Test at the last chapter of each part and at the end:
 
 ```bash
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --upto <chapter-id>            # True story, Ideas, How-to
-python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --style map --upto <chapter-id>  # Fiction
+python3 -I .claude/skills/ghostreader-book/scripts/check_guide.py test <guide> --upto <chapter-id>
 ```
 
-It writes `work/<guide>/recall-test/<style>-<chapter>.md` (the guide's app screens up to the
+It writes `work/<guide>/recall-test/<chapter>.md` (the guide's app screens up to the
 chapter, then the must-carry questions of those chapters) and a `-key.md` with the answers. Give
 a fresh subagent the test file only, never the key or the book, and ask it to answer from the
 guide alone ("Not in the guide" when it cannot). Then score its answers against the key, yourself
 or with a second subagent: correct, partly correct (half), wrong or not in the guide.
 
 - **Pass: 80% or more** of the points, and no chapter under 60%.
-- Each miss: carry that fact in the guide, on a screen the style that missed it shows ("Key
-  points" first: Map, Recall and Layers show it), or, when the key itself is wrong, fix the fact
-  sheet. Then build the styles again and test that style again.
-- Expect Recall and Layers, the shortest styles, to fail first: in the first Nexus run they
-  scored 74% while Map and Recap scored 93%, because their facts sat in Map charts they do not
-  show.
+- Each miss: carry that fact in the guide, on an app screen ("In short"
+  first), or, when the key itself is wrong, fix the fact sheet. Then test again.
 - A model may know a famous book already, so a right answer the guide does not support counts as
   wrong: ask the subagent to cite the screen for every answer.
 

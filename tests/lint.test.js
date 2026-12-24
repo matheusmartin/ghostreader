@@ -7,13 +7,16 @@ const bookWith = (screens, extra = {}) => ({
   ...extra,
 });
 
+/** The problems of the screens only: the tests of single screens leave out the five sections. */
+const lintScreens = (book) => lintBook(book).filter((p) => !/^parts\[0\]\.chapters\[0\]: /.test(p));
+
 describe('lintBook', () => {
   it('passes clean content', () => {
-    expect(lintBook(bookWith([{ type: 'summary', label: 'In short', text: 'Mr Darcy is proud.', takeaway: { label: 'Why it matters', text: 'It colours her view.' } }]))).toEqual([]);
+    expect(lintScreens(bookWith([{ type: 'summary', label: 'In short', text: 'Mr Darcy is proud.', takeaway: { label: 'Why it matters', text: 'It colours her view.' } }]))).toEqual([]);
   });
 
   it('reports title case, full stops, points after Mr, and American spelling', () => {
-    const problems = lintBook(bookWith([{ type: 'summary', label: 'Key Concepts.', text: 'Mr. Darcy will realize his favorite color.' }]));
+    const problems = lintScreens(bookWith([{ type: 'summary', label: 'Key Concepts.', text: 'Mr. Darcy will realize his favorite color.' }]));
     expect(problems).toEqual([
       'parts[0].chapters[0].screens[0]: "label" ends with a full stop: labels have none',
       'parts[0].chapters[0].screens[0]: "label" is in title case: use sentence case ("Key concepts.")',
@@ -26,17 +29,17 @@ describe('lintBook', () => {
 
   it('is strict on phone screens and looser on PDF-only blocks', () => {
     const long = Array.from({ length: 200 }, () => 'word').join(' ');
-    expect(lintBook(bookWith([{ type: 'text', paragraphs: [long] }]))).toEqual([
+    expect(lintScreens(bookWith([{ type: 'text', paragraphs: [long] }]))).toEqual([
       'parts[0].chapters[0].screens[0]: 200 words; at most 120 on a screen (mark a longer text only: "pdf")',
     ]);
-    expect(lintBook(bookWith([{ type: 'text', paragraphs: [long], only: 'pdf' }]))).toEqual([]);
+    expect(lintScreens(bookWith([{ type: 'text', paragraphs: [long], only: 'pdf' }]))).toEqual([]);
     const items = Array.from({ length: 6 }, (_, i) => ({ title: `Idea ${i}`, text: 'Short text.' }));
-    expect(lintBook(bookWith([{ type: 'points', label: 'Key concepts', items }]))[0]).toContain('6 items; at most 4');
-    expect(lintBook(bookWith([{ type: 'points', label: 'Key concepts', items, only: 'pdf' }]))).toEqual([]);
+    expect(lintScreens(bookWith([{ type: 'points', label: 'Key concepts', items }]))[0]).toContain('6 items; at most 4');
+    expect(lintScreens(bookWith([{ type: 'points', label: 'Key concepts', items, only: 'pdf' }]))).toEqual([]);
   });
 
   it('checks quotations, spoilers and scene marks', () => {
-    const problems = lintBook(bookWith([
+    const problems = lintScreens(bookWith([
       { type: 'text', paragraphs: ['She says "it is a truth universally acknowledged that" all is well.'] },
       { type: 'text', paragraphs: ['{Later that night} she leaves. Eventually they marry.'] },
       { type: 'scenes', people: [{ name: 'A' }], scenes: [{ text: 'A walks home.', with: ['A'] }, { text: '{Then} A sits at [home].', with: ['A'], key: true }] },
@@ -49,7 +52,7 @@ describe('lintBook', () => {
   });
 
   it('wants linked ring nodes next to each other', () => {
-    const problems = lintBook(bookWith([{
+    const problems = lintScreens(bookWith([{
       type: 'chart', chart: 'network', centre: ['X'],
       nodes: [{ name: 'A' }, { name: 'B' }, { name: 'C' }, { name: 'D' }],
       links: [{ from: 'A', to: 'B', label: 'Friends' }, { from: 'D', to: 'A' }, { from: 'A', to: 'C' }],
@@ -59,20 +62,20 @@ describe('lintBook', () => {
   });
 
   it('wants causes, not "and then"', () => {
-    expect(lintBook(bookWith([{ type: 'steps', label: 'The logic', steps: ['Print spreads, and then witch-hunts spread.', 'Then science wins.', 'Print spreads, so witch-hunts spread.'] }]))).toEqual([
+    expect(lintScreens(bookWith([{ type: 'steps', label: 'The logic', steps: ['Print spreads, and then witch-hunts spread.', 'Then science wins.', 'Print spreads, so witch-hunts spread.'] }]))).toEqual([
       'parts[0].chapters[0].screens[0].steps[0]: "then" orders events without a cause: say why ("because", "so"), or cut it',
       'parts[0].chapters[0].screens[0].steps[1]: "then" orders events without a cause: say why ("because", "so"), or cut it',
     ]);
     // Time marks and timeline times may order events.
-    expect(lintBook(bookWith([{ type: 'chart', chart: 'timeline', items: [{ when: 'Then', text: 'The church splits.' }] }]))).toEqual([]);
+    expect(lintScreens(bookWith([{ type: 'chart', chart: 'timeline', items: [{ when: 'Then', text: 'The church splits.' }] }]))).toEqual([]);
   });
 
-  describe('resume screens in a guide file', () => {
+  describe('resume screens', () => {
     const stands = (titles) => ({ type: 'points', label: 'Where it stands', items: titles.map((title) => ({ title, text: 'Text.' })) });
     const open = { type: 'list', label: 'Still open', rows: [{ name: 'Jane and Bingley', text: 'Will Jane see Bingley again?' }] };
     const summary = { type: 'summary', label: 'In short', text: 'Text.' };
     const fiction = ['When and where', 'Who is there', 'What they want', 'What just happened'];
-    const guide = (screens) => lintBook(bookWith(screens, { guide: 'b', style: 'map' }));
+    const guide = (screens) => lintBook(bookWith(screens)).filter((p) => !p.includes('a chapter has the sections'));
 
     it('passes "Where it stands" last, or followed by "Still open"', () => {
       expect(guide([summary, stands(fiction)])).toEqual([]);
@@ -89,13 +92,12 @@ describe('lintBook', () => {
       ]);
     });
 
-    it('needs no resume screens outside a guide, or in a chapter not written yet', () => {
-      expect(lintBook(bookWith([summary]))).toEqual([]);
+    it('needs no resume screens in a chapter not written yet', () => {
       expect(guide([{ ...summary, only: 'pdf' }])).toEqual([]);
     });
   });
 
-  describe('five sections (True story, Ideas, How-to)', () => {
+  describe('five sections', () => {
     const stands = { type: 'points', label: 'Where it stands', items: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'].map((title) => ({ title, text: 'Text.' })) };
     const chart = { type: 'chart', chart: 'cycle', nodes: [{ title: 'A' }, { title: 'B' }, { title: 'C' }] };
     const sections = (withBefore) => [
@@ -122,7 +124,7 @@ describe('lintBook', () => {
 
     it('wants diagrams in "Key moments" and a takeaway last in "In short"', () => {
       const s = sections(false);
-      s[2].screens = [{ type: 'text', paragraphs: ['Words.'] }, chart];
+      s[2].screens = [{ type: 'text', paragraphs: ['Words.'] }, chart, chart];
       s[1].screens[0].items[1].title = 'Last point';
       const problems = lintBook(summary([{ id: 'a', sections: s }]));
       expect(problems).toEqual([
@@ -143,16 +145,28 @@ describe('lintBook', () => {
       ]);
     });
 
-    it('wants the story items and a scenes chart or timeline in a True story', () => {
+    it('wants the story items and a scenes chart or timeline in Fiction and True story', () => {
       const s = sections(false);
       expect(lintBook(summary([{ id: 'a', sections: s }], 'true-story'))).toEqual([
         'parts[0].chapters[0]: "Where it stands" needs the items "When and where", "Who is there", "What they want", "What just happened", in this order (has "The question", "Established so far", "This chapter adds", "Where it stops")',
-        'parts[0].chapters[0].sections[2]: "Key moments" of a True story needs a scenes chart or a timeline on the phone',
+        'parts[0].chapters[0].sections[2]: "Key moments" of a story needs a scenes chart or a timeline on the phone',
       ]);
       const timeline = { type: 'chart', chart: 'timeline', items: [{ when: '1838', title: 'Escape', text: 'Text.' }, { when: '1845', title: 'Book', text: 'Text.' }] };
       s[2].screens = [timeline, chart];
       s[3].screens = [{ type: 'points', label: 'Where it stands', items: ['When and where', 'Who is there', 'What they want', 'What just happened'].map((title) => ({ title, text: 'Text.' })) }];
-      expect(lintBook(summary([{ id: 'a', sections: s }], 'true-story'))).toEqual([]);
+      for (const type of ['true-story', 'fiction']) expect(lintBook(summary([{ id: 'a', sections: s }], type))).toEqual([]);
+    });
+
+    it('allows the list of a map\'s places right after the map, and nowhere else in "Key moments"', () => {
+      const map = { type: 'figure', alt: 'A map', svg: '<svg></svg>' };
+      const places = { type: 'list', label: 'Places on the way', rows: [{ name: '1 New York', text: 'They leave in snow' }] };
+      const s = sections(false);
+      s[2].screens = [chart, map, places];
+      expect(lintBook(summary([{ id: 'a', sections: s }]))).toEqual([]);
+      s[2].screens = [map, chart, places];
+      expect(lintBook(summary([{ id: 'a', sections: s }]))).toEqual([
+        'parts[0].chapters[0].sections[2]: "Key moments" holds diagrams (charts, figures, scenes) only',
+      ]);
     });
   });
 
@@ -161,9 +175,9 @@ describe('lintBook', () => {
       { id: 'c', number: '01', title: 'One', screens: [] },
       { id: 'k', number: 'K', title: 'Key concepts', screens: [{ type: 'list', label: 'Key concepts', rows: [{ name: 'Term', text: 'A short definition.' }] }] },
     ] }] };
-    expect(lintBook(bookWith([], withK))).toEqual([
+    expect(lintBook(bookWith([], withK))[0]).toBe(
       'parts[0].chapters[1]: number "K" marks a guide-made overview chapter ("Key concepts"): a guide holds only the book\'s own chapters, so remove it',
-    ]);
+    );
     expect(lintBook(bookWith([]))).toEqual([]);
   });
 });

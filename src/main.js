@@ -46,7 +46,7 @@ async function route() {
     return;
   }
 
-  // An old link may name the guide instead of one of its style files.
+  // An old link may name a style file of the book ("plexus-fiction-recap").
   const resolved = resolveBookId(r.bookId);
   if (resolved && resolved !== r.bookId) {
     const rest = location.hash.split('/').slice(3).join('/');

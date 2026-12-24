@@ -26,8 +26,8 @@ read, swipe through it, and continue the book.
 - **It follows the book.** A guide has the book's own parts and chapters, in the book's order.
 - **It has no spoilers.** No screen tells you what happens after its chapter.
 - **It has only the book's content.** A guide has no opinions, no quotations and nothing from other sources.
-- **It keeps no personal data.** The app does not record what you read. It stores three settings on your
-  device: the theme, the style, and whether you saw the gesture hint.
+- **It keeps no personal data.** The app does not record what you read. It stores two settings on your
+  device: the theme, and whether you saw the gesture hint.
 
 Each book has one of four types. The type is what you come back to the book for:
 
@@ -54,8 +54,7 @@ flowchart LR
 
 1. **Claude writes the guide.** A Claude Code skill reads the book file, writes each chapter, and checks
    every claim against the book's text.
-2. **The guide is data.** It is a JSON file with text and chart data. It has no page design. (A Fiction
-   guide is four files, one for each style.)
+2. **The guide is data.** It is a JSON file with text and chart data. It has no page design.
 3. **The app draws the screens** from that file. The same file also makes the PDF.
 4. **GitHub Pages publishes the app.** It is a static site: it has no server, no account and no AI at
    reading time.
@@ -99,18 +98,6 @@ Swipe down or right to go back. On a computer, use the arrow keys or the mouse w
 | Relations now | Places on a map |
 |:---:|:---:|
 | <img src="docs/images/relations.png" width="240" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer"> | <img src="docs/images/story-map.png" width="240" alt="A map of the American East Coast with seven numbered places, from Asheville to New York"> |
-
-### Choose a style for a story
-
-| Map: diagrams | Recap: words |
-|:---:|:---:|
-| <img src="docs/images/style-map.png" width="240" alt="The Map style: a diagram of what holds Henry back from writing"> | <img src="docs/images/style-recap.png" width="240" alt="The Recap style: the key moments of the chapter, one line or two each"> |
-
-| Recall: questions | Layers: short, then detailed |
-|:---:|:---:|
-| <img src="docs/images/style-recall.png" width="240" alt="The Recall style: three questions; a tap shows the answer"> | <img src="docs/images/style-layers.png" width="240" alt="The Layers style: the chapter in three points, before the detail"> |
-
-The same chapter in each style. You choose the style in the menu.
 
 ### Hold a finger still for the menu
 
@@ -168,7 +155,7 @@ You do not write a guide by hand. The **ghostreader-book** skill in this reposit
    npm run dev
    ```
 
-4. **Publish it.** Merge the new files in `src/books/` into `main`. GitHub then builds the app and the
+4. **Publish it.** Merge the new file in `src/books/` into `main`. GitHub then builds the app and the
    PDF, and publishes them ([one-time setup](docs/development.md#deploy)).
 
 ### Choose the detail and the cost

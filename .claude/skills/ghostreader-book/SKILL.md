@@ -1,17 +1,16 @@
 ---
 name: ghostreader-book
-description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A True story, Ideas or How-to guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - scenes, timelines, mind maps, flows, concept maps with arrows, x/y charts) and Where it stands; a Fiction guide is four files, one per style (Map, Recap, Recall, Layers). Takes an effort level (light, standard or full) for how much detail and cost. Each file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Four types - Fiction (an invented story), True story (memoir, biography, narrative history), Ideas (a book of claims, such as science, economics or philosophy) and How-to (self-help, methods, practical skills). Reads the book from an EPUB, PDF, text, Markdown or HTML file, which is required; the title, author, edition and chapters come from it. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, true story, memoir, biography, self-help or how-to book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
+description: Writes or updates a book guide for the Ghostreader app in this repository, built to help a reader recall earlier chapters after a pause and continue the book. A guide is one file, src/books/<guide>.json, whose chapters each have five sections - Before this chapter, Recap, In short, Key moments (diagrams only - scenes, timelines, mind maps, flows, concept maps with arrows, x/y charts) and Where it stands. Takes an effort level (light, standard or full) for how much detail and cost. The file makes the swipe screens and an A4 PDF. Only the book's own parts and chapters, in the book's order - no overview or other guide-made chapter. Four types - Fiction (an invented story), True story (memoir, biography, narrative history), Ideas (a book of claims, such as science, economics or philosophy) and How-to (self-help, methods, practical skills). Reads the book from an EPUB, PDF, text, Markdown or HTML file, which is required; the title, author, edition and chapters come from it. Reads for the book's claims, concepts, examples and the relations between them, and draws those relations; every claim anchored to the text and checked. Use when the user asks to add, write, summarise, update or regenerate a book, fiction or non-fiction guide, true story, memoir, biography, self-help or how-to book, story guide, book summary, infographic or PDF for the app, even if they only name the book. Do not use for a short summary in chat, book recommendations, reviews, or changes to the app's code.
 metadata:
-  version: "3.1.1"
+  version: "4.0.0"
 compatibility: Node 22 with `npm install` done (Vitest; Playwright with Chromium for the screen check and the PDF). Python 3.9+ for the book extractor, the checks and maps; PDF books also need poppler-utils (pdftotext) or the pypdf package.
 ---
 
 # Ghostreader book
 
 Makes a guide to one book: for each chapter, a few screens that bring the chapter back to a reader
-who stopped days or months ago, so that they can continue the book. A **True story**, **Ideas** or
-**How-to** guide is one file, `src/books/<guide>.json`; a **Fiction** guide is four files, one for each
-style. The app shows each file as screens, and the build prints it as a PDF.
+who stopped days or months ago, so that they can continue the book. A guide is
+one file, `src/books/<guide>.json`. The app shows it as screens, and the build prints it as a PDF.
 
 ## Inputs
 
@@ -89,7 +88,7 @@ flowchart TD
     V --> T{"Recall test<br/>80% or more?"}
     T -->|no| G["Carry the missed facts"]
     G --> V
-    T -->|yes| D["9 · Deliver<br/>commit the src/books/ files"]
+    T -->|yes| D["9 · Deliver<br/>commit the src/books/ file"]
 ```
 
 Steps 5 to 7 for one chapter, and who does what (`references/chapter-agents.md`):
@@ -125,7 +124,7 @@ session does. Put the steps in the task list, with one task for each chapter.
    fixes the faults. Then record, commit, and go to the next chapter.
 8. **Check the whole book**: `check_guide.py facts` and `names`, `npm run validate`,
    `npm run check:screens`, the PDF, and the recall test (80% or more).
-9. **Deliver.** Commit only the guide's files in `src/books/`, and report the results.
+9. **Deliver.** Commit only the guide's file in `src/books/`, and report the results.
 
 ## Rules that always apply
 
@@ -143,7 +142,7 @@ session does. Put the steps in the task list, with one task for each chapter.
 |---|---|
 | `scripts/rules.py` | step 3 (`--help`): prints the rules for one step and one type |
 | `references/main-steps.md` | before step 1, in full: what a guide is, the terms, and the detail of steps 1–4 and 7–9 |
-| `references/writing-steps.md` | steps 5 and 6: the fact sheet, the ledger, the screens, the Fiction styles |
+| `references/writing-steps.md` | steps 5 and 6: the fact sheet, the ledger, the screens |
 | `references/common-mistakes.md` | steps 5 and 6: what goes wrong and how to correct it |
 | `references/example-prompts.md` | when the user asks how to use the skill |
 | `references/effort.md` | steps 1, 4, 5 and 6: the settings of each effort level and how to apply them |
@@ -152,9 +151,8 @@ session does. Put the steps in the task list, with one task for each chapter.
 | `references/guides.md` | step 6: the frame, the type's chapter recipe, PDF detail and limits |
 | `references/visuals.md` | step 6: from relations to diagrams, the usefulness test, which chart for which shape; layout rules for each chart |
 | `references/concepts.md` | steps 4–7: read twice; find and record claims, concepts, examples and the relations between them, by meaning |
-| `references/styles.md` | steps 6 and 6b: the resume rule; for Fiction, the four styles, their research basis, recipes and the styles.json format |
+| `references/resume.md` | step 6: the resume rule, "Where it stands" and "Still open", and the research basis |
 | `references/verify.md` | steps 5, 7 and 8: the checks, the fresh-eyes review and the blind recall test |
-| `scripts/build_styles.py` | step 6b (Fiction): builds the Recap, Recall and Layers files from the Map file and styles.json |
 | `scripts/check_guide.py` | steps 5, 7 and 8 (`--help`): facts, names, text, test |
 | `references/content-rules.md` | step 3: book content only, accuracy, spoilers, copyright |
 | `references/writing-style.md` | step 6: The Economist style, short form |

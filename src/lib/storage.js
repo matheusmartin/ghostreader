@@ -1,6 +1,5 @@
 // What the app keeps on the device. No personal data: no reading place, no progress, no notes.
-// Kept: three settings, the theme (lib/scheme.js), the style chosen in the menu, and
-// whether the gesture hint was shown.
+// Kept: two settings, the theme (lib/scheme.js) and whether the gesture hint was shown.
 
 const PREFIX = 'ghostreader:';
 
@@ -54,7 +53,8 @@ const OLD_PREFIX = 'ghostwriter:';
 
 /**
  * Moves the settings kept under the app's old name to the new name, then deletes the reading
- * places that versions before 0.2 saved for each book.
+ * places that versions before 0.2 saved for each book, and the style of a story guide that
+ * versions before 0.4 saved.
  */
 export function forgetOldData() {
   try {
@@ -66,7 +66,7 @@ export function forgetOldData() {
       localStorage.removeItem(key);
     }
     for (const key of Object.keys(localStorage)) {
-      if (key.startsWith(`${PREFIX}position:`)) localStorage.removeItem(key);
+      if (key.startsWith(`${PREFIX}position:`) || key === `${PREFIX}style`) localStorage.removeItem(key);
     }
   } catch {
     /* no storage: nothing to delete */

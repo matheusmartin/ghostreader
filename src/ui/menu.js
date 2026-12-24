@@ -4,8 +4,7 @@
 //   head        what this screen is (the library, a book, a book's PDF)
 //   actions     the screen's own buttons, then the app's: full screen, install, update
 //   theme       one row that opens the theme screen
-//   top         the screen's first sections (a book: style)
-//   bottom      the screen's other sections (a book: contents)
+//   sections    the screen's own sections (a book: contents)
 //   help        the gestures
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
@@ -26,8 +25,7 @@ import { themeScreen, themeInUse } from './theme-screen.js';
  * @property {string} [sub]
  * @property {() => MenuPart[]} [actions]
  *   Each part is built when the menu opens, so it shows the state at that time.
- * @property {() => MenuPart[]} [top]
- * @property {() => MenuPart[]} [bottom]
+ * @property {() => MenuPart[]} [sections]
  * @property {[string, string][]} [help] Gesture → what it does.
  * @property {() => void} [closed] The menu closed.
  */
@@ -173,8 +171,7 @@ function build() {
     ),
     h('div', { class: 'menu-actions' }, actions()),
     themeRow(),
-    p.top?.() ?? [],
-    p.bottom?.() ?? [],
+    p.sections?.() ?? [],
     p.help?.length
       ? h('dl', { class: 'menu-help' }, p.help.flatMap(([dt, dd]) => [h('dt', null, dt), h('dd', null, dd)]))
       : null,

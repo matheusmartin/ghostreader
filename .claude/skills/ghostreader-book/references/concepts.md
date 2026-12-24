@@ -253,7 +253,7 @@ The diagrams come from the relations: `references/visuals.md`, "From relations t
 - **No key concepts chapter.** The guide has only the book's own chapters
   (`references/guides.md`), so each concept lives in the chapter that introduces it.
 - **Stable cues.** A core concept keeps its inventory name, in the book's words, on every screen
-  of every chapter and style; a later chart that shows it again uses the same chart kind and the
+  of every chapter; a later chart that shows it again uses the same chart kind and the
   same labels for its members (the three kinds of reality are always "Objective", "Subjective" and
   "Intersubjective", in the same order). A cue the reader learned must work again.
 

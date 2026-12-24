@@ -44,7 +44,7 @@ Never make or edit one by hand.
 - **A new feature that a reader sees**: add an entry to `STILLS` or `GIFS` in the script, make the picture,
   and show it in "Use the app".
 - **A feature that is gone**: delete its entry, its picture and its place in the README.
-- **Fiction**: the pictures in "Follow a story" and "Choose a style for a story" come from one chapter of a Fiction guide,
+- **Fiction**: the pictures in "Follow a story" come from one chapter of a Fiction guide,
   `STORY` and `STORY_CHAPTER` in the script. If that chapter changes, make them again.
 - **The PDF looks different**: run `npm run build`, then `npm run build:screenshots -- pdf`.
 

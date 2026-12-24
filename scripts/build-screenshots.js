@@ -8,7 +8,7 @@
 // script with its name, and show the file in README.md. `pdf` needs a build (npm run build) and
 // poppler-utils (pdftoppm).
 //
-// The Fiction pictures come from one chapter of a Fiction guide (STORY), in its four styles.
+// The Fiction pictures come from one chapter of a Fiction guide (STORY).
 //
 // Exit codes: 0 = done, 1 = a picture failed, or README.md and docs/images/ do not match.
 
@@ -43,7 +43,7 @@ function at(chapterId, test, book = BOOK) {
 const opener = (ch) => at(ch, (s) => s.content.type === 'opener');
 const section = (ch, title) => at(ch, (s) => s.section?.title === title);
 const chart = (ch, kind) => at(ch, (s) => s.content.chart === kind);
-const story = (style, test) => at(STORY_CHAPTER, test, `${STORY}-${style}`);
+const story = (test) => at(STORY_CHAPTER, test, STORY);
 
 /** One screen each: name → address. */
 const STILLS = {
@@ -59,15 +59,11 @@ const STILLS = {
   matrix: () => chart('ch2', 'matrix'),
   branches: () => chart('ch2', 'branches'),
   bars: () => chart('prologue', 'bars'),
-  // Fiction: one chapter of the story, then the same chapter in each style.
-  scenes: () => story('map', (s) => s.content.type === 'scenes'),
-  'what-happens': () => story('map', (s) => s.content.type === 'scene-list' && s.content.from > 0),
-  relations: () => story('map', (s) => s.content.chart === 'network'),
-  'story-map': () => story('map', (s) => s.content.type === 'figure'),
-  'style-map': () => story('map', (s) => s.content.chart === 'flow'),
-  'style-recap': () => story('recap', (s) => s.content.label === 'Key moments'),
-  'style-recall': () => story('recall', (s) => s.content.type === 'quiz'),
-  'style-layers': () => story('layers', (s) => s.content.label === 'In three points'),
+  // Fiction: one chapter of the story.
+  scenes: () => story((s) => s.content.type === 'scenes'),
+  'what-happens': () => story((s) => s.content.type === 'scene-list' && s.content.from > 0),
+  relations: () => story((s) => s.content.chart === 'network'),
+  'story-map': () => story((s) => s.content.type === 'figure'),
 };
 
 /** Moving pictures: name → first address and the actions. `f` is the finger (see finger()). */

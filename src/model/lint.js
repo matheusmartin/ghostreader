@@ -8,13 +8,13 @@
 //   spoilers    with "upTo": no words that look past the limit ("eventually", "in the end")
 //   charts      scene text with the {when} and [where] the book gives; ring links between neighbours
 //   structure   only the book's own chapters: no guide-made overview chapter (S, B, K, W, T, M)
-//   resume      in every guide, every written chapter ends with "Where it stands" (four fixed
+//   resume      every written chapter ends with "Where it stands" (four fixed
 //               parts) and, optionally, "Still open": the screens a reader returns to
 //   causes      events are linked by cause ("because", "so"), not by time alone ("and then")
-//   sections    in every type but Fiction, chapters have five sections, in order: Before this chapter
-//               (not in the first chapter), Recap, In short, Key moments (diagrams only; in True
-//               story, with a scenes chart or a timeline; in How-to, with a flow or a cycle), Where
-//               it stands
+//   sections    chapters have five sections, in order: Before this chapter (not in the first
+//               chapter), Recap, In short, Key moments (diagrams only, and the list of places of a
+//               map; in Fiction and True story, with a scenes chart or a timeline; in How-to, with a
+//               flow or a cycle), Where it stands
 //
 // `npm run validate` fails on any problem in a bundled book.
 
@@ -51,7 +51,7 @@ const L = {
 
 const NAME_CHARS = 22;
 
-/** The resume screens at the end of every written chapter of a guide (skill: references/styles.md).
+/** The resume screens at the end of every written chapter (skill: references/resume.md).
  * "Where it stands" has these four parts, in this order. */
 const WHERE_IT_STANDS = 'Where it stands';
 const STILL_OPEN = 'Still open';
@@ -63,7 +63,7 @@ const STANDS_TITLES = {
   'how-to': ['The goal', 'Steps so far', 'This chapter adds', 'What to try'],
 };
 const STILL_OPEN_ROWS = 3;
-/** The sections of every True story, Ideas and How-to chapter, in this order (skill: references/guides.md). */
+/** The sections of every chapter, in this order (skill: references/guides.md). */
 const FIVE_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'];
 const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
 /** "and then", or a sentence or item that starts with "Then": order without a cause. */
@@ -129,26 +129,26 @@ export function lintBook(book) {
       lab(sp, 'title', sec.title);
       sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
     });
-    if (book.guide || book.type !== 'fiction') resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
-    if (book.type !== 'fiction') fiveSections(ch, cp, firstWritten === ch);
+    resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
+    fiveSections(ch, cp, firstWritten === ch);
   }));
   return out;
 
-  /** A True story, Ideas or How-to chapter: the five sections in order, each with the screens it is made of. */
+  /** The five sections of a chapter in order, each with the screens it is made of. */
   function fiveSections(ch, cp, first) {
     const written = (ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf');
     if (!written) return;
     const want = FIVE_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
     const got = (ch.sections ?? []).map((sec) => sec.title);
     if (got.join('|') !== want.join('|')) {
-      say(cp, `a chapter of this type has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
+      say(cp, `a chapter has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
       return;
     }
     ch.sections.forEach((sec, si) => {
       const sp = `${cp}.sections[${si}]`;
       const app = sec.screens.filter((s) => s.only !== 'pdf');
       const kinds = (ok, what) => {
-        if (!sec.screens.every(ok)) say(sp, `"${sec.title}" holds ${what} only`);
+        if (!sec.screens.every((s, i) => ok(s, sec.screens[i - 1]))) say(sp, `"${sec.title}" holds ${what} only`);
       };
       switch (sec.title) {
         case 'Before this chapter':
@@ -163,16 +163,19 @@ export function lintBook(book) {
           if (last?.type === 'points' && last.items.at(-1)?.title !== 'Takeaway') say(sp, '"In short" ends with an item titled "Takeaway"');
           break;
         }
-        case 'Key moments':
-          kinds((s) => DIAGRAMS.has(s.type), 'diagrams (charts, figures, scenes)');
-          if (app.length < 2) say(sp, `"Key moments" needs at least two diagrams on the phone (has ${app.length})`);
-          if (book.type === 'true-story' && !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))) {
-            say(sp, '"Key moments" of a True story needs a scenes chart or a timeline on the phone');
+        case 'Key moments': {
+          // A map's numbered places may stand in a list right after it.
+          kinds((s, before) => DIAGRAMS.has(s.type) || (s.type === 'list' && before?.type === 'figure'), 'diagrams (charts, figures, scenes)');
+          const diagrams = app.filter((s) => DIAGRAMS.has(s.type)).length;
+          if (diagrams < 2) say(sp, `"Key moments" needs at least two diagrams on the phone (has ${diagrams})`);
+          if (STANDS_TITLES[book.type] === STORY_STANDS && !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))) {
+            say(sp, '"Key moments" of a story needs a scenes chart or a timeline on the phone');
           }
           if (book.type === 'how-to' && !app.some((s) => s.type === 'chart' && (s.chart === 'flow' || s.chart === 'cycle'))) {
             say(sp, '"Key moments" of a How-to book needs the steps as a flow or a cycle on the phone');
           }
           break;
+        }
       }
     });
   }

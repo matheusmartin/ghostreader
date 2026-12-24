@@ -19,16 +19,17 @@ book's subject: a crime novel and a romance are both Fiction.
 | **You come back for** | What happened, in an invented story | What happened, and to whom | What the author claims, and why | What to do, and when |
 | **Kinds of book** | Novels, plays, short stories | Memoir, biography, diary, narrative history, reportage | Science, history with a thesis, economics, philosophy, essays | Self-help, methods, practical skills |
 | **Examples** | *Pride and Prejudice*, *1984*, *The Lord of the Rings* | *The Diary of a Young Girl*, *Long Walk to Freedom*, *Steve Jobs* | *Sapiens*, *Thinking, Fast and Slow*, *A Brief History of Time* | *Atomic Habits*, *Getting Things Done*, *How to Win Friends and Influence People* |
-| **Files** | Four, one per style: Map, Recap, Recall, Layers | One | One | One |
-| **Before this chapter** | Recap style only | What happened in each part or chapter | What each part or chapter established | What each part or chapter taught |
-| **Recap** | Recap style only | The events, linked by cause | The claims, linked by cause | The method, and why it works |
-| **In short** | Summary and "Why it matters" | Main events and the takeaway | Main claims and the takeaway | Main advice and the takeaway |
+| **Before this chapter** | What happened in each part or chapter | The same as Fiction | What each part or chapter established | What each part or chapter taught |
+| **Recap** | The events, linked by cause | The same as Fiction | The claims, linked by cause | The method, and why it works |
+| **In short** | Main events and the takeaway | The same as Fiction | Main claims and the takeaway | Main advice and the takeaway |
 | **Main diagrams** | Scenes chart, relations | Scenes chart or timeline, relations | Mind map, argument flow, concept maps | Steps as a flow or a cycle, "when to use it" branches |
-| **People** | "Who they are" | In the scenes chart and the relations, each with a role | Named with a role in the text | Named with a role in the text |
+| **People** | "Who they are" at the end of the chapter; the full cast in the PDF; also in the scenes chart and the relations | In the scenes chart and the relations, each with a role | Named with a role in the text | Named with a role in the text |
 | **Where it stands** | When and where · Who is there · What they want · What just happened | The same four items as Fiction | The question · Established so far · This chapter adds · Where it stops | The goal · Steps so far · This chapter adds · What to try |
 | **Still open** | The stakes the characters face | The stakes the people face | The questions not yet answered | The problems the method has not solved yet |
 
-The Fiction column shows the Map style, except where it names another style.
+Every guide is one file. Every written chapter has the same five sections, in this order: Before this
+chapter (not in the first chapter), Recap, In short, Key moments (diagrams only, and the list of a map's
+places right after the map) and Where it stands. `npm run validate` checks them.
 
 ### Books that fit two types
 
@@ -95,8 +96,6 @@ with its number only (titles can spoil). Use this for guides that stop before th
 | `year` | no | Year of first publication. |
 | `edition` | no | Only when it matters. |
 | `upTo` | no | Last chapter covered, for guides that stop before the end of the book. |
-| `style` | no | Fiction only. How the file summarises: `map` (diagrams first), `recap` (the story so far, in words), `recall` (questions first) or `layers` (one line, three points, detail). Shown on the cover, in the menu and in the PDF name. The ghostreader-book skill has the recipe of each (`references/styles.md`). |
-| `guide` | no | Fiction only (the other types are one file, with no `style` or `guide`). The guide the file belongs to. Fiction has all four styles, one file each, with the id `<guide>-<style>` (`pride-and-prejudice-fiction-recap`); the library shows them as one tile, which opens in the style chosen in the menu, and in a book the menu switches style at the same chapter. `npm test` checks that every Fiction guide has all four. An old link to `#/read/<guide>/…` opens the Map file. |
 | `sample` | no | `true` marks demo content in the library. |
 | `source` | no | Where the content comes from, not shown to readers: `{ "kind": "book-file" \| "summaries", "file": "EPUB", "written": "2026-11-14", "skill": "1.0.0", "effort": "full" }`. `effort` is the skill's level: `light`, `standard` or `full`. |
 
@@ -126,12 +125,13 @@ with its number only (titles can spoil). Use this for guides that stop before th
 - `title`: the real title. An untitled chapter is "Chapter 7". Never invent a title.
 - `length`: the real length (words or pages). The book map sizes chips by length only when every
   chapter has one; never estimate.
-- Use `screens` (a list of screens) or `sections` (a list of `{ "title", "screens" }`), not both.
-- In True story, Ideas and How-to, and in a Fiction file with `guide`, every written chapter ends with the resume screens: a
+- `sections` is a list of `{ "title", "screens" }`: the five sections ([Book types](#book-types)). A chapter not written yet has
+  `"screens": []` or no screens.
+- Every written chapter ends with the resume screens: a
   `points` screen "Where it stands" with four fixed items, then optionally a `list` "Still open"
   with 1–3 rows. The items are "When and where", "Who is there", "What they want", "What just
   happened" (Fiction, True story) or "The question", "Established so far", "This chapter adds", "Where it
-  stops" (Ideas) or "The goal", "Steps so far", "This chapter adds", "What to try" (How-to). `npm run validate` checks them; the skill's `references/styles.md` says
+  stops" (Ideas) or "The goal", "Steps so far", "This chapter adds", "What to try" (How-to). `npm run validate` checks them; the skill's `references/resume.md` says
   what goes in them.
 
 ## App and PDF: `only`

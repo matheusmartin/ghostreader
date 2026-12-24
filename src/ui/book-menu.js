@@ -1,16 +1,12 @@
 // The reader's part of the menu (ui/menu.js): the library, the cover, the PDF, a link to this
-// screen, the style, and the contents (parts, chapters, sections). Chapters not written yet show
+// screen, and the contents (parts, chapters, sections). Chapters not written yet show
 // only their number.
 
 import { h } from '../lib/dom.js';
 import { guideLabel } from '../screens/render.js';
 import { pdfLink } from '../lib/pdf.js';
 import { shareLink } from '../lib/share.js';
-import { setSetting } from '../lib/storage.js';
-import { guideStyles, siblingId } from '../data/books.js';
-import { readHash } from '../router.js';
 import { closeMenu, HOLD_HELP } from './menu.js';
-import { stylePicker } from './style-picker.js';
 
 /**
  * @import { Plan, PlanScreen } from '../model/plan.js'
@@ -55,20 +51,6 @@ export function bookMenu(plan, actions) {
       else if (result === 'failed') flash('Copy the address to share');
     });
     return button;
-  };
-
-  /** The other styles of this guide: switching opens the same chapter in that style. */
-  const styles = () => {
-    const all = guideStyles(b);
-    if (all.length < 2) return null;
-    return stylePicker(all, b.style ?? 'map', (s) => {
-      const id = siblingId(b, s);
-      if (!id) return;
-      setSetting('style', s);
-      closeMenu();
-      const ch = actions.at().chapter;
-      location.replace(ch.kind === 'chapter' ? readHash(id, ch.id, 0) : readHash(id));
-    });
   };
 
   const toc = () => {
@@ -118,8 +100,7 @@ export function bookMenu(plan, actions) {
       pdfLink(b, 'Download PDF'),
       shareButton(),
     ],
-    top: () => [styles()],
-    bottom: () => [toc()],
+    sections: () => [toc()],
     help: [
       ['Swipe up · down', 'Next · previous screen'],
       ['Swipe left · right', 'Next · previous chapter'],

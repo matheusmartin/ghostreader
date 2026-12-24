@@ -22,20 +22,16 @@ SKILL = Path(__file__).resolve().parent.parent
 ROOT = SKILL.parents[2]
 FILES = {'format': ROOT / 'docs/content-format.md',
          **{n: SKILL / f'references/{n}.md' for n in
-            ('guides', 'styles', 'visuals', 'concepts', 'content-rules', 'writing-style', 'verify', 'chapter-agents', 'effort',
+            ('guides', 'resume', 'visuals', 'concepts', 'content-rules', 'writing-style', 'verify', 'chapter-agents', 'effort',
              'writing-steps', 'common-mistakes')}}
-FIVE = 'True story, Ideas and How-to: the five sections'
 SCENES = 'scenes — who is where (Fiction, True story)'
-STYLE_ONLY = ['Must carry in every style', 'Research basis', 'No overview chapter', 'Map', 'Recap', 'Recall',
-              'Layers', 'The styles file']
 # Sections the chapter agent does not need, by type.
 DROP = {
-    'fiction': {'guides': [FIVE], 'visuals': ['Key moments (Ideas)', 'Story threads (`chart: "threads"`)'],
-                'styles': ['Research basis']},
-    'true-story': {'guides': ['Ideas', 'How-to'], 'visuals': ['Story threads (`chart: "threads"`)'], 'styles': STYLE_ONLY},
-    'ideas': {'guides': ['Fiction', 'True story', 'How-to'], 'format': [SCENES], 'styles': STYLE_ONLY,
+    'fiction': {'guides': ['True story', 'Ideas', 'How-to'], 'visuals': ['Key moments (Ideas)', 'Story threads (`chart: "threads"`)']},
+    'true-story': {'guides': ['Ideas', 'How-to'], 'visuals': ['Story threads (`chart: "threads"`)']},
+    'ideas': {'guides': ['Fiction', 'True story', 'How-to'], 'format': [SCENES],
               'visuals': ['Scenes (`scenes`)', 'Story threads (`chart: "threads"`)']},
-    'how-to': {'guides': ['Fiction', 'True story', 'Ideas'], 'format': [SCENES], 'styles': STYLE_ONLY,
+    'how-to': {'guides': ['Fiction', 'True story', 'Ideas'], 'format': [SCENES],
                'visuals': ['Scenes (`scenes`)', 'Story threads (`chart: "threads"`)']},
 }
 BOOK_LEVEL = ['Book types', 'Hierarchy', 'Book', 'Part']  # content-format.md: the main session writes these
@@ -93,13 +89,9 @@ def only(name, keep):
 
 
 def pack(role, kind):
-    fiction = kind == 'fiction'
     if role == 'main':
-        parts = [('effort', without('effort')), ('chapter-agents', without('chapter-agents')), ('format', only('format', BOOK_LEVEL + ['Chapter'])),
+        return [('effort', without('effort')), ('chapter-agents', without('chapter-agents')), ('format', only('format', BOOK_LEVEL + ['Chapter'])),
                  ('content-rules', without('content-rules')), ('verify', without('verify'))]
-        if fiction:
-            parts.append(('styles', only('styles', ['Must carry in every style', 'The styles file'])))
-        return parts
     if role == 'check':
         return [('effort', only('effort', ['How to apply the settings'])), ('verify', only('verify', ['3 and 4 · Claims and must carry (fresh eyes)']))]
     drop = DROP[kind]
@@ -108,7 +100,7 @@ def pack(role, kind):
             ('content-rules', without('content-rules')),
             ('concepts', without('concepts')),
             ('guides', without('guides', drop.get('guides', ()))),
-            ('styles', without('styles', drop.get('styles', ()))),
+            ('resume', without('resume', ['Research basis'])),
             ('visuals', without('visuals', drop.get('visuals', ()))),
             ('writing-style', without('writing-style')),
             ('format', without('format', BOOK_LEVEL + drop.get('format', [])))]

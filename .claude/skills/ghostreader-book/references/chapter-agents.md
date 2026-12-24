@@ -25,8 +25,7 @@ needs a detail, it searches for that line or asks the chapter's agent.
 All in `work/<guide>/`. They keep names, concepts and the argument the same from chapter to chapter.
 
 - `plan.md` (main session, step 4): the type; the effort line (`references/effort.md`); the book's question or goal, word for word; the
-  parts and chapters with their ids and source files; for Fiction, the point of each part (also in
-  `styles.json`, with the book's question); the cast with one role each; the
+  parts and chapters with their ids and source files; the cast with one role each; the
   `--split` pattern when one was used.
 - `concepts.md` (each chapter agent adds to it): the concept inventory, with the exact name, the
   chapter that introduces it, its weight, and for a core concept the chart kind and labels that
@@ -48,8 +47,7 @@ All in `work/<guide>/`. They keep names, concepts and the argument the same from
    > chapter's text. Do steps 5 and 6 for this chapter only: the fact sheet, its ledger section,
    > its new concepts in `concepts.md`, and its screens in `<book file>`. Use the names in
    > `concepts.md` and the roles in `plan.md` exactly. Change no other chapter; if an earlier one
-   > looks wrong, report it. (Fiction: also its entry in `styles.json`; then
-   > run `build_styles.py`, because `validate` needs all four files.)
+   > looks wrong, report it.
    > Run `check_guide.py facts <guide> --only <id>` (with `--max-diagrams <N>` when the effort
    > line has a limit), `check_guide.py names <guide> --only <id>`,
    > `npm run validate` and `npm run check:screens -- <file id>`. Collect all the problems, fix
@@ -62,7 +60,7 @@ All in `work/<guide>/`. They keep names, concepts and the argument the same from
    > Check chapter `<id>` of the guide `<guide>`. Run `python3 -I
    > .claude/skills/ghostreader-book/scripts/rules.py check --type <type>` and follow it.
    > Read only: the effort line of `work/<guide>/plan.md`, the source files `<NNN, …>`, `work/<guide>/facts/<id>.md`, `work/<guide>/ledger.md`
-   > and `check_guide.py text <guide> --only <id>` (Fiction: once per `--style`).
+   > and `check_guide.py text <guide> --only <id>`.
    > Check every claim, link and must-carry item; skip none. Change nothing in the guide. Write
    > each fault with its screen, the paragraph and the correction to
    > `work/<guide>/checks/<id>.md`. Report the counts only: claims, unsupported, inferred, must-carry
@@ -78,7 +76,7 @@ All in `work/<guide>/`. They keep names, concepts and the argument the same from
 Stop only after step 4 of a chapter. Then nothing is lost and a new session needs only the files.
 
 - **To stop:** make a zip of `plan.md`, `concepts.md`, `ledger.md`, `progress.md`, `names-ok.txt`,
-  `styles.json`, `facts/` and `checks/`, and give it to the user: `work/` is lost with a cloud
+  `facts/` and `checks/`, and give it to the user: `work/` is lost with a cloud
   container. Never commit it. Leave out the book file and `source/`.
 - **To continue, use a new session**, not the old one: after about an hour the old conversation is
   no longer cached, and its first request pays for all of it again. The user gives the zip and the

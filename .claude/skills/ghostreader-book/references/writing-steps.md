@@ -84,10 +84,10 @@ the type's recipe (`references/guides.md`).
   `flow` (or a `cycle` when the method repeats), then when to use it as `branches`, then other
   diagrams that pass the usefulness test (`references/guides.md`, How-to). Every must-carry item
   is on a screen: In short, the Recap or a Key moments diagram.
-- **Fiction:** the app screens of the recipe, then the PDF-only blocks, then
-  "Where it stands" and "Still open". Every must-carry item goes on a screen all four styles show:
-  "Key points" first, then "In short", "The logic", the main chart or the resume screens
-  (`references/styles.md`, "Must carry in every style").
+- **Fiction:** the five sections in order. Key moments opens with the `scenes` chart, then the
+  relations, then other diagrams that pass the usefulness test. "Where it stands" opens with "Who
+  they are" (`references/guides.md`, Fiction). Every must-carry item is on a screen: In short, the
+  Recap, a Key moments diagram or the resume screens.
 
 **Write under the limit, fix in one edit.** Aim about 10% under each limit (110 words when it is
 120), so a small change does not break it. Run `validate`, `check:screens` and `names` together,
@@ -95,20 +95,6 @@ collect every problem, count the words of the new text, and fix them all in one 
 
 Write each chapter into the file as soon as it is done. For more than 30 chapters, send a short progress note after
 each part.
-
-## 6b · The other styles (Fiction only)
-
-**6b · The other styles** (Fiction only). From the same fact sheets, write `work/<guide>/styles.json`: the
-book's question, a point per part, and per chapter one line, the point it adds, a recap, key
-moments, the concepts to remember, three questions, and "before this chapter". The format is in
-`references/styles.md`. Then build the three files:
-
-```bash
-python3 -I .claude/skills/ghostreader-book/scripts/build_styles.py src/books/<guide>-map.json work/<guide>/styles.json
-```
-
-The script copies diagrams, key points, logic, PDF detail and the resume screens from the Map
-file, so fix those in the Map file and run it again; never edit the generated files by hand.
 
 ## Rules in short
 
@@ -118,7 +104,7 @@ file, so fix those in the Map file and run it again; never edit the generated fi
 - The resume rule: every chapter ends with "Where it stands" (four fixed parts) and "Still open";
   no screen tells the reader about a later chapter.
 - Causes, not sequences ("because", "so"; never "and then"). A role with every name. The same name
-  for the same thing in every chapter and style.
+  for the same thing in every chapter.
 - The Economist style: sentence case, British -ise spelling, Mr without a point, words for one to
   ten (`references/writing-style.md`).
 - Diagrams from relations: read twice, for the items and then for how they link, by meaning, not
@@ -127,9 +113,8 @@ file, so fix those in the Map file and run it again; never edit the generated fi
   effort settings in `plan.md` (`references/effort.md`).
 - Concepts and distinctions the book introduces are shown, not just named: each in a diagram of
   the chapter that introduces it; each example with the claim it serves (`references/concepts.md`).
-- True story, Ideas and How-to: the five sections in every chapter, Key moments as diagrams only, no quiz and no
-  text screen in Key moments. Fiction: tests come last in Map (at most one quiz
-  per chapter, after the visuals); Recall puts its quiz first.
+- The five sections in every chapter, Key moments as diagrams only, no quiz and no text screen in
+  Key moments.
 - One idea per app screen, within the limits; more detail goes in PDF-only blocks.
 - One colour scheme for the whole book. Only the book's own parts, chapters and sections: no
   overview or key concepts chapter, no invented prologue, introduction or part label.

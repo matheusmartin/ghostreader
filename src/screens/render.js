@@ -27,20 +27,13 @@ export const TYPE_NAMES = {
   'how-to': 'How-to',
 };
 
-export const STYLE_NAMES = {
-  map: 'Map',
-  recap: 'Recap',
-  recall: 'Recall',
-  layers: 'Layers',
-};
-
 /**
- * "Fiction · Recap · to Chapter 3": the book type, its style when set, and the limit.
+ * "Fiction · to Chapter 3": the book type and the limit.
  * @param {Book} b
  * @returns {string}
  */
 export function guideLabel(b) {
-  return [TYPE_NAMES[b.type], b.style ? STYLE_NAMES[b.style] : '', b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
+  return [TYPE_NAMES[b.type], b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
 }
 
 /** Element.append() would print null as "null"; this skips empty children. */

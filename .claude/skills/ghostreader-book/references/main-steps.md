@@ -6,19 +6,17 @@ the chapter agents do them.
 ## What a guide is
 
 Every book has one type: **Fiction**, **True story**, **Ideas** or **How-to** (`docs/content-format.md`, Book
-types). A **True story**, **Ideas** or **How-to** guide is one JSON file, `src/books/<guide>.json`, with no
-styles: every chapter has the same five sections, in this order (`references/guides.md`): **Before
+types). Every guide is one JSON file, `src/books/<guide>.json`, and every chapter has the same five
+sections, in this order (`references/guides.md`): **Before
 this chapter** (a list), **Recap** (text), **In short** (points ending with the takeaway), **Key
-moments** (diagrams only: for a True story, scenes, relations and timelines; for Ideas, mind maps,
+moments** (diagrams only: for Fiction and a True story, scenes, relations and timelines; for Ideas, mind maps,
 flows, concept maps with arrows, x/y charts and the other charts; for How-to, the steps and when to
-use them) and **Where it stands**. A **Fiction** guide
-is four files, one per style: `src/books/<guide>-map.json`, `-recap.json`, `-recall.json` and `-layers.json` (`references/styles.md`); the library shows them as one tile, and
-the menu chooses the style. The app shows each file as screens (one idea per swipe); the build
-prints each as an A4 PDF, with the extra detail marked `"only": "pdf"`.
+use them) and **Where it stands**. The app shows the file as screens (one idea per swipe); the build
+prints it as an A4 PDF, with the extra detail marked `"only": "pdf"`.
 
 The app's job: a reader comes back after a pause of days or months, **opens the last chapter they
-read**, remembers it, and continues the book with the same line of thought. So every chapter, in
-every style, ends with the state of play ("Where it stands") and the questions the book has left
+read**, remembers it, and continues the book with the same line of thought. So every chapter
+ends with the state of play ("Where it stands") and the questions the book has left
 open ("Still open"), and no screen tells the reader about a chapter after it.
 
 Principles:
@@ -30,7 +28,7 @@ Principles:
   in one page" or "where you stopped" chapter. Each chapter's screens summarise that chapter.
 - **Built for coming back.** Causes, not sequences; a role with every name; the same name for the
   same thing everywhere; the state of play and the open questions at the end of every chapter
-  (`references/styles.md`, "The resume rule").
+  (`references/resume.md`).
 - **Read for relations, then draw them.** Read each chapter twice (once at effort `light`), as a student who must explain
   it tomorrow: first for its claims, concepts and examples, then for what each passage does and
   how the book links its ideas, by what the text means, not by key words
@@ -46,10 +44,9 @@ Principles:
 | Term | Meaning |
 |---|---|
 | type | `fiction`, `true-story`, `ideas` or `how-to`: what the reader comes back for |
-| style | Fiction only: how a file summarises, `map`, `recap`, `recall` or `layers`; such a guide has all four (`references/styles.md`). The other types have no styles |
-| guide | the guide's id: a True story, Ideas or How-to file is `<guide>.json`; Fiction files are `<guide>-<style>.json` |
-| sections | the five parts of a True story, Ideas or How-to chapter: Before this chapter, Recap, In short, Key moments, Where it stands |
-| screen / block | one item of a chapter's `screens`: one swipe in the app, one block in the PDF |
+| guide | the guide's id: its file is `<guide>.json` |
+| sections | the five parts of a chapter: Before this chapter, Recap, In short, Key moments, Where it stands |
+| screen / block | one item of a section's `screens`: one swipe in the app, one block in the PDF |
 | app screen | a screen without `only`, or with `only: "app"`: must fit a phone screen |
 | PDF-only block | `only: "pdf"`: detail for the PDF, with looser limits |
 | resume screens | "Where it stands" and "Still open", the last two screens of every chapter |
@@ -119,9 +116,7 @@ python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
 **4 · Plan.** Decide before writing:
 - **guide id**: title and type in lower case with hyphens: `pride-and-prejudice-fiction`,
   `educated-true-story`, `sapiens-ideas`, `atomic-habits-how-to`. An existing guide keeps its id (`nexus-summary`), so its links work.
-  A True story, Ideas or How-to guide is `<guide>.json`, with no `"guide"` or
-  `"style"`. A Fiction guide is `<guide>-map.json`, `<guide>-recap.json`,
-  `<guide>-recall.json` and `<guide>-layers.json`, each with `"guide"` and `"style"`.
+  The file is `<guide>.json`.
 - **Parts and chapters** from `toc.json`: every chapter of the book, in order, with its real
   title (untitled: "Chapter 7"), number and `length` (its word count; all chapters or none). Part
   titles are kickers, not pages.
@@ -143,7 +138,7 @@ python3 -I .claude/skills/ghostreader-book/scripts/rules.py main --type <type>
 - **The book's goal** (How-to): what the reader will be able to do, in the book's terms (≤ 12
   words). It opens every "Where it stands", in the same words.
 - **The book's question** (Ideas): the question the book sets out to answer, in the book's
-  terms (≤ 12 words). It opens every "Where it stands" and every "story so far" chart.
+  terms (≤ 12 words). It opens every "Where it stands".
 - Fiction and True story: the cast (who is main, groups, one role each in the book's words), and whether real
   places matter (a map in the chapters where the story moves between them). Ideas and How-to: the
   book's own terms. The diagrams are chosen later, from each chapter's relations (step 6).
@@ -159,7 +154,7 @@ pay for it again. Stop only between chapters.
 
 **7 · Verify** (`references/verify.md`). Run `check_guide.py names <guide>` and fix each line.
 In the loop, each chapter gets a fresh subagent with its text, fact sheet and ledger,
-and its screens in every file of the guide (`check_guide.py text <guide> --only <chapter-id>`), for a claim-by-claim check and a
+and its screens (`check_guide.py text <guide> --only <chapter-id>`), for a claim-by-claim check and a
 must-carry check. Fix or remove each claim that does not hold; add each missing must-carry item;
 never "improve" a claim from memory; every link a chart draws is checked against its relation line
 and that line's passages. When all chapters are done, run `check_guide.py facts` and `names` for the whole guide
@@ -178,10 +173,8 @@ npm run validate
 ```
 
 ```bash
-npm run check:screens -- <guide>-map <guide>-recap <guide>-recall <guide>-layers
+npm run check:screens -- <guide>
 ```
-
-(True story, Ideas, How-to: `npm run check:screens -- <guide>`)
 
 ```bash
 npm run build
@@ -200,16 +193,14 @@ npm run build
   work/<guide>/pdf` and open the images. No Chromium: `npx playwright install chromium`.
 - To see the app: `npm run dev`, then `http://localhost:5173/#/read/<id>` (and `#/print/<id>`).
 
-Then the blind recall test (`references/verify.md`, step 5): a True story, Ideas or How-to guide at the last chapter
-of each part and at the end; a Fiction guide's Map file at the last chapter of each part, every
-other style at the last written chapter. At effort `light` and `standard`, only at the end. A fresh subagent answers the
+Then the blind recall test (`references/verify.md`, step 5): at the last chapter
+of each part and at the end. At effort `light` and `standard`, only at the end. A fresh subagent answers the
 must-carry questions from the guide alone; 80% or more passes. Carry each missed fact and test
 again.
 
 ## 9 · Deliver
 
-**9 · Deliver.** Commit only the guide's files in `src/books/` (`<guide>.json`, or the four
-`<guide>-<style>.json`) and app changes the user asked for; never `work/`. Then write:
+**9 · Deliver.** Commit only the guide's file, `src/books/<guide>.json`, and app changes the user asked for; never `work/`. Then write:
 1. One line: the guide, its type, its effort level, what it covers, how many chapters and screens.
 2. The book file's format; the title, author and edition taken from it; chapters skipped and why; maps.
 3. Checks: validate, screen check, PDF, names check and the blind recall scores.

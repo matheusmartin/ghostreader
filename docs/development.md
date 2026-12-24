@@ -93,7 +93,7 @@ flowchart LR
 - **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
   file, and `lib/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
   browser), the reader gets the file in Paper's colours.
-- **No personal data.** `lib/storage.js` keeps three settings: the theme, the style and whether the gesture
+- **No personal data.** `lib/storage.js` keeps two settings: the theme and whether the gesture
   hint was shown. Do not add a reading place, highlights or notes.
 
 In development, "Download PDF" opens the print view (`#/print/<id>`), because the PDF file does not exist
@@ -107,9 +107,9 @@ src/
   router.js            the addresses
   pwa.js               service worker, update and install
   books/               the book files (docs/content-format.md)
-  data/books.js        finds and loads the book files; groups the styles of a Fiction guide
+  data/books.js        finds and loads the book files; opens old links to style files
   model/
-    format.js          the book format: JSDoc types, and the lists of types, styles, screens and charts
+    format.js          the book format: JSDoc types, and the lists of types, screens and charts
     validate.js        checks a book file and lists every problem
     lint.js            writing rules for book files: limits, style, spelling, spoilers
     plan.js            book → flat list of screens with part, chapter and section; navigation
@@ -121,8 +121,7 @@ src/
     reader.js          read mode: the stage, the slide between screens, moves
     hud.js             the "where am I" indicator
     menu.js            the one menu for the whole app
-    book-menu.js       the reader's part of the menu: library, style, contents, PDF, share
-    style-picker.js    the style buttons in the menu
+    book-menu.js       the reader's part of the menu: library, contents, PDF, share
     theme-screen.js    the theme screen
     check.js           the screen check (#/check/<book>)
   screens/render.js    one renderer per screen type; fit to screen

@@ -3,7 +3,7 @@
 // colours of Paper; in another theme, the app changes them before it saves the file.
 
 import { h } from './dom.js';
-import { TYPE_NAMES, STYLE_NAMES } from '../screens/render.js';
+import { TYPE_NAMES } from '../screens/render.js';
 import { printHash } from '../router.js';
 import { schemeInUse } from './scheme.js';
 import { colourMap, recolourPdf } from './pdf-colours.js';
@@ -11,15 +11,14 @@ import { colourMap, recolourPdf } from './pdf-colours.js';
 /** @import { Book } from '../model/format.js' */
 
 /**
- * "Harari - Nexus (2024) - Ideas.pdf"; a style and a limit add "- Recap - to Chapter 3".
+ * "Harari - Nexus (2024) - Ideas.pdf"; a limit adds "- to Chapter 3".
  * @param {Book} b
  * @returns {string}
  */
 function pdfFileName(b) {
   const surname = b.author.trim().split(/\s+/).pop();
   const type = TYPE_NAMES[b.type].replace(/\b\w/g, (c) => c.toUpperCase());
-  const style = b.style ? STYLE_NAMES[b.style] : '';
-  const name = [surname, `${b.title}${b.year ? ` (${b.year})` : ''}`, type, style, b.upTo ? `to ${b.upTo}` : '']
+  const name = [surname, `${b.title}${b.year ? ` (${b.year})` : ''}`, type, b.upTo ? `to ${b.upTo}` : '']
     .filter(Boolean)
     .join(' - ');
   return `${name.replace(/[/\\:*?"<>|]/g, '')}.pdf`;
