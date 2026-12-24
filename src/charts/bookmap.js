@@ -46,7 +46,7 @@ export function chipShares(parts) {
  */
 export function bookMap(plan, opts = {}) {
   const shares = chipShares(plan.parts);
-  const labelled = plan.parts.some((p) => p.label || p.title);
+  const labelled = plan.parts.some((p) => p.kicker);
   let i = 0;
 
   return h('div', { class: `bookmap${labelled ? '' : ' unlabelled'}` },

@@ -58,7 +58,7 @@ export function bookMenu(plan, actions) {
     return h('nav', { class: 'toc', 'aria-label': 'Contents' },
       plan.parts.map((part) =>
         h('section', { class: 'toc-part' },
-          part.label || part.title ? h('h3', { class: 'label' }, part.kicker) : null,
+          part.kicker ? h('h3', { class: 'label' }, part.kicker) : null,
           h('ol', null,
             part.chapters.map((ch) => {
               if (ch.count === 0) {

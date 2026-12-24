@@ -108,7 +108,7 @@ with its number only (titles can spoil). Use this for guides that stop before th
 - `label` and `title` are optional. Together they make the kicker: "Part I · Human Networks".
   Use the book's own labels and titles. Front and back matter outside the book's parts (a
   prologue, an epilogue) go in a part without `label` and `title`, and so do all the chapters of a book that has no parts.
-  The book map and the contents show no name for such a part. The chapter screens show the book's title as its kicker.
+  The app and the PDF show no kicker for such a part.
 - There is no colour field. The whole book uses one colour scheme; chapters are told apart only by
   the breaks in the progress strip ([design.md](design.md)).
 

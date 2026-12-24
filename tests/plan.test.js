@@ -54,6 +54,12 @@ describe('buildPlan', () => {
     expect(contentChapters(plan).map((c) => c.id)).toEqual(['c1', 'c3', 'c4']);
   });
 
+  it('leaves the kicker empty for a part with no label and no title', () => {
+    const { parts: [part, ...rest], ...book } = plan.book;
+    const bare = { id: part.id, chapters: part.chapters };
+    expect(buildPlan({ ...book, parts: [bare, ...rest] }).parts[0].kicker).toBe('');
+  });
+
   it('builds the part kicker', () => {
     expect(plan.parts.map((p) => p.kicker)).toEqual(['Part I · Start', 'Middle']);
   });

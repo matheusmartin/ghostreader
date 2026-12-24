@@ -91,7 +91,7 @@ function opener(body, ps, ctx) {
   add(body,
     h('header', { class: 'opener-head' },
       h('div', { class: 'opener-num' }, ch.number),
-      label(ch.part.kicker, 'span'),
+      ch.part.kicker ? label(ch.part.kicker, 'span') : null,
       h('h1', { class: `opener-title${long ? ' long' : ''}` }, ch.title),
     ),
     ch.sections.length > 0

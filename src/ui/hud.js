@@ -49,6 +49,7 @@ export class Hud {
     if (!quiet) {
       this.#num.textContent = ch.number;
       this.#kicker.textContent = ch.part.kicker;
+      this.#kicker.hidden = !ch.part.kicker;
       this.#title.textContent = ch.title;
       this.#section.textContent = ps.section?.title ?? '';
       this.#section.hidden = !ps.section;
