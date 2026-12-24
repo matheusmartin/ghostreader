@@ -154,8 +154,9 @@ scripts/
 - Prettier gives the format: 120 characters, single quotes.
 - [CLAUDE.md](../CLAUDE.md) gives the rules for the text, the names and the types.
 - Each exported function has a JSDoc with the types of its parameters and of its result.
-- The names of the files in `src/` are in PascalCase, as in `SceneLayout.js`. The CSS files that have no component
-  (`tokens.css`, `themes.css`, `base.css`) are in lowercase, and `main.jsx` too.
+- A new file in `src/` has a name in `snake_case`, as in `scene_layout.js`. The older files are in PascalCase, as in
+  `SceneLayout.js`. The CSS files that have no component (`tokens.css`, `themes.css`, `base.css`) are in
+  lowercase, and `main.jsx` too.
 - A component is a function in a file with its name. `Menu.jsx` has the component `Menu`, and small parts that only it
   uses.
 - The look of a component is in the CSS file with its name, next to it. The component imports it as its last import, so
