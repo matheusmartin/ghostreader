@@ -25,6 +25,8 @@ Rules:
 - **Colour is never the only cue.** Every data mark has a label or a value.
 - **Contrast** (WCAG 2): text 4.5:1 on the page, on cards and on tints, and body text 7:1 on the page;
   shapes and data marks 3:1.
+- **Rings of a layers chart** lie on each other, so their accent adds up. It stays at 27% or less
+  (`LAYER_MAX` in `src/charts/loops.js`), and the text on them is ink.
 
 ## Themes
 

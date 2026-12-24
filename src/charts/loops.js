@@ -1,6 +1,6 @@
 // Cycle (a loop that feeds itself) and layers (nested levels), drawn as SVG.
 
-import { clamp, inside, lines, overlaps, root, s, wrap } from './svg.js';
+import { inside, lines, overlaps, root, s, wrap } from './svg.js';
 
 /** @import { CycleChart, LayersChart } from '../model/format.js' */
 
@@ -89,6 +89,9 @@ export function cycle(c, width) {
   return root('cycle', W, H, label, arrows, nodes, middle);
 }
 
+/** The most accent colour behind the text of a ring. tests/colours.test.js checks the text on it. */
+export const LAYER_MAX = 0.27;
+
 /**
  * @param {LayersChart} c
  * @param {number} width
@@ -104,7 +107,10 @@ export function layers(c, width) {
   const n = c.rings.length;
   const innerR = R * (n > 3 ? 0.27 : 0.32);
   const radius = (i) => R - (i * (R - innerR)) / (n - 1);
-  const opacity = (i) => clamp(0.1 + i * 0.09, 0.1, 0.42);
+  // The circles lie on each other, so their colours add up: 10% accent in the outer ring, LAYER_MAX in
+  // the deepest. More would make the text on it hard to read in some themes.
+  const depth = (i) => (n > 2 ? 0.1 + (i * (LAYER_MAX - 0.1)) / (n - 2) : 0.1);
+  const opacity = (i) => (i === 0 ? depth(0) : 1 - (1 - depth(i)) / (1 - depth(i - 1))).toFixed(3);
 
   const parts = [];
   for (let i = 0; i < n - 1; i++) {
