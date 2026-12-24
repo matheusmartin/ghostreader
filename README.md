@@ -109,7 +109,7 @@ You do not write a guide by hand. The **ghostreader-book** skill in this reposit
 
 - **The book file**: EPUB, PDF, TXT, Markdown or HTML. The skill does not work from a title only. It
   cannot read a DRM-protected EPUB or a scanned PDF.
-- **[Claude Code](https://code.claude.com/docs)**, opened in your copy of this repository.
+- **Claude Code**, opened in your copy of this repository.
 - On your own computer: Node 22.13 or later with `npm install` done, and Python 3.9 or later. PDF books
   also need `poppler-utils` or `pypdf`.
 
