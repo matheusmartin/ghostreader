@@ -13,14 +13,6 @@
   line-height: 1;
   letter-spacing: -0.02em;
 }
-/* Shown only when a new version waits: a tap opens the menu, which has the update. */
-.lib-update {
-  min-height: 44px;
-  margin-top: 6px;
-  font-size: 0.88rem;
-  font-weight: 700;
-  color: var(--acc-text);
-}
 
 .lib-grid {
   display: grid;

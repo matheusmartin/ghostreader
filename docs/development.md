@@ -46,7 +46,7 @@ npx playwright install chromium
 | `npm run check:screens` | Render every screen of every book at 360, 390 and 820 px; report screens that do not fit. For one book: `npm run check:screens -- <id>` |
 | `npm run build` | The production build in `dist/`, and one PDF per book in `dist/pdf/` |
 | `npm run build:pdf` | Only the PDFs (after a build). For one book: `npm run build:pdf -- <id>` |
-| `npm run preview` | Serve the production build, service worker included |
+| `npm run preview` | Serve the production build |
 | `npm run build:icons` | Draw the app icon and write every icon file in `public/icons/`, and the README's logo, `docs/images/logo.png` |
 | `npm run build:screenshots` | Make the README's pictures in `docs/images/`. For some of them: `npm run build:screenshots -- menu theme` |
 

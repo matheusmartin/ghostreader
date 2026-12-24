@@ -5,8 +5,6 @@ import { buildPlan } from '../model/plan.js';
 import { closeMenu, isMenuOpen, startMenu } from './menu.js';
 import { Reader } from './reader.js';
 
-vi.mock('../pwa.js', () => ({ onUpdateReady: { ready: false, subscribe: () => () => {} }, applyUpdate: () => {} }));
-
 const chapter = (n) => ({
   id: `ch${n}`,
   number: String(n),

@@ -19,7 +19,7 @@ colours, and [content-format.md](content-format.md) the book files.
 - **UI: the DOM, with no framework.** `h()` in `src/lib/dom.js` makes an element. The app uses no package at run time.
 - **Styles: plain CSS**, with tokens ([design.md](design.md)).
 - **Charts: HTML and SVG**, drawn by `src/charts/`.
-- **Build: Vite. Install and offline: `vite-plugin-pwa`.**
+- **Build: Vite.**
 - **Tests: Vitest**; a UI test uses happy-dom and Testing Library.
 - **Checks: ESLint, Prettier and the type check.**
 - **PDFs, icons and README pictures: Playwright and sharp**, only in `scripts/`.
@@ -37,7 +37,7 @@ Each folder of `src/` can use only the folders in this table. ESLint checks it (
 | `lib/` | `model`, `router.js`, browser APIs | Helpers: DOM, theme, storage, PDF |
 | `charts/` | `model`, `lib` | One function for each chart type |
 | `screens/` | `model`, `lib`, `charts` | One renderer for each screen type |
-| `ui/` | all the folders above, `router.js`, `pwa.js` | The library, the reader, the menu |
+| `ui/` | all the folders above, `router.js` | The library, the reader, the menu |
 | `print/` | all the folders above, except `data` and `input` | The A4 pages |
 
 Only `src/main.js` can use all of them. Put logic in `model/` when you can: there, a test needs no browser.
@@ -73,9 +73,9 @@ flowchart LR
 
 - **A screen must fit.** `fitScreen()` makes the type of a full screen up to 28% smaller. In development, a
   screen that still does not fit has a red line at the bottom.
-- **Offline.** The service worker keeps the app and every book. PDFs are built after the app, so it keeps
-  each PDF only after the first download. An update waits for the library screen, and never reloads the
-  page in the middle of a chapter.
+- **Always from the network.** The app has no service worker and keeps no files, so it does not open offline. If the
+  books do not load, the library says so. You can still install it: `public/manifest.webmanifest`. Earlier versions had
+  a service worker: `public/sw.js` removes it from the browsers that still have it. Do not delete that file.
 - **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
   file, and `lib/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
   browser), the reader gets the file in Paper's colours.
@@ -94,7 +94,6 @@ Two tests have the name of their subject: `model/plan-expand.test.js` (how one b
 src/
   main.js              start, and the change of route
   router.js            the addresses
-  pwa.js               service worker and update
   books/               the book files (docs/content-format.md)
   data/books.js        finds and loads the book files; opens old links to style files
   model/
@@ -127,6 +126,10 @@ src/
   lib/                 DOM helpers, SVG sanitiser, PDF link and its colours, full screen and wake lock,
                        settings storage, theme choice (scheme.js)
   styles/              tokens.css and themes.css (docs/design.md), and one file per area of the app
+public/
+  icons/               the app icons (scripts/build-icons.js)
+  manifest.webmanifest the name and the icons of the installed app
+  sw.js                removes the service worker of earlier versions
 scripts/
   build-pdfs.js        dist/ → dist/pdf/<book>.pdf with Chromium
   check-screens.js     every screen of every book at three sizes

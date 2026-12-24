@@ -18,7 +18,6 @@ import { renderCheck } from './ui/check.js';
 import { renderLibrary } from './ui/library.js';
 import { startMenu } from './ui/menu.js';
 import { Reader } from './ui/reader.js';
-import { startPwa } from './pwa.js';
 import { startScheme } from './lib/scheme.js';
 
 // The app keeps no record of what you read. Move settings kept under the old name (Ghostwriter)
@@ -53,7 +52,8 @@ async function route() {
     location.replace(`#/${r.name}/${encodeURIComponent(resolved)}${rest ? `/${rest}` : ''}`);
     return;
   }
-  const loaded = await loadBook(r.bookId);
+  // Without a connection the book does not load: the library then says so.
+  const loaded = await loadBook(r.bookId).catch(() => null);
   if (token !== routeToken) return;
   if (!loaded?.book) {
     location.replace('#/');
@@ -114,4 +114,3 @@ function leaveBook() {
 
 addEventListener('hashchange', () => void route());
 void route();
-startPwa();

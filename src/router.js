@@ -1,4 +1,4 @@
-// Hash routes, so the app works from any folder and offline:
+// Hash routes, so the app works from any folder:
 //   #/                          library
 //   #/read/<book>               a book, at its cover
 //   #/read/<book>/<chapter>/<n> a book, at screen n of a chapter (n starts at 1)

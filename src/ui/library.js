@@ -1,11 +1,10 @@
 // The main screen: every book in src/books, one tile each. A book opens at its cover.
-// Everything else (theme, update) is in the menu: hold anywhere (ui/menu.js).
+// Everything else (the theme) is in the menu: hold anywhere (ui/menu.js).
 
 import { h } from '../lib/dom.js';
 import { loadAllBooks } from '../data/books.js';
 import { guideLabel } from '../screens/render.js';
-import { onUpdateReady } from '../pwa.js';
-import { openMenu, useMenu } from './menu.js';
+import { useMenu } from './menu.js';
 
 /**
  * @typedef {object} LibraryOptions
@@ -19,20 +18,8 @@ import { openMenu, useMenu } from './menu.js';
  */
 export function renderLibrary(root, opts) {
   const grid = h('div', { class: 'lib-grid', 'aria-busy': 'true' });
-  // Only when a new version waits: opens the menu, which has the update.
-  const update = h('button', { type: 'button', class: 'lib-update', onclick: () => openMenu() }, 'Update ready');
-  const syncUpdate = () => {
-    update.hidden = !onUpdateReady.ready;
-  };
-  const el = h(
-    'div',
-    { class: 'library' },
-    h('header', { class: 'lib-head' }, h('h1', null, 'Ghostreader'), update),
-    grid,
-  );
+  const el = h('div', { class: 'library' }, h('header', { class: 'lib-head' }, h('h1', null, 'Ghostreader')), grid);
   root.append(el);
-  syncUpdate();
-  const offUpdate = onUpdateReady.subscribe(syncUpdate);
 
   const offMenu = useMenu({
     label: 'Library',
@@ -40,21 +27,36 @@ export function renderLibrary(root, opts) {
   });
 
   let alive = true;
-  void loadAllBooks().then((books) => {
+  const show = (...children) => {
     if (!alive) return;
     grid.removeAttribute('aria-busy');
-    grid.replaceChildren(...books.map((b) => (b.book ? card(b.book, opts) : brokenCard(b))));
-    if (books.length === 0) grid.append(h('p', { class: 'lib-empty' }, 'No books yet. Add a book file to src/books.'));
-  });
+    grid.replaceChildren(...children);
+  };
+  void loadAllBooks().then(
+    (books) => {
+      if (books.length === 0) show(h('p', { class: 'lib-empty' }, 'No books yet. Add a book file to src/books.'));
+      else show(...books.map((b) => (b.book ? card(b.book, opts) : brokenCard(b))));
+    },
+    () => show(noConnection()),
+  );
 
   return {
     destroy() {
       alive = false;
-      offUpdate();
       offMenu();
       el.remove();
     },
   };
+}
+
+/** The books did not load: no connection, or the page is older than the last deploy. A new load corrects both. */
+function noConnection() {
+  return h(
+    'div',
+    { class: 'lib-empty', role: 'alert' },
+    h('p', null, 'The books did not load. Check your connection, then try again.'),
+    h('button', { type: 'button', class: 'btn', onclick: () => location.reload() }, 'Try again'),
+  );
 }
 
 function brokenCard(loaded) {

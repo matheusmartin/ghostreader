@@ -16,7 +16,7 @@ const LAYERS = {
 };
 
 /** The files of src/ that a folder can import. Only src/main.js imports from all folders. */
-const ROOT_FILES = { lib: ['router.js'], ui: ['pwa.js', 'router.js'] };
+const ROOT_FILES = { lib: ['router.js'], ui: ['router.js'] };
 
 /**
  * A rule that lets a folder import only from the listed folders of `src/`, and from no package.
@@ -65,6 +65,7 @@ export default [
     },
   },
   { files: ['src/**/*.js'], languageOptions: { globals: globals.browser } },
+  { files: ['public/sw.js'], languageOptions: { globals: globals.serviceworker } },
   ...Object.keys(LAYERS).map((layer) => ({
     files: [`src/${layer}/**/*.js`],
     ignores: ['**/*.test.js'],

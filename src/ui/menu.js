@@ -2,7 +2,7 @@
 // keyboard). It is the one way to every setting and action, on every screen:
 //
 //   head        what this screen is (the library, a book, a book's PDF)
-//   actions     one row of equal tiles: the screen's own, then the app's (theme, update)
+//   actions     one row of equal tiles: the screen's own, then the app's (theme)
 //   sections    the screen's own sections (a book: contents)
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
@@ -10,7 +10,6 @@
 import { append, h } from '../lib/dom.js';
 import { attachHold, HOLD_TIME } from '../input/gestures.js';
 import { moveForKey } from '../input/keys.js';
-import { applyUpdate, onUpdateReady } from '../pwa.js';
 import { icon } from './icons.js';
 import { themeScreen } from './theme-screen.js';
 
@@ -105,8 +104,6 @@ export function startMenu() {
     e.preventDefault();
     toggleMenu();
   });
-
-  onUpdateReady.subscribe(refreshActions);
 }
 
 /**
@@ -207,7 +204,6 @@ export function menuTile(name, label, onclick, className = '') {
 function openThemes() {
   themes = themeScreen(() => {
     closeThemes();
-    // The buttons can be new since the theme screen opened: see refreshActions().
     sheet.querySelector('.menu-theme')?.focus({ preventScroll: true });
   });
   sheet.inert = true;
@@ -225,18 +221,5 @@ function closeThemes() {
 
 /** The screen's buttons, then the app's. */
 function actions() {
-  return [
-    ...(page.actions?.() ?? []),
-    menuTile('theme', 'Theme', openThemes, 'menu-theme'),
-    onUpdateReady.ready ? menuTile('update', 'Update app', () => applyUpdate()) : null,
-  ];
-}
-
-/** An update came while the menu is open: show its button now. */
-function refreshActions() {
-  if (!isMenuOpen()) return;
-  const row = sheet.querySelector('.menu-actions');
-  if (!row) return;
-  row.replaceChildren();
-  append(row, actions());
+  return [...(page.actions?.() ?? []), menuTile('theme', 'Theme', openThemes, 'menu-theme')];
 }
