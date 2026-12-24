@@ -141,7 +141,7 @@ scripts/
   build-pdfs.js        dist/ → dist/pdf/<book>.pdf with Chromium
   check-screens.js     every screen of every book at three sizes
   build-icons.js       one drawing → public/icons/ (SVG and PNG)
-  build-screenshots.js the README's pictures → docs/images/ (PNG and animated WebP)
+  build-screenshots.js the README's pictures → docs/images/ (PNG)
 tests/                 unit tests (Vitest)
 .claude/skills/ghostreader-book/   the skill that writes the books
 ```
@@ -191,7 +191,7 @@ a screen in them changes. For example, after a change to the menu:
 npm run build:screenshots -- menu theme
 ```
 
-To add a picture, add an entry to `STILLS` (one screen) or `MOVING` (a series of actions) in the script. The
+To add a picture, add an entry to `STILLS` in the script. The
 `pdf` picture needs `npm run build` first, and `poppler-utils`. The Fiction pictures come from
 one chapter of a Fiction guide: `STORY` and `STORY_CHAPTER` in the script. [CLAUDE.md](../CLAUDE.md) has the rules for
 the README and for when to update each document.

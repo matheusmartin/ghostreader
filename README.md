@@ -45,25 +45,17 @@ flowchart LR
 
 <table>
   <tr>
-    <th width="50%" align="center">Tap a book, then swipe up</th>
-    <th width="50%" align="center">Swipe up: next screen</th>
+    <th width="50%" align="center">Tap a book</th>
+    <th width="50%" align="center">Swipe up to start</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/open.webp" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"></td>
-    <td width="50%" align="center"><img src="docs/images/screen.webp" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"></td>
-  </tr>
-  <tr>
-    <th width="50%" align="center">Swipe left: next chapter</th>
-    <th width="50%" align="center">Hold a finger still: menu</th>
-  </tr>
-  <tr>
-    <td width="50%" align="center"><img src="docs/images/chapter.webp" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"></td>
-    <td width="50%" align="center"><img src="docs/images/menu.webp" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"></td>
+    <td width="50%" align="center"><img src="docs/images/library.png" width="240" alt="The library: a card for each book"></td>
+    <td width="50%" align="center"><img src="docs/images/cover.png" width="240" alt="The cover of Nexus by Yuval Noah Harari, with a map of its chapters"></td>
   </tr>
 </table>
 
-Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel, and press Esc for
-the menu.
+Swipe up for the next screen and left for the next chapter. Swipe down or right to go back. On a computer,
+use the arrow keys or the mouse wheel.
 
 To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
 Screen** in Safari on an iPhone or iPad.
@@ -147,21 +139,29 @@ Screen** in Safari on an iPhone or iPad.
   </tr>
 </table>
 
-### Choose the colours and download the PDF
+### Use the menu
 
 <table>
   <tr>
+    <th width="50%" align="center">Hold a finger still</th>
     <th width="50%" align="center">Choose one of 156 themes</th>
-    <th width="50%" align="center">The PDF has the same colours</th>
   </tr>
   <tr>
-    <td width="50%" align="center"><img src="docs/images/theme.webp" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"></td>
+    <td width="50%" align="center"><img src="docs/images/menu.png" width="240" alt="The menu of a book: Library, Download PDF, Theme, and the contents"></td>
+    <td width="50%" align="center"><img src="docs/images/theme.png" width="240" alt="The theme screen: a small page in each theme, and a strip of colours at the top"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Read in your theme</th>
+    <th width="50%" align="center">Download the PDF in your theme</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/new-theme.png" width="240" alt="A diagram of Chapter 5 in the Nord theme"></td>
     <td width="50%" align="center"><img src="docs/images/pdf.png" width="240" alt="Two pages of the Nexus PDF, each in another theme: the cover with the contents, and the first page of Chapter 1"></td>
   </tr>
 </table>
 
-Both are in the menu. For the PDF, open a book first, then tap **Download PDF** in the menu. For a light
-page to print, pick a light theme first.
+The menu of a book also goes to any section. On a computer, press Esc to open the menu. For a light page
+to print, pick a light theme before you tap **Download PDF**.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 
