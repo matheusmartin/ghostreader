@@ -126,7 +126,7 @@ export function threadList(c) {
  * @property {string} id
  * @property {string} [label]
  * @property {string} [title]
- * @property {string} kicker "Part I · Human Networks": the label and title together, or the book title.
+ * @property {string} kicker "Part I · Human Networks": the label and title together; empty for a part with neither.
  * @property {PlanChapter[]} chapters Every chapter of the part, also the ones not written yet.
  */
 
@@ -190,7 +190,7 @@ export function buildPlan(book) {
     screens.push({ index: screens.length, key: `${chapter.id}/${inChapter}`, content, chapter, section, inChapter });
   };
 
-  const pseudoPart = (id) => ({ id, kicker: book.title, chapters: [] });
+  const pseudoPart = (id) => ({ id, kicker: '', chapters: [] });
   const pseudoChapter = (kind, part) => {
     const ch = { id: `_${kind}`, kind, number: '', title: book.title, part, first: -1, count: 0, sections: [], order: chapters.length };
     part.chapters.push(ch);
@@ -201,7 +201,7 @@ export function buildPlan(book) {
   add(pseudoChapter('cover', pseudoPart('_cover')), { type: 'cover' }, null);
 
   const parts = book.parts.map((part) => {
-    const kicker = [part.label, part.title].filter(Boolean).join(' · ') || book.title;
+    const kicker = [part.label, part.title].filter(Boolean).join(' · ');
     const planPart = { id: part.id, label: part.label, title: part.title, kicker, chapters: [] };
     for (const ch of part.chapters) planPart.chapters.push(planChapter(ch, planPart));
     return planPart;

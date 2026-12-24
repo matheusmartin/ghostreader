@@ -108,7 +108,7 @@ function cover(book, plan) {
       h('h2', { class: 'label' }, 'Contents'),
       plan.parts.map((part) =>
         h('div', { class: 'pc-part' },
-          h('h3', { class: 'pc-kicker' }, part.kicker),
+          part.kicker ? h('h3', { class: 'pc-kicker' }, part.kicker) : null,
           h('ol', null,
             contentsRows(part).map(({ number, title, later }) =>
               h('li', { class: later ? 'later' : '' },
@@ -147,7 +147,7 @@ function chapterPage(ch, part, answers) {
     h('header', { class: 'ph' },
       h('span', { class: 'ph-num' }, ch.number),
       h('div', { class: 'ph-text' },
-        h('span', { class: 'label' }, part.kicker),
+        part.kicker ? h('span', { class: 'label' }, part.kicker) : null,
         h('h1', { class: `ph-title${ch.title.length > 48 ? ' long' : ''}` }, ch.title),
       ),
     ),

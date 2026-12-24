@@ -23,6 +23,7 @@
 
 .bookmap { display: flex; flex-direction: column; gap: .5em; }
 .bm-row { display: grid; grid-template-columns: 5.6em 1fr; gap: .6em; align-items: center; }
+.bookmap.unlabelled .bm-row { grid-template-columns: 1fr; }
 .bm-label {
   font-size: .62em;
   font-weight: 700;
@@ -45,6 +46,8 @@
   font-weight: 700;
   color: var(--ink);
 }
+/* The share includes the gap after the chip (.3em of the row = .375em here), so a full row does not wrap. */
+.bm-chip.sized { flex: 0 1 calc(var(--share) * (100% + .375em) - .376em); }
 .bm-chip.later { background: transparent; border: 1px dashed var(--faint); color: var(--muted); font-weight: 400; }
 .bm-chip.key { background: var(--acc); border-color: var(--acc); color: var(--on-acc); }
 

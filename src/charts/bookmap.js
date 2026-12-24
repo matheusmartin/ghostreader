@@ -1,5 +1,7 @@
-// The book map: one row per part, one chip per chapter, sized by the chapter's real length when
-// every chapter has one. Chapters not written yet are dashed and show only their number,
+// The book map: one block per part, one chip per chapter, sized by the chapter's real length when
+// every chapter has one. One scale for the whole book: the longest part fills one row, or more rows
+// when its chapters would be too narrow to show their length. A part with no label or title gets no
+// label; if no part has one, the chips use the full width. Chapters not written yet are dashed and show only their number,
 // because titles can spoil. In the reader the map is also a table of contents: tap a chip.
 
 import { h } from '../lib/dom.js';
@@ -18,21 +20,39 @@ import { h } from '../lib/dom.js';
  */
 const chipNumber = (n) => (/^\d+$/.test(n) ? String(Number(n)) : n);
 
+/** The smallest average chip, as a share of the row. Below it, most chips are at their minimum width and look equal. */
+const MIN_AVERAGE = 0.16;
+
+/**
+ * The width of each chapter's chip as a share of the row, in the order of the book;
+ * null if a chapter has no length.
+ * @param {{ chapters: { length?: number }[] }[]} parts
+ * @returns {number[] | null}
+ */
+export function chipShares(parts) {
+  const lengths = parts.flatMap((p) => p.chapters.map((c) => c.length));
+  const total = lengths.reduce((sum, n) => sum + (n ?? 0), 0);
+  if (total === 0 || lengths.includes(undefined)) return null;
+  const longestPart = Math.max(...parts.map((p) => p.chapters.reduce((sum, c) => sum + c.length, 0)));
+  const average = total / lengths.length / longestPart;
+  const rows = Math.max(1, Math.ceil(MIN_AVERAGE / average));
+  return lengths.map((n) => Math.min(1, (n / longestPart) * rows));
+}
+
 /**
  * @param {Plan} plan
  * @param {BookMapOptions} [opts={}]
  * @returns {HTMLElement}
  */
 export function bookMap(plan, opts = {}) {
-  const all = plan.parts.flatMap((p) => p.chapters);
-  const sized = all.length > 0 && all.every((c) => c.length !== undefined);
-  // One scale for the whole book: the longest part fills the row.
-  const longest = Math.max(1, ...plan.parts.map((p) => p.chapters.reduce((sum, c) => sum + (c.length ?? 0), 0)));
+  const shares = chipShares(plan.parts);
+  const labelled = plan.parts.some((p) => p.kicker);
+  let i = 0;
 
-  return h('div', { class: 'bookmap' },
+  return h('div', { class: `bookmap${labelled ? '' : ' unlabelled'}` },
     plan.parts.map((part) =>
       h('div', { class: 'bm-row' },
-        h('div', { class: 'bm-label' }, part.label ?? part.title ?? part.kicker),
+        labelled ? h('div', { class: 'bm-label' }, part.label || part.title || '') : null,
         h('div', { class: 'bm-chips' },
           part.chapters.map((ch) => {
             const written = ch.count > 0;
@@ -41,7 +61,10 @@ export function bookMap(plan, opts = {}) {
             const chip = written && opts.onPick
               ? h('button', { class: cls, type: 'button', 'aria-label': label, onclick: () => opts.onPick(ch) }, chipNumber(ch.number))
               : h('span', { class: cls, 'aria-label': label, role: 'img' }, chipNumber(ch.number));
-            if (sized) chip.style.flex = `0 1 ${((ch.length ?? 0) / longest) * 100}%`;
+            if (shares) {
+              chip.classList.add('sized');
+              chip.style.setProperty('--share', String(shares[i++]));
+            }
             return chip;
           }),
         ),
