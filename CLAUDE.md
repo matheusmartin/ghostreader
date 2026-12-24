@@ -29,7 +29,6 @@ It is for a person who wants to use the app, not for a developer. Keep these sec
    words. Use a GIF for an action (swipe, menu, theme) and a screenshot for a screen. Write text only for
    what a picture cannot show, one or two lines. Do not add paragraphs or tables that explain a picture.
 4. **Add a book**: how to use the ghostreader-book skill.
-5. **Documentation**: links to the other files.
 
 Developer detail goes in `docs/development.md`, never in the README. Write in short, simple sentences.
 

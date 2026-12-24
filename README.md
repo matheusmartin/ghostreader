@@ -187,12 +187,3 @@ works: [SKILL.md](.claude/skills/ghostreader-book/SKILL.md).
 
 **Copyright.** The repository and the site are public. A guide uses its own words. The book file and its
 text stay in `work/`, which git ignores. Never commit them.
-
-## Documentation
-
-| Read this | To |
-|---|---|
-| [docs/development.md](docs/development.md) | Run, test, change and deploy the app |
-| [docs/content-format.md](docs/content-format.md) | Know the format of a guide file: types, screens and charts |
-| [docs/design.md](docs/design.md) | Know the colour rules and the themes, or add a theme |
-| [The skill](.claude/skills/ghostreader-book/SKILL.md) | Know how a guide is written and checked |
