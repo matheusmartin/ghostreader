@@ -16,9 +16,9 @@ other subject, the pictures in `docs/images/`, `scripts/build-screenshots.js`, t
 documentation true", "README.md", "Pictures", "Standards", "Tests" and "Commits" of this file. The code has the same
 pattern too: Preact, one CSS file for each component, a `Platform` with a fake for the UI tests, a strict type check, and
 four layers, `model`, `data`, `services` and `app`. Keep it so.
-Two differences: the README of Trackula has no section "How it does it", and Trackula calls its second layer `sheets`. If
-you change this pattern here, make the same change in Trackula if the session has that repository; if not, say in your
-last message that Trackula needs it.
+One difference is on purpose: the README of Trackula has no section "How it does it". If you change this pattern here,
+make the same change in Trackula if the session has that repository; if not, say in your last message that Trackula
+needs it.
 
 ## Keep the documentation true
 
