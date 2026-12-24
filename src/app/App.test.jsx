@@ -6,10 +6,16 @@ import { FakePlatform } from './testing/FakePlatform.js';
 
 afterEach(cleanup);
 
-/** @param {string} key */
+/**
+ * @param {string} key
+ * @returns {boolean}
+ */
 const press = (key) => fireEvent.keyDown(document.body, { key });
 
-/** @param {string} [hash] */
+/**
+ * @param {string} [hash]
+ * @returns {FakePlatform}
+ */
 const start = (hash) => {
   const platform = new FakePlatform({ hash, books: [BOOK] });
   render(<App platform={platform} />);

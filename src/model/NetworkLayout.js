@@ -129,7 +129,10 @@ export function networkLayout(c, width) {
   });
 
   // The ring: an ellipse almost as wide as the chart; a pill near the edge is moved inside.
-  /** @param {NetworkNode} n */
+  /**
+   * @param {NetworkNode} n
+   * @returns {number}
+   */
   const boxH = (n) => n.h + (n.note ? NOTE_H : 0);
   const maxH = Math.max(pillH, ...ring.map(boxH));
   const rx = W / 2 - (phone ? 14 : 70);
@@ -177,7 +180,10 @@ export function networkLayout(c, width) {
    * @type {(arc: Arc) => boolean}
    */
   const spread = (arc) => {
-    /** @param {number} pad */
+    /**
+     * @param {number} pad
+     * @returns {number[] | null}
+     */
     const fits = (pad) => {
       const pos = walk(arc, pad);
       return pos[pos.length - 1] <= arc.a1 ? pos : null;
@@ -330,12 +336,18 @@ export function networkLayout(c, width) {
  */
 export const tagWidth = (t) => (t ? textWidth(t.toUpperCase(), TAG_FS, true) + 10 : 0);
 
-/** @param {number} v */
+/**
+ * @param {number} v
+ * @returns {number}
+ */
 const r = (v) => Math.round(v * 10) / 10;
 /** @type {(at: Link['at']) => Point[]} */
 const sample = (at) => Array.from({ length: 31 }, (_, i) => at(i / 30));
 
-/** @param {NetworkChart} c */
+/**
+ * @param {NetworkChart} c
+ * @returns {string}
+ */
 function describe(c) {
   const rel = c.links.map((l) => `${l.from} and ${l.to}${l.label ? `: ${l.label}` : ''}`).join('; ');
   return `${c.centre.join(' and ')} at the centre, with ${c.nodes.map((n) => n.name).join(', ')}. ${rel}`;

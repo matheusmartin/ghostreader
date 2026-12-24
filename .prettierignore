@@ -11,4 +11,3 @@ package-lock.json
 src/books/
 # The lists of the themes: short lines are easy to compare.
 src/app/themes.css
-index.html

@@ -227,7 +227,10 @@ const NOT_PROSE = new Set([
   'side',
 ]);
 
-/** @param {string} s */
+/**
+ * @param {string} s
+ * @returns {number}
+ */
 const words = (s) =>
   s
     .replace(/[{}[\]*]/g, '')
@@ -369,7 +372,7 @@ export function lintBook(book) {
     const titles = STANDS_TITLES[book.type];
     const n = screens.length;
     const last = screens[n - 1];
-    const open = last.label === STILL_OPEN ? last : undefined;
+    const open = last.label === STILL_OPEN ? last : null;
     const stands = screens[open ? n - 2 : n - 1];
     if (stands?.label !== WHERE_IT_STANDS) {
       say(
@@ -433,7 +436,10 @@ export function lintBook(book) {
    */
   function screen(s, p, target) {
     const t = target === 'app' ? 0 : 1;
-    /** @param {Readonly<Limit>} l */
+    /**
+     * @param {Readonly<Limit>} l
+     * @returns {number}
+     */
     const max = (l) => l[t];
     lab(p, 'label', s.label);
     limit(p, 'caption', 'caption' in s ? s.caption : undefined, L.caption);
@@ -670,5 +676,8 @@ function walkStrings(v, path, f, key = '') {
   }
 }
 
-/** @param {string} s */
+/**
+ * @param {string} s
+ * @returns {string}
+ */
 const sentenceCase = (s) => s.replace(/(\s)(\p{Lu})(\p{Ll})/gu, (_m, sp, a, b) => `${sp}${a.toLowerCase()}${b}`);

@@ -32,7 +32,10 @@ export function ThemeScreen({ theme, onBack }) {
   const [one, setOne] = useState(/** @type {Scheme | null} */ (null));
   const now = theme.inUse();
 
-  /** @param {string} id */
+  /**
+   * @param {string} id
+   * @returns {HTMLElement | null}
+   */
   const cardOf = (id) => /** @type {HTMLElement | null} */ (list.current?.querySelector(`[data-theme="${id}"]`));
 
   // The screen opens at the theme in use.
@@ -64,7 +67,7 @@ export function ThemeScreen({ theme, onBack }) {
     <div class="theme-screen" role="dialog" aria-modal="true" aria-label="Theme" tabIndex={-1} onKeyDown={key}>
       <div class="ts-main" inert={one !== null}>
         <header class="ts-top">
-          <button type="button" class="ts-back" aria-label="Back to the menu" onClick={onBack}>
+          <button type="button" class="ts-back" title="Back to the menu" aria-label="Back to the menu" onClick={onBack}>
             <Icon name="back" stroke={2.2} />
           </button>
           <h2>Theme</h2>

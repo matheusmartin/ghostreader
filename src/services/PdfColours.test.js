@@ -7,7 +7,10 @@ import { hexColour, parseColour, recolour, recolourPdf, SOURCE_ACC_FG, TOKENS } 
 
 /** @import { ColourMap, Rgb } from './PdfColours.js' */
 
-/** @param {string} name */
+/**
+ * @param {string} name
+ * @returns {string}
+ */
 const read = (name) =>
   readFileSync(new URL(`../app/${name}.css`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 const paperBlock = /\[data-scheme="paper"\]\s*\{([^}]*)\}/.exec(read('themes'))?.[1] ?? '';
@@ -55,7 +58,10 @@ it('changes fills and lines of a known colour, and nothing else', () => {
 });
 
 describe('recolourPdf', () => {
-  /** @param {string[]} streams */
+  /**
+   * @param {string[]} streams
+   * @returns {Buffer<ArrayBuffer>}
+   */
   const pdf = (streams) => {
     let out = '%PDF-1.4\n';
     const offsets = streams.map((s) => {

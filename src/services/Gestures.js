@@ -58,7 +58,7 @@ export function lockAxis(dx, dy, slop = SLOP) {
 }
 
 /**
- * Whether a released drag moves to the neighbour screen.
+ * True if a released drag moves to the neighbour screen.
  * @param {number} delta
  * @param {number} velocity
  * @param {number} size
@@ -88,7 +88,10 @@ export function attachSwipe(el, h) {
   /** @type {Sample[]} */
   let samples = [];
 
-  /** @param {PointerEvent} e */
+  /**
+   * @param {PointerEvent} e
+   * @returns {number}
+   */
   const delta = (e) => (axis === 'x' ? e.clientX - x0 : e.clientY - y0);
 
   /** @param {PointerEvent} e */

@@ -11,7 +11,10 @@ import { ReaderPage } from './ReaderPage.jsx';
 
 afterEach(cleanup);
 
-/** @param {string} key */
+/**
+ * @param {string} key
+ * @returns {boolean}
+ */
 const press = (key) => fireEvent.keyDown(document.body, { key });
 
 describe('reader', () => {
@@ -35,7 +38,10 @@ describe('reader', () => {
     platform = new FakePlatform();
     menu = new MenuHost(platform.now);
     const plan = buildPlan(BOOK);
-    /** @param {boolean} open */
+    /**
+     * @param {boolean} open
+     * @returns {import("preact").JSX.Element}
+     */
     const app = (open) => (
       <MenuContext.Provider value={menu}>
         {open && <ReaderPage platform={platform} plan={plan} start={0} onExit={exit} onArrive={arrived} />}

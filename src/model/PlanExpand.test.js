@@ -8,6 +8,7 @@ import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } fro
 /**
  * @param {number} words
  * @param {boolean} [key]
+ * @returns {{ text: string; with: string[]; key: boolean; }}
  */
 const scene = (words, key = false) => ({ text: `{Then} ${'word '.repeat(words - 3)}at [home].`, with: ['A'], key });
 

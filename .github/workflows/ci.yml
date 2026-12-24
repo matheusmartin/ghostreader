@@ -1,5 +1,5 @@
 # Checks each pull request: ESLint, Prettier, the type check, the tests and the build. See CLAUDE.md.
-# A push to main gets the same checks from pages.yml, before the deploy.
+# A push to main gets the same checks from deploy.yml, before the deploy.
 name: CI
 
 on:
@@ -31,5 +31,5 @@ jobs:
       - name: Check
         run: npm run check
         env:
-          # The PDFs need Chromium. pages.yml builds them.
+          # The PDFs need Chromium. deploy.yml builds them.
           SKIP_PDF: 1

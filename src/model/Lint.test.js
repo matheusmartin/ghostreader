@@ -18,6 +18,7 @@ const bookWith = (screens, extra = {}) => ({
 /**
  * The problems of the screens only: the tests of single screens leave out the five sections.
  * @param {any} book
+ * @returns {string[]}
  */
 const lintScreens = (book) => lintBook(book).filter((p) => !/^parts\[0\]\.chapters\[0\]: /.test(p));
 
@@ -137,7 +138,10 @@ describe('lintBook', () => {
   });
 
   describe('resume screens', () => {
-    /** @param {string[]} titles */
+    /**
+     * @param {string[]} titles
+     * @returns {{ type: string; label: string; items: { title: string; text: string; }[]; }}
+     */
     const stands = (titles) => ({
       type: 'points',
       label: 'Where it stands',
@@ -150,7 +154,10 @@ describe('lintBook', () => {
     };
     const summary = { type: 'summary', label: 'In short', text: 'Text.' };
     const fiction = ['When and where', 'Who is there', 'What they want', 'What just happened'];
-    /** @param {any[]} screens */
+    /**
+     * @param {any[]} screens
+     * @returns {string[]}
+     */
     const guide = (screens) => lintBook(bookWith(screens)).filter((p) => !p.includes('a chapter has the sections'));
 
     it('passes "Where it stands" last, or followed by "Still open"', () => {

@@ -48,9 +48,15 @@ export function XY({ chart: c, width }) {
   const [xl, xh] = range(c.points.map((p) => p.x));
   const [yl, yh] = range(c.points.map((p) => p.y));
   // Keep the points off the axes: the scale runs from 9% to 91% of each axis.
-  /** @param {number} v */
+  /**
+   * @param {number} v
+   * @returns {number}
+   */
   const px = (v) => x0 + plotW * (0.09 + 0.82 * ((v - xl) / (xh - xl)));
-  /** @param {number} v */
+  /**
+   * @param {number} v
+   * @returns {number}
+   */
   const py = (v) => y0 - plotH * (0.09 + 0.82 * ((v - yl) / (yh - yl)));
 
   /** @type {ComponentChildren[]} */
@@ -99,7 +105,10 @@ export function XY({ chart: c, width }) {
   // In the rotated frame, x grows upwards from the middle of the y axis.
   const ax = x0 - 9;
   const ay = top + plotH / 2;
-  /** @param {number} yv */
+  /**
+   * @param {number} yv
+   * @returns {number}
+   */
   const up = (yv) => ax + (ay - yv);
   /** @type {[text: string, x: number, align: string][]} */
   const yEnds = data
@@ -236,7 +245,10 @@ export function XY({ chart: c, width }) {
   return root({ kind: 'xy', width: W, height: H, label, overlap }, parts, moves, marks, labels);
 }
 
-/** @param {number} v */
+/**
+ * @param {number} v
+ * @returns {string}
+ */
 const word = (v) => ['no', 'little', 'some', 'much', 'most'][clamp(Math.round(v), 0, 4)];
 
 /**

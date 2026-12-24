@@ -43,7 +43,13 @@ function chipColour(r, c) {
   return TO_COME;
 }
 
-/** The chips. mono: one colour, with chapters to come at lower alpha. scale: around the centre. */
+/**
+ * The chips.
+ * @param {object} [options]
+ * @param {boolean} [options.mono] True for one colour: the chapters to come have a lower alpha.
+ * @param {number} [options.scale] The size, from the centre.
+ * @returns {string}
+ */
 function chips({ mono = false, scale = 1 } = {}) {
   const t = scale === 1 ? '' : ` transform="translate(256 256) scale(${scale}) translate(-256 -256)"`;
   let s = `<g${t}>`;

@@ -6,7 +6,10 @@ import { PdfTile } from './PdfTile.jsx';
 
 afterEach(cleanup);
 
-/** Clicks the link. Returns true if the browser follows it. */
+/**
+ * Clicks the link. Returns true if the browser follows it.
+ * @returns {boolean}
+ */
 const click = () => {
   const link = screen.getByRole('link');
   const event = createEvent.click(link);

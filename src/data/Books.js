@@ -7,7 +7,10 @@ import { validateBook } from '../model/Validate.js';
 
 const files = import.meta.glob('../books/*.json', { import: 'default' });
 
-/** @param {string} path */
+/**
+ * @param {string} path
+ * @returns {string}
+ */
 const idOf = (path) => path.replace(/^.*\/|\.json$/g, '');
 const loaders = new Map(Object.entries(files).map(([path, load]) => [idOf(path), load]));
 

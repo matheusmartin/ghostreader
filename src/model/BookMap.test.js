@@ -1,7 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { chipShares } from './BookMap.js';
 
-/** @param {...(number | undefined)} lengths */
+/**
+ * @param {...(number | undefined)} lengths
+ * @returns {{ chapters: { length: number | undefined; }[]; }}
+ */
 const part = (...lengths) => ({ chapters: lengths.map((length) => ({ length })) });
 
 describe('chipShares', () => {

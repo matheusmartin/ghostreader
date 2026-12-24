@@ -1,4 +1,4 @@
-// Code checks. Prettier does the format. Run: npm run lint. The folder rules are in docs/architecture.md, "Layers".
+// Code checks. Prettier does the format. Run: npm run lint. See CLAUDE.md, "Dependencies between layers".
 import js from '@eslint/js';
 import jsdoc from 'eslint-plugin-jsdoc';
 import globals from 'globals';
@@ -14,26 +14,20 @@ function onlyImports(allowed) {
     'error',
     {
       patterns: [
-        { regex: '^(?![./])', message: 'This layer uses no package. See docs/architecture.md, "Layers".' },
+        { regex: '^(?![./])', message: 'This layer uses no package. See CLAUDE.md, "Dependencies between layers".' },
         ...others
           .filter((layer) => !allowed.includes(layer))
           .map((layer) => ({
             regex: `^\\.\\./(\\.\\./)*${layer}/`,
-            message: `This layer cannot use ${layer}. See docs/architecture.md, "Layers".`,
+            message: `This layer cannot use ${layer}. See CLAUDE.md, "Dependencies between layers".`,
           })),
       ],
     },
   ];
 }
 
-/** An exported function gives the types of its parameters and of its result. */
-const EXPORTED = [
-  'ExportNamedDeclaration > FunctionDeclaration',
-  'ExportNamedDeclaration > VariableDeclaration > VariableDeclarator > ArrowFunctionExpression',
-];
-
 export default [
-  { ignores: ['dist/', 'work/', '.claude/'] },
+  { ignores: ['dist/', 'work/', 'coverage/', '.claude/'] },
   js.configs.recommended,
   jsdoc.configs['flat/recommended-typescript-flavor-error'],
   {
@@ -46,25 +40,22 @@ export default [
     },
     rules: {
       'no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
-      'no-fallthrough': 'error',
-      'no-var': 'error',
+      eqeqeq: ['error', 'always', { null: 'ignore' }],
       'prefer-const': 'error',
-      eqeqeq: 'error',
+      'no-var': 'error',
       'jsdoc/require-jsdoc': [
         'error',
         {
           publicOnly: true,
-          require: { FunctionDeclaration: true, ClassDeclaration: true },
-          contexts: EXPORTED,
+          require: { FunctionDeclaration: true, ClassDeclaration: true, ArrowFunctionExpression: true },
         },
       ],
-      'jsdoc/require-param': ['error', { checkDestructured: false, contexts: EXPORTED }],
-      'jsdoc/require-returns': ['error', { contexts: EXPORTED }],
+      'jsdoc/require-param': ['error', { checkDestructured: false }],
       'jsdoc/check-param-names': ['error', { checkDestructured: false }],
-      'jsdoc/no-defaults': 'off',
       'jsdoc/require-param-description': 'off',
       'jsdoc/require-returns-description': 'off',
       'jsdoc/require-property-description': 'off',
+      'jsdoc/no-defaults': 'off',
       'jsdoc/tag-lines': 'off',
       'jsdoc/no-undefined-types': 'off',
       'jsdoc/reject-any-type': 'off',
@@ -92,5 +83,6 @@ export default [
   { files: ['*.config.js'], languageOptions: { globals: globals.node } },
   // Playwright runs parts of the scripts inside the page.
   { files: ['scripts/**/*.js'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
-  { files: ['public/sw.js'], languageOptions: { globals: globals.serviceworker } },
+  // The script that index.html loads as it is, and the service worker.
+  { files: ['public/**/*.js'], languageOptions: { sourceType: 'script', globals: globals.browser } },
 ];

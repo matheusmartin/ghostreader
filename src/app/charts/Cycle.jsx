@@ -36,7 +36,10 @@ export function Cycle({ chart: c, width }) {
   const ry = H / 2 - boxH / 2 - 2;
 
   const angles = c.nodes.map((_, i) => -Math.PI / 2 + (i * 2 * Math.PI) / n);
-  /** @param {number} a */
+  /**
+   * @param {number} a
+   * @returns {{ x: number; y: number; w: number; h: number; }}
+   */
   const box = (a) => ({ x: cx + rx * Math.cos(a) - boxW / 2, y: cy + ry * Math.sin(a) - boxH / 2, w: boxW, h: boxH });
   // Push apart neighbours that touch (five nodes on a narrow phone).
   for (let it = 0; it < 300; it++) {

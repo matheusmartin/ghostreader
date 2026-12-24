@@ -11,7 +11,10 @@ const files = /** @type {Record<string, Book>} */ (
   import.meta.glob('../../books/*.json', { eager: true, import: 'default' })
 );
 
-/** @param {Chapter} chapter */
+/**
+ * @param {Chapter} chapter
+ * @returns {Screen[]}
+ */
 const screensOf = (chapter) => chapter.screens ?? chapter.sections?.flatMap((section) => section.screens) ?? [];
 
 /** The first screen of each type, and of each kind of chart, in the books. */

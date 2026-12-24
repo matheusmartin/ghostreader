@@ -27,13 +27,22 @@ export function Layers({ chart: c, width }) {
   const cy = R + 2;
   const n = c.rings.length;
   const innerR = R * (n > 3 ? 0.27 : 0.32);
-  /** @param {number} i */
+  /**
+   * @param {number} i
+   * @returns {number}
+   */
   const radius = (i) => R - (i * (R - innerR)) / (n - 1);
   // The circles lie on each other, so their colours add up: 10% accent in the outer ring, LAYER_MAX in
   // the deepest. More would make the text on it hard to read in some themes.
-  /** @param {number} i */
+  /**
+   * @param {number} i
+   * @returns {number}
+   */
   const depth = (i) => (n > 2 ? 0.1 + (i * (LAYER_MAX - 0.1)) / (n - 2) : 0.1);
-  /** @param {number} i */
+  /**
+   * @param {number} i
+   * @returns {string}
+   */
   const opacity = (i) => (i === 0 ? depth(0) : 1 - (1 - depth(i)) / (1 - depth(i - 1))).toFixed(3);
 
   /** @type {ComponentChildren[]} */

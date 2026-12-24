@@ -24,12 +24,16 @@ export const browserPlatform = {
   books: { loadAll: loadAllBooks, load: loadBook, resolve: resolveBookId },
   theme: { choice: getSchemeChoice, inUse: schemeInUse, choose: setScheme },
   hasPdfs: !import.meta.env.DEV,
+  /** @type {Platform['downloadPdf']} */
   downloadPdf: (book) => downloadPdf(book, schemeInUse()),
+  /** @returns {void} */
   print: () => print(),
+  /** @returns {void} */
   reload: () => location.reload(),
   enterFullscreen,
   keepAwake,
   reducedMotion: prefersReducedMotion,
   vibrate,
+  /** @returns {number} */
   now: () => performance.now(),
 };

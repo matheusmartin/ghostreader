@@ -128,7 +128,10 @@ export class ScreenSlider {
     this.#go(target, same ? 'y' : 'x', target > index ? 1 : -1);
   }
 
-  /** @param {Move} m */
+  /**
+   * @param {Move} m
+   * @returns {void}
+   */
   move(m) {
     if (this.#drag) return;
     switch (m) {

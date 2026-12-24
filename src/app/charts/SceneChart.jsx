@@ -85,5 +85,8 @@ export function SceneChart({ chart, width }) {
   return root({ kind: 'scenes', width: L.width, height: L.height, label: `Who is in each scene. ${label}` }, parts);
 }
 
-/** @param {number} v */
+/**
+ * @param {number} v
+ * @returns {number}
+ */
 const r1 = (v) => Math.round(v * 10) / 10;

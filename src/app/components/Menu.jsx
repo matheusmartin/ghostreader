@@ -101,7 +101,13 @@ export function Menu({ platform }) {
                   <h2 class="menu-title">{page.title}</h2>
                   {page.sub && <p class="menu-author">{page.sub}</p>}
                 </div>
-                <button type="button" class="menu-close" aria-label="Close menu" onClick={() => menu.close()}>
+                <button
+                  type="button"
+                  class="menu-close"
+                  title="Close menu"
+                  aria-label="Close menu"
+                  onClick={() => menu.close()}
+                >
                   <Icon name="close" />
                 </button>
               </div>

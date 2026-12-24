@@ -23,7 +23,10 @@ colours, and [content-format.md](content-format.md) the book files.
 - **Tests: Vitest**; a UI test uses happy-dom and Testing Library (`@testing-library/preact`).
 - **Checks: ESLint, Prettier and the type check.**
 - **PDFs, icons and README pictures: Playwright and sharp**, only in `scripts/`.
-- **Hosting: static files** on GitHub Pages.
+- **Hosting: static files** on GitHub Pages. The deploy (`.github/workflows/deploy.yml`) adds the Content Security Policy
+  to `index.html`. It lets the page load code and data only from its own origin. The development server and a local build
+  do not have it. If you add a script, a font or an API from another origin, add the origin to the policy in
+  `deploy.yml`.
 
 ## Layers
 
@@ -136,6 +139,7 @@ src/
 public/
   icons/               the app icons (scripts/build-icons.js)
   manifest.webmanifest the name and the icons of the installed app
+  theme.js             sets the theme before the first paint; index.html loads it as it is
   sw.js                removes the service worker of earlier versions
 scripts/
   build-pdfs.js        dist/ → dist/pdf/<book>.pdf with Chromium
@@ -148,6 +152,7 @@ scripts/
 ## Code conventions
 
 - Prettier gives the format: 120 characters, single quotes.
+- [CLAUDE.md](../CLAUDE.md) gives the rules for the text, the names and the types.
 - Each exported function has a JSDoc with the types of its parameters and of its result.
 - The names of the files in `src/` are in PascalCase, as in `SceneLayout.js`. The CSS files that have no component
   (`tokens.css`, `themes.css`, `base.css`) are in lowercase, and `main.jsx` too.
@@ -158,8 +163,8 @@ scripts/
 - A component gets the browser from `platform`, not from a service. The exceptions are the input (`Gestures.js`,
   `Keys.js`) and `Sanitise.js`.
 - Use a type cast only where TypeScript cannot know the type. Example: the element that `querySelector` finds.
-- Prettier does not change `index.html`, `src/app/themes.css` (their theme lists), the book files and the Markdown
-  files.
+- Prettier does not change `src/app/themes.css` (its theme lists), the files in `public/`, the book files and the
+  Markdown files.
 
 ## Tests
 

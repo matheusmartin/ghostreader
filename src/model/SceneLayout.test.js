@@ -11,6 +11,7 @@ import { validateBook } from './Validate.js';
  * The line of a person of the chart.
  * @param {SceneLayout} layout
  * @param {string} name
+ * @returns {import("./SceneLayout.js").PersonLine}
  */
 const person = (layout, name) => {
   const line = layout.people.find((p) => p.name === name);
@@ -66,9 +67,9 @@ describe('scene chart (storyline)', () => {
     const L = sceneLayout(chart, 340);
     const tom = person(L, 'Tom');
     expect(tom.points.map((p) => p.state)).toEqual(['in', 'in', 'off', 'in']);
-    expect(tom.end).toBeDefined();
+    expect(tom.end).not.toBeNull();
     expect(tom.points[0].y).toBeLessThan(L.rows[1].band);
-    expect(person(L, 'Nick').end).toBeUndefined();
+    expect(person(L, 'Nick').end).toBeNull();
   });
 
   it('marks a person away for a scene between two of theirs as gone', () => {
@@ -81,7 +82,10 @@ describe('scene chart (storyline)', () => {
   });
 
   it('draws a line through the band of a scene between two absences', () => {
-    /** @param {...string} people */
+    /**
+     * @param {...string} people
+     * @returns {{ text: string; with: string[]; }}
+     */
     const scene = (...people) => ({ text: '{One} a [b].', with: people });
     const c = {
       ...chart,
@@ -192,7 +196,10 @@ describe('names of the people', () => {
 });
 
 describe('focus in the book file', () => {
-  /** @param {string[]} focus */
+  /**
+   * @param {string[]} focus
+   * @returns {object}
+   */
   const book = (focus) => ({
     format: 1,
     id: 'x',

@@ -142,7 +142,7 @@ function usePage({ address, books }) {
         return;
       }
       // A link or a reload can name a screen; otherwise the book opens at its cover.
-      const start = (route.chapterId !== undefined ? locate(plan, route.chapterId, route.n) : null) ?? 0;
+      const start = (route.chapterId !== null ? locate(plan, route.chapterId, route.n ?? 0) : null) ?? 0;
       setState({ page: { name: 'read', plan, start }, visit });
     };
     const stop = address.onChange(() => void show());

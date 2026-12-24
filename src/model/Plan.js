@@ -58,7 +58,10 @@ const SCENES_PER_SCREEN = 4;
 /** Most chapter columns in one thread chart on a phone. */
 export const THREAD_COLUMNS = 18;
 
-/** @param {string} s */
+/**
+ * @param {string} s
+ * @returns {number}
+ */
 const words = (s) =>
   s
     .replace(/[{}[\]*]/g, '')
@@ -108,7 +111,10 @@ export function threadRanges(c) {
   const out = [];
   for (let a = 0; a < n; a += size) {
     const cols = c.columns.slice(a, a + size);
-    /** @param {string} x */
+    /**
+     * @param {string} x
+     * @returns {boolean}
+     */
     const inRange = (x) => cols.includes(x);
     out.push({
       ...c,

@@ -11,10 +11,10 @@ How to run, test, change and deploy the app. For what the app does, see the [REA
 
 ## Start
 
-You need Node 22.13 or later.
+You need Node.js 22.13 or later, with npm.
 
 ```bash
-npm install
+npm ci
 ```
 
 ```bash
@@ -23,14 +23,12 @@ npm run dev
 
 The server is also on your local network, so you can open the app on your phone.
 
-The PDFs, the screen check, the icons and the README's pictures use Playwright's Chromium. `npm install` installs Playwright,
+The PDFs, the screen check, the icons and the README's pictures use Playwright's Chromium. `npm ci` installs Playwright,
 but not the browser. If a command finds no Chromium, run:
 
 ```bash
 npx playwright install chromium
 ```
-
-`.npmrc` sets `legacy-peer-deps`, because npm 10 fails to resolve Vitest's optional peer dependencies.
 
 ## Commands
 
@@ -110,8 +108,8 @@ the README and for when to update each document.
 
 ## Deploy
 
-`.github/workflows/pages.yml` runs `npm run check`, which also builds the app and the PDFs, and publishes them to
-GitHub Pages. It runs on every push to `main`, and on demand from the Actions tab.
+`.github/workflows/deploy.yml` runs `npm run check`, which also builds the app and the PDFs, adds the Content Security
+Policy, and publishes the app to GitHub Pages. It runs on each push to `main`, and on demand from the Actions tab.
 
 One-time setup: in the repository, open Settings → Pages → Build and deployment, and set Source to
 **GitHub Actions**. The site is then at `https://<owner>.github.io/<repository>/`.

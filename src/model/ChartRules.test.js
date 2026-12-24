@@ -4,7 +4,10 @@ import { lintBook } from './Lint.js';
 
 /** @import { Book } from './Format.js' */
 
-/** @param {object} chart */
+/**
+ * @param {object} chart
+ * @returns {object}
+ */
 const bookWith = (chart) => ({
   format: 1,
   id: 'b',
@@ -17,6 +20,7 @@ const bookWith = (chart) => ({
 /**
  * A problem of a screen: these tests leave out the five sections of a chapter.
  * @param {string} p
+ * @returns {boolean}
  */
 const aboutScreens = (p) => !/^parts\[0\]\.chapters\[0\]: /.test(p);
 

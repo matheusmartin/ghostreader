@@ -24,9 +24,15 @@ export function ThreadChart({ chart: c, width }) {
   const rowH = width < 480 ? 38 : 30;
   const colW = (W - nameW - 6) / n;
   const H = head + rowH * c.threads.length + 2;
-  /** @param {number} j */
+  /**
+   * @param {number} j
+   * @returns {number}
+   */
   const x = (j) => nameW + colW * (j + 0.5);
-  /** @param {number} i */
+  /**
+   * @param {number} i
+   * @returns {number}
+   */
   const y = (i) => head + rowH * (i + 0.5);
   let every = 1;
   while (colW * every < 17) every++;

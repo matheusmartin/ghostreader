@@ -31,6 +31,7 @@ describe('long press (the menu, on every screen)', () => {
   /**
    * @param {string} type
    * @param {PointerEventInit} [init]
+   * @returns {Event}
    */
   const pointer = (type, init = {}) => {
     const e = new Event(type, { cancelable: true });

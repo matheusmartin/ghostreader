@@ -177,7 +177,10 @@ function text(data) {
   for (let i = 0; i < data.length; i += 8192) out += String.fromCharCode(...data.subarray(i, i + 8192));
   return out;
 }
-/** @param {string} s */
+/**
+ * @param {string} s
+ * @returns {Uint8Array<ArrayBuffer>}
+ */
 const bytes = (s) => Uint8Array.from(s, (c) => c.charCodeAt(0));
 
 /**

@@ -25,9 +25,15 @@ function tokens(...selectors) {
   return Object.assign({}, ...blocks.filter((b) => b.selectors.some((s) => selectors.includes(s))).map((b) => b.decls));
 }
 
-/** @param {string} h */
+/**
+ * @param {string} h
+ * @returns {number[]}
+ */
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
-/** @param {string} h */
+/**
+ * @param {string} h
+ * @returns {number}
+ */
 const lum = (h) => {
   const [r, g, b] = hex(h)
     .map((v) => v / 255)
@@ -56,10 +62,10 @@ const mix = (a, b, p) =>
 // Every theme of the theme screen.
 const SCHEMES = PICKER.map((s) => s.id);
 
-it('index.html applies every theme before the first paint', () => {
-  const html = readFileSync('index.html', 'utf8');
-  const ok = html
-    .match(/var ok = \[([^\]]*)\]/)?.[1]
+it('theme.js applies every theme before the first paint', () => {
+  const script = readFileSync('public/theme.js', 'utf8');
+  const ok = script
+    .match(/const schemes = \[([^\]]*)\]/)?.[1]
     .match(/'[\w-]+'/g)
     ?.map((s) => s.slice(1, -1));
   expect(ok?.slice().sort()).toEqual([...SCHEMES].sort());
@@ -71,9 +77,9 @@ it('every theme of the theme screen has its colours, and no colours are left ove
 });
 
 it('a saved theme that is gone moves to its replacement, in the app and before the first paint', () => {
-  const html = readFileSync('index.html', 'utf8');
+  const script = readFileSync('public/theme.js', 'utf8');
   const early = Object.fromEntries(
-    [...(html.match(/var replaced = \{([^}]*)\}/)?.[1] ?? '').matchAll(/'([\w-]+)': '([\w-]+)'/g)].map((m) => [
+    [...(script.match(/const replaced = \{([^}]*)\}/)?.[1] ?? '').matchAll(/'([\w-]+)': '([\w-]+)'/g)].map((m) => [
       m[1],
       m[2],
     ]),

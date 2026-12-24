@@ -25,24 +25,18 @@ describe('theme', () => {
     }
   });
 
-  it('index.html applies the same theme before the first paint', () => {
-    const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
-    const script = html.match(/<script>([\s\S]*?)<\/script>/)?.[1] ?? '';
+  it('theme.js applies the same theme before the first paint', () => {
+    const script = readFileSync(new URL('../../public/theme.js', import.meta.url), 'utf8');
     for (const [saved, , light, night] of choices) {
       for (const dark of [false, true]) {
-        let applied = '';
+        /** @type {Record<string, string>} */
+        const dataset = {};
         new Function('localStorage', 'matchMedia', 'document', script)(
           { getItem: (/** @type {string} */ k) => (k === 'ghostreader:scheme' ? saved : null) },
           () => ({ matches: dark }),
-          {
-            documentElement: {
-              setAttribute: (/** @type {string} */ _, /** @type {string} */ v) => {
-                applied = v;
-              },
-            },
-          },
+          { documentElement: { dataset } },
         );
-        expect(applied, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : light);
+        expect(dataset.scheme, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : light);
       }
     }
   });

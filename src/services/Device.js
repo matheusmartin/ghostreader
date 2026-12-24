@@ -20,7 +20,7 @@ function canFullscreen() {
 
 /** @returns {boolean} */
 function isFullscreen() {
-  return document.fullscreenElement !== null && document.fullscreenElement !== undefined;
+  return document.fullscreenElement != null;
 }
 
 /**

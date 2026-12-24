@@ -45,8 +45,8 @@ const NAME_GAP = 22;
  * @property {string} [tag]
  * @property {'ink' | 'acc' | 'grey'} role 'ink' (main character), 'acc' (second focus person) or 'grey'.
  * @property {{ x: number; y: number; state: LineState }[]} points
- * @property {{ x: number; y: number }} [end]
- *   Set when the person leaves before the last scene: the dot at the end of the line.
+ * @property {{ x: number; y: number } | null} end
+ *   The dot at the end of the line of a person who leaves before the last scene. Null: the person stays.
  * @property {{ x: number; y: number; w: number }} label
  */
 
@@ -254,7 +254,7 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
         tag: p.tag,
         role,
         points,
-        end: leaves ? { x: home(nm), y: yEnd } : undefined,
+        end: leaves ? { x: home(nm), y: yEnd } : null,
         label: { x: 0, y: 0, w: labelW(nm, p.tag) },
       });
       firsts.push(f);
@@ -262,7 +262,10 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
 
     /** @type {PersonLine['label'][]} */
     const placed = [];
-    /** @param {LabelBox} b */
+    /**
+     * @param {LabelBox} b
+     * @returns {boolean}
+     */
     const touchesName = (b) => placed.some((o) => overlap(b, labelBox(o), 4));
     // People in the first scene: names above the chart, moved up when they would touch another name.
     people.forEach((p, i) => {
@@ -298,7 +301,10 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
           tries.push({ x: fit(sx + 7 + dx + w / 2, w), y: ly, w }, { x: fit(sx - 7 - dx - w / 2, w), y: ly, w });
         }
       }
-      /** @param {PersonLine['label']} t */
+      /**
+       * @param {PersonLine['label']} t
+       * @returns {{ n: number; crossed: number; }}
+       */
       const score = (t) => {
         const b = labelBox(t);
         // Far from the start of the line is worse.

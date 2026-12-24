@@ -1,6 +1,6 @@
 // Theme (called "scheme" in the code). The theme that the reader picks is kept on this device and always
 // used. Before a pick ('auto'), the app follows the device: Paper in light mode, Dusk in dark mode.
-// index.html applies the theme before the first paint, with the same rules, so it never flashes.
+// public/theme.js applies the theme before the first paint, with the same rules, so it never flashes.
 
 /**
  * The themes (app/themes.css), in the order of the theme screen: a rainbow by base colour, pink
@@ -257,7 +257,7 @@ export function resolveScheme(choice, deviceDark) {
 
 /**
  * The saved setting as a theme of this version. Themes that are gone give their replacement. The app
- * could once save two ids, for day and night: the first one counts. index.html does the same.
+ * could once save two ids, for day and night: the first one counts. public/theme.js does the same.
  * @param {string | null} saved
  * @returns {SchemeChoice}
  */

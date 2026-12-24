@@ -57,8 +57,8 @@ Where the colours come from:
 **A new theme must look different.** Two themes are too similar when both the page and the accent are
 nearly the same. Compare a new theme with its neighbours on the theme screen before you add it. It
 needs an entry in `src/model/Schemes.js`, beside the themes with the same base colour; a block in
-`themes.css`; its id in `index.html`; and a line in the tables below. When a theme goes, add it to
-`REPLACED` in `Schemes.js` and in `index.html`, so a saved choice moves to its replacement.
+`themes.css`; its id in `public/theme.js`; and a line in the tables below. When a theme goes, add it to
+`REPLACED` in `Schemes.js` and in `public/theme.js`, so a saved choice moves to its replacement.
 
 ### Light pages
 

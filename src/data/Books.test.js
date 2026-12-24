@@ -79,7 +79,10 @@ describe('validateBook', () => {
   });
 
   it('has a check for every screen type and chart kind', () => {
-    /** @param {object} screen */
+    /**
+     * @param {object} screen
+     * @returns {string[]}
+     */
     const errorsOf = (screen) =>
       validateBook({
         format: 1,

@@ -22,6 +22,11 @@ import { createServer } from 'vite';
 import { recolourPdf } from '../src/services/PdfColours.js';
 import { buildPlan } from '../src/model/Plan.js';
 
+/**
+ * @import { Browser, Locator, Page } from 'playwright'
+ * @import { PlanScreen } from '../src/model/Plan.js'
+ */
+
 const BOOK = 'nexus-summary';
 const STORY = 'plexus-fiction';
 const STORY_CHAPTER = 'ch14';
@@ -37,6 +42,10 @@ const planOf = (book) =>
 /**
  * The address of the first screen of a chapter that passes the test. Screens are found by what they
  * are, not by number, so an edit of the book does not move the pictures to other screens.
+ * @param {string} chapterId
+ * @param {(screen: PlanScreen) => boolean} test
+ * @param {string} [book]
+ * @returns {string}
  */
 function at(chapterId, test, book = BOOK) {
   const s = planOf(book).screens.find((x) => x.chapter.id === chapterId && test(x));
@@ -48,7 +57,12 @@ const section = (ch, title) => at(ch, (s) => s.section?.title === title);
 const chart = (ch, kind) => at(ch, (s) => s.content.chart === kind);
 const story = (test) => at(STORY_CHAPTER, test, STORY);
 
-/** Opens the menu, then the theme screen, with this theme in the middle of the list. Returns its card. */
+/**
+ * Opens the menu, then the theme screen, with a theme in the middle of the list.
+ * @param {Page} page
+ * @param {string} name
+ * @returns {Promise<Locator>} The card of the theme.
+ */
 async function toTheme(page, name) {
   await page.keyboard.press('Escape');
   await page.waitForTimeout(700);
@@ -100,7 +114,14 @@ const STILLS = {
 const framed = (png, width) =>
   sharp(png).removeAlpha().extend({ top: width, bottom: width, left: width, right: width, background: BORDER });
 
-/** Opens an address in a new phone-sized window. */
+/**
+ * Opens an address in a new window with the size of a phone.
+ * @param {Browser} browser
+ * @param {string} base The address of the app.
+ * @param {string} hash
+ * @param {number} scale The device pixels of one CSS pixel.
+ * @returns {Promise<Page>}
+ */
 async function open(browser, base, hash, scale) {
   const context = await browser.newContext({
     viewport: SIZE,
@@ -133,6 +154,8 @@ async function still(browser, base, name) {
  * Two pages of the built PDF, one above the other, each in another theme: the cover and the start of
  * Chapter 1. The picture has the size of a phone screen, like all the others. The app's own code
  * changes the colours.
+ * @param {Browser} browser
+ * @param {string} app
  */
 async function pdf(browser, app) {
   const file = join(root, `dist/pdf/${BOOK}.pdf`);
