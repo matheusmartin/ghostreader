@@ -13,12 +13,12 @@ export function isInstalled() {
 }
 
 /** @returns {boolean} */
-export function canFullscreen() {
+function canFullscreen() {
   return document.fullscreenEnabled === true && typeof document.documentElement.requestFullscreen === 'function';
 }
 
 /** @returns {boolean} */
-export function isFullscreen() {
+function isFullscreen() {
   return document.fullscreenElement !== null && document.fullscreenElement !== undefined;
 }
 
@@ -33,12 +33,6 @@ export async function enterFullscreen() {
   } catch {
     /* not allowed here: stay in the window */
   }
-}
-
-/** @returns {Promise<void>} */
-export async function toggleFullscreen() {
-  if (isFullscreen()) await document.exitFullscreen().catch(() => {});
-  else if (canFullscreen()) await document.documentElement.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
 }
 
 /**

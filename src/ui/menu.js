@@ -2,14 +2,14 @@
 // keyboard). It is the one way to every setting and action, on every screen:
 //
 //   head        what this screen is (the library, a book, a book's PDF)
-//   actions     the screen's own buttons, then the app's: full screen, install, update
+//   actions     the screen's own buttons, then the app's: install, update
 //   theme       one row that opens the theme screen
 //   sections    the screen's own sections (a book: contents)
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
 
 import { append, h } from '../lib/dom.js';
-import { canFullscreen, isFullscreen, isInstalled, toggleFullscreen } from '../lib/device.js';
+import { isInstalled } from '../lib/device.js';
 import { attachHold, HOLD_TIME } from '../input/gestures.js';
 import { moveForKey } from '../input/keys.js';
 import { applyUpdate, installPrompt, onUpdateReady } from '../pwa.js';
@@ -41,7 +41,6 @@ let page = DEFAULT_PAGE;
 let el = null;
 let sheet;
 let ring;
-let fsButton = null;
 /** The theme screen, while it is open over the menu. */
 let themes = null;
 /** Until this time (ms) the menu ignores clicks: see open(). */
@@ -97,7 +96,6 @@ export function startMenu() {
     toggleMenu();
   });
 
-  document.addEventListener('fullscreenchange', syncFs);
   onUpdateReady.subscribe(refreshActions);
   installPrompt.subscribe(refreshActions);
 }
@@ -193,13 +191,8 @@ function closeThemes() {
 
 /** The screen's buttons, then the app's. */
 function actions() {
-  fsButton = canFullscreen() && !isInstalled()
-    ? h('button', { type: 'button', class: 'btn', onclick: () => void toggleFullscreen().then(syncFs) }, '')
-    : null;
-  syncFs();
   return [
     ...(page.actions?.() ?? []),
-    fsButton,
     installPrompt.event && !isInstalled()
       ? h('button', { type: 'button', class: 'btn', onclick: () => void installPrompt.show() }, 'Install app')
       : null,
@@ -216,8 +209,4 @@ function refreshActions() {
   if (!row) return;
   row.replaceChildren();
   append(row, actions());
-}
-
-function syncFs() {
-  if (fsButton) fsButton.textContent = isFullscreen() ? 'Exit full screen' : 'Full screen';
 }
