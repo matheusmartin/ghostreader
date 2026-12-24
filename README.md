@@ -10,10 +10,6 @@ computer, and offline
   <img src="docs/images/reading.gif" width="300" alt="Swiping up through Chapter 5 of the Nexus guide, swiping left to Chapter 6, then holding a finger still to open the menu">
 </p>
 
-- [Overview](#overview)
-- [Use the app](#use-the-app)
-- [Add a book](#add-a-book)
-
 ## Overview
 
 ### What it does
