@@ -3,9 +3,6 @@
 Ghostreader brings a book back to you after a pause. It shows each chapter as a short series of
 screens: a recap, the main points and diagrams. You swipe through them, then you go back to the book.
 
-**[Open the app](https://matheusmartin.github.io/ghostreader/)** · works on a phone, a tablet and a
-computer, and offline
-
 <p align="center">
   <img src="docs/images/reading.gif" width="300" alt="Swiping up through Chapter 5 of the Nexus guide, swiping left to Chapter 6, then holding a finger still to open the menu">
 </p>
@@ -51,8 +48,7 @@ flowchart LR
    every claim against the book's text.
 2. **The guide is data.** It is a JSON file with text and chart data. It has no page design.
 3. **The app draws the screens** from that file. The same file also makes the PDF.
-4. **GitHub Pages publishes the app.** It is a static site: it has no server, no account and no AI at
-   reading time.
+4. **The app needs only its files.** It has no server, no account and no AI at reading time.
 
 ## Use the app
 
@@ -153,8 +149,7 @@ You do not write a guide by hand. The **ghostreader-book** skill in this reposit
    npm run dev
    ```
 
-4. **Publish it.** Merge the new file in `src/books/` into `main`. GitHub then builds the app and the
-   PDF, and publishes them ([one-time setup](docs/development.md#deploy)).
+4. **Add it to the library.** Merge the new file in `src/books/` into `main`.
 
 ### Choose the detail and the cost
 
@@ -180,5 +175,5 @@ All the prompts:
 [example-prompts.md](.claude/skills/ghostreader-book/references/example-prompts.md). How the skill
 works: [SKILL.md](.claude/skills/ghostreader-book/SKILL.md).
 
-**Copyright.** The repository and the site are public. A guide uses its own words. The book file and its
+**Copyright.** The repository is public. A guide uses its own words. The book file and its
 text stay in `work/`, which git ignores. Never commit them.

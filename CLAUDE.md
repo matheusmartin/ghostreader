@@ -23,7 +23,7 @@ message, say which documents and pictures you changed, or that none needed a cha
 
 It is for a person who wants to use the app, not for a developer. Keep these sections, in this order:
 
-1. **Title, one short paragraph, the link to the app and `reading.gif`.**
+1. **Title, one short paragraph and `reading.gif`.** Do not link to the deployed app or mention it in the README.
 2. **Overview**: what the app does, then how it does it. Short text and one diagram.
 3. **Use the app**: mostly GIFs and screenshots, in tables of two or three, each with a heading of a few
    words. Use a GIF for an action (swipe, menu, theme) and a screenshot for a screen. Write text only for
