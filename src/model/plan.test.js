@@ -1,6 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { buildPlan, contentChapters, locate, nextChapter, nextScreen, prevChapter, prevScreen } from './plan.js';
 
+/** @import { Book } from './format.js' */
+
+/** @type {Book} */
 const book = {
   format: 1,
   id: 'test',

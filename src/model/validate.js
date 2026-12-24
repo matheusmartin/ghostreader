@@ -7,6 +7,11 @@ import { BOOK_TYPES, CHART_KINDS, SCREEN_TYPES } from './format.js';
 /** @import { Book } from './format.js' */
 
 /**
+ * An object of the file, before the check: its fields can have any value.
+ * @typedef {Record<string, any>} Raw
+ */
+
+/**
  * @typedef {object} ValidationResult
  * @property {Book | null} book
  * @property {string[]} errors
@@ -20,22 +25,31 @@ const DATE = /^\d{4}-\d{2}-\d{2}$/;
  * @returns {ValidationResult}
  */
 export function validateBook(raw) {
+  /** @type {string[]} */
   const errors = [];
-  const err = (path, msg) => errors.push(path ? `${path}: ${msg}` : msg);
+  /** @type {(path: string, msg: string) => void} */
+  const err = (path, msg) => {
+    errors.push(path ? `${path}: ${msg}` : msg);
+  };
 
+  /** @type {(path: string, key: string) => string} */
   const at = (path, key) => (path ? `${path}.${key}` : key);
-  /** @type {(v: unknown) => v is Record<string, any>} */
+  /** @type {(v: unknown) => v is Raw} */
   const isObj = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
+  /** @type {(v: unknown) => v is string} */
   const isStr = (v) => typeof v === 'string' && v.trim() !== '';
+  /** @type {(o: Raw, key: string, path: string, required?: boolean) => void} */
   const str = (o, key, path, required = true) => {
     const v = o[key];
     if (v === undefined) {
       if (required) err(path, `missing "${key}"`);
     } else if (!isStr(v)) err(path, `"${key}" must be a non-empty string`);
   };
+  /** @type {(o: Raw, key: string, path: string) => void} */
   const bool = (o, key, path) => {
     if (o[key] !== undefined && typeof o[key] !== 'boolean') err(path, `"${key}" must be true or false`);
   };
+  /** @type {(o: Raw, key: string, path: string, min?: number) => unknown[] | null} */
   const arr = (o, key, path, min = 1) => {
     const v = o[key];
     if (!Array.isArray(v)) {
@@ -45,6 +59,7 @@ export function validateBook(raw) {
     if (v.length < min) err(path, `"${key}" needs at least ${min} item${min === 1 ? '' : 's'}`);
     return v;
   };
+  /** @type {(o: Raw, key: string, path: string, min?: number) => string[]} */
   const strList = (o, key, path, min = 1) => {
     const list = arr(o, key, path, min);
     list?.forEach((v, i) => {
@@ -52,7 +67,9 @@ export function validateBook(raw) {
     });
     return (list ?? []).filter(isStr);
   };
+  /** @type {(o: Raw, key: string, path: string) => string[]} */
   const optStrList = (o, key, path) => (o[key] === undefined ? [] : strList(o, key, path, 0));
+  /** @type {(o: Raw, key: string, path: string, each: (item: Raw, path: string, i: number) => void, min?: number) => Raw[]} */
   const objList = (o, key, path, each, min = 1) => {
     const list = arr(o, key, path, min);
     list?.forEach((v, i) => {
@@ -63,14 +80,20 @@ export function validateBook(raw) {
     return (list ?? []).filter(isObj);
   };
   // One colour scheme for the whole book: parts and groups no longer take a colour.
+  /** @type {(o: Raw, path: string) => void} */
   const theme = (o, path) => {
     if (o.theme !== undefined) err(path, '"theme" is no longer used (one colour for the whole book): remove it');
   };
+  /** @type {(o: Raw, path: string) => void} */
   const only = (o, path) => {
     if (o.only !== undefined && o.only !== 'app' && o.only !== 'pdf') err(path, '"only" must be "app" or "pdf"');
   };
-  /** Names must be unique in a list; returns the set. */
+  /**
+   * Names must be unique in a list; returns the set.
+   * @type {(list: string[], path: string, what: string) => Set<string>}
+   */
   const names = (list, path, what) => {
+    /** @type {Set<string>} */
     const seen = new Set();
     for (const n of list) {
       if (seen.has(n)) err(path, `${what} "${n}" is used twice`);
@@ -78,15 +101,18 @@ export function validateBook(raw) {
     }
     return seen;
   };
+  /** @type {(set: Set<string>, list: string[], path: string, what: string) => void} */
   const known = (set, list, path, what) => {
     for (const n of list) if (!set.has(n)) err(path, `"${n}" is not in ${what}`);
   };
+  /** @type {(items: Raw[], path: string, exactlyOne?: boolean) => void} */
   const atMostOneKey = (items, path, exactlyOne = false) => {
     const keys = items.filter((it) => it.key === true).length;
     if (keys > 1) err(path, 'mark at most one item as "key"');
     if (exactlyOne && keys === 0) err(path, 'mark one item as "key" (the turning point)');
   };
 
+  /** @type {(s: Raw, p: string) => void} */
   const chart = (s, p) => {
     if (!CHART_KINDS.includes(s.chart)) {
       err(p, `"chart" must be one of ${CHART_KINDS.join(', ')}`);
@@ -319,6 +345,7 @@ export function validateBook(raw) {
     }
   };
 
+  /** @type {(s: Raw, p: string) => void} */
   const screen = (s, p) => {
     if (!SCREEN_TYPES.includes(s.type)) {
       err(p, `"type" must be one of ${SCREEN_TYPES.join(', ')}`);
@@ -441,7 +468,9 @@ export function validateBook(raw) {
     }
   }
 
+  /** @type {Set<string>} */
   const ids = new Set();
+  /** @type {(o: Raw, p: string) => void} */
   const uniqueId = (o, p) => {
     str(o, 'id', p);
     if (typeof o.id !== 'string') return;

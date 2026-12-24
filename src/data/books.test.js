@@ -18,7 +18,9 @@ describe('bundled books', () => {
     it(`${file} is a valid book`, () => {
       const { errors } = validateBook(raw);
       expect(errors, errors.join('\n')).toEqual([]);
-      expect(raw.id, 'the id must match the file name').toBe(file.replace(/\.json$/, ''));
+      expect(/** @type {{ id: string }} */ (raw).id, 'the id must match the file name').toBe(
+        file.replace(/\.json$/, ''),
+      );
     });
     it(`${file} follows the content rules`, () => {
       const { book } = validateBook(raw);
@@ -77,6 +79,7 @@ describe('validateBook', () => {
   });
 
   it('has a check for every screen type and chart kind', () => {
+    /** @param {object} screen */
     const errorsOf = (screen) =>
       validateBook({
         format: 1,

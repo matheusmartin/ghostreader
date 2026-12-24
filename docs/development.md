@@ -68,12 +68,13 @@ For example, to add a chart type `pyramid`:
 1. `src/model/format.js`: add it to `ChartScreen` and `CHART_KINDS` (a screen: `Screen` and
    `SCREEN_TYPES`).
 2. `src/model/validate.js` and `src/model/lint.js`: check its fields and its limits.
-3. `src/screens/render.js`: render it. Also `src/print/print.js`, if the PDF needs a different layout.
-4. `src/styles/screens.css` or `src/styles/figures.css` (charts): style it.
+3. `src/app/charts/Pyramid.jsx`: a component that draws it, with its look in `Pyramid.css`. Add it to
+   `src/app/charts/Chart.jsx`. A screen: a component in `src/app/screens/`, and `src/app/screens/Block.jsx`.
+4. `src/app/pages/PrintPage.jsx`: only if the PDF needs a different layout.
 5. [content-format.md](content-format.md): describe its fields.
 6. `.claude/skills/ghostreader-book/references/visuals.md`: tell the skill when to use it.
 
-If you forget the check, the limits or the renderer, the code throws an error that names the type.
+If you forget the check, the limits or the component, the code throws an error that names the type.
 
 ### Add a theme
 

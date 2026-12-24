@@ -10,5 +10,5 @@ package-lock.json
 # The book files: the ghostreader-book skill writes them.
 src/books/
 # The lists of the themes: short lines are easy to compare.
-src/styles/themes.css
+src/app/themes.css
 index.html

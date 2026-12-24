@@ -1,0 +1,55 @@
+.opener-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45em;
+}
+
+.opener-num {
+  font-size: 5.6em;
+  font-weight: 700;
+  line-height: 0.85;
+  letter-spacing: -0.035em;
+  color: var(--acc-fg);
+  margin-bottom: 0.1em;
+}
+
+.opener-title {
+  font-size: 2.05em;
+  line-height: 1.1;
+  letter-spacing: -0.012em;
+}
+
+.opener-title.long {
+  font-size: 1.6em;
+}
+
+.opener-meta {
+  color: var(--muted);
+}
+
+.opener-sections {
+  list-style: none;
+  margin-top: 0.4em;
+  border-top: 1px solid var(--line);
+}
+
+.opener-sections button {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1em;
+  width: 100%;
+  padding: 0.8em 0;
+  border-bottom: 1px solid var(--hair);
+  text-align: left;
+}
+
+.os-title {
+  font-weight: 700;
+}
+
+.os-count {
+  flex: none;
+  font-size: 0.82em;
+  color: var(--muted);
+}

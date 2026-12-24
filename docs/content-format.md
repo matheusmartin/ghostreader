@@ -354,7 +354,7 @@ below) fixes where its label goes when the automatic place collides with an arro
 ```
 
 - Draw for a phone: `viewBox` about 340 wide. The figure fills the free height of the screen.
-- Use the app's diagram classes (`src/styles/figures.css`): shapes `bx` (white box), `bt` (tint
+- Use the app's diagram classes (`src/app/components/Figure.css`): shapes `bx` (white box), `bt` (tint
   box), `bn` (grey, negative), `bi` (ink), `k` (the one key element), lines `ln`, `la`, arrows `ar`,
   `ara`; text `t1`, `t2`, `t3`, `t4` (small grey), `tn`, `ta`, `tb`, `tw` (white), `c` (centred),
   `e` (right-aligned). Maps from the skill's `map.py` use `sea`, `land` and `pin`.

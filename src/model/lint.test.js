@@ -1,6 +1,10 @@
 import { describe, expect, it } from 'vitest';
 import { lintBook } from './lint.js';
 
+/**
+ * A book with these screens. A test can give a book with mistakes, so nothing here has a strict type.
+ * @type {(screens: any[], extra?: object) => any}
+ */
 const bookWith = (screens, extra = {}) => ({
   format: 1,
   id: 'b',
@@ -11,7 +15,10 @@ const bookWith = (screens, extra = {}) => ({
   ...extra,
 });
 
-/** The problems of the screens only: the tests of single screens leave out the five sections. */
+/**
+ * The problems of the screens only: the tests of single screens leave out the five sections.
+ * @param {any} book
+ */
 const lintScreens = (book) => lintBook(book).filter((p) => !/^parts\[0\]\.chapters\[0\]: /.test(p));
 
 describe('lintBook', () => {
@@ -130,6 +137,7 @@ describe('lintBook', () => {
   });
 
   describe('resume screens', () => {
+    /** @param {string[]} titles */
     const stands = (titles) => ({
       type: 'points',
       label: 'Where it stands',
@@ -142,6 +150,7 @@ describe('lintBook', () => {
     };
     const summary = { type: 'summary', label: 'In short', text: 'Text.' };
     const fiction = ['When and where', 'Who is there', 'What they want', 'What just happened'];
+    /** @param {any[]} screens */
     const guide = (screens) => lintBook(bookWith(screens)).filter((p) => !p.includes('a chapter has the sections'));
 
     it('passes "Where it stands" last, or followed by "Still open"', () => {
@@ -174,6 +183,7 @@ describe('lintBook', () => {
       })),
     };
     const chart = { type: 'chart', chart: 'cycle', nodes: [{ title: 'A' }, { title: 'B' }, { title: 'C' }] };
+    /** @type {(withBefore: boolean) => any[]} */
     const sections = (withBefore) => [
       ...(withBefore
         ? [
@@ -206,6 +216,7 @@ describe('lintBook', () => {
       { title: 'Key moments', screens: [chart, { ...chart, label: 'Another' }] },
       { title: 'Where it stands', screens: [stands] },
     ];
+    /** @type {(chapters: { id: string; sections: any[] }[], type?: string) => any} */
     const summary = (chapters, type = 'ideas') => ({
       format: 1,
       id: 's',

@@ -18,7 +18,9 @@
 //
 // `npm run validate` fails on any problem in a bundled book.
 
-/** @import { Book } from './format.js' */
+/** @import { Book, BookType, Chapter, NetworkChart, Only, ScenesScreen, Screen } from './format.js' */
+
+/** @typedef {[app: number, pdf: number]} Limit */
 
 /**
  * Numbers of the overview chapters earlier skill versions added (Where you stopped, The book in
@@ -27,7 +29,7 @@
 const GUIDE_MADE = new Set(['S', 'B', 'K', 'W', 'T', 'M']);
 
 /** Most words or items: one number, or [on a phone screen, in a PDF-only block]. */
-const L = {
+const L = /** @type {const} */ ({
   label: 5,
   caption: 16,
   summary: [50, 80],
@@ -98,7 +100,7 @@ const L = {
   xyQuad: [3, 3],
   xyArrows: [3, 5],
   xyArrow: [3, 3],
-};
+});
 
 const NAME_CHARS = 22;
 
@@ -109,6 +111,7 @@ const NAME_CHARS = 22;
 const WHERE_IT_STANDS = 'Where it stands';
 const STILL_OPEN = 'Still open';
 const STORY_STANDS = ['When and where', 'Who is there', 'What they want', 'What just happened'];
+/** @type {Record<BookType, string[]>} */
 const STANDS_TITLES = {
   fiction: STORY_STANDS,
   'true-story': STORY_STANDS,
@@ -123,6 +126,7 @@ const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
 const THEN = /\band then\b|(?:^|[.!?;:]\s+)then\b/i;
 
 // British spelling: whole words.
+/** @type {Record<string, string>} */
 const SPELLING = {
   color: 'colour',
   colors: 'colours',
@@ -223,6 +227,7 @@ const NOT_PROSE = new Set([
   'side',
 ]);
 
+/** @param {string} s */
 const words = (s) =>
   s
     .replace(/[{}[\]*]/g, '')
@@ -234,15 +239,22 @@ const words = (s) =>
  * @returns {string[]}
  */
 export function lintBook(book) {
+  /** @type {string[]} */
   const out = [];
-  const say = (path, msg) => out.push(path ? `${path}: ${msg}` : msg);
+  /** @type {(path: string, msg: string) => void} */
+  const say = (path, msg) => {
+    out.push(path ? `${path}: ${msg}` : msg);
+  };
+  /** @type {(path: string, field: string, text: string | undefined, max: number) => void} */
   const limit = (path, field, text, max) => {
     if (text !== undefined && words(text) > max) say(path, `"${field}" has ${words(text)} words; at most ${max}`);
   };
+  /** @type {(path: string, what: string, n: number, max: number) => void} */
   const count = (path, what, n, max) => {
     if (n > max)
       say(path, `${n} ${what}; at most ${max} (split it into two screens, or mark the fuller one only: "pdf")`);
   };
+  /** @type {(path: string, field: string, text: string | undefined) => void} */
   const lab = (path, field, text) => {
     if (text === undefined) return;
     limit(path, field, text, L.label);
@@ -265,6 +277,7 @@ export function lintBook(book) {
           `number "${ch.number}" marks a guide-made overview chapter ("${ch.title}"): a guide holds only the book's own chapters, so remove it`,
         );
       }
+      /** @type {(s: Screen, path: string, target: Only) => void} */
       const visit = (s, path, target) => {
         screen(s, path, s.only ?? target);
         walkStrings(s, path, (p, text) => style(p, text));
@@ -281,7 +294,12 @@ export function lintBook(book) {
   );
   return out;
 
-  /** The five sections of a chapter in order, each with the screens it is made of. */
+  /**
+   * The five sections of a chapter in order, each with the screens it is made of.
+   * @param {Chapter} ch
+   * @param {string} cp
+   * @param {boolean} first True for the first written chapter of the book.
+   */
   function fiveSections(ch, cp, first) {
     const written = (ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf');
     if (!written) return;
@@ -294,9 +312,10 @@ export function lintBook(book) {
       );
       return;
     }
-    ch.sections.forEach((sec, si) => {
+    ch.sections?.forEach((sec, si) => {
       const sp = `${cp}.sections[${si}]`;
       const app = sec.screens.filter((s) => s.only !== 'pdf');
+      /** @type {(ok: (s: Screen, before?: Screen) => boolean, what: string) => void} */
       const kinds = (ok, what) => {
         if (!sec.screens.every((s, i) => ok(s, sec.screens[i - 1]))) say(sp, `"${sec.title}" holds ${what} only`);
       };
@@ -340,7 +359,11 @@ export function lintBook(book) {
     });
   }
 
-  /** A written chapter ends with "Where it stands", then optionally "Still open", in app and PDF. */
+  /**
+   * A written chapter ends with "Where it stands", then optionally "Still open", in app and PDF.
+   * @param {Screen[]} screens
+   * @param {string} cp
+   */
   function resume(screens, cp) {
     if (!screens.some((s) => s.only !== 'pdf')) return;
     const titles = STANDS_TITLES[book.type];
@@ -375,6 +398,10 @@ export function lintBook(book) {
     });
   }
 
+  /**
+   * @param {string} path
+   * @param {string} text
+   */
   function style(path, text) {
     const abbr = text.match(/\b(Mr|Mrs|Ms|Dr|St)\./);
     if (abbr) say(path, `write "${abbr[1]}" without a full stop`);
@@ -399,11 +426,17 @@ export function lintBook(book) {
     }
   }
 
+  /**
+   * @param {Screen} s
+   * @param {string} p
+   * @param {Only} target
+   */
   function screen(s, p, target) {
     const t = target === 'app' ? 0 : 1;
+    /** @param {Readonly<Limit>} l */
     const max = (l) => l[t];
     lab(p, 'label', s.label);
-    limit(p, 'caption', s.caption, L.caption);
+    limit(p, 'caption', 'caption' in s ? s.caption : undefined, L.caption);
     switch (s.type) {
       case 'summary':
         limit(p, 'text', s.text, max(L.summary));
@@ -532,7 +565,7 @@ export function lintBook(book) {
             break;
           case 'xy':
             count(p, 'points', s.points.length, max(L.xyPoints));
-            for (const axis of ['x', 'y']) {
+            for (const axis of /** @type {const} */ (['x', 'y'])) {
               limit(`${p}.${axis}`, 'label', s[axis].label, max(L.xyAxis));
               limit(`${p}.${axis}`, 'low', s[axis].low, max(L.xyEnd));
               limit(`${p}.${axis}`, 'high', s[axis].high, max(L.xyEnd));
@@ -546,14 +579,19 @@ export function lintBook(book) {
             s.arrows?.forEach((a, i) => limit(`${p}.arrows[${i}]`, 'label', a.label, max(L.xyArrow)));
             break;
           default:
-            throw new Error(`No limits for chart "${s.chart}"`);
+            throw new Error(`No limits for chart "${/** @type {{ chart: string }} */ (s).chart}"`);
         }
         break;
       default:
-        throw new Error(`No limits for screen "${s.type}"`);
+        throw new Error(`No limits for screen "${/** @type {{ type: string }} */ (s).type}"`);
     }
   }
 
+  /**
+   * @param {ScenesScreen} s
+   * @param {string} p
+   * @param {(l: Readonly<Limit>) => number} max
+   */
   function scenes(s, p, max) {
     count(p, 'people', s.people.length, max(L.people));
     count(p, 'scenes', s.scenes.length, max(L.scenes));
@@ -577,9 +615,15 @@ export function lintBook(book) {
     });
   }
 
+  /**
+   * @param {NetworkChart} c
+   * @param {string} p
+   * @param {(l: Readonly<Limit>) => number} max
+   */
   function network(c, p, max) {
     count(p, 'nodes', c.nodes.length, max(L.netNodes));
     count(p, 'links', c.links.length, max(L.netLinks));
+    /** @type {NetworkChart['nodes']} */
     const named = [...c.centre.map((name) => ({ name })), ...c.nodes];
     for (const n of named) {
       limit(p, `name "${n.name}"`, n.name, max(L.netName));
@@ -605,7 +649,13 @@ export function lintBook(book) {
   }
 }
 
-/** Every prose string in a screen, with its path. */
+/**
+ * Every prose string in a screen, with its path.
+ * @param {unknown} v
+ * @param {string} path
+ * @param {(path: string, text: string) => void} f
+ * @param {string} [key]
+ */
 function walkStrings(v, path, f, key = '') {
   if (NOT_PROSE.has(key)) return;
   if (typeof v === 'string') f(path, v);
@@ -620,4 +670,5 @@ function walkStrings(v, path, f, key = '') {
   }
 }
 
+/** @param {string} s */
 const sentenceCase = (s) => s.replace(/(\s)(\p{Lu})(\p{Ll})/gu, (_m, sp, a, b) => `${sp}${a.toLowerCase()}${b}`);

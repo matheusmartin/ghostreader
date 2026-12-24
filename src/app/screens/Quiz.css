@@ -1,0 +1,39 @@
+.quiz {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7em;
+}
+
+.quiz li {
+  border-radius: var(--r);
+  border: 1px solid var(--hair);
+  background: var(--card);
+  overflow: hidden;
+}
+
+.quiz-q {
+  display: grid;
+  grid-template-columns: 2.3em 1fr;
+  gap: 0.4em;
+  width: 100%;
+  padding: 0.9em 1em;
+  text-align: left;
+  font-size: 1.04em;
+  line-height: 1.38;
+}
+
+.quiz-n {
+  font-size: 0.72em;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--acc-text);
+  padding-top: 0.25em;
+}
+
+.quiz-a {
+  padding: 0.8em 1em 0.95em calc(2.3em + 1.4em);
+  background: var(--tint);
+  color: var(--ink);
+  line-height: 1.4;
+}

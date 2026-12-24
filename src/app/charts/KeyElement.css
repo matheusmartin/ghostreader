@@ -1,0 +1,6 @@
+.key {
+  background: var(--acc);
+  color: var(--on-acc);
+  font-weight: 700;
+  border-radius: var(--r);
+}

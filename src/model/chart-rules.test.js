@@ -2,6 +2,9 @@ import { describe, expect, it } from 'vitest';
 import { validateBook } from './validate.js';
 import { lintBook } from './lint.js';
 
+/** @import { Book } from './format.js' */
+
+/** @param {object} chart */
 const bookWith = (chart) => ({
   format: 1,
   id: 'b',
@@ -11,7 +14,10 @@ const bookWith = (chart) => ({
   parts: [{ id: 'p', chapters: [{ id: 'c', number: '01', title: 'One', screens: [{ type: 'chart', ...chart }] }] }],
 });
 
-/** A problem of a screen: these tests leave out the five sections of a chapter. */
+/**
+ * A problem of a screen: these tests leave out the five sections of a chapter.
+ * @param {string} p
+ */
 const aboutScreens = (p) => !/^parts\[0\]\.chapters\[0\]: /.test(p);
 
 const mindmap = {
@@ -39,7 +45,7 @@ describe('mind map', () => {
   it('accepts a topic with concepts and their examples', () => {
     const { errors, book } = validateBook(bookWith(mindmap));
     expect(errors).toEqual([]);
-    expect(lintBook(book).filter(aboutScreens)).toEqual([]);
+    expect(lintBook(/** @type {Book} */ (book)).filter(aboutScreens)).toEqual([]);
   });
 
   it('needs two branches, unique titles and at most one key', () => {
@@ -67,7 +73,7 @@ describe('mind map', () => {
         leaves: ['One', 'Two', 'Three', 'Four'],
       })),
     };
-    const problems = lintBook(validateBook(bookWith(many)).book);
+    const problems = lintBook(/** @type {Book} */ (validateBook(bookWith(many)).book));
     expect(problems[0]).toContain('7 branches; at most 6');
     expect(problems[1]).toContain('4 leaves; at most 3');
   });
@@ -77,7 +83,7 @@ describe('x/y chart', () => {
   it("accepts positions 0–4 on the book's two dimensions", () => {
     const { errors, book } = validateBook(bookWith(xy));
     expect(errors).toEqual([]);
-    expect(lintBook(book).filter(aboutScreens)).toEqual([]);
+    expect(lintBook(/** @type {Book} */ (book)).filter(aboutScreens)).toEqual([]);
   });
 
   it('keeps scale positions within 0–4 and arrows to known items', () => {

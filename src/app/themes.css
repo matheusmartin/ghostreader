@@ -1,0 +1,1566 @@
+/* The themes (docs/design.md#themes). The reader picks one on the theme screen (src/model/schemes.js has
+   the same themes, in the order of that screen). Any element can carry data-scheme, so the samples on
+   the screen show their own colours. src/app/themes.test.js checks the contrast rules in every theme.
+
+   Paper comes first, because it is also the default (:root) and the others must win over it. Then
+   light pages, dark pages, and whites, greys and blacks. */
+
+/* Paper · Ghostreader */
+:root, [data-scheme="paper"] {
+  --paper: #fafafa; --card: #fdfdfd;
+  --ink: #1b1f27; --body: #3a3e45; --muted: #62656b; --faint: #9c9ea1;
+  --line: #d2d3d4; --hair: #e4e4e5; --neg: #eaebeb; --neg-line: #aaabae;
+  --mark: #8d8f93; --ink-box: #1d2433; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #b5432b; --acc-text: #b03e26; --acc-fg: #b5432b;
+  color-scheme: light;
+}
+
+/* Riso Pink · Paper, print and screens */
+[data-scheme="riso-pink"] {
+  --paper: #ffc9dc; --card: #ffe0eb;
+  --ink: #1b2463; --body: #3b3b74; --muted: #4d487e; --faint: #9f84a9;
+  --line: #d6abc6; --hair: #e8b9d0; --neg: #efbdd4; --neg-line: #ad8eb0;
+  --mark: #826e99; --ink-box: #1d2766; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #2743b0; --acc-text: #2743b0; --acc-fg: #2743b0;
+  color-scheme: light;
+}
+
+/* Rose Garden · Places, plants and food */
+[data-scheme="rose-garden"] {
+  --paper: #f5c4cc; --card: #f9dde1;
+  --ink: #3a0d1a; --body: #542733; --muted: #6c3e4a; --faint: #a67781;
+  --line: #d3a3ac; --hair: #e2b2ba; --neg: #e8b7c0; --neg-line: #b2828c;
+  --mark: #94656f; --ink-box: #1f4a2e; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #9d1f42; --acc-text: #93123a; --acc-fg: #9d1f42;
+  color-scheme: light;
+}
+
+/* Crowd Pink · Colours of an app design */
+[data-scheme="crowd-pink"] {
+  --paper: #fe8189; --card: #feb6bb;
+  --ink: #000000; --body: #241213; --muted: #472426; --faint: #934b4f;
+  --line: #d06a70; --hair: #e5747b; --neg: #ec787f; --neg-line: #a35358;
+  --mark: #7f4044; --ink-box: #1f0a12; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #0f4f70; --acc-text: #02324a; --acc-fg: #0f4f70;
+  color-scheme: light;
+}
+
+/* Blossom Trip · Colours of an app design */
+[data-scheme="blossom-trip"] {
+  --paper: #f6aca8; --card: #facfcd;
+  --ink: #1a0c2f; --body: #392240; --muted: #53364e; --faint: #9a6975;
+  --line: #ce8f92; --hair: #e09c9c; --neg: #e7a1a0; --neg-line: #a7727c;
+  --mark: #845969; --ink-box: #23163a; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #3a2a54; --acc-text: #3a2a54; --acc-fg: #3a2a54;
+  color-scheme: light;
+}
+
+/* Cosmetic · Colours of an app design */
+[data-scheme="cosmetic"] {
+  --paper: #fcd3d3; --card: #fde5e5;
+  --ink: #3f1c1f; --body: #593638; --muted: #724d50; --faint: #ad8687;
+  --line: #dab2b3; --hair: #e9c1c1; --neg: #efc6c6; --neg-line: #b89192;
+  --mark: #967072; --ink-box: #3f1c1f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #9b6359; --acc-text: #7d483f; --acc-fg: #9b6359;
+  color-scheme: light;
+}
+
+/* Dawn · Sublime Text */
+[data-scheme="dawn"] {
+  --paper: #f6dfd3; --card: #faece5;
+  --ink: #2b1510; --body: #47312b; --muted: #68524a; --faint: #a18a81;
+  --line: #d1bbb0; --hair: #e2cbc0; --neg: #e8d1c5; --neg-line: #ad968d;
+  --mark: #907a71; --ink-box: #5a2b1e; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #794938; --acc-text: #794938; --acc-fg: #794938;
+  color-scheme: light;
+}
+
+/* Seashell · Sanzo Wada's colour dictionary */
+[data-scheme="wada-seashell"] {
+  --paper: #fdd4bd; --card: #fee6d9;
+  --ink: #0c3048; --body: #2e4758; --muted: #415462; --faint: #988f8c;
+  --line: #d2b6a8; --hair: #e5c4b1; --neg: #ecc9b5; --neg-line: #a69993;
+  --mark: #787a7d; --ink-box: #12354e; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #1c4286; --acc-text: #1c4286; --acc-fg: #1c4286;
+  color-scheme: light;
+}
+
+/* Peach · Places, plants and food */
+[data-scheme="peach"] {
+  --paper: #ffc9a3; --card: #ffe0ca;
+  --ink: #3a1a0c; --body: #563321; --muted: #6b4632; --faint: #ac8064;
+  --line: #dcaa88; --hair: #ebb894; --neg: #f1bd98; --neg-line: #b88a6d;
+  --mark: #956a51; --ink-box: #5a2410; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #a8390f; --acc-text: #8f2c04; --acc-fg: #a8390f;
+  color-scheme: light;
+}
+
+/* Adobe · Places, plants and food */
+[data-scheme="adobe"] {
+  --paper: #dd9a76; --card: #ebc4b0;
+  --ink: #000000; --body: #1f1611; --muted: #3e2b21; --faint: #805944;
+  --line: #b57e61; --hair: #c78b6a; --neg: #ce8f6e; --neg-line: #8d634c;
+  --mark: #714f3c; --ink-box: #240c04; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #5e1600; --acc-text: #5b1601; --acc-fg: #5e1600;
+  color-scheme: light;
+}
+
+/* Paperback Orange · Paper, print and screens */
+[data-scheme="paperback-orange"] {
+  --paper: #f48a3c; --card: #f9bb8e;
+  --ink: #000000; --body: #221308; --muted: #422510; --faint: #8e5023;
+  --line: #c87131; --hair: #dc7c36; --neg: #e38038; --neg-line: #9c5826;
+  --mark: #7c461f; --ink-box: #1a0d03; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #4a1500; --acc-text: #4a1500; --acc-fg: #4a1500;
+  color-scheme: light;
+}
+
+/* Kraft · Paper, print and screens */
+[data-scheme="kraft"] {
+  --paper: #d0ae80; --card: #e4d0b5;
+  --ink: #070100; --body: #231912; --muted: #433526; --faint: #7c654a;
+  --line: #ac8f69; --hair: #bc9d73; --neg: #c2a277; --neg-line: #887052;
+  --mark: #6e5941; --ink-box: #3a2412; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #7d1616; --acc-text: #73080d; --acc-fg: #7d1616;
+  color-scheme: light;
+}
+
+/* Harvest · Colours of an app design */
+[data-scheme="harvest"] {
+  --paper: #feac01; --card: #fecf6c;
+  --ink: #070b0d; --body: #2a220b; --muted: #4a360a; --faint: #966806;
+  --line: #d28f03; --hair: #e59c02; --neg: #eda102; --neg-line: #a57205;
+  --mark: #855d07; --ink-box: #15191c; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #15191c; --acc-text: #15191c; --acc-fg: #15191c;
+  color-scheme: light;
+}
+
+/* Cinnamon · Sanzo Wada's colour dictionary */
+[data-scheme="wada-cinnamon"] {
+  --paper: #eeb480; --card: #f5d4b5;
+  --ink: #001a18; --body: #213027; --muted: #3e4233; --faint: #8a7354;
+  --line: #c3986d; --hair: #d6a576; --neg: #dda979; --neg-line: #987d5b;
+  --mark: #72644a; --ink-box: #112f2c; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #004f46; --acc-text: #04473f; --acc-fg: #004f46;
+  color-scheme: light;
+}
+
+/* Geometric · Colours of an app design */
+[data-scheme="geometric"] {
+  --paper: #fcb145; --card: #fdd293;
+  --ink: #010001; --body: #24190b; --muted: #563c18; --faint: #936728;
+  --line: #cf9139; --hair: #e39f3e; --neg: #eaa540; --neg-line: #a2712d;
+  --mark: #865e25; --ink-box: #010001; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #0f5f5c; --acc-text: #024a48; --acc-fg: #0f5f5c;
+  color-scheme: light;
+}
+
+/* Meditation · Colours of an app design */
+[data-scheme="meditation"] {
+  --paper: #fec27b; --card: #fedcb2;
+  --ink: #2b0f05; --body: #492816; --muted: #6a4528; --faint: #a57749;
+  --line: #d8a266; --hair: #e9b06f; --neg: #efb573; --neg-line: #b28251;
+  --mark: #92673f; --ink-box: #711b09; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #cd3e02; --acc-text: #8e2901; --acc-fg: #cd3e02;
+  color-scheme: light;
+}
+
+/* Beige Home · Colours of an app design */
+[data-scheme="beige-home"] {
+  --paper: #dcccbc; --card: #ebe1d8;
+  --ink: #33231d; --body: #473730; --muted: #5a4a42; --faint: #958579;
+  --line: #beae9f; --hair: #cbbbac; --neg: #d0c0b1; --neg-line: #9f8f83;
+  --mark: #7d6d63; --ink-box: #33231d; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #7d5c54; --acc-text: #64453d; --acc-fg: #7d5c54;
+  color-scheme: light;
+}
+
+/* Apricot Ink · Places, plants and food */
+[data-scheme="apricot-ink"] {
+  --paper: #ffc67d; --card: #ffdeb4;
+  --ink: #1c1d3d; --body: #3c3546; --muted: #52464c; --faint: #a07f62;
+  --line: #d6a871; --hair: #e8b577; --neg: #efba79; --neg-line: #ad8966;
+  --mark: #876c5b; --ink-box: #1c1d3d; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #3a2f8c; --acc-text: #3a2f8c; --acc-fg: #3a2f8c;
+  color-scheme: light;
+}
+
+/* City Ride · Colours of an app design */
+[data-scheme="city-ride"] {
+  --paper: #f4d8c1; --card: #f9e8db;
+  --ink: #1d2438; --body: #3b3d4b; --muted: #57555d; --faint: #9a8c87;
+  --line: #cdb8a8; --hair: #dfc6b3; --neg: #e5cbb7; --neg-line: #a79790;
+  --mark: #827978; --ink-box: #1d2438; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #097eaa; --acc-text: #035c7e; --acc-fg: #097eaa;
+  color-scheme: light;
+}
+
+/* Rosé Pine Dawn · Zed Legacy Themes extension */
+[data-scheme="rose-pine-dawn"] {
+  --paper: #faf0e6; --card: #fdf9f5;
+  --ink: #3e3a58; --body: #514c66; --muted: #645e74; --faint: #aba4aa;
+  --line: #d8cfcc; --hair: #e7ded8; --neg: #ede3dc; --neg-line: #b6aeb3;
+  --mark: #8d8694; --ink-box: #286983; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #ad5d74; --acc-text: #95475f; --acc-fg: #ad5d74;
+  color-scheme: light;
+}
+
+/* Salmon Press · Paper, print and screens */
+[data-scheme="salmon-press"] {
+  --paper: #fff1e5; --card: #fff9f5;
+  --ink: #33302e; --body: #504b48; --muted: #625c58; --faint: #a9a098;
+  --line: #dacec4; --hair: #ebded3; --neg: #f1e3d8; --neg-line: #b6aca3;
+  --mark: #918982; --ink-box: #0f5499; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #990f3d; --acc-text: #990f3d; --acc-fg: #990f3d;
+  color-scheme: light;
+}
+
+/* Flexoki Light · Known palette */
+[data-scheme="flexoki-light"] {
+  --paper: #fffcf0; --card: #fffef9;
+  --ink: #100f0f; --body: #31302f; --muted: #686762; --faint: #9b9892;
+  --line: #d4d1c8; --hair: #e7e4da; --neg: #eeebe0; --neg-line: #a9a79f;
+  --mark: #918f89; --ink-box: #282726; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #657e07; --acc-text: #586f05; --acc-fg: #657e07;
+  color-scheme: light;
+}
+
+/* Solarized Light · Atom, Sublime Text */
+[data-scheme="solarized-light"] {
+  --paper: #fdf6e3; --card: #fefbf4;
+  --ink: #073642; --body: #295159; --muted: #496a6d; --faint: #96a59f;
+  --line: #d1d3c6; --hair: #e4e3d3; --neg: #ece9d8; --neg-line: #a4b1a9;
+  --mark: #7b908e; --ink-box: #073642; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #057ac0; --acc-text: #0868a4; --acc-fg: #057ac0;
+  color-scheme: light;
+}
+
+/* Gruvbox Light Hard · Zed */
+[data-scheme="gruvbox-light-hard"] {
+  --paper: #f9f5d7; --card: #fdfbef;
+  --ink: #3c3836; --body: #55514b; --muted: #646058; --faint: #aaa693;
+  --line: #d7d3ba; --hair: #e6e2c7; --neg: #ece8cc; --neg-line: #b5b19d;
+  --mark: #8d897b; --ink-box: #3c3836; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #076678; --acc-text: #076678; --acc-fg: #076678;
+  color-scheme: light;
+}
+
+/* Gruvbox Light · Zed */
+[data-scheme="gruvbox-light"] {
+  --paper: #fbf1c7; --card: #fdf9e9;
+  --ink: #3c3836; --body: #534e47; --muted: #625d53; --faint: #aba38a;
+  --line: #d9d0ad; --hair: #e8dfb9; --neg: #eee4bd; --neg-line: #b6ae93;
+  --mark: #8e8874; --ink-box: #3c3836; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #af3a03; --acc-text: #a83703; --acc-fg: #af3a03;
+  color-scheme: light;
+}
+
+/* Legal Pad · Paper, print and screens */
+[data-scheme="legal-pad"] {
+  --paper: #fff3a0; --card: #fffad9;
+  --ink: #16244f; --body: #37415a; --muted: #5a6066; --faint: #9d9c7e;
+  --line: #d5ce91; --hair: #e8de98; --neg: #efe59a; --neg-line: #aba883;
+  --mark: #888977; --ink-box: #16244f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #c0301f; --acc-text: #b52413; --acc-fg: #c0301f;
+  color-scheme: light;
+}
+
+/* Sulphur & Violet · Sanzo Wada's colour dictionary */
+[data-scheme="wada-sulphur"] {
+  --paper: #f5ecc2; --card: #fbf7e7;
+  --ink: #4e1d4c; --body: #653a5d; --muted: #785169; --faint: #af9590;
+  --line: #d7c7ad; --hair: #e4d7b6; --neg: #e9deba; --neg-line: #b9a198;
+  --mark: #9b7c82; --ink-box: #501345; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #a93a72; --acc-text: #9f3069; --acc-fg: #a93a72;
+  color-scheme: light;
+}
+
+/* Everforest Light · Known palette */
+[data-scheme="everforest-light"] {
+  --paper: #efebd4; --card: #f9f7ee;
+  --ink: #313c43; --body: #444e52; --muted: #575f60; --faint: #9fa297;
+  --line: #cdccba; --hair: #dcdac6; --neg: #e2dfca; --neg-line: #abaca0;
+  --mark: #818580; --ink-box: #4a565d; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #6d7c05; --acc-text: #576404; --acc-fg: #6d7c05;
+  color-scheme: light;
+}
+
+/* Warm · `#95661a` (ochre) */
+[data-scheme="warm"] {
+  --paper: #f7e8cc; --card: #fcf6eb;
+  --ink: #33240e; --body: #4e3f29; --muted: #6a5b43; --faint: #a5967c;
+  --line: #d4c5aa; --hair: #e3d4b9; --neg: #e9dabf; --neg-line: #b0a188;
+  --mark: #918269; --ink-box: #4a3212; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #95661a; --acc-text: #7f5407; --acc-fg: #95661a;
+  color-scheme: light;
+}
+
+/* Kanagawa Lotus · Known palette */
+[data-scheme="kanagawa-lotus"] {
+  --paper: #f2ecbc; --card: #faf7e4;
+  --ink: #35345c; --body: #4a4867; --muted: #5b596f; --faint: #a39f94;
+  --line: #d0cbab; --hair: #dfdab2; --neg: #e5dfb5; --neg-line: #aeaa99;
+  --mark: #868385; --ink-box: #43436c; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #624c83; --acc-text: #624c83; --acc-fg: #624c83;
+  color-scheme: light;
+}
+
+/* Eiffel · Sublime Text */
+[data-scheme="eiffel"] {
+  --paper: #ebe0c8; --card: #f3eddf;
+  --ink: #15153a; --body: #33314e; --muted: #514e62; --faint: #918b8c;
+  --line: #c4bbae; --hair: #d6ccba; --neg: #dcd2be; --neg-line: #9e9795;
+  --mark: #807a81; --ink-box: #3a2d1a; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #0100b6; --acc-text: #0100b6; --acc-fg: #0100b6;
+  color-scheme: light;
+}
+
+/* Rubric · Paper, print and screens */
+[data-scheme="rubric"] {
+  --paper: #eedfb8; --card: #f5ecd6;
+  --ink: #2a1c0e; --body: #453726; --muted: #61533e; --faint: #9c8d71;
+  --line: #cbbc99; --hair: #dacca7; --neg: #e0d1ac; --neg-line: #a7997b;
+  --mark: #887a60; --ink-box: #1f3f8f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #b3261a; --acc-text: #a7160c; --acc-fg: #b3261a;
+  color-scheme: light;
+}
+
+/* Sunflower · Places, plants and food */
+[data-scheme="sunflower"] {
+  --paper: #ffdc5c; --card: #ffeba0;
+  --ink: #2b1d00; --body: #49380d; --muted: #645119; --faint: #a68c35;
+  --line: #d9ba4b; --hair: #eac953; --neg: #f0cf56; --neg-line: #b3973b;
+  --mark: #91792c; --ink-box: #2b1d00; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #7a3300; --acc-text: #7a3300; --acc-fg: #7a3300;
+  color-scheme: light;
+}
+
+/* Gruvbox Light Soft · Zed */
+[data-scheme="gruvbox-light-soft"] {
+  --paper: #ebdbb2; --card: #f3ead2;
+  --ink: #322e2c; --body: #48433c; --muted: #595248; --faint: #9d927a;
+  --line: #cabc9a; --hair: #d9caa5; --neg: #decfa9; --neg-line: #a89d82;
+  --mark: #827866; --ink-box: #3c3836; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #8f3f71; --acc-text: #853668; --acc-fg: #8f3f71;
+  color-scheme: light;
+}
+
+/* Olive Buff · Sanzo Wada's colour dictionary */
+[data-scheme="wada-olive-buff"] {
+  --paper: #c1c494; --card: #dbddc1;
+  --ink: #0f1a0c; --body: #28321f; --muted: #3b442e; --faint: #767d5b;
+  --line: #a1a57c; --hair: #afb386; --neg: #b5b88a; --neg-line: #818763;
+  --mark: #636a4c; --ink-box: #253122; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #82241f; --acc-text: #7c1d19; --acc-fg: #82241f;
+  color-scheme: light;
+}
+
+/* Matcha · Places, plants and food */
+[data-scheme="matcha"] {
+  --paper: #cfdca6; --card: #e3ebcb;
+  --ink: #1f2b12; --body: #384427; --muted: #495536; --faint: #859268;
+  --line: #afbc8b; --hair: #bdca97; --neg: #c3d09c; --neg-line: #909c71;
+  --mark: #6e7b55; --ink-box: #2c3d18; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #3c5f1d; --acc-text: #375917; --acc-fg: #3c5f1d;
+  color-scheme: light;
+}
+
+/* Herbarium · Paper, print and screens */
+[data-scheme="herbarium"] {
+  --paper: #d9deae; --card: #e9ecd0;
+  --ink: #26301a; --body: #3b452c; --muted: #4c5539; --faint: #8e9570;
+  --line: #b9bf93; --hair: #c7cd9f; --neg: #ccd2a4; --neg-line: #999f79;
+  --mark: #757d5b; --ink-box: #33451a; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #7a3b1c; --acc-text: #7a3b1c; --acc-fg: #7a3b1c;
+  color-scheme: light;
+}
+
+/* Sweet Lime · Colours of an app design */
+[data-scheme="sweet-lime"] {
+  --paper: #dde5a9; --card: #ebf0cd;
+  --ink: #222931; --body: #3c4342; --muted: #4f564e; --faint: #8e9677;
+  --line: #bbc393; --hair: #cad29d; --neg: #d0d8a1; --neg-line: #9aa17e;
+  --mark: #787f68; --ink-box: #222931; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #3e4b53; --acc-text: #3e4b53; --acc-fg: #3e4b53;
+  color-scheme: light;
+}
+
+/* iPlastic · Sublime Text */
+[data-scheme="iplastic"] {
+  --paper: #cdebcd; --card: #e2f3e2;
+  --ink: #0d1f10; --body: #283c2a; --muted: #495e4b; --faint: #7c957e;
+  --line: #aac6ab; --hair: #bad7ba; --neg: #c0ddc0; --neg-line: #88a289;
+  --mark: #6d856e; --ink-box: #1b2f9c; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #027c28; --acc-text: #086622; --acc-fg: #027c28;
+  color-scheme: light;
+}
+
+/* Sage & Plum · Places, plants and food */
+[data-scheme="sage-plum"] {
+  --paper: #bccab5; --card: #d8e0d4;
+  --ink: #1f1923; --body: #353237; --muted: #454346; --faint: #7a8078;
+  --line: #a0aa9b; --hair: #acb8a6; --neg: #b1beab; --neg-line: #838a80;
+  --mark: #696c68; --ink-box: #3d1c33; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #6b2452; --acc-text: #6b2452; --acc-fg: #6b2452;
+  color-scheme: light;
+}
+
+/* Wanderluxe · Colours of an app design */
+[data-scheme="wanderluxe"] {
+  --paper: #81d18e; --card: #b6e4bd;
+  --ink: #1b1b1b; --body: #29342b; --muted: #344838; --faint: #56855e;
+  --line: #6fb079; --hair: #77bf83; --neg: #7ac486; --neg-line: #5c8f65;
+  --mark: #4a6f50; --ink-box: #202020; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #2159e9; --acc-text: #012cbd; --acc-fg: #2159e9;
+  color-scheme: light;
+}
+
+/* Invest · Colours of an app design */
+[data-scheme="invest"] {
+  --paper: #00dda2; --card: #6bebc9;
+  --ink: #0b1a20; --body: #093532; --muted: #084b40; --faint: #058b6b;
+  --line: #02ba8b; --hair: #01ca95; --neg: #01cf99; --neg-line: #049773;
+  --mark: #06765d; --ink-box: #0b1a20; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #334050; --acc-text: #334050; --acc-fg: #334050;
+  color-scheme: light;
+}
+
+/* Cobalt Green · Sanzo Wada's colour dictionary */
+[data-scheme="wada-cobalt-green"] {
+  --paper: #96d1aa; --card: #c2e4ce;
+  --ink: #1e0e3f; --body: #2f294e; --muted: #3e435c; --faint: #647f7d;
+  --line: #80ae97; --hair: #8abe9f; --neg: #8ec3a3; --neg-line: #6b8b83;
+  --mark: #586c72; --ink-box: #1e0e3f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #4f4086; --acc-text: #47387d; --acc-fg: #4f4086;
+  color-scheme: light;
+}
+
+/* Watermelon · Places, plants and food */
+[data-scheme="watermelon"] {
+  --paper: #bdeccb; --card: #d9f4e1;
+  --ink: #0f2e1c; --body: #274935; --muted: #395c46; --faint: #749c82;
+  --line: #9ecaac; --hair: #acd9ba; --neg: #b1dfbf; --neg-line: #7ea88c;
+  --mark: #5f856c; --ink-box: #14532d; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #c0203f; --acc-text: #aa0531; --acc-fg: #c0203f;
+  color-scheme: light;
+}
+
+/* Atom Light · Atom */
+[data-scheme="atom-light"] {
+  --paper: #e2f1ef; --card: #f3f9f9;
+  --ink: #24403f; --body: #395352; --muted: #4a6362; --faint: #92a7a5;
+  --line: #c0d1cf; --hair: #cfdfdd; --neg: #d5e5e3; --neg-line: #9eb1b0;
+  --mark: #748a89; --ink-box: #a00f36; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #008080; --acc-text: #086969; --acc-fg: #008080;
+  color-scheme: light;
+}
+
+/* Celeste · Sublime Text */
+[data-scheme="celeste"] {
+  --paper: #c3ebe3; --card: #dcf3ef;
+  --ink: #0e2f2b; --body: #274945; --muted: #3d605b; --faint: #779c96;
+  --line: #a2c9c2; --hair: #b1d8d1; --neg: #b6ded6; --neg-line: #82a7a1;
+  --mark: #618580; --ink-box: #0e4a44; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #b75c08; --acc-text: #8b4404; --acc-fg: #b75c08;
+  color-scheme: light;
+}
+
+/* Mountain Scape · Colours of an app design */
+[data-scheme="mountain-scape"] {
+  --paper: #81d9c1; --card: #b6e9db;
+  --ink: #032420; --body: #153d37; --muted: #204e45; --faint: #4c8d7d;
+  --line: #6ab8a4; --hair: #74c7b1; --neg: #78ccb6; --neg-line: #549887;
+  --mark: #3d776a; --ink-box: #0b2b27; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #154943; --acc-text: #154943; --acc-fg: #154943;
+  color-scheme: light;
+}
+
+/* Lagoon · Places, plants and food */
+[data-scheme="lagoon"] {
+  --paper: #9fdcd8; --card: #c7ebe8;
+  --ink: #04292e; --body: #1a4246; --muted: #285255; --faint: #5e9191;
+  --line: #83bcb9; --hair: #90cac7; --neg: #94cfcc; --neg-line: #679c9b;
+  --mark: #4a7a7a; --ink-box: #04363d; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #005a66; --acc-text: #03545f; --acc-fg: #005a66;
+  color-scheme: light;
+}
+
+/* Plant Shop · Colours of an app design */
+[data-scheme="plant-shop"] {
+  --paper: #9ae1dd; --card: #c4eeeb;
+  --ink: #14302f; --body: #244544; --muted: #315755; --faint: #629794;
+  --line: #82c1be; --hair: #8dcfcc; --neg: #91d5d1; --neg-line: #6aa19e;
+  --mark: #4e7c7a; --ink-box: #14302f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #5c750a; --acc-text: #435703; --acc-fg: #5c750a;
+  color-scheme: light;
+}
+
+/* Sky & Orange · Colours of an app design */
+[data-scheme="sky-fitness"] {
+  --paper: #9bf2fd; --card: #c5f7fe;
+  --ink: #0a2a33; --body: #1e464f; --muted: #31606a; --faint: #5e9ea8;
+  --line: #81ced9; --hair: #8ddee9; --neg: #91e4ef; --neg-line: #67aab4;
+  --mark: #4e8892; --ink-box: #0b4a63; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #c55206; --acc-text: #963d04; --acc-fg: #c55206;
+  color-scheme: light;
+}
+
+/* Breakers · Sublime Text */
+[data-scheme="breakers"] {
+  --paper: #cfe5ea; --card: #e3f0f3;
+  --ink: #17333c; --body: #2f4a53; --muted: #415c64; --faint: #829aa1;
+  --line: #aec5cb; --hair: #bdd3d9; --neg: #c2d9de; --neg-line: #8da5ab;
+  --mark: #688189; --ink-box: #123f52; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #1b7676; --acc-text: #046262; --acc-fg: #1b7676;
+  color-scheme: light;
+}
+
+/* Kingfisher · Sanzo Wada's colour dictionary */
+[data-scheme="wada-kingfisher"] {
+  --paper: #a7d4e4; --card: #cce6ef;
+  --ink: #01243c; --body: #183d54; --muted: #274c63; --faint: #618a9d;
+  --line: #89b4c6; --hair: #96c2d3; --neg: #9bc8d8; --neg-line: #6b95a8;
+  --mark: #4d7589; --ink-box: #12354e; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #a62c37; --acc-text: #901225; --acc-fg: #a62c37;
+  color-scheme: light;
+}
+
+/* Market · Colours of an app design */
+[data-scheme="market"] {
+  --paper: #55abc4; --card: #9ccedd;
+  --ink: #000000; --body: #0a1518; --muted: #172e35; --faint: #316372;
+  --line: #468ca1; --hair: #4d9ab0; --neg: #4f9fb6; --neg-line: #366d7d;
+  --mark: #2a5562; --ink-box: #06181f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #4b2f9a; --acc-text: #33097a; --acc-fg: #4b2f9a;
+  color-scheme: light;
+}
+
+/* Language Lab · Colours of an app design */
+[data-scheme="language-lab"] {
+  --paper: #d9e1e8; --card: #e9eef2;
+  --ink: #2e2c61; --body: #414070; --muted: #54547f; --faint: #9195af;
+  --line: #bac0d0; --hair: #c8cfdb; --neg: #cdd4df; --neg-line: #9ba0b7;
+  --mark: #787a9b; --ink-box: #2e2c61; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #be4c82; --acc-text: #9a2b64; --acc-fg: #be4c82;
+  color-scheme: light;
+}
+
+/* Taxi · Colours of an app design */
+[data-scheme="taxi"] {
+  --paper: #d8e4ed; --card: #e8eff5;
+  --ink: #023045; --body: #20495d; --muted: #355b6d; --faint: #7e98a6;
+  --line: #b1c4cf; --hair: #c3d2dc; --neg: #c9d7e1; --neg-line: #8ba3b1;
+  --mark: #648392; --ink-box: #023045; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #d92a15; --acc-text: #aa1907; --acc-fg: #d92a15;
+  color-scheme: light;
+}
+
+/* Campus · Colours of an app design */
+[data-scheme="campus"] {
+  --paper: #d8e0eb; --card: #e8edf3;
+  --ink: #1b2430; --body: #353e4a; --muted: #505964; --faint: #89919c;
+  --line: #b6bec9; --hair: #c5cdd8; --neg: #cbd3de; --neg-line: #949ca8;
+  --mark: #747c88; --ink-box: #1b2430; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #af6308; --acc-text: #834906; --acc-fg: #af6308;
+  color-scheme: light;
+}
+
+/* Doctor · Colours of an app design */
+[data-scheme="doctor"] {
+  --paper: #9dc4fe; --card: #c6ddfe;
+  --ink: #0b1b3c; --body: #1e3155; --muted: #2e446b; --faint: #607dad;
+  --line: #83a6db; --hair: #8eb3eb; --neg: #93b8f0; --neg-line: #6887b8;
+  --mark: #4e6995; --ink-box: #0c1c3d; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #1c4fc4; --acc-text: #0637ab; --acc-fg: #1c4fc4;
+  color-scheme: light;
+}
+
+/* Metaverse · Colours of an app design */
+[data-scheme="metaverse"] {
+  --paper: #b5b4eb; --card: #d4d4f3;
+  --ink: #090c1e; --body: #21243b; --muted: #373955; --faint: #6d6d95;
+  --line: #9696c6; --hair: #a4a3d7; --neg: #a9a8dd; --neg-line: #7778a1;
+  --mark: #5d5e82; --ink-box: #434b63; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #7212c3; --acc-text: #580499; --acc-fg: #7212c3;
+  color-scheme: light;
+}
+
+/* Venice · Colours of an app design */
+[data-scheme="venice"] {
+  --paper: #d0d2f8; --card: #e4e5fb;
+  --ink: #12163f; --body: #2d3059; --muted: #474b73; --faint: #8083aa;
+  --line: #aeb0d7; --hair: #bdbfe6; --neg: #c3c5eb; --neg-line: #8c8eb5;
+  --mark: #6f729a; --ink-box: #12163f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #353edc; --acc-text: #2f32d1; --acc-fg: #353edc;
+  color-scheme: light;
+}
+
+/* Flight Lilac · Colours of an app design */
+[data-scheme="flight-lilac"] {
+  --paper: #e4dbfc; --card: #efeafd;
+  --ink: #1d0a5e; --body: #392774; --muted: #59498d; --faint: #9083ba;
+  --line: #c0b5e0; --hair: #d0c6ec; --neg: #d6ccf1; --neg-line: #9c90c3;
+  --mark: #8072ad; --ink-box: #4423ba; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #e90b2b; --acc-text: #aa051c; --acc-fg: #e90b2b;
+  color-scheme: light;
+}
+
+/* LAZY · Sublime Text */
+[data-scheme="lazy"] {
+  --paper: #dee2fa; --card: #eceefc;
+  --ink: #141c3d; --body: #303857; --muted: #515776; --faint: #898fab;
+  --line: #babed8; --hair: #cacee7; --neg: #d0d4ed; --neg-line: #959bb6;
+  --mark: #777d9a; --ink-box: #8a3f00; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #3b5bb5; --acc-text: #3352ab; --acc-fg: #3b5bb5;
+  color-scheme: light;
+}
+
+/* Base16 Tomorrow Light · Atom */
+[data-scheme="base16-tomorrow-light"] {
+  --paper: #efe4f4; --card: #f9f4fb;
+  --ink: #36293d; --body: #504357; --muted: #64586b; --faint: #a195a7;
+  --line: #cec2d3; --hair: #ddd1e2; --neg: #e2d7e7; --neg-line: #aca1b2;
+  --mark: #897d8f; --ink-box: #4271ae; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #8959a8; --acc-text: #774895; --acc-fg: #8959a8;
+  color-scheme: light;
+}
+
+/* Lavender Field · Places, plants and food */
+[data-scheme="lavender-field"] {
+  --paper: #d6c8f0; --card: #e7dff6;
+  --ink: #24143f; --body: #3d2d58; --muted: #52436d; --faint: #8b7ca6;
+  --line: #b6a8d0; --hair: #c4b6de; --neg: #cabbe4; --neg-line: #9687b0;
+  --mark: #796a94; --ink-box: #24143f; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #5b2a9c; --acc-text: #5b2a9c; --acc-fg: #5b2a9c;
+  color-scheme: light;
+}
+
+/* Orchid · Colours of an app design */
+[data-scheme="orchid"] {
+  --paper: #c89cf3; --card: #dfc6f8;
+  --ink: #000000; --body: #1c1622; --muted: #3c2f49; --faint: #745a8d;
+  --line: #a480c7; --hair: #b48cdb; --neg: #ba91e2; --neg-line: #80649c;
+  --mark: #66507c; --ink-box: #010101; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #4a2882; --acc-text: #421f79; --acc-fg: #4a2882;
+  color-scheme: light;
+}
+
+/* Bubblegum · Places, plants and food */
+[data-scheme="bubblegum"] {
+  --paper: #ff9fd0; --card: #ffc7e4;
+  --ink: #1d0235; --body: #3d184b; --muted: #5a2c5f; --faint: #a05d8f;
+  --line: #d683b4; --hair: #e88fc1; --neg: #ef94c5; --neg-line: #ae6698;
+  --mark: #8c4f81; --ink-box: #22063a; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #4a149c; --acc-text: #4a149c; --acc-fg: #4a149c;
+  color-scheme: light;
+}
+
+/* Paperback Cerise · Paper, print and screens */
+[data-scheme="paperback-cerise"] {
+  --paper: #99124a; --card: #a02156;
+  --ink: #ffffff; --body: #fdfafb; --muted: #f1dee6; --faint: #c47696;
+  --line: #af4672; --hair: #a32a5c; --neg: #a02357; --neg-line: #be678b;
+  --mark: #ce8da8; --ink-box: #ffe0ea; --on-acc: #36061a; --tint-mix: 20%;
+  --acc: #ffd3a8; --acc-text: #ffdcba; --acc-fg: #ffdcba;
+  color-scheme: dark;
+}
+
+/* Wine · Places, plants and food */
+[data-scheme="wine"] {
+  --paper: #45091f; --card: #51192e;
+  --ink: #fae6e8; --body: #e1c7cc; --muted: #c2a1aa; --faint: #916673;
+  --line: #6d3a4b; --hair: #571f33; --neg: #52182d; --neg-line: #865967;
+  --mark: #8d616f; --ink-box: #e6bfc8; --on-acc: #18030b; --tint-mix: 20%;
+  --acc: #e9b658; --acc-text: #e9b658; --acc-fg: #e9b658;
+  color-scheme: dark;
+}
+
+/* Project Alpha · Colours of an app design */
+[data-scheme="project-alpha"] {
+  --paper: #390118; --card: #461227;
+  --ink: #ffffff; --body: #e3dbdf; --muted: #aa929c; --faint: #8c6c79;
+  --line: #65394b; --hair: #4d1a2f; --neg: #471328; --neg-line: #805c6b;
+  --mark: #825f6d; --ink-box: #d9a3b8; --on-acc: #140008; --tint-mix: 20%;
+  --acc: #ff2f74; --acc-text: #fe6489; --acc-fg: #fe6489;
+  color-scheme: dark;
+}
+
+/* Volcano · Places, plants and food */
+[data-scheme="volcano"] {
+  --paper: #1d0d0a; --card: #2c1d1a;
+  --ink: #f6e4dc; --body: #d8c6bf; --muted: #9f8e88; --faint: #786762;
+  --line: #4d3c38; --hair: #33231f; --neg: #2c1c19; --neg-line: #6b5a56;
+  --mark: #6f5f5a; --ink-box: #d9b8aa; --on-acc: #0a0504; --tint-mix: 20%;
+  --acc: #ff5a2a; --acc-text: #ff5a2a; --acc-fg: #ff5a2a;
+  color-scheme: dark;
+}
+
+/* Red · Known palette */
+[data-scheme="red"] {
+  --paper: #390000; --card: #461111;
+  --ink: #f8f8f8; --body: #ddd5d5; --muted: #ac9595; --faint: #896868;
+  --line: #633737; --hair: #4c1919; --neg: #461111; --neg-line: #7e5959;
+  --mark: #825e5e; --ink-box: #e7c0c0; --on-acc: #140000; --tint-mix: 20%;
+  --acc: #ff6262; --acc-text: #fe6b69; --acc-fg: #fe6b69;
+  color-scheme: dark;
+}
+
+/* Birds of Paradise · Known palette */
+[data-scheme="birds-of-paradise"] {
+  --paper: #372725; --card: #443533;
+  --ink: #f0ebd0; --body: #d6d0b8; --muted: #b1a896; --faint: #85796d;
+  --line: #60524b; --hair: #4a3b36; --neg: #443531; --neg-line: #7a6e63;
+  --mark: #817569; --ink-box: #e6e1c4; --on-acc: #130e0d; --tint-mix: 20%;
+  --acc: #ef5d32; --acc-text: #fe8968; --acc-fg: #fe8968;
+  color-scheme: dark;
+}
+
+/* Ember · Colours of an app design */
+[data-scheme="ember"] {
+  --paper: #8f2f0e; --card: #963d1e;
+  --ink: #ffffff; --body: #ffffff; --muted: #f0e4e0; --faint: #be8673;
+  --line: #a85d43; --hair: #9a4426; --neg: #973e1f; --neg-line: #b77a65;
+  --mark: #c69584; --ink-box: #a896dc; --on-acc: #321005; --tint-mix: 20%;
+  --acc: #fec27c; --acc-text: #fee2c3; --acc-fg: #fee2c3;
+  color-scheme: dark;
+}
+
+/* Terracotta Night · Places, plants and food */
+[data-scheme="terracotta-night"] {
+  --paper: #5a2414; --card: #653223;
+  --ink: #ffffff; --body: #e8e0de; --muted: #d1c2bd; --faint: #9f8077;
+  --line: #7e5448; --hair: #6b3a2c; --neg: #663324; --neg-line: #957369;
+  --mark: #9a7970; --ink-box: #f0cbb8; --on-acc: #1f0d07; --tint-mix: 20%;
+  --acc: #ffb884; --acc-text: #ffb884; --acc-fg: #ffb884;
+  color-scheme: dark;
+}
+
+/* Espresso Libre · Sublime Text */
+[data-scheme="espresso-libre"] {
+  --paper: #321d12; --card: #3f2c21;
+  --ink: #eedecd; --body: #d4c3b3; --muted: #b9a899; --faint: #816e61;
+  --line: #5b473b; --hair: #453025; --neg: #3f2b1f; --neg-line: #766255;
+  --mark: #7f6c5f; --ink-box: #d8bfa5; --on-acc: #120a06; --tint-mix: 20%;
+  --acc: #e8a566; --acc-text: #e8a566; --acc-fg: #e8a566;
+  color-scheme: dark;
+}
+
+/* Mint Chocolate · Places, plants and food */
+[data-scheme="mint-chocolate"] {
+  --paper: #2f1b14; --card: #3d2a23;
+  --ink: #f3e6dc; --body: #d8cac0; --muted: #bcada4; --faint: #817068;
+  --line: #5a4840; --hair: #432f28; --neg: #3d2922; --neg-line: #76645c;
+  --mark: #7b6a62; --ink-box: #d9c0b0; --on-acc: #100907; --tint-mix: 20%;
+  --acc: #86e3bd; --acc-text: #86e3bd; --acc-fg: #86e3bd;
+  color-scheme: dark;
+}
+
+/* Amber Phosphor · Paper, print and screens */
+[data-scheme="amber-phosphor"] {
+  --paper: #1c0f00; --card: #2b1f11;
+  --ink: #ffcf87; --body: #dfb474; --muted: #bb955f; --faint: #7b6039;
+  --line: #4e391e; --hair: #33220e; --neg: #2c1c09; --neg-line: #6e5431;
+  --mark: #795e37; --ink-box: #e6b060; --on-acc: #0a0500; --tint-mix: 20%;
+  --acc: #ffa51f; --acc-text: #ffa51f; --acc-fg: #ffa51f;
+  color-scheme: dark;
+}
+
+/* Olive Grove · Places, plants and food */
+[data-scheme="olive-grove"] {
+  --paper: #40411f; --card: #4c4d2e;
+  --ink: #ffffff; --body: #e8e8e4; --muted: #d7d7d0; --faint: #90917d;
+  --line: #6a6b50; --hair: #535435; --neg: #4d4e2f; --neg-line: #858570;
+  --mark: #8c8d79; --ink-box: #dcd8ae; --on-acc: #16170b; --tint-mix: 20%;
+  --acc: #f0cf60; --acc-text: #f5d465; --acc-fg: #f5d465;
+  color-scheme: dark;
+}
+
+/* Moss · Places, plants and food */
+[data-scheme="moss"] {
+  --paper: #26301a; --card: #343d29;
+  --ink: #f6fce3; --body: #d9dfc7; --muted: #bcc3ab; --faint: #7d866e;
+  --line: #545d46; --hair: #3b442e; --neg: #353e28; --neg-line: #717962;
+  --mark: #737b64; --ink-box: #c5d0a6; --on-acc: #0d1109; --tint-mix: 20%;
+  --acc: #c5d84a; --acc-text: #c5d84a; --acc-fg: #c5d84a;
+  color-scheme: dark;
+}
+
+/* Paperback Green · Paper, print and screens */
+[data-scheme="paperback-green"] {
+  --paper: #0d5138; --card: #1d5c45;
+  --ink: #ffffff; --body: #f0f5f3; --muted: #d6e1dd; --faint: #739a8c;
+  --line: #427764; --hair: #25624c; --neg: #1e5d46; --neg-line: #649080;
+  --mark: #779e90; --ink-box: #e4ecd2; --on-acc: #051c14; --tint-mix: 20%;
+  --acc: #f5d77a; --acc-text: #fcde81; --acc-fg: #fcde81;
+  color-scheme: dark;
+}
+
+/* Pine Forest · Places, plants and food */
+[data-scheme="pine-forest"] {
+  --paper: #0f2e22; --card: #1f3c30;
+  --ink: #e6f0e4; --body: #c8d5c9; --muted: #a3b4a8; --faint: #697f73;
+  --line: #3e594d; --hair: #254135; --neg: #1e3c30; --neg-line: #5c7468;
+  --mark: #637a6e; --ink-box: #b9d0bb; --on-acc: #05100c; --tint-mix: 20%;
+  --acc: #e6a55c; --acc-text: #e6a55c; --acc-fg: #e6a55c;
+  color-scheme: dark;
+}
+
+/* Green Phosphor · Paper, print and screens */
+[data-scheme="green-phosphor"] {
+  --paper: #04180b; --card: #14271b;
+  --ink: #a5f5b5; --body: #8ed69d; --muted: #78b785; --faint: #487552;
+  --line: #274930; --hair: #142e1c; --neg: #0f2717; --neg-line: #3e6848;
+  --mark: #436e4d; --ink-box: #7fdc93; --on-acc: #010804; --tint-mix: 20%;
+  --acc: #3dff6e; --acc-text: #3dff6e; --acc-fg: #3dff6e;
+  color-scheme: dark;
+}
+
+/* Monoindustrial · Known palette */
+[data-scheme="monoindustrial"] {
+  --paper: #222c28; --card: #303a36;
+  --ink: #f2f5f3; --body: #d5d9d7; --muted: #a9afac; --faint: #79807d;
+  --line: #505855; --hair: #37403c; --neg: #313a36; --neg-line: #6d7471;
+  --mark: #717875; --ink-box: #a8b3ab; --on-acc: #0c0f0e; --tint-mix: 20%;
+  --acc: #a39e64; --acc-text: #b6b176; --acc-fg: #b6b176;
+  color-scheme: dark;
+}
+
+/* Mountain Scape Night · Colours of an app design */
+[data-scheme="mountain-scape-night"] {
+  --paper: #154943; --card: #24554f;
+  --ink: #ffffff; --body: #e8edec; --muted: #ced9d8; --faint: #779592;
+  --line: #48716c; --hair: #2c5b56; --neg: #255650; --neg-line: #698b87;
+  --mark: #779592; --ink-box: #85b692; --on-acc: #071a17; --tint-mix: 20%;
+  --acc: #81d9c1; --acc-text: #90e8cf; --acc-fg: #90e8cf;
+  color-scheme: dark;
+}
+
+/* Resort · Colours of an app design */
+[data-scheme="resort"] {
+  --paper: #006254; --card: #116c5f;
+  --ink: #ffffff; --body: #ffffff; --muted: #d1e3e0; --faint: #6ba49c;
+  --line: #38857a; --hair: #1a7265; --neg: #126d60; --neg-line: #5c9b92;
+  --mark: #85b4ad; --ink-box: #c2f0e4; --on-acc: #00221d; --tint-mix: 20%;
+  --acc: #fe9a4d; --acc-text: #fddac2; --acc-fg: #fddac2;
+  color-scheme: dark;
+}
+
+/* Midnight Ocean · Places, plants and food */
+[data-scheme="midnight-ocean"] {
+  --paper: #03262b; --card: #133439;
+  --ink: #d8f3f3; --body: #bad6d7; --muted: #98b6b7; --faint: #5c7c7f;
+  --line: #325357; --hair: #183b3f; --neg: #123439; --neg-line: #507073;
+  --mark: #547477; --ink-box: #93c9cc; --on-acc: #010d0f; --tint-mix: 20%;
+  --acc: #2ed3de; --acc-text: #2ed3de; --acc-fg: #2ed3de;
+  color-scheme: dark;
+}
+
+/* Solarized Dark · Atom, Sublime Text */
+[data-scheme="solarized-dark"] {
+  --paper: #002b36; --card: #113943;
+  --ink: #eee8d5; --body: #cdcebf; --muted: #9faaa1; --faint: #647a79;
+  --line: #345559; --hair: #183e46; --neg: #113841; --neg-line: #566f6f;
+  --mark: #5f7776; --ink-box: #93a1a1; --on-acc: #000f13; --tint-mix: 20%;
+  --acc: #c79a08; --acc-text: #cfa21d; --acc-fg: #cfa21d;
+  color-scheme: dark;
+}
+
+/* Mariana · Sublime Text */
+[data-scheme="mariana"] {
+  --paper: #1f3d4d; --card: #2e4a59;
+  --ink: #ffffff; --body: #e0e4e6; --muted: #bec7cb; --faint: #7d8e98;
+  --line: #506874; --hair: #35505f; --neg: #2f4b59; --neg-line: #70838d;
+  --mark: #768992; --ink-box: #c5d8e2; --on-acc: #0b151b; --tint-mix: 20%;
+  --acc: #f9ae58; --acc-text: #feba6e; --acc-fg: #feba6e;
+  color-scheme: dark;
+}
+
+/* Petrol & Coral · Colours of an app design */
+[data-scheme="petrol-coral"] {
+  --paper: #014960; --card: #12556a;
+  --ink: #ffffff; --body: #e8eff1; --muted: #b5cad1; --faint: #6c95a3;
+  --line: #397183; --hair: #1a5b70; --neg: #13566b; --neg-line: #5c8b99;
+  --mark: #6e97a4; --ink-box: #feddce; --on-acc: #001a22; --tint-mix: 20%;
+  --acc: #fe9079; --acc-text: #ffb6a6; --acc-fg: #ffb6a6;
+  color-scheme: dark;
+}
+
+/* Slate & Coral · Sanzo Wada's colour dictionary */
+[data-scheme="wada-slate"] {
+  --paper: #34454c; --card: #415158;
+  --ink: #ffffff; --body: #edeeef; --muted: #c8cdcf; --faint: #899397;
+  --line: #616e73; --hair: #48585e; --neg: #425259; --neg-line: #7d888c;
+  --mark: #899397; --ink-box: #b6bfc1; --on-acc: #12181b; --tint-mix: 20%;
+  --acc: #f58e84; --acc-text: #fdbfb7; --acc-fg: #fdbfb7;
+  color-scheme: dark;
+}
+
+/* Social Kit · Colours of an app design */
+[data-scheme="social-kit"] {
+  --paper: #005f80; --card: #116988;
+  --ink: #ffffff; --body: #ffffff; --muted: #e3edf1; --faint: #6ba2b5;
+  --line: #38829c; --hair: #1a6f8d; --neg: #126a89; --neg-line: #5c99ae;
+  --mark: #85b2c2; --ink-box: #75b8cd; --on-acc: #00212d; --tint-mix: 20%;
+  --acc: #fec80a; --acc-text: #ffeab7; --acc-fg: #ffeab7;
+  color-scheme: dark;
+}
+
+/* Storm · Places, plants and food */
+[data-scheme="storm"] {
+  --paper: #3b4a57; --card: #485662;
+  --ink: #ffffff; --body: #f7f8f8; --muted: #e0e2e4; --faint: #8d969e;
+  --line: #66727c; --hair: #4f5c68; --neg: #495763; --neg-line: #828b93;
+  --mark: #8f989f; --ink-box: #c9d5dd; --on-acc: #151a1e; --tint-mix: 20%;
+  --acc: #ffd84d; --acc-text: #ffe283; --acc-fg: #ffe283;
+  color-scheme: dark;
+}
+
+/* Invest Night · Colours of an app design */
+[data-scheme="invest-night"] {
+  --paper: #334050; --card: #404c5b;
+  --ink: #ffffff; --body: #e7e8ea; --muted: #cccfd3; --faint: #89909a;
+  --line: #606a77; --hair: #475362; --neg: #414d5c; --neg-line: #7c858f;
+  --mark: #858c96; --ink-box: #b5b9c1; --on-acc: #12161c; --tint-mix: 20%;
+  --acc: #00dda2; --acc-text: #2ae9ad; --acc-fg: #2ae9ad;
+  color-scheme: dark;
+}
+
+/* Cobalt · Sublime Text */
+[data-scheme="cobalt"] {
+  --paper: #003468; --card: #114172;
+  --ink: #ffffff; --body: #dbe3ea; --muted: #a6b8ca; --faint: #6b89a7;
+  --line: #386189; --hair: #1a4877; --neg: #124273; --neg-line: #5c7d9e;
+  --mark: #6383a3; --ink-box: #cfe2f5; --on-acc: #001224; --tint-mix: 20%;
+  --acc: #ff9d00; --acc-text: #ffa01d; --acc-fg: #ffa01d;
+  color-scheme: dark;
+}
+
+/* Everforest Dark · Known palette */
+[data-scheme="everforest-dark"] {
+  --paper: #2d353b; --card: #3b4248;
+  --ink: #fffbf2; --body: #e2dfd8; --muted: #c0c0bb; --faint: #858888;
+  --line: #5b6163; --hair: #42494d; --neg: #3c4348; --neg-line: #797c7d;
+  --mark: #7d8081; --ink-box: #d3c6aa; --on-acc: #101315; --tint-mix: 20%;
+  --acc: #a7c080; --acc-text: #b0ca89; --acc-fg: #b0ca89;
+  color-scheme: dark;
+}
+
+/* Slate Ember · Colours of an app design */
+[data-scheme="slate-ember"] {
+  --paper: #2a333c; --card: #384049;
+  --ink: #ebf4fc; --body: #d0d9e1; --muted: #adb6bf; --faint: #7b848d;
+  --line: #545d66; --hair: #3d464f; --neg: #384149; --neg-line: #6f7881;
+  --mark: #757e87; --ink-box: #d2e3ed; --on-acc: #0f1215; --tint-mix: 20%;
+  --acc: #fc8424; --acc-text: #ffa061; --acc-fg: #ffa061;
+  color-scheme: dark;
+}
+
+/* Aurora · Places, plants and food */
+[data-scheme="aurora"] {
+  --paper: #0a2436; --card: #1a3243;
+  --ink: #e3f6f5; --body: #c5d9da; --muted: #a4b9be; --faint: #657c86;
+  --line: #3a5260; --hair: #203949; --neg: #193343; --neg-line: #58707b;
+  --mark: #5a727d; --ink-box: #a9d5dc; --on-acc: #040d13; --tint-mix: 20%;
+  --acc: #63f2b4; --acc-text: #63f2b4; --acc-fg: #63f2b4;
+  color-scheme: dark;
+}
+
+/* Gadget · Colours of an app design */
+[data-scheme="gadget"] {
+  --paper: #0a1e33; --card: #1a2d40;
+  --ink: #ffffff; --body: #dddfe2; --muted: #98a1a9; --faint: #717d89;
+  --line: #405060; --hair: #233547; --neg: #1b2e41; --neg-line: #626f7c;
+  --mark: #606d7a; --ink-box: #c9c9c9; --on-acc: #040b12; --tint-mix: 20%;
+  --acc: #22ae83; --acc-text: #2db489; --acc-fg: #2db489;
+  color-scheme: dark;
+}
+
+/* Night Owl · Known palette */
+[data-scheme="night-owl"] {
+  --paper: #011627; --card: #122535;
+  --ink: #d6deeb; --body: #b8c2d0; --muted: #8e9aa8; --faint: #5a6a79;
+  --line: #304252; --hair: #162a3b; --neg: #102435; --neg-line: #4e5e6e;
+  --mark: #566675; --ink-box: #b5c7dc; --on-acc: #00080e; --tint-mix: 20%;
+  --acc: #c792ea; --acc-text: #c792ea; --acc-fg: #c792ea;
+  color-scheme: dark;
+}
+
+/* Ayu Dark · Zed */
+[data-scheme="ayu-dark"] {
+  --paper: #0d1017; --card: #1d2026;
+  --ink: #d9d7d3; --body: #bcbbb9; --muted: #9c9b9b; --faint: #636466;
+  --line: #3a3c40; --hair: #21242a; --neg: #1b1e24; --neg-line: #56585b;
+  --mark: #616264; --ink-box: #bfbdb6; --on-acc: #050608; --tint-mix: 20%;
+  --acc: #e6b450; --acc-text: #e6b450; --acc-fg: #e6b450;
+  color-scheme: dark;
+}
+
+/* Deep Indigo · Sanzo Wada's colour dictionary */
+[data-scheme="wada-indigo"] {
+  --paper: #051230; --card: #15213d;
+  --ink: #e8ecf5; --body: #c8cdd9; --muted: #9299aa; --faint: #646e83;
+  --line: #37425b; --hair: #1c2844; --neg: #15213e; --neg-line: #576077;
+  --mark: #5b657b; --ink-box: #a7d4e4; --on-acc: #020611; --tint-mix: 20%;
+  --acc: #f99d1b; --acc-text: #f99d1b; --acc-fg: #f99d1b;
+  color-scheme: dark;
+}
+
+/* National Park · Colours of an app design */
+[data-scheme="national-park"] {
+  --paper: #111324; --card: #202232;
+  --ink: #ffffff; --body: #dedee0; --muted: #94959c; --faint: #757680;
+  --line: #454754; --hair: #292b3a; --neg: #222433; --neg-line: #676873;
+  --mark: #646671; --ink-box: #a9adca; --on-acc: #06070d; --tint-mix: 20%;
+  --acc: #fc6f86; --acc-text: #fc6f86; --acc-fg: #fc6f86;
+  color-scheme: dark;
+}
+
+/* Neon Racer · Colours of an app design */
+[data-scheme="neon-racer"] {
+  --paper: #101629; --card: #202537;
+  --ink: #ffffff; --body: #dedee1; --muted: #91949d; --faint: #747883;
+  --line: #454958; --hair: #282d3e; --neg: #212638; --neg-line: #666a76;
+  --mark: #646874; --ink-box: #1aa2e0; --on-acc: #06080e; --tint-mix: 20%;
+  --acc: #cc54fc; --acc-text: #d168fe; --acc-fg: #d168fe;
+  color-scheme: dark;
+}
+
+/* Blackboard · Sublime Text */
+[data-scheme="blackboard"] {
+  --paper: #13203f; --card: #222e4b;
+  --ink: #f8f8f8; --body: #d8dade; --muted: #afb3bd; --faint: #737b8d;
+  --line: #455068; --hair: #2a3652; --neg: #232f4c; --neg-line: #656e82;
+  --mark: #656e82; --ink-box: #dfe4f2; --on-acc: #070b16; --tint-mix: 20%;
+  --acc: #fbde2d; --acc-text: #fbde2d; --acc-fg: #fbde2d;
+  color-scheme: dark;
+}
+
+/* Creativity · Colours of an app design */
+[data-scheme="creativity"] {
+  --paper: #051b61; --card: #152a6b;
+  --ink: #ffffff; --body: #dcdfe9; --muted: #949dbb; --faint: #6e7ba3;
+  --line: #3c4d84; --hair: #1e3271; --neg: #172b6c; --neg-line: #5f6d9a;
+  --mark: #626f9b; --ink-box: #fee01d; --on-acc: #020922; --tint-mix: 20%;
+  --acc: #fe53ad; --acc-text: #fd69b3; --acc-fg: #fd69b3;
+  color-scheme: dark;
+}
+
+/* Tomorrow Night Blue · Known palette */
+[data-scheme="tomorrow-night-blue"] {
+  --paper: #002451; --card: #11325c;
+  --ink: #ffffff; --body: #dbe0e7; --muted: #b0bbc9; --faint: #6b809a;
+  --line: #385477; --hair: #1a3a62; --neg: #12335d; --neg-line: #5c7390;
+  --mark: #5c7390; --ink-box: #bbdaff; --on-acc: #000d1c; --tint-mix: 20%;
+  --acc: #d1f1a9; --acc-text: #d1f1a9; --acc-fg: #d1f1a9;
+  color-scheme: dark;
+}
+
+/* Catppuccin Macchiato · Known palette */
+[data-scheme="catppuccin-macchiato"] {
+  --paper: #24273a; --card: #323547;
+  --ink: #eef2ff; --body: #d2d6e3; --muted: #b5b9c8; --faint: #797c8d;
+  --line: #505465; --hair: #383b4e; --neg: #323548; --neg-line: #6d7081;
+  --mark: #717485; --ink-box: #cad3f5; --on-acc: #0d0e14; --tint-mix: 20%;
+  --acc: #a6da95; --acc-text: #a6da95; --acc-fg: #a6da95;
+  color-scheme: dark;
+}
+
+/* Trail · Colours of an app design */
+[data-scheme="trail"] {
+  --paper: #20283e; --card: #2e364b;
+  --ink: #fefcfa; --body: #dfdee0; --muted: #aeb0b6; --faint: #7d818d;
+  --line: #515767; --hair: #363d51; --neg: #30374b; --neg-line: #707482;
+  --mark: #707482; --ink-box: #a8adca; --on-acc: #0b0e16; --tint-mix: 20%;
+  --acc: #0ccc6c; --acc-text: #0ccc6c; --acc-fg: #0ccc6c;
+  color-scheme: dark;
+}
+
+/* Ayu Mirage · Zed */
+[data-scheme="ayu-mirage"] {
+  --paper: #242936; --card: #323743;
+  --ink: #f0eee6; --body: #d3d2cd; --muted: #b5b5b3; --faint: #7a7c80;
+  --line: #51545d; --hair: #383d48; --neg: #323742; --neg-line: #6d7075;
+  --mark: #727479; --ink-box: #cccac2; --on-acc: #0d0e13; --tint-mix: 20%;
+  --acc: #5ccfe6; --acc-text: #5ccfe6; --acc-fg: #5ccfe6;
+  color-scheme: dark;
+}
+
+/* Dracula · Known palette */
+[data-scheme="dracula"] {
+  --paper: #282a36; --card: #363843;
+  --ink: #f8f8f2; --body: #dbdbd8; --muted: #afb0b0; --faint: #7f8185;
+  --line: #56575f; --hair: #3d3f49; --neg: #373843; --neg-line: #73747a;
+  --mark: #75767c; --ink-box: #bdc3e0; --on-acc: #0e0f13; --tint-mix: 20%;
+  --acc: #ff79c6; --acc-text: #ff89cb; --acc-fg: #ff89cb;
+  color-scheme: dark;
+}
+
+/* One Dark · Atom, Zed */
+[data-scheme="one-dark"] {
+  --paper: #282c34; --card: #363a41;
+  --ink: #e8ebf0; --body: #cdd0d6; --muted: #aeb2b8; --faint: #797c83;
+  --line: #52565d; --hair: #3b3f47; --neg: #353941; --neg-line: #6d7178;
+  --mark: #75787f; --ink-box: #abb2bf; --on-acc: #0e0f12; --tint-mix: 20%;
+  --acc: #61afef; --acc-text: #6cbafb; --acc-fg: #6cbafb;
+  color-scheme: dark;
+}
+
+/* SpaceCadet · Sublime Text */
+[data-scheme="spacecadet"] {
+  --paper: #1d2951; --card: #2c375c;
+  --ink: #e8edfa; --body: #ccd2e2; --muted: #afb6cb; --faint: #727b98;
+  --line: #4a5476; --hair: #313d62; --neg: #2b375d; --neg-line: #66708e;
+  --mark: #6e7795; --ink-box: #bcc6e0; --on-acc: #0a0e1c; --tint-mix: 20%;
+  --acc: #d9b77e; --acc-text: #d9b77e; --acc-fg: #d9b77e;
+  color-scheme: dark;
+}
+
+/* Nord · Known palette */
+[data-scheme="nord"] {
+  --paper: #2e3440; --card: #3c414c;
+  --ink: #f8fbff; --body: #dcdfe4; --muted: #bdc1c8; --faint: #838890;
+  --line: #5a606a; --hair: #424853; --neg: #3c424d; --neg-line: #777c85;
+  --mark: #7b8089; --ink-box: #d8dee9; --on-acc: #101216; --tint-mix: 20%;
+  --acc: #88c0d0; --acc-text: #91cada; --acc-fg: #91cada;
+  color-scheme: dark;
+}
+
+/* Julie Night · Colours of an app design */
+[data-scheme="julie-night"] {
+  --paper: #283b63; --card: #36486d;
+  --ink: #ffffff; --body: #e1e4e9; --muted: #b4bac8; --faint: #828da5;
+  --line: #576685; --hair: #3e4f73; --neg: #37496e; --neg-line: #75829b;
+  --mark: #7e89a1; --ink-box: #d2f0fd; --on-acc: #0e1523; --tint-mix: 20%;
+  --acc: #f46364; --acc-text: #fea39e; --acc-fg: #fea39e;
+  color-scheme: dark;
+}
+
+/* Paper Plane · Colours of an app design */
+[data-scheme="paper-plane"] {
+  --paper: #1138b6; --card: #2045bb;
+  --ink: #ffffff; --body: #eef1fa; --muted: #e2e7f6; --faint: #758cd5;
+  --line: #4564c6; --hair: #294cbd; --neg: #2246bb; --neg-line: #6780d0;
+  --mark: #7e94d8; --ink-box: #d3d3d3; --on-acc: #061440; --tint-mix: 20%;
+  --acc: #ffffff; --acc-text: #ffffff; --acc-fg: #ffffff;
+  color-scheme: dark;
+}
+
+/* Blueprint · Paper, print and screens */
+[data-scheme="blueprint"] {
+  --paper: #174a8c; --card: #265693;
+  --ink: #ffffff; --body: #f8fafc; --muted: #dfe6ef; --faint: #7896bc;
+  --line: #4a72a5; --hair: #2e5c98; --neg: #275794; --neg-line: #6b8bb5;
+  --mark: #829dc1; --ink-box: #dcecfb; --on-acc: #081a31; --tint-mix: 20%;
+  --acc: #a9dcff; --acc-text: #cbeaff; --acc-fg: #cbeaff;
+  color-scheme: dark;
+}
+
+/* Playlist · Colours of an app design */
+[data-scheme="playlist"] {
+  --paper: #3f3fa8; --card: #4b4bae;
+  --ink: #ffffff; --body: #fdfdfe; --muted: #d5d5ec; --faint: #9090cd;
+  --line: #6969bb; --hair: #5252b1; --neg: #4c4cae; --neg-line: #8484c7;
+  --mark: #9999d1; --ink-box: #ced1e1; --on-acc: #16163b; --tint-mix: 20%;
+  --acc: #fea401; --acc-text: #ffd098; --acc-fg: #ffd098;
+  color-scheme: dark;
+}
+
+/* Violet Bank · Colours of an app design */
+[data-scheme="violet-bank"] {
+  --paper: #5140a6; --card: #5c4cac;
+  --ink: #ffffff; --body: #ffffff; --muted: #eceaf5; --faint: #9a90cb;
+  --line: #776aba; --hair: #6253af; --neg: #5d4dac; --neg-line: #9085c6;
+  --mark: #a59cd1; --ink-box: #ffffff; --on-acc: #1c163a; --tint-mix: 20%;
+  --acc: #d9c6ff; --acc-text: #f0e9ff; --acc-fg: #f0e9ff;
+  color-scheme: dark;
+}
+
+/* Vinyl · Colours of an app design */
+[data-scheme="vinyl"] {
+  --paper: #3a3271; --card: #473f7a;
+  --ink: #ffffff; --body: #e3e2eb; --muted: #c4c2d4; --faint: #8d88ad;
+  --line: #655f90; --hair: #4e477f; --neg: #48407b; --neg-line: #817ca4;
+  --mark: #8984aa; --ink-box: #b378b3; --on-acc: #141228; --tint-mix: 20%;
+  --acc: #e38be3; --acc-text: #ffa7fe; --acc-fg: #ffa7fe;
+  color-scheme: dark;
+}
+
+/* Fitness Pink · Colours of an app design */
+[data-scheme="fitness-pink"] {
+  --paper: #353645; --card: #424351;
+  --ink: #fbfcfe; --body: #dfe0e4; --muted: #babbc1; --faint: #888993;
+  --line: #61626e; --hair: #494a58; --neg: #434452; --neg-line: #7c7d88;
+  --mark: #82838d; --ink-box: #c5c6d4; --on-acc: #131318; --tint-mix: 20%;
+  --acc: #fe6fb5; --acc-text: #ff9ec9; --acc-fg: #ff9ec9;
+  color-scheme: dark;
+}
+
+/* Language Lab Night · Colours of an app design */
+[data-scheme="language-lab-night"] {
+  --paper: #2e2c61; --card: #3c3a6b;
+  --ink: #ffffff; --body: #e2e1e9; --muted: #bebece; --faint: #8685a3;
+  --line: #5c5a84; --hair: #434171; --neg: #3d3b6c; --neg-line: #79789a;
+  --mark: #7d7c9d; --ink-box: #fe86bb; --on-acc: #100f22; --tint-mix: 20%;
+  --acc: #feba02; --acc-text: #feba02; --acc-fg: #feba02;
+  color-scheme: dark;
+}
+
+/* Night Flight · Colours of an app design */
+[data-scheme="night-flight"] {
+  --paper: #3a2a54; --card: #47385f;
+  --ink: #fefdfd; --body: #e3dfe5; --muted: #b7b1c0; --faint: #8c839b;
+  --line: #655879; --hair: #4e3f65; --neg: #483960; --neg-line: #817691;
+  --mark: #847a94; --ink-box: #d3d3d3; --on-acc: #140f1d; --tint-mix: 20%;
+  --acc: #aa79ed; --acc-text: #c7a4fe; --acc-fg: #c7a4fe;
+  color-scheme: dark;
+}
+
+/* Pastels on Dark · Sublime Text */
+[data-scheme="pastels-on-dark"] {
+  --paper: #2f2d45; --card: #3d3b51;
+  --ink: #f7f7ff; --body: #dbdbe5; --muted: #bdbcc9; --faint: #838293;
+  --line: #5b596e; --hair: #434158; --neg: #3d3b52; --neg-line: #777688;
+  --mark: #7b7a8c; --ink-box: #cfcfec; --on-acc: #101018; --tint-mix: 20%;
+  --acc: #b4b4ff; --acc-text: #b8b8ff; --acc-fg: #b8b8ff;
+  color-scheme: dark;
+}
+
+/* Synthwave '84 · Known palette */
+[data-scheme="synthwave"] {
+  --paper: #2a1f4a; --card: #382e56;
+  --ink: #ffffff; --body: #e1e0e6; --muted: #b0acbc; --faint: #837d96;
+  --line: #595072; --hair: #3f355c; --neg: #392f57; --neg-line: #77708b;
+  --mark: #77708b; --ink-box: #b6f5f3; --on-acc: #0f0b1a; --tint-mix: 20%;
+  --acc: #ff7edb; --acc-text: #ff82dc; --acc-fg: #ff82dc;
+  color-scheme: dark;
+}
+
+/* Twilight · Sublime Text */
+[data-scheme="twilight"] {
+  --paper: #2a1d45; --card: #382c51;
+  --ink: #f3eefb; --body: #d7d1e2; --muted: #b1a9bf; --faint: #7e7591;
+  --line: #564b6d; --hair: #3e3257; --neg: #382c52; --neg-line: #726887;
+  --mark: #766c8a; --ink-box: #cfc2e6; --on-acc: #0f0a18; --tint-mix: 20%;
+  --acc: #d9ac62; --acc-text: #d9ac62; --acc-fg: #d9ac62;
+  color-scheme: dark;
+}
+
+/* Midnight Bank · Colours of an app design */
+[data-scheme="midnight-bank"] {
+  --paper: #22233b; --card: #303148;
+  --ink: #fcfcfd; --body: #dddee2; --muted: #9e9faa; --faint: #7e7e8c;
+  --line: #525366; --hair: #38394e; --neg: #313249; --neg-line: #707181;
+  --mark: #707181; --ink-box: #fc9c0c; --on-acc: #0c0c15; --tint-mix: 20%;
+  --acc: #fc24e4; --acc-text: #fd5fe7; --acc-fg: #fd5fe7;
+  color-scheme: dark;
+}
+
+/* Polyglot · Colours of an app design */
+[data-scheme="polyglot"] {
+  --paper: #1d1658; --card: #2c2563;
+  --ink: #ffffff; --body: #dfdee8; --muted: #a7a4be; --faint: #7c789e;
+  --line: #4f497d; --hair: #342d69; --neg: #2d2664; --neg-line: #6e6a94;
+  --mark: #6e6a94; --ink-box: #01a2db; --on-acc: #0a081f; --tint-mix: 20%;
+  --acc: #feac2b; --acc-text: #feac2b; --acc-fg: #feac2b;
+  color-scheme: dark;
+}
+
+/* Catppuccin Mocha · Known palette */
+[data-scheme="catppuccin-mocha"] {
+  --paper: #1e1e2e; --card: #2d2d3c;
+  --ink: #d5defc; --body: #bbc3df; --muted: #a2a8c2; --faint: #6b6f85;
+  --line: #46485b; --hair: #303143; --neg: #2b2b3c; --neg-line: #606378;
+  --mark: #676b80; --ink-box: #cdd6f4; --on-acc: #0b0b10; --tint-mix: 20%;
+  --acc: #cba6f7; --acc-text: #cba6f7; --acc-fg: #cba6f7;
+  color-scheme: dark;
+}
+
+/* Helpline · Colours of an app design */
+[data-scheme="helpline"] {
+  --paper: #280550; --card: #36155b;
+  --ink: #fefefd; --body: #e0dbe5; --muted: #a293b3; --faint: #826e99;
+  --line: #573c76; --hair: #3d1e61; --neg: #37165c; --neg-line: #755f8e;
+  --mark: #776190; --ink-box: #54b4e3; --on-acc: #0e021c; --tint-mix: 20%;
+  --acc: #a55dfc; --acc-text: #b47eff; --acc-fg: #b47eff;
+  color-scheme: dark;
+}
+
+/* Tokyo Night · Known palette */
+[data-scheme="tokyo-night"] {
+  --paper: #1a1b26; --card: #292a34;
+  --ink: #c8d2fd; --body: #b0b8df; --muted: #979fc1; --faint: #636880;
+  --line: #404355; --hair: #2b2d3c; --neg: #262835; --neg-line: #595d73;
+  --mark: #636880; --ink-box: #a9b1d6; --on-acc: #09090d; --tint-mix: 20%;
+  --acc: #7aa2f7; --acc-text: #7aa2f7; --acc-fg: #7aa2f7;
+  color-scheme: dark;
+}
+
+/* Rosé Pine · Zed Legacy Themes extension */
+[data-scheme="rose-pine"] {
+  --paper: #191724; --card: #282632;
+  --ink: #e0def4; --body: #c4c2d7; --muted: #a6a4b8; --faint: #6d6b7b;
+  --line: #454352; --hair: #2d2b39; --neg: #272533; --neg-line: #615f6f;
+  --mark: #676575; --ink-box: #e0def4; --on-acc: #09080d; --tint-mix: 20%;
+  --acc: #ebbcba; --acc-text: #ebbcba; --acc-fg: #ebbcba;
+  color-scheme: dark;
+}
+
+/* All Hallow's Eve · Sublime Text */
+[data-scheme="all-hallows-eve"] {
+  --paper: #1b0a26; --card: #2a1a34;
+  --ink: #f6ecff; --body: #d7cce1; --muted: #9e92a8; --faint: #776981;
+  --line: #4b3c56; --hair: #31213c; --neg: #2a1a35; --neg-line: #6a5b74;
+  --mark: #6c5e76; --ink-box: #cdb0e6; --on-acc: #09040d; --tint-mix: 20%;
+  --acc: #f58220; --acc-text: #f58220; --acc-fg: #f58220;
+  color-scheme: dark;
+}
+
+/* Paperback Purple · Paper, print and screens */
+[data-scheme="paperback-purple"] {
+  --paper: #4c2a78; --card: #583881;
+  --ink: #ffffff; --body: #e6e1ec; --muted: #d4ccdf; --faint: #9783b1;
+  --line: #735996; --hair: #5e3f86; --neg: #593981; --neg-line: #8c77a9;
+  --mark: #9581af; --ink-box: #e3d3f5; --on-acc: #1b0f2a; --tint-mix: 20%;
+  --acc: #ffcf5c; --acc-text: #ffcf5c; --acc-fg: #ffcf5c;
+  color-scheme: dark;
+}
+
+/* Plum · Places, plants and food */
+[data-scheme="plum"] {
+  --paper: #46183e; --card: #52274b;
+  --ink: #fceaf6; --body: #e3cddc; --muted: #c9afc2; --faint: #92708b;
+  --line: #6e4666; --hair: #582d50; --neg: #53274b; --neg-line: #886480;
+  --mark: #8d6a86; --ink-box: #e6c3dc; --on-acc: #190816; --tint-mix: 20%;
+  --acc: #ff9fc4; --acc-text: #ff9fc4; --acc-fg: #ff9fc4;
+  color-scheme: dark;
+}
+
+/* Dusk · Ghostreader */
+[data-scheme="dusk"] {
+  --paper: #2c1f2a; --card: #3a2e38;
+  --ink: #efe4e6; --body: #d4c8cc; --muted: #afa3a8; --faint: #7e7279;
+  --line: #574a53; --hair: #40333d; --neg: #3a2d37; --neg-line: #72666e;
+  --mark: #786c73; --ink-box: #d9c6cf; --on-acc: #0f0b0f; --tint-mix: 20%;
+  --acc: #e5836b; --acc-text: #ef8c74; --acc-fg: #ef8c74;
+  color-scheme: dark;
+}
+
+/* Amy · Sublime Text */
+[data-scheme="amy"] {
+  --paper: #2b0030; --card: #39113d;
+  --ink: #dcdcff; --body: #c3bde2; --muted: #9e8fb7; --faint: #755c87;
+  --line: #52305e; --hair: #3d1645; --neg: #370f3e; --neg-line: #6b4f7b;
+  --mark: #755c87; --ink-box: #c9b8ff; --on-acc: #0f0011; --tint-mix: 20%;
+  --acc: #a080ff; --acc-text: #a080ff; --acc-fg: #a080ff;
+  color-scheme: dark;
+}
+
+/* Black on White · Paper, print and screens */
+[data-scheme="black-on-white"] {
+  --paper: #ffffff; --card: #f6f6f6;
+  --ink: #000000; --body: #242424; --muted: #5e5e5e; --faint: #949494;
+  --line: #d1d1d1; --hair: #e6e6e6; --neg: #ededed; --neg-line: #a3a3a3;
+  --mark: #919191; --ink-box: #000000; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #000000; --acc-text: #000000; --acc-fg: #000000;
+  color-scheme: light;
+}
+
+/* One Light · Atom, Zed */
+[data-scheme="one-light"] {
+  --paper: #f3f3f6; --card: #fafafb;
+  --ink: #383a42; --body: #4e5058; --muted: #5d5f66; --faint: #a4a5aa;
+  --line: #d1d2d6; --hair: #e0e1e4; --neg: #e6e6e9; --neg-line: #b0b0b5;
+  --mark: #888a8f; --ink-box: #383a42; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #a626a4; --acc-text: #a322a1; --acc-fg: #a626a4;
+  color-scheme: light;
+}
+
+/* Catppuccin Latte · Known palette */
+[data-scheme="catppuccin-latte"] {
+  --paper: #e6e9ef; --card: #f5f6f9;
+  --ink: #32344d; --body: #484a60; --muted: #585a6f; --faint: #9a9dab;
+  --line: #c6c8d2; --hair: #d4d7df; --neg: #d9dce4; --neg-line: #a5a8b5;
+  --mark: #7f8293; --ink-box: #4c4f69; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #8839ef; --acc-text: #7920dc; --acc-fg: #8839ef;
+  color-scheme: light;
+}
+
+/* Quiet · Ghostreader */
+[data-scheme="quiet"] {
+  --paper: #dfe2e7; --card: #eceef1;
+  --ink: #1d2129; --body: #383c44; --muted: #53575e; --faint: #8e9197;
+  --line: #bcbfc5; --hair: #cccfd4; --neg: #d1d4da; --neg-line: #999da3;
+  --mark: #7a7e84; --ink-box: #2a3444; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #4a5a72; --acc-text: #47576f; --acc-fg: #4a5a72;
+  color-scheme: light;
+}
+
+/* Mac Classic · Sublime Text */
+[data-scheme="mac-classic"] {
+  --paper: #d0d0d0; --card: #e4e4e4;
+  --ink: #000000; --body: #1d1d1d; --muted: #474747; --faint: #797979;
+  --line: #ababab; --hair: #bbbbbb; --neg: #c1c1c1; --neg-line: #858585;
+  --mark: #727272; --ink-box: #1a1a1a; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #0000dd; --acc-text: #0000dd; --acc-fg: #0000dd;
+  color-scheme: light;
+}
+
+/* E-ink · Paper, print and screens */
+[data-scheme="e-ink"] {
+  --paper: #cfd1cb; --card: #e3e4e1;
+  --ink: #1c1e1c; --body: #353735; --muted: #474946; --faint: #848682;
+  --line: #afb1ac; --hair: #bdbfba; --neg: #c2c4bf; --neg-line: #8f918c;
+  --mark: #70726e; --ink-box: #1c1e1c; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #303430; --acc-text: #303430; --acc-fg: #303430;
+  color-scheme: light;
+}
+
+/* MagicWB (Amiga) · Sublime Text */
+[data-scheme="magicwb-amiga"] {
+  --paper: #9c9c9c; --card: #c6c6c6;
+  --ink: #000000; --body: #0c0c0c; --muted: #252525; --faint: #5a5a5a;
+  --line: #808080; --hair: #8c8c8c; --neg: #919191; --neg-line: #646464;
+  --mark: #4c4c4c; --ink-box: #000000; --on-acc: #ffffff; --tint-mix: 14%;
+  --acc: #1b2f8f; --acc-text: #0d1475; --acc-fg: #1b2f8f;
+  color-scheme: light;
+}
+
+/* Dashboard · Colours of an app design */
+[data-scheme="dashboard"] {
+  --paper: #3b3c42; --card: #48494e;
+  --ink: #ffffff; --body: #e4e4e5; --muted: #d0d0d2; --faint: #8d8e91;
+  --line: #66676c; --hair: #4f5055; --neg: #494a4f; --neg-line: #828286;
+  --mark: #87888c; --ink-box: #c3c6cc; --on-acc: #151517; --tint-mix: 20%;
+  --acc: #fbc33b; --acc-text: #ffc849; --acc-fg: #ffc849;
+  color-scheme: dark;
+}
+
+/* Gruvbox Dark Soft · Zed */
+[data-scheme="gruvbox-dark-soft"] {
+  --paper: #3c3836; --card: #494543;
+  --ink: #fff9de; --body: #e6e0c8; --muted: #c5bfac; --faint: #8e897d;
+  --line: #67625b; --hair: #504b47; --neg: #4a4642; --neg-line: #827d72;
+  --mark: #8a8579; --ink-box: #ebdbb2; --on-acc: #151413; --tint-mix: 20%;
+  --acc: #d3869b; --acc-text: #f8a8bd; --acc-fg: #f8a8bd;
+  color-scheme: dark;
+}
+
+/* Gruvbox Dark · Zed */
+[data-scheme="gruvbox-dark"] {
+  --paper: #282828; --card: #363636;
+  --ink: #fbf1c7; --body: #ddd5b1; --muted: #b3ad91; --faint: #817c6b;
+  --line: #56544b; --hair: #3d3c38; --neg: #373633; --neg-line: #747061;
+  --mark: #787464; --ink-box: #ebdbb2; --on-acc: #0e0e0e; --tint-mix: 20%;
+  --acc: #fe8019; --acc-text: #fe8f44; --acc-fg: #fe8f44;
+  color-scheme: dark;
+}
+
+/* Monokai Bright · Sublime Text */
+[data-scheme="monokai-bright"] {
+  --paper: #272822; --card: #353630;
+  --ink: #f8f8f2; --body: #dbdbd5; --muted: #9e9f99; --faint: #7f7f79;
+  --line: #555650; --hair: #3c3d37; --neg: #363731; --neg-line: #72736d;
+  --mark: #72736d; --ink-box: #e7e7e1; --on-acc: #0e0e0c; --tint-mix: 20%;
+  --acc: #f92672; --acc-text: #fe7093; --acc-fg: #fe7093;
+  color-scheme: dark;
+}
+
+/* Monokai · Sublime Text */
+[data-scheme="monokai"] {
+  --paper: #272822; --card: #353630;
+  --ink: #f8f8f2; --body: #dbdbd5; --muted: #bbbcb6; --faint: #7f7f79;
+  --line: #555650; --hair: #3c3d37; --neg: #363731; --neg-line: #72736d;
+  --mark: #72736d; --ink-box: #f8f8f2; --on-acc: #0e0e0c; --tint-mix: 20%;
+  --acc: #e6db74; --acc-text: #e6db74; --acc-fg: #e6db74;
+  color-scheme: dark;
+}
+
+/* Gruvbox Dark Hard · Zed */
+[data-scheme="gruvbox-dark-hard"] {
+  --paper: #1d2021; --card: #2c2e2f;
+  --ink: #edddb4; --body: #d0c39f; --muted: #b3a88b; --faint: #746f5f;
+  --line: #4b4a41; --hair: #323330; --neg: #2c2d2b; --neg-line: #686456;
+  --mark: #706c5c; --ink-box: #d5c4a1; --on-acc: #0a0b0c; --tint-mix: 20%;
+  --acc: #b8bb26; --acc-text: #b8bb26; --acc-fg: #b8bb26;
+  color-scheme: dark;
+}
+
+/* Atom Dark · Atom */
+[data-scheme="atom-dark"] {
+  --paper: #1d1f21; --card: #2c2e2f;
+  --ink: #eceeed; --body: #cfd1d0; --muted: #b4b6b6; --faint: #747677;
+  --line: #4b4d4e; --hair: #323435; --neg: #2b2d2f; --neg-line: #686a6a;
+  --mark: #6a6c6c; --ink-box: #c5c8c6; --on-acc: #0a0b0c; --tint-mix: 20%;
+  --acc: #a8ff60; --acc-text: #a8ff60; --acc-fg: #a8ff60;
+  color-scheme: dark;
+}
+
+/* Messenger · Colours of an app design */
+[data-scheme="messenger"] {
+  --paper: #1d1d1d; --card: #2c2c2c;
+  --ink: #ffffff; --body: #dfdfdf; --muted: #979797; --faint: #7c7c7c;
+  --line: #4f4f4f; --hair: #343434; --neg: #2d2d2d; --neg-line: #6e6e6e;
+  --mark: #6c6c6c; --ink-box: #b4b3b4; --on-acc: #0a0a0a; --tint-mix: 20%;
+  --acc: #8962df; --acc-text: #a782ff; --acc-fg: #a782ff;
+  color-scheme: dark;
+}
+
+/* Graphite · Colours of an app design */
+[data-scheme="graphite"] {
+  --paper: #1a1a1c; --card: #29292b;
+  --ink: #f2f2f3; --body: #d4d4d5; --muted: #b3b3b5; --faint: #757576;
+  --line: #4a4a4b; --hair: #303032; --neg: #29292b; --neg-line: #686869;
+  --mark: #686869; --ink-box: #9a9a9c; --on-acc: #09090a; --tint-mix: 20%;
+  --acc: #f2f2f3; --acc-text: #f2f2f3; --acc-fg: #f2f2f3;
+  color-scheme: dark;
+}
+
+/* Kanagawa Dragon · Known palette */
+[data-scheme="kanagawa-dragon"] {
+  --paper: #181616; --card: #272525;
+  --ink: #c7cbc7; --body: #afb2ae; --muted: #969895; --faint: #626260;
+  --line: #3f3e3d; --hair: #2a2828; --neg: #242322; --neg-line: #575756;
+  --mark: #656664; --ink-box: #a6a69c; --on-acc: #080808; --tint-mix: 20%;
+  --acc: #8a9a7b; --acc-text: #8d9d7e; --acc-fg: #8d9d7e;
+  color-scheme: dark;
+}
+
+/* Flexoki Dark · Known palette */
+[data-scheme="flexoki-dark"] {
+  --paper: #100f0f; --card: #201f1f;
+  --ink: #cecdc3; --body: #b3b2aa; --muted: #8c8b84; --faint: #605f5b;
+  --line: #3a3937; --hair: #232221; --neg: #1d1c1c; --neg-line: #545350;
+  --mark: #64635e; --ink-box: #b7b5ac; --on-acc: #060505; --tint-mix: 20%;
+  --acc: #d14d41; --acc-text: #e66053; --acc-fg: #e66053;
+  color-scheme: dark;
+}
+
+/* Neon Stats · Colours of an app design */
+[data-scheme="neon-stats"] {
+  --paper: #010101; --card: #141414;
+  --ink: #ffffff; --body: #dbdbdb; --muted: #838383; --faint: #6c6c6c;
+  --line: #393939; --hair: #1a1a1a; --neg: #131313; --neg-line: #5c5c5c;
+  --mark: #5c5c5c; --ink-box: #c89cf3; --on-acc: #000000; --tint-mix: 20%;
+  --acc: #855bed; --acc-text: #9168fb; --acc-fg: #9168fb;
+  color-scheme: dark;
+}
+
+/* Night · Ghostreader */
+[data-scheme="night"] {
+  --paper: #000000; --card: #131313;
+  --ink: #c2b4a6; --body: #ab9e92; --muted: #8a8076; --faint: #514c46;
+  --line: #2b2825; --hair: #131211; --neg: #0e0d0c; --neg-line: #46413c;
+  --mark: #635c55; --ink-box: #a89a8c; --on-acc: #000000; --tint-mix: 20%;
+  --acc: #b8694c; --acc-text: #bf6f52; --acc-fg: #bf6f52;
+  color-scheme: dark;
+}
+
+/* Yellow on Black · Paper, print and screens */
+[data-scheme="yellow-on-black"] {
+  --paper: #000000; --card: #131313;
+  --ink: #ffffff; --body: #dbdbdb; --muted: #969696; --faint: #6b6b6b;
+  --line: #383838; --hair: #1a1a1a; --neg: #121212; --neg-line: #5c5c5c;
+  --mark: #5c5c5c; --ink-box: #ffffff; --on-acc: #000000; --tint-mix: 20%;
+  --acc: #ffe600; --acc-text: #ffe600; --acc-fg: #ffe600;
+  color-scheme: dark;
+}

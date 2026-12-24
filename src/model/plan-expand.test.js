@@ -3,14 +3,22 @@
 import { describe, expect, it } from 'vitest';
 import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } from './plan.js';
 
+/** @import { Book, ScenesScreen, ThreadsChart } from './format.js' */
+
+/**
+ * @param {number} words
+ * @param {boolean} [key]
+ */
 const scene = (words, key = false) => ({ text: `{Then} ${'word '.repeat(words - 3)}at [home].`, with: ['A'], key });
 
+/** @type {ScenesScreen} */
 const scenes = {
   type: 'scenes',
   people: [{ name: 'A' }],
   scenes: [scene(30), scene(30), scene(30, true), scene(30), scene(30)],
 };
 
+/** @type {Book} */
 const book = {
   format: 1,
   id: 'b',
@@ -46,10 +54,11 @@ describe('only: app or pdf', () => {
   it('leaves PDF-only screens and sections out of the app', () => {
     const plan = buildPlan(book);
     const c1 = plan.chapters.find((c) => c.id === 'c1');
+    if (!c1) throw new Error('no chapter c1');
     const types = plan.screens.slice(c1.first, c1.first + c1.count).map((s) => s.content.type);
     expect(types).toEqual(['opener', 'summary', 'scenes', 'scene-list', 'scene-list']);
     // A chapter with PDF content only is "not in this guide yet" in the app.
-    expect(plan.parts[0].chapters.find((c) => c.id === 'c2').count).toBe(0);
+    expect(plan.parts[0].chapters.find((c) => c.id === 'c2')?.count).toBe(0);
   });
 
   it('gives the PDF every block that is not app-only', () => {
@@ -77,6 +86,7 @@ describe('scene lists', () => {
 describe('thread charts', () => {
   it('splits a long tracker into charts a phone can show', () => {
     const columns = Array.from({ length: 40 }, (_, i) => String(i + 1));
+    /** @type {ThreadsChart} */
     const c = {
       type: 'chart',
       chart: 'threads',

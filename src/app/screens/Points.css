@@ -1,0 +1,35 @@
+.points {
+  display: flex;
+  flex-direction: column;
+  gap: 1.05em;
+}
+
+.point-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 1.1em;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--acc-text);
+}
+
+.point-text {
+  margin-top: 0.25em;
+  font-size: 1.02em;
+  color: var(--body);
+  line-height: 1.42;
+}
+
+.barred .point {
+  padding-left: 0.95em;
+  border-left: 3px solid color-mix(in srgb, var(--acc) 45%, transparent);
+}
+
+.boxed .point {
+  padding: 0.85em 1em;
+  border-radius: var(--r);
+  border: 1px solid var(--hair);
+  background: var(--card);
+}

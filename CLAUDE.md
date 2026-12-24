@@ -13,8 +13,10 @@ The repository `matheusmartin/trackula` is organised in the same way: the README
 `docs/development.md` for the developer detail, `docs/architecture.md` for the code, one more file in `docs/` for each
 other subject, the pictures in `docs/images/`, `scripts/build-screenshots.js`, the names of the npm scripts, the checks
 (ESLint, Prettier, the type check, the tests next to the code, `.github/workflows/ci.yml`), and the sections "Keep the
-documentation true", "README.md", "Pictures", "Standards", "Tests" and "Commits" of this file. Keep it so.
-Two differences: the README of Trackula has no section "How it does it", and Trackula has Preact and its own layers. If
+documentation true", "README.md", "Pictures", "Standards", "Tests" and "Commits" of this file. The code has the same
+pattern too: Preact, one CSS file for each component, a `Platform` with a fake for the UI tests, a strict type check, and
+four layers, `model`, `data`, `services` and `app`. Keep it so.
+Two differences: the README of Trackula has no section "How it does it", and Trackula calls its second layer `sheets`. If
 you change this pattern here, make the same change in Trackula if the session has that repository; if not, say in your
 last message that Trackula needs it.
 
@@ -81,17 +83,20 @@ reports pictures that the README does not show, and pictures that are missing.
 - `npm run check` must pass: ESLint, Prettier, the type check, the tests and the build. Without Chromium, use
   `SKIP_PDF=1 npm run check`.
 - Prettier gives the format. Run `npm run format`; do not format by hand.
-- Each exported function has a JSDoc with the types of its parameters and of its result. TypeScript checks them. Do not
-  write `.ts` files. Give types to the private functions that you change ("Open items" in `docs/architecture.md`).
-- A folder of `src/` can use only the folders that "Layers" in `docs/architecture.md` lists. ESLint checks it. If you
-  add a folder, add it there and to `LAYERS` in `eslint.config.js`.
-- The app uses no package at run time. Give each development package an exact version, and commit `package-lock.json`.
+- Each exported function, class and component has a JSDoc with the types of its parameters and of its result. A private
+  function has the types that TypeScript cannot find itself. TypeScript checks them. Do not write `.ts` files.
+- A layer of `src/` can use only the layers that "Layers" in `docs/architecture.md` lists. ESLint checks it. If you add
+  a layer, add it there and to `eslint.config.js`.
+- Use Preact function components and hooks. The look of a component is in the CSS file with its name, next to it.
+- `src/app/` gets the browser through `Platform`, so the UI tests can use a fake.
+- Preact is the only package that the app uses at run time. Give each package an exact version, and commit
+  `package-lock.json`.
 
 ## Tests
 
 - The tests of `<name>.js` are in `<name>.test.js` in the same folder.
-- A UI test starts with `// @vitest-environment happy-dom` and uses Testing Library. Find elements by their role and
-  their name.
+- A UI test is in `src/app/` and ends with `.test.jsx`. It uses Testing Library (`@testing-library/preact`) and
+  `FakePlatform`. Find elements by their role and their name.
 - When you change code that has tests, change or add tests in the same commit.
 
 ## Commits

@@ -16,33 +16,35 @@ colours, and [content-format.md](content-format.md) the book files.
 
 - **Language: JavaScript** (ES modules). JSDoc comments give the types, and TypeScript checks them
   (`npm run typecheck`, with `checkJs` and `strict`).
-- **UI: the DOM, with no framework.** `h()` in `src/lib/dom.js` makes an element. The app uses no package at run time.
-- **Styles: plain CSS**, with tokens ([design.md](design.md)).
-- **Charts: HTML and SVG**, drawn by `src/charts/`.
-- **Build: Vite.**
-- **Tests: Vitest**; a UI test uses happy-dom and Testing Library.
+- **UI: Preact**, with function components and hooks. It is the only package that the app uses at run time.
+- **Styles: plain CSS**, with one file for each component, and tokens ([design.md](design.md)).
+- **Charts: HTML and SVG**, drawn by the components in `src/app/charts/`.
+- **Build: Vite**, with the Preact preset. The preset needs `@babel/core`.
+- **Tests: Vitest**; a UI test uses happy-dom and Testing Library (`@testing-library/preact`).
 - **Checks: ESLint, Prettier and the type check.**
 - **PDFs, icons and README pictures: Playwright and sharp**, only in `scripts/`.
 - **Hosting: static files** on GitHub Pages.
 
 ## Layers
 
-Each folder of `src/` can use only the folders in this table. ESLint checks it (`LAYERS` in `eslint.config.js`).
+`src/` has four layers. Each layer can use only the layers in this table. ESLint checks it (`onlyImports` in
+`eslint.config.js`).
 
 | Folder | Can use | Has |
 |---|---|---|
-| `model/` | nothing: no other folder, no browser API | The book format, its checks, and the plan of the screens |
-| `input/` | browser APIs | Swipe, long press, keys and wheel |
+| `model/` | nothing: no other layer, no package, no browser API | The book format, its checks, the plan of the screens, the layout of the charts, the list of the themes |
 | `data/` | `model` | Finds and loads the book files |
-| `lib/` | `model`, `router.js`, browser APIs | Helpers: DOM, theme, storage, PDF |
-| `charts/` | `model`, `lib` | One function for each chart type |
-| `screens/` | `model`, `lib`, `charts` | One renderer for each screen type |
-| `ui/` | all the folders above, `router.js` | The library, the reader, the menu |
-| `print/` | all the folders above, except `data` and `input` | The A4 pages |
+| `services/` | `model`, `data`, browser APIs | Swipe and long press, keys, the address, the theme in use, storage, the PDF download, full screen |
+| `app/` | all the layers above, and Preact | The components, their CSS, and the start of the app |
 
-Only `src/main.js` can use all of them. Put logic in `model/` when you can: there, a test needs no browser.
-For example, `lib/pdf.js` needs the name of a book type. The name is in `model/format.js`, because `lib/` cannot use
-`screens/`.
+Put logic in `model/` when you can: there, a test needs no browser. For example, `model/scene-layout.js` finds the place
+of each line and name of a scenes chart, and `app/charts/SceneChart.jsx` only draws them.
+
+**The platform.** The app gets the browser through one object, `Platform` (`src/app/Platform.js`): the address, the
+books, the theme, the PDF download, the print dialog, full screen and the clock. `BrowserPlatform.js` is the real one.
+The UI tests use `testing/FakePlatform.js`. For example, a test sets `platform.books.offline = true` to see the message
+"The books did not load." The input stays outside of it: the components call `attachSwipe`, `attachHold` and
+`attachKeys` directly, because a test can send those events.
 
 ## From a book to a screen
 
@@ -50,18 +52,19 @@ For example, `lib/pdf.js` needs the name of a book type. The name is in `model/f
 flowchart LR
     J["src/books/*.json"] --> V["model/validate.js<br/>check the format"]
     V --> P["model/plan.js<br/>flat list of screens"]
-    P --> R["screens/render.js<br/>+ charts/"]
-    R --> A["ui/reader.js<br/>the app"]
-    V --> PR["print/print.js<br/>+ charts/"]
+    P --> R["app/screens/<br/>+ app/charts/"]
+    R --> A["app/pages/ReaderPage.jsx<br/>the app"]
+    V --> PP["model/print-plan.js<br/>chapters and blocks of the PDF"]
+    PP --> PR["app/pages/PrintPage.jsx<br/>+ app/screens/ and app/charts/"]
     PR --> PDF["scripts/build-pdfs.js<br/>the PDF, in Paper's colours"]
-    PDF --> T["lib/pdf-colours.js<br/>the PDF in the reader's theme"]
+    PDF --> T["services/pdf-colours.js<br/>the PDF in the reader's theme"]
 ```
 
 - **A book is data.** The app checks each file when it loads it. A broken file shows an error tile in the
   library, and the other books still work.
 - **One flat list.** `model/plan.js` turns parts, chapters and sections into one list of screens. A swipe
   up is the next item in the list.
-- **One screen, one address.** The routes are in `src/router.js`:
+- **One screen, one address.** The routes are in `src/model/route.js`, and `src/app/App.jsx` shows the page:
 
   | Address | Shows |
   |---|---|
@@ -71,15 +74,17 @@ flowchart LR
   | `#/print/<book>` | The book on A4 pages; `build-pdfs.js` prints it |
   | `#/check/<book>` | Every screen, for `check-screens.js` |
 
-- **A screen must fit.** `fitScreen()` makes the type of a full screen up to 28% smaller. In development, a
+- **The reader moves the screens itself.** `app/pages/ScreenSlider.js` places the screens and runs the animations. It
+  knows nothing of Preact: `ReaderPage.jsx` renders the screens that it names, and gives it their elements.
+- **A screen must fit.** `fitScreen()` (`app/screens/fit.js`) makes the type of a full screen up to 28% smaller. In development, a
   screen that still does not fit has a red line at the bottom.
 - **Always from the network.** The app has no service worker and keeps no files, so it does not open offline. If the
   books do not load, the library says so. You can still install it: `public/manifest.webmanifest`. Earlier versions had
   a service worker: `public/sw.js` removes it from the browsers that still have it. Do not delete that file.
 - **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
-  file, and `lib/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
+  file, and `services/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
   browser), the reader gets the file in Paper's colours.
-- **No personal data.** `lib/storage.js` keeps one setting: the theme. Do not add a reading place, highlights or notes.
+- **No personal data.** `services/storage.js` keeps one setting: the theme. Do not add a reading place, highlights or notes.
 
 In development, "Download PDF" opens the print view (`#/print/<id>`), because the PDF file does not exist
 yet. The print view shows the theme in use.
@@ -92,40 +97,42 @@ Two tests have the name of their subject: `model/plan-expand.test.js` (how one b
 
 ```
 src/
-  main.js              start, and the change of route
-  router.js            the addresses
   books/               the book files (docs/content-format.md)
-  data/books.js        finds and loads the book files; opens old links to style files
   model/
     format.js          the book format: JSDoc types, and the lists of types, screens and charts
     validate.js        checks a book file and lists every problem
     lint.js            writing rules for book files: limits, style, spelling, spoilers
     plan.js            book → flat list of screens with part, chapter and section; navigation
-  input/
+    print-plan.js      book → chapters and blocks of the PDF
+    route.js           the addresses
+    text.js            the marks in a text: **bold**, {when}, [where]; typographic quotes
+    schemes.js         the list of the themes, and the theme for a saved choice
+    scene-layout.js    the places of the lines and names of a scenes chart
+    network-layout.js  the places of the names and links of a cast map or a concept map
+    svg-text.js        text width, line breaks and boxes for the SVG charts
+    book-map.js        the sizes of the chapters on the book map
+    pdf-file.js        the address and the name of a book's PDF
+  data/books.js        finds and loads the book files; opens old links to style files
+  services/
     gestures.js        swipe (axis lock, drag, commit or spring back) and long press
     keys.js            keyboard and wheel
-  ui/
-    library.js         main screen
-    reader.js          read mode: the stage, the slide between screens, moves
-    hud.js             the "where am I" indicator
-    menu.js            the one menu for the whole app
-    book-menu.js       the reader's part of the menu: library, contents, PDF
-    icons.js           the menu's icons
-    theme-screen.js    the theme screen
-    check.js           the screen check (#/check/<book>)
-  screens/render.js    one renderer per screen type; fit to screen
-  charts/
-    charts.js          HTML charts: bars, compare, flow, timeline, matrix, branches
-    network.js         cast maps and concept maps (SVG, like the ones below)
-    scenes.js          scenes and story threads
-    loops.js           cycle and layers
-    maps.js            mind map and x/y chart
-    svg.js             shared SVG helpers
-    bookmap.js         the book map on the cover
-  print/print.js       the PDF: the book on A4 pages
-  lib/                 DOM helpers, SVG sanitiser, PDF link and its colours, full screen and wake lock,
-                       settings storage, theme choice (scheme.js)
-  styles/              tokens.css and themes.css (docs/design.md), and one file per area of the app
+    address.js         the address of the browser tab
+    device.js          full screen, wake lock, vibration, reduced motion
+    storage.js         the settings on the device
+    scheme.js          the theme in use
+    pdf.js             the PDF download, and pdf-colours.js its colours
+    sanitize.js        removes scripts from the SVG of a figure
+  app/
+    main.jsx           start
+    App.jsx            the page of the address, the hold ring and the menu
+    Platform.js        what the app needs from the browser; BrowserPlatform.js gives it
+    MenuHost.js        the state of the menu, and usePageMenu: the part of a page
+    tokens.css themes.css base.css   the tokens, the themes (docs/design.md), the base look of the HTML elements
+    pages/             the library, the reader (and ScreenSlider.js), the PDF pages, the screen check
+    screens/           one component per screen type; Screen.jsx is the frame, Block.jsx chooses the component
+    charts/            one component per chart type; Chart.jsx chooses it
+    components/        the shared parts: menu, theme screen, HUD, book card, book map, labels, buttons
+    testing/           FakePlatform.js and a small book, for the UI tests
 public/
   icons/               the app icons (scripts/build-icons.js)
   manifest.webmanifest the name and the icons of the installed app
@@ -142,19 +149,25 @@ scripts/
 
 - Prettier gives the format: 120 characters, single quotes.
 - Each exported function has a JSDoc with the types of its parameters and of its result.
+- A component is a function in a file with its name. `Menu.jsx` has the component `Menu`, and small parts that only it
+  uses.
+- The look of a component is in the CSS file with its name, next to it. The component imports it as its last import, so
+  its rules come after the rules of the components in it. `main.jsx` imports the tokens, the themes and the base first.
+- A component gets the browser from `platform`, not from a service. The exceptions are the input (`gestures.js`,
+  `keys.js`) and `sanitize.js`.
 - Use a type cast only where TypeScript cannot know the type. Example: the element that `querySelector` finds.
-- Prettier does not change `index.html`, `src/styles/themes.css` (their theme lists), the book files and the Markdown
+- Prettier does not change `index.html`, `src/app/themes.css` (their theme lists), the book files and the Markdown
   files.
 
 ## Tests
 
-- A test of logic runs in Node.js.
-- A UI test starts with `// @vitest-environment happy-dom`. It finds elements by their role and their name. Example:
-  `src/ui/reader.test.js` presses keys and picks a chapter in the menu.
+- `vite.config.js` has two groups of tests. `logic` (`model/`, `data/`, `services/`) runs in Node.js. `ui` (`app/`) runs
+  in happy-dom. `npx vitest run --project ui` runs one group.
+- A UI test renders a component with a `FakePlatform`. It finds elements by their role and their name. Example:
+  `src/app/pages/ReaderPage.test.jsx` presses keys and picks a chapter in the menu.
+- `src/app/screens/Block.test.jsx` draws one screen of each type in the books, for the app and for the PDF.
 - happy-dom does no layout. `npm run check:screens` checks in Chromium that every screen fits.
 
 ## Open items
 
-- `noImplicitAny` is off in `tsconfig.json`: about 500 parameters of private functions have no type. Give them types
-  when you change a file; when none is left, turn it on.
-- The type check does not read the tests and `scripts/`.
+- The type check does not read `scripts/`.

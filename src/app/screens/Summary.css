@@ -1,0 +1,23 @@
+.core {
+  padding: 1.15em 1.25em 1.25em;
+  border-radius: var(--r);
+  background: var(--tint);
+}
+
+.core-text {
+  font-size: 1.32em;
+  line-height: 1.38;
+  margin-top: 0.45em;
+}
+
+.why {
+  margin-top: 1em;
+  padding-top: 0.9em;
+  border-top: 1px solid color-mix(in srgb, var(--acc) 30%, transparent);
+}
+
+.why-text {
+  font-size: 1.12em;
+  line-height: 1.38;
+  margin-top: 0.4em;
+}

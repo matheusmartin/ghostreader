@@ -11,7 +11,7 @@
 //   threads chart   → one chart per 18 chapters, then the thread list when threads have a text
 // Screens and sections marked `only: "pdf"` are left out.
 
-/** @import { Book, Chapter, ListScreen, ScenesScreen, Screen, Section, ThreadsChart } from './format.js' */
+/** @import { Book, Chapter, ListScreen, Only, ScenesScreen, Screen, Section, ThreadsChart } from './format.js' */
 
 /**
  * A part of a scenes block, shown as a numbered list: scenes[from] to scenes[to - 1].
@@ -28,6 +28,7 @@
 
 /** @typedef {'app' | 'pdf'} Target */
 
+/** @type {(only: Only | undefined, target: Target) => boolean} */
 const shows = (only, target) => only === undefined || only === target;
 
 /**
@@ -47,6 +48,7 @@ export function chapterBlocks(ch, target) {
 /**
  * @param {Chapter} ch
  * @param {Target} target
+ * @returns {boolean}
  */
 export const hasBlocks = (ch, target) => chapterBlocks(ch, target).some((b) => b.screens.length > 0);
 
@@ -56,6 +58,7 @@ const SCENES_PER_SCREEN = 4;
 /** Most chapter columns in one thread chart on a phone. */
 export const THREAD_COLUMNS = 18;
 
+/** @param {string} s */
 const words = (s) =>
   s
     .replace(/[{}[\]*]/g, '')
@@ -105,6 +108,7 @@ export function threadRanges(c) {
   const out = [];
   for (let a = 0; a < n; a += size) {
     const cols = c.columns.slice(a, a + size);
+    /** @param {string} x */
     const inRange = (x) => cols.includes(x);
     out.push({
       ...c,
@@ -187,6 +191,7 @@ export function buildPlan(book) {
   /** @type {PlanChapter[]} */
   const chapters = [];
 
+  /** @type {(chapter: PlanChapter, content: AnyScreen, section: PlanSection | null) => void} */
   const add = (chapter, content, section) => {
     const inChapter = chapter.count++;
     if (chapter.first < 0) chapter.first = screens.length;
@@ -197,8 +202,9 @@ export function buildPlan(book) {
     screens.push({ index: screens.length, key: `${chapter.id}/${inChapter}`, content, chapter, section, inChapter });
   };
 
-  /** @returns {PlanPart} */
+  /** @type {(id: string) => PlanPart} */
   const pseudoPart = (id) => ({ id, kicker: '', chapters: [] });
+  /** @type {(kind: 'cover' | 'end', part: PlanPart) => PlanChapter} */
   const pseudoChapter = (kind, part) => {
     /** @type {PlanChapter} */
     const ch = {
@@ -227,6 +233,11 @@ export function buildPlan(book) {
     return planPart;
   });
 
+  /**
+   * @param {Chapter} ch
+   * @param {PlanPart} part
+   * @returns {PlanChapter}
+   */
   function planChapter(ch, part) {
     /** @type {PlanChapter} */
     const pc = {
@@ -248,6 +259,7 @@ export function buildPlan(book) {
     chapters.push(pc);
     if (ch.opener !== false) add(pc, { type: 'opener' }, null);
     for (const { section, screens } of blocks) {
+      /** @type {PlanSection | null} */
       let ps = null;
       if (section) {
         const i = (ch.sections ?? []).indexOf(section);
@@ -264,10 +276,17 @@ export function buildPlan(book) {
   return { book, parts, chapters, screens };
 }
 
-/** The screens one authored block becomes in the app. */
+/**
+ * The screens one authored block becomes in the app.
+ * @param {Screen} s
+ * @returns {AnyScreen[]}
+ */
 function expand(s) {
   if (s.type === 'scenes') {
-    return [s, ...sceneRuns(s.scenes).map(([from, to]) => ({ type: 'scene-list', source: s, from, to }))];
+    return [
+      s,
+      ...sceneRuns(s.scenes).map(([from, to]) => /** @type {const} */ ({ type: 'scene-list', source: s, from, to })),
+    ];
   }
   if (s.type === 'chart' && s.chart === 'threads') {
     const list = threadList(s);

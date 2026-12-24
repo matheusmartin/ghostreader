@@ -1,0 +1,23 @@
+.end {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6em;
+}
+
+.end-title {
+  font-size: 2.4em;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.end-text {
+  color: var(--body);
+  font-size: 1.05em;
+}
+
+.end-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin-top: 1em;
+}

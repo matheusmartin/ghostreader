@@ -93,6 +93,15 @@ export const TYPE_NAMES = {
  * @property {Screen[]} screens
  */
 
+/**
+ * "Fiction · to Chapter 3": the book type and the limit.
+ * @param {Book} b
+ * @returns {string}
+ */
+export function guideLabel(b) {
+  return [TYPE_NAMES[b.type], b.upTo ? `to ${b.upTo}` : ''].filter(Boolean).join(' · ');
+}
+
 /** @typedef {SummaryScreen | PointsScreen | StepsScreen | ListScreen | QuizScreen | TextScreen | ScenesScreen | ChartScreen | FigureScreen} Screen */
 
 /** Every screen `type`. */

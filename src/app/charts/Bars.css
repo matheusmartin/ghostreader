@@ -1,0 +1,53 @@
+/* Every row uses the columns of the chart (subgrid): all bars have the same scale, and the value
+   column is as wide as the widest value. A long label wraps. */
+.chart-bars {
+  display: grid;
+  grid-template-columns: minmax(min-content, 40%) 1fr max-content;
+  gap: 0.5em 0.54em;
+}
+
+.bar-row {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  align-items: center;
+  font-size: 0.9em;
+}
+
+.bar-label {
+  text-align: right;
+  color: var(--body);
+  line-height: 1.25;
+}
+
+.bar-track {
+  height: 1.05em;
+}
+
+.bar {
+  display: block;
+  height: 100%;
+  width: var(--w, 0);
+  min-width: 3px;
+  border-radius: 0 6px 6px 0;
+  background: var(--mark);
+}
+
+.bar-value {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+
+.bar-row.focus .bar {
+  background: var(--acc);
+}
+
+.bar-row.focus .bar-label {
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.bar-row.focus .bar-value {
+  color: var(--acc-text);
+  font-weight: 700;
+}
