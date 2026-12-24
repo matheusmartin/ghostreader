@@ -24,7 +24,9 @@
    --paper page · --card cards · --ink, --body, --muted text · --faint, --line, --hair lines ·
    --neg, --neg-line negative side · --mark data marks · --ink-box ink shapes · --on-acc text on
    accent and ink shapes · --acc shapes · --acc-text small accent text · --acc-fg accent as large text.
-   --tint, the light fill, is computed where the theme is set. */
+   --tint, the light fill, and --sea, the sea of a map, are computed where the theme is set.
+   src/lib/pdf-colours.js lists every token: add a new one there too, or the PDF keeps Paper's colour. */
 :root, [data-scheme] {
   --tint: color-mix(in srgb, var(--acc) var(--tint-mix), var(--paper));
+  --sea: color-mix(in srgb, var(--acc) 5%, var(--card));
 }

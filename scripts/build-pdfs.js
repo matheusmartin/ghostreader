@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Builds one A4 PDF per book: dist/pdf/<book>.pdf. Run after `vite build` (npm run build does).
-// It serves dist/, opens #/print/<book> in Chromium (Playwright) and saves each page as a PDF.
+// It serves dist/, opens #/print/<book> in Chromium (Playwright) and saves each page as a PDF, in
+// the colours of Paper. The app changes them to the reader's theme (src/lib/pdf-colours.js).
 //
 //   node scripts/build-pdfs.js            every book in src/books
 //   node scripts/build-pdfs.js nexus-summary
@@ -11,6 +12,7 @@
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { preview } from 'vite';
+import { SOURCE_ACC_FG } from '../src/lib/pdf-colours.js';
 
 if (process.env.SKIP_PDF) {
   console.log('build-pdfs: SKIP_PDF is set, no PDFs built');
@@ -55,6 +57,12 @@ for (const id of ids) {
   try {
     await page.goto(`${base}#/print/${encodeURIComponent(id)}`);
     await page.waitForFunction(() => document.documentElement.dataset.printReady === '1', null, { timeout: 30_000 });
+    const colour = await page.evaluate((accFg) => {
+      const root = document.documentElement;
+      root.dataset.scheme = 'paper';
+      root.style.setProperty('--acc-fg', accFg);
+      return getComputedStyle(root).getPropertyValue('--muted').trim();
+    }, SOURCE_ACC_FG);
     if (errors.length) throw new Error(errors.join('; '));
     const title = await page.$eval('.pg-cover .cover-title', (el) => el.textContent ?? '');
     const out = join(dist, 'pdf', `${id}.pdf`);
@@ -67,7 +75,7 @@ for (const id of ids) {
       outline: true,
       displayHeaderFooter: true,
       headerTemplate: '<span></span>',
-      footerTemplate: `<div style="width:100%;padding:0 15mm;font:7pt Helvetica,Arial,sans-serif;color:#8a8c91;display:flex;justify-content:space-between">
+      footerTemplate: `<div style="width:100%;padding:0 15mm;font:7pt Helvetica,Arial,sans-serif;color:${colour};-webkit-print-color-adjust:exact;display:flex;justify-content:space-between">
         <span>${escape(title)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
     });
     const pages = await countPages(out);

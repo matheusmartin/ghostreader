@@ -13,12 +13,13 @@
 // Exit codes: 0 = done, 1 = a picture failed, or README.md and docs/images/ do not match.
 
 import { execFileSync } from 'node:child_process';
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import sharp from 'sharp';
 import { createServer } from 'vite';
+import { recolourPdf } from '../src/lib/pdf-colours.js';
 import { buildPlan } from '../src/model/plan.js';
 
 const BOOK = 'nexus-summary';
@@ -246,17 +247,25 @@ async function gif(browser, base, name) {
     .toFile(join(out, `${name}.gif`));
 }
 
-/** Three pages of the built PDF, side by side: the cover and the start of Chapter 1. */
-async function pdf() {
+/** Three pages of the built PDF, side by side, each in another theme: the cover and the start of
+ * Chapter 1. The app's own code changes the colours. */
+async function pdf(browser, app) {
   const file = join(root, `dist/pdf/${BOOK}.pdf`);
   if (!existsSync(file)) throw new Error('no PDF in dist/pdf: run `npm run build` first');
   const dir = mkdtempSync(join(tmpdir(), 'ghostreader-'));
   try {
-    const pages = [1, 6, 7].map((n) => {
-      execFileSync('pdftoppm', ['-r', '80', '-png', '-singlefile', '-f', n, '-l', n, file, join(dir, String(n))].map(String));
-      return framed(join(dir, `${n}.png`), 2).png().toBuffer();
-    });
-    await sharp(await Promise.all(pages), { join: { across: 3 } }).png({ palette: true, colours: 128 }).toFile(join(out, 'pdf.png'));
+    const page = await browser.newPage();
+    await page.goto(app);
+    const pages = [];
+    for (const [n, theme] of [[1, 'paper'], [6, 'matcha'], [7, 'dusk']]) {
+      const map = await page.evaluate(async (id) => (await import('/src/lib/pdf-colours.js')).colourMap(id), theme);
+      const themed = join(dir, `${theme}.pdf`);
+      writeFileSync(themed, await (await recolourPdf(new Uint8Array(readFileSync(file)), map)).bytes());
+      execFileSync('pdftoppm', ['-r', '80', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String));
+      pages.push(framed(join(dir, `${n}.png`), 2).png().toBuffer());
+    }
+    await page.close();
+    await sharp(await Promise.all(pages), { join: { across: 3 } }).png({ palette: true, colours: 256 }).toFile(join(out, 'pdf.png'));
   } finally {
     rmSync(dir, { recursive: true });
   }
@@ -280,7 +289,7 @@ const queue = [...(asked.length ? asked : all)];
 const worker = async () => {
   for (let name = queue.shift(); name; name = queue.shift()) {
     try {
-      if (name === 'pdf') await pdf();
+      if (name === 'pdf') await pdf(browser, app);
       else if (STILLS[name]) await still(browser, app, name);
       else await gif(browser, app, name);
       console.log(`${name}: done`);

@@ -301,6 +301,6 @@
 
 /* ---- maps (the ghostreader-book skill's map.py): real places only ------------------------------ */
 .figure svg.map { overflow: hidden; }
-.figure svg .sea  { fill: color-mix(in srgb, var(--acc) 5%, var(--card)); stroke: var(--line); stroke-width: 1; }
+.figure svg .sea  { fill: var(--sea); stroke: var(--line); stroke-width: 1; }
 .figure svg .land { fill: var(--neg); stroke: var(--paper); stroke-width: .6; }
 .figure svg .pin  { stroke: var(--paper); stroke-width: 1.4; }

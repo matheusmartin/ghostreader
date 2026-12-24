@@ -250,4 +250,8 @@ fill, text step).
 Charts follow the same roles: the one key element (the centre of a cast map, the turning-point
 scene, the conclusion) in the accent colour, everything else in ink and grey, names on tint pills.
 Data charts (bars, story threads) have no key element; their caption says what the marks mean.
-The PDF always prints on Paper, on white, whatever theme the reader chose.
+A downloaded PDF has the colours of the theme in use: the page to its edges, text, charts and footer.
+The build makes one PDF for each book, in Paper's colours, and the app replaces them at the download
+(`src/lib/pdf-colours.js`). So in Paper every token needs its own colour, and a new token needs an entry in
+`TOKENS` in that file; `tests/pdf-colours.test.js` checks both. A colour that is not a token does not change:
+always use a token, alone or mixed with `transparent`.

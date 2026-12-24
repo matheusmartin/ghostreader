@@ -121,11 +121,13 @@ The same chapter in each style. You choose the style in the menu.
 On a computer, press Esc. The menu also has full screen, **Install app** (for offline use) and **Share
 this screen**.
 
-### Download the PDF
+### Download the PDF in your theme
 
 <p align="center">
-  <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF: the cover with the contents, and two pages of Chapter 1">
+  <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF, each in another theme: the cover with the contents, and two pages of Chapter 1">
 </p>
+
+The PDF has the colours of the theme you use. For a light page to print, pick a light theme first.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 

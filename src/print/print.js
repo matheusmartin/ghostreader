@@ -6,7 +6,8 @@
 //   answers     the answers of every "Test yourself", by chapter
 //
 // scripts/build-pdfs.js opens #/print/<book> in Chromium and saves it as dist/pdf/<book>.pdf.
-// In a browser, the toolbar's button opens the print dialog ("Save as PDF").
+// That file has Paper's colours; src/lib/pdf.js changes them to the reader's theme at the download.
+// In a browser, the pages show the reader's theme, and the toolbar's button opens the print dialog ("Save as PDF").
 
 import { h, rich } from '../lib/dom.js';
 import { bookMap } from '../charts/bookmap.js';
@@ -54,15 +55,11 @@ export function renderPrint(root, book, opts) {
   const doc = h('div', { class: 'print' }, pages);
   const el = h('div', { class: 'print-view' }, toolbar, doc);
 
-  // Print on Paper, whatever theme the reader chose.
   const html = document.documentElement;
-  const scheme = html.getAttribute('data-scheme');
-  html.setAttribute('data-scheme', 'paper');
   html.classList.add('printing');
   root.append(el);
   void document.fonts.ready.then(() => requestAnimationFrame(() => { html.dataset.printReady = '1'; }));
 
-  // The PDF is always on Paper: no theme here.
   const offMenu = useMenu({
     label: `${guideLabel(book)} · PDF`,
     title: book.title,
@@ -71,7 +68,6 @@ export function renderPrint(root, book, opts) {
       h('button', { type: 'button', class: 'btn primary', onclick: () => { closeMenu(); print(); } }, 'Print or save as PDF'),
       h('button', { type: 'button', class: 'btn', onclick: () => { closeMenu(); opts.back(); } }, 'Back'),
     ],
-    theme: false,
     help: [HOLD_HELP],
   });
 
@@ -81,7 +77,6 @@ export function renderPrint(root, book, opts) {
       el.remove();
       html.classList.remove('printing');
       delete html.dataset.printReady;
-      if (scheme) html.setAttribute('data-scheme', scheme);
     },
   };
 }

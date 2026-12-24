@@ -3,7 +3,7 @@
 //
 //   head        what this screen is (the library, a book, a book's PDF)
 //   actions     the screen's own buttons, then the app's: full screen, install, update
-//   theme       one row that opens the theme screen; not in the PDF view, which is always Paper
+//   theme       one row that opens the theme screen
 //   top         the screen's first sections (a book: style)
 //   bottom      the screen's other sections (a book: contents)
 //   help        the gestures
@@ -28,7 +28,6 @@ import { themeScreen, themeInUse } from './theme-screen.js';
  *   Each part is built when the menu opens, so it shows the state at that time.
  * @property {() => MenuPart[]} [top]
  * @property {() => MenuPart[]} [bottom]
- * @property {boolean} [theme] False: no theme row.
  * @property {[string, string][]} [help] Gesture → what it does.
  * @property {() => void} [closed] The menu closed.
  */
@@ -173,7 +172,7 @@ function build() {
       h('button', { type: 'button', class: 'btn icon', 'aria-label': 'Close menu', onclick: () => closeMenu() }, 'Close'),
     ),
     h('div', { class: 'menu-actions' }, actions()),
-    p.theme === false ? null : themeRow(),
+    themeRow(),
     p.top?.() ?? [],
     p.bottom?.() ?? [],
     p.help?.length
