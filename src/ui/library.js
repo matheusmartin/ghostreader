@@ -1,5 +1,5 @@
 // The main screen: every book in src/books, one tile each. A book opens at its cover.
-// Everything else (theme, install, update) is in the menu: hold anywhere (ui/menu.js).
+// Everything else (theme, update) is in the menu: hold anywhere (ui/menu.js).
 
 import { h } from '../lib/dom.js';
 import { loadAllBooks } from '../data/books.js';

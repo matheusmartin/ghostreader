@@ -105,7 +105,10 @@ Swipe down or right to go back. On a computer, use the arrow keys or the mouse w
 |:---:|:---:|
 | <img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"> | <img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"> |
 
-On a computer, press Esc. The menu also has **Install app** (for offline use).
+On a computer, press Esc.
+
+To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
+Screen** in Safari on an iPhone or iPad.
 
 ### Download the PDF in your theme
 

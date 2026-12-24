@@ -2,17 +2,16 @@
 // keyboard). It is the one way to every setting and action, on every screen:
 //
 //   head        what this screen is (the library, a book, a book's PDF)
-//   actions     the screen's own buttons, then the app's: install, update
+//   actions     the screen's own buttons, then the app's: update
 //   theme       one row that opens the theme screen
 //   sections    the screen's own sections (a book: contents)
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
 
 import { append, h } from '../lib/dom.js';
-import { isInstalled } from '../lib/device.js';
 import { attachHold, HOLD_TIME } from '../input/gestures.js';
 import { moveForKey } from '../input/keys.js';
-import { applyUpdate, installPrompt, onUpdateReady } from '../pwa.js';
+import { applyUpdate, onUpdateReady } from '../pwa.js';
 import { themeScreen, themeInUse } from './theme-screen.js';
 
 /** @typedef {HTMLElement | null} MenuPart */
@@ -97,7 +96,6 @@ export function startMenu() {
   });
 
   onUpdateReady.subscribe(refreshActions);
-  installPrompt.subscribe(refreshActions);
 }
 
 /**
@@ -193,16 +191,13 @@ function closeThemes() {
 function actions() {
   return [
     ...(page.actions?.() ?? []),
-    installPrompt.event && !isInstalled()
-      ? h('button', { type: 'button', class: 'btn', onclick: () => void installPrompt.show() }, 'Install app')
-      : null,
     onUpdateReady.ready
       ? h('button', { type: 'button', class: 'btn primary', onclick: () => applyUpdate() }, 'Update app')
       : null,
   ];
 }
 
-/** An update or the install prompt came while the menu is open: show its button now. */
+/** An update came while the menu is open: show its button now. */
 function refreshActions() {
   if (!isMenuOpen()) return;
   const row = sheet.querySelector('.menu-actions');

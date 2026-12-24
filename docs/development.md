@@ -104,7 +104,7 @@ yet. The print view shows the theme in use.
 src/
   main.js              start, and the change of route
   router.js            the addresses
-  pwa.js               service worker, update and install
+  pwa.js               service worker and update
   books/               the book files (docs/content-format.md)
   data/books.js        finds and loads the book files; opens old links to style files
   model/

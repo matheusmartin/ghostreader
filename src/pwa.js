@@ -1,5 +1,5 @@
-// Service worker and install prompt. The service worker precaches the app and every book, so
-// the library works offline. A new version waits: the library says so, the menu shows "Update app",
+// Service worker. It precaches the app and every book, so the library works offline. The browser
+// itself offers to install the app. A new version waits: the library says so, the menu shows "Update app",
 // and the reader is never reloaded in the middle of a chapter unless the reader asks for it.
 
 import { registerSW } from 'virtual:pwa-register';
@@ -35,29 +35,7 @@ export function applyUpdate() {
   void updater.get()?.(true);
 }
 
-/** The browser's `beforeinstallprompt` event, kept until the reader taps "Install app". */
-const deferred = signal();
-
-export const installPrompt = {
-  get event() {
-    return deferred.get();
-  },
-  subscribe: deferred.subscribe,
-  async show() {
-    const e = deferred.get();
-    if (!e) return;
-    await e.prompt();
-    await e.userChoice.catch(() => null);
-    deferred.set(null);
-  },
-};
-
 export function startPwa() {
-  addEventListener('beforeinstallprompt', (e) => {
-    e.preventDefault();
-    deferred.set(e);
-  });
-  addEventListener('appinstalled', () => deferred.set(null));
   register = registerSW({
     immediate: true,
     onNeedRefresh() {

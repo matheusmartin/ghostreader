@@ -3,7 +3,7 @@
 // already full screen), and wake lock needs a secure context.
 
 /** @returns {boolean} */
-export function isInstalled() {
+function isInstalled() {
   return (
     matchMedia('(display-mode: standalone)').matches ||
     // A browser tab in full screen (Fullscreen API) also matches display-mode: fullscreen.
