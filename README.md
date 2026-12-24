@@ -41,7 +41,8 @@ flowchart LR
 
 ## Use the app
 
-### Open a book and move
+Tap a book in the library to open it at its cover. Swipe up for the next screen, or left for the next
+chapter. Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
 
 <table>
   <tr>
@@ -54,13 +55,8 @@ flowchart LR
   </tr>
 </table>
 
-Swipe up for the next screen and left for the next chapter. Swipe down or right to go back. On a computer,
-use the arrow keys or the mouse wheel.
-
-To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
-Screen** in Safari on an iPhone or iPad.
-
-### Get a chapter back
+Each chapter starts with a list of its sections. They first remind you of the earlier chapters, then take
+you through this one: a recap, the main points, the key moments, and where the book stands at the end.
 
 <table>
   <tr>
@@ -89,7 +85,8 @@ Screen** in Safari on an iPhone or iPad.
   </tr>
 </table>
 
-### See the ideas as diagrams
+The key moments are diagrams. Each one has the form that suits the idea: a timeline for events, a loop for
+a cause that feeds itself, a matrix for a comparison of many things.
 
 <table>
   <tr>
@@ -118,7 +115,8 @@ Screen** in Safari on an iPhone or iPad.
   </tr>
 </table>
 
-### Follow a story
+A story has its own diagrams. They show who is together in each scene, what happens there, how the people
+relate to each other now, and where the places are.
 
 <table>
   <tr>
@@ -139,7 +137,9 @@ Screen** in Safari on an iPhone or iPad.
   </tr>
 </table>
 
-### Use the menu
+For everything else, hold a finger still on any screen, or press Esc on a computer. The menu changes the
+theme. In a book, it also takes you to any section and downloads the PDF in the colours of your theme. For
+a light page to print, pick a light theme first.
 
 <table>
   <tr>
@@ -160,8 +160,8 @@ Screen** in Safari on an iPhone or iPad.
   </tr>
 </table>
 
-The menu of a book also goes to any section. On a computer, press Esc to open the menu. For a light page
-to print, pick a light theme before you tap **Download PDF**.
+To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
+Screen** in Safari on an iPhone or iPad.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 

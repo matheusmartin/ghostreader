@@ -28,8 +28,8 @@ It is for a person who wants to use the app, not for a developer. Keep these sec
 2. **How it does it**: short text and one diagram.
 3. **Use the app**: mostly screenshots, each with a heading of a few words. All have one layout: an
    HTML table with two columns of `width="50%"`, an even number of pictures, and `width="240"` on each picture.
-   Every picture is 724 × 1324 pixels, the PDF too. Write text only for what a picture cannot show, one or two
-   lines. Do not add paragraphs or tables that explain a picture.
+   Every picture is 724 × 1324 pixels, the PDF too. No subheadings: a short paragraph before each
+   table, two to four lines, leads the reader from one part to the next. Do not describe each picture.
 4. **Add a book**: how to use the ghostreader-book skill.
 
 Developer detail goes in `docs/development.md`, never in the README. Write in short, simple sentences.
@@ -47,7 +47,7 @@ Never make or edit one by hand.
 - **A feature that is gone**: delete its entry, its picture and its place in the README.
 - **Still pictures only**: no GIF or other moving picture. On a phone, GitHub showed GIFs much larger than the
   other pictures. Describe a gesture in the text.
-- **Fiction**: the pictures in "Follow a story" come from one chapter of a Fiction guide,
+- **Fiction**: the story pictures in "Use the app" come from one chapter of a Fiction guide,
   `STORY` and `STORY_CHAPTER` in the script. If that chapter changes, make them again.
 - **The PDF looks different**: run `npm run build`, then `npm run build:screenshots -- pdf`.
 
