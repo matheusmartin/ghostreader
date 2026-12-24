@@ -27,16 +27,15 @@ function pdfFileName(b) {
 /**
  * @param {Book} b
  * @param {string} [label='PDF']
- * @param {string} [className='btn']
  * @returns {HTMLAnchorElement}
  */
-export function pdfLink(b, label = 'PDF', className = 'btn') {
+export function pdfLink(b, label = 'PDF') {
   if (import.meta.env.DEV) {
-    return h('a', { class: className, href: printHash(b.id), title: 'Print view (the PDF is built when the app is built)' }, label);
+    return h('a', { class: 'btn', href: printHash(b.id), title: 'Print view (the PDF is built when the app is built)' }, label);
   }
   const file = { href: `pdf/${encodeURIComponent(b.id)}.pdf`, download: pdfFileName(b), type: 'application/pdf' };
   let busy = false;
-  const link = h('a', { class: className, ...file, onclick: async (e) => {
+  const link = h('a', { class: 'btn', ...file, onclick: async (e) => {
     const scheme = schemeInUse();
     if (scheme === 'paper' && !busy) return;
     e.preventDefault();

@@ -4,7 +4,6 @@
 import { h } from '../lib/dom.js';
 import { loadAllBooks } from '../data/books.js';
 import { guideLabel } from '../screens/render.js';
-import { pdfLink } from '../lib/pdf.js';
 import { onUpdateReady } from '../pwa.js';
 import { openMenu, useMenu } from './menu.js';
 
@@ -66,18 +65,13 @@ function brokenCard(loaded) {
   );
 }
 
-/** The whole card opens the book; the actions sit on top of it. */
+/** The whole card opens the book. The PDF is in the book's menu (ui/book-menu.js). */
 function card(b, opts) {
-  const open = () => opts.open(b.id);
   return h('div', { class: 'book-card' },
-    h('button', { type: 'button', class: 'bc-open', 'aria-label': `Read ${b.title} by ${b.author}`, onclick: open }),
+    h('button', { type: 'button', class: 'bc-open', 'aria-label': `Read ${b.title} by ${b.author}`, onclick: () => opts.open(b.id) }),
     h('span', { class: 'bc-top' }, h('span', { class: 'label' }, guideLabel(b)), b.sample ? h('span', { class: 'tag grey' }, 'Sample') : null),
     h('span', { class: 'bc-title' }, b.title),
     b.subtitle ? h('span', { class: 'bc-sub' }, b.subtitle) : null,
     h('span', { class: 'bc-author' }, b.author),
-    h('span', { class: 'bc-actions' },
-      h('button', { type: 'button', class: 'btn small primary', onclick: open }, 'Read'),
-      h('span', { class: 'bc-pdf' }, pdfLink(b, 'Download PDF', 'btn small')),
-    ),
   );
 }

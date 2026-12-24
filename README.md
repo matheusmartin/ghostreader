@@ -114,7 +114,8 @@ this screen**.
   <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF, each in another theme: the cover with the contents, and two pages of Chapter 1">
 </p>
 
-The PDF has the colours of the theme you use. For a light page to print, pick a light theme first.
+Open a book, hold a finger still, then tap **Download PDF**. The PDF has the colours of the theme you
+use. For a light page to print, pick a light theme first.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 
