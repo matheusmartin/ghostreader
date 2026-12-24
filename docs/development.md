@@ -188,7 +188,7 @@ The pictures are in `docs/images/`. `scripts/build-screenshots.js` makes them fr
 a screen in them changes. For example, after a change to the menu:
 
 ```bash
-npm run build:screenshots -- menu theme reading
+npm run build:screenshots -- menu theme
 ```
 
 To add a picture, add an entry to `STILLS` (one screen) or `GIFS` (a series of actions) in the script. The

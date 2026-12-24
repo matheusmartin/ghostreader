@@ -3,10 +3,6 @@
 Ghostreader brings a book back to you after a pause. It shows each chapter as a short series of
 screens: a recap, the main points and diagrams. You swipe through them, then you go back to the book.
 
-<p align="center">
-  <img src="docs/images/reading.gif" width="300" alt="Swiping up through Chapter 5 of the Nexus guide, swiping left to Chapter 6, then holding a finger still to open the menu">
-</p>
-
 ## Overview
 
 ### What it does

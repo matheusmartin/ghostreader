@@ -68,13 +68,6 @@ const STILLS = {
 
 /** Moving pictures: name → first address and the actions. `f` is the finger (see finger()). */
 const GIFS = {
-  // The whole app in one picture, at the top of the README.
-  reading: [() => opener('ch5'), async (f) => {
-    await f.wait(1500);
-    for (const ms of [1300, 1500, 1500, 1900, 1700]) await f.up(ms);
-    await f.left(1500);
-    await f.hold(2400);
-  }],
   open: [() => '#/', async (f) => {
     await f.wait(1300);
     await f.tap('.book-card:has-text("Harari") .bc-open', 1600);
