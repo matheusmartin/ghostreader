@@ -42,6 +42,11 @@ html.menu-open body {
   opacity: 1;
 }
 
+/* The open menu shows that it has the focus. Its buttons have the ring. */
+.menu-sheet:focus-visible {
+  outline: none;
+}
+
 .menu.open .menu-sheet {
   transform: none;
 }

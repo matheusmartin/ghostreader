@@ -61,14 +61,14 @@ export function BookMap({ plan, onPick }) {
 function Chip({ chapter, share, onPick }) {
   const written = chapter.count > 0;
   const sized = share !== undefined;
+  const number = chipNumber(chapter.number);
   const chip = {
     class: `bm-chip${written ? '' : ' later'}${sized ? ' sized' : ''}`,
     style: sized ? { '--share': String(share) } : undefined,
     'aria-label': written
-      ? `${chapter.number} ${chapter.title}`
-      : `${chapter.number}, not in this guide yet`,
+      ? `${number} ${chapter.title}`
+      : `${number}, not in this guide yet`,
   };
-  const number = chipNumber(chapter.number);
   if (written && onPick) {
     return (
       <button type="button" {...chip} onClick={() => onPick(chapter)}>

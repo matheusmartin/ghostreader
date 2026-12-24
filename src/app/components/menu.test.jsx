@@ -91,6 +91,21 @@ describe('Menu', () => {
     expect(menu.isOpen).toBe(true);
   });
 
+  it('takes the focus, keeps it from the page below, and gives it back', () => {
+    const { menu } = openMenu();
+    const below = screen.getByText('Below');
+    expect(below.hasAttribute('inert')).toBe(true);
+    expect(document.activeElement).toBe(
+      screen.getByRole('dialog', { name: /menu$/ }),
+    );
+    act(() => menu.close());
+    expect(below.hasAttribute('inert')).toBe(false);
+    below.focus();
+    act(() => menu.open());
+    act(() => menu.close());
+    expect(document.activeElement).toBe(below);
+  });
+
   it('opens the theme screen over it, and gives the focus back after it', () => {
     openMenu();
     fireEvent.click(screen.getByRole('button', { name: 'Theme' }));

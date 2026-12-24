@@ -58,6 +58,7 @@ export function Menu({ platform }) {
     document.documentElement.classList.add('menu-open');
     void el.offsetHeight; // start the slide-in from the closed state
     el.classList.add('open');
+    const release = holdFocus(el);
     if (sheet.current) sheet.current.scrollTop = 0;
     // The current chapter, if any; 'nearest' keeps the top of the menu
     // (actions) in view when it can.
@@ -65,6 +66,7 @@ export function Menu({ platform }) {
       block: 'nearest',
     });
     return () => {
+      release();
       el.classList.remove('open');
       document.documentElement.classList.remove('menu-open');
       setThemes(false);
@@ -101,6 +103,7 @@ export function Menu({ platform }) {
         role="dialog"
         aria-modal="true"
         aria-label={`${page.title} menu`}
+        tabIndex={-1}
         inert={themes}
         ref={sheet}
       >
@@ -148,4 +151,26 @@ export function Menu({ platform }) {
       )}
     </div>
   );
+}
+
+/**
+ * Gives the focus to the sheet, so the first Tab goes to its first button. The
+ * keyboard cannot go to the page below: the menu hides it.
+ * @param {HTMLElement} menu
+ * @returns {() => void} Makes the page available again and gives the focus
+ *     back.
+ */
+function holdFocus(menu) {
+  const before = document.activeElement;
+  const below = [...(menu.parentElement?.children ?? [])].filter(
+    (el) => el !== menu && !el.hasAttribute('inert'),
+  );
+  for (const el of below) el.setAttribute('inert', '');
+  /** @type {HTMLElement | null} */ (menu.querySelector('.menu-sheet'))?.focus({
+    preventScroll: true,
+  });
+  return () => {
+    for (const el of below) el.removeAttribute('inert');
+    if (before instanceof HTMLElement) before.focus({ preventScroll: true });
+  };
 }
