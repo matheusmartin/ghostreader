@@ -172,6 +172,8 @@
 .figure svg .dot { fill: var(--ink); }
 .figure svg .tagbg { fill: var(--ink-box); }
 .figure svg .tag-t { font-size: 7.5px; font-weight: 700; letter-spacing: .06em; fill: var(--on-acc); }
+/* Text on the rings is ink: grey is too weak on the deeper ones. */
+.figure svg.layers text:not(.tw) { fill: var(--ink); }
 .figure svg .lay { fill: var(--acc); stroke: var(--acc); stroke-opacity: .35; stroke-width: 1; }
 .figure svg .ln.strong { stroke: var(--muted); stroke-width: 1.6; }
 .figure svg .link-label .bx { stroke: var(--line); }
@@ -301,6 +303,6 @@
 
 /* ---- maps (the ghostreader-book skill's map.py): real places only ------------------------------ */
 .figure svg.map { overflow: hidden; }
-.figure svg .sea  { fill: color-mix(in srgb, var(--acc) 5%, var(--card)); stroke: var(--line); stroke-width: 1; }
+.figure svg .sea  { fill: var(--sea); stroke: var(--line); stroke-width: 1; }
 .figure svg .land { fill: var(--neg); stroke: var(--paper); stroke-width: .6; }
 .figure svg .pin  { stroke: var(--paper); stroke-width: 1.4; }

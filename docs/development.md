@@ -67,7 +67,8 @@ flowchart LR
     P --> R["screens/render.js<br/>+ charts/"]
     R --> A["ui/reader.js<br/>the app"]
     V --> PR["print/print.js<br/>+ charts/"]
-    PR --> PDF["scripts/build-pdfs.js<br/>the PDF"]
+    PR --> PDF["scripts/build-pdfs.js<br/>the PDF, in Paper's colours"]
+    PDF --> T["lib/pdf-colours.js<br/>the PDF in the reader's theme"]
 ```
 
 - **A book is data.** The app checks each file when it loads it. A broken file shows an error tile in the
@@ -89,11 +90,14 @@ flowchart LR
 - **Offline.** The service worker keeps the app and every book. PDFs are built after the app, so it keeps
   each PDF only after the first download. An update waits for the library screen, and never reloads the
   page in the middle of a chapter.
+- **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
+  file, and `lib/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
+  browser), the reader gets the file in Paper's colours.
 - **No personal data.** `lib/storage.js` keeps three settings: the theme, the style and whether the gesture
   hint was shown. Do not add a reading place, highlights or notes.
 
 In development, "Download PDF" opens the print view (`#/print/<id>`), because the PDF file does not exist
-yet.
+yet. The print view shows the theme in use.
 
 ## Code map
 
@@ -131,7 +135,7 @@ src/
     svg.js             shared SVG helpers
     bookmap.js         the book map on the cover
   print/print.js       the PDF: the book on A4 pages
-  lib/                 DOM helpers, SVG sanitiser, PDF link, share, full screen and wake lock,
+  lib/                 DOM helpers, SVG sanitiser, PDF link and its colours, share, full screen and wake lock,
                        settings storage, theme choice (scheme.js)
   styles/              tokens.css and themes.css (docs/design.md), and one file per area of the app
 scripts/

@@ -4,6 +4,7 @@
 
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
+import { LAYER_MAX } from '../src/charts/loops.js';
 import { SCHEMES as PICKER, REPLACED, readScheme } from '../src/lib/scheme.js';
 
 const css = readFileSync(new URL('../src/styles/themes.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
@@ -67,6 +68,10 @@ for (const id of SCHEMES) {
         expect(ratio(t[k], t['--card']), `${k} on card`).toBeGreaterThanOrEqual(4.5);
       }
       expect(ratio(t['--body'], t['--paper']), 'body text on page').toBeGreaterThanOrEqual(7);
+    });
+
+    it('text on the deepest ring of a layers chart reaches 4.5:1', () => {
+      expect(ratio(t['--ink'], mix(t['--acc'], t['--paper'], LAYER_MAX))).toBeGreaterThanOrEqual(4.5);
     });
 
     it('grey data marks reach 3:1', () => {
