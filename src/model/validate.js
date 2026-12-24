@@ -2,7 +2,7 @@
 // so an author can fix a whole file in one pass. `npm run validate` runs it on every bundled book,
 // together with the content checks of lint.js.
 
-import { BOOK_TYPES, CHART_KINDS, SCREEN_TYPES, STYLES } from './format.js';
+import { BOOK_TYPES, CHART_KINDS, SCREEN_TYPES } from './format.js';
 
 /** @import { Book } from './format.js' */
 
@@ -348,13 +348,7 @@ export function validateBook(raw) {
   str(raw, 'id', '');
   if (typeof raw.id === 'string' && !ID.test(raw.id)) err('', '"id" may use only letters, digits and hyphens');
   if (!BOOK_TYPES.includes(raw.type)) err('', `"type" must be one of ${BOOK_TYPES.join(', ')}`);
-  if (raw.style !== undefined && !STYLES.includes(raw.style)) err('', `"style" must be one of ${STYLES.join(', ')}`);
-  if (BOOK_TYPES.includes(raw.type) && raw.type !== 'fiction' && (raw.style !== undefined || raw.guide !== undefined)) err('', 'only Fiction has styles: remove "style" and "guide"');
-  if (raw.guide !== undefined) {
-    if (typeof raw.guide !== 'string' || !ID.test(raw.guide)) err('', '"guide" may use only letters, digits and hyphens');
-    else if (raw.style === undefined) err('', 'a file with "guide" needs "style"');
-    else if (raw.id !== `${raw.guide}-${raw.style}`) err('', `"id" must be "${raw.guide}-${raw.style}" ("<guide>-<style>")`);
-  }
+  for (const k of ['style', 'guide']) if (raw[k] !== undefined) err('', `"${k}" is no longer used (every guide is one file): remove it`);
   str(raw, 'title', '');
   str(raw, 'author', '');
   for (const k of ['subtitle', 'edition', 'upTo']) str(raw, k, '', false);

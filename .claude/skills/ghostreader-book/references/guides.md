@@ -1,8 +1,8 @@
 # Book types
 
-These are the recipes of the four book types (`docs/content-format.md`, Book types). For Fiction, the recipe is the Map style, the
-file every Fiction guide starts with; Recap, Recall and Layers are built from it
-(`references/styles.md`). The other types have no styles: their recipe below is the whole file.
+These are the recipes of the four book types (`docs/content-format.md`, Book types). Every guide is one
+file, and every chapter has the same five sections ("The five sections" below). Each type then has its
+own rules, above all for Key moments and "Where it stands".
 
 Every guide has the same frame: the book's own parts and chapters, in the book's order, under the
 book's names, and nothing else. A book without parts has one part without a label; a prologue or
@@ -14,25 +14,24 @@ chapter. The whole book uses one colour scheme, so there is no colour field. The
 cover, the chapter openers and the end screen; the PDF adds a cover with contents and an answers
 page.
 
-Each recipe lists the **app screens** in order, then the **PDF-only blocks**, then the two
-**resume screens** that end every chapter: `points` "Where it stands" and `list` "Still open"
-(`references/styles.md`, "The resume rule"; written from the ledger; `npm run validate` checks
+Two **resume screens** end every chapter: `points` "Where it stands" and `list` "Still open"
+(`references/resume.md`; written from the ledger; `npm run validate` checks
 them). App screens must fit a phone (`npm run check:screens`); PDF-only blocks carry the detail.
 When the app and the PDF need two sizes of the same block, write both: the short one
 `"only": "app"`, the full one `"only": "pdf"`.
 
 ### Rules for every recipe
 
-- **Causes, not sequences.** "In short", key moments, the logic and scene texts say why one thing
+- **Causes, not sequences.** "In short", the Recap and scene texts say why one thing
   leads to the next: "Darcy's letter exposes Wickham, so Elizabeth sees her own prejudice", not
   "Darcy writes a letter, and then Elizabeth reads it". Events on the chain of causes are the ones
   readers keep; leave out what leads nowhere. `npm run validate` reports "and then".
-- **A role with every name.** Names fade first, roles last. On every text screen (summary, recap,
-  "Where it stands"), a person's or a work's first mention carries a short role: "Charlotte, Elizabeth's
+- **A role with every name.** Names fade first, roles last. On every text screen (the Recap,
+  "In short", "Where it stands"), a person's or a work's first mention carries a short role: "Charlotte, Elizabeth's
   closest friend"; "Heinrich Kramer, author of a witch-hunting manual". Use the same role words
   each time, from the book.
-- **The same name for the same thing.** A concept, person or group has one name in every chapter
-  and every style, the book's own (`references/concepts.md`): the reader's cue must not change.
+- **The same name for the same thing.** A concept, person or group has one name in every chapter,
+  the book's own (`references/concepts.md`): the reader's cue must not change.
 - **The whole chapter.** Key moments, scenes and examples come from the start and the middle of
   the chapter too, not only from its end.
 
@@ -41,43 +40,52 @@ conclusion, `A1` appendix, each only when the book has that section. The letters
 `W`, `T` and `M` marked the guide-made overview chapters of earlier versions; `npm run validate`
 reports them.
 
-## Fiction
+## The five sections
 
-**Purpose:** follow the story while reading: who is who, who is where, what happens, chapter by
-chapter. Charts first, little text.
+**Purpose:** a summary to come back to, during the book or after it: the same five sections in
+every chapter, in the book's order. The whole book, in **one file**, `src/books/<guide>.json`; the
+chapter opener lists the five sections, so a reader can jump to the one they need.
 
-### Across the chapters
+No overview chapter: no "book in one page" and no key concepts chapter. Each concept is shown
+in the chapter that introduces it (`references/concepts.md`). A map of real places
+goes in the Key moments of the chapter whose story or argument moves across them.
 
-There is no cast map, thread tracker or map chapter. What a reader needs to keep sits in the
-chapter where the book gives it:
-- **Who is who**: `points` "Who they are" in every chapter (new people first), and a `network`
-  "Relations now" in the first chapter that brings the main cast together and in each chapter that
-  changes many relations: as known at the end of that chapter.
-- **Roles and relations as the reader knows them then.** A role or relation label says only what
-  the book has shown by the end of that chapter, and changes only in the chapter where the book
-  changes it: Wickham in Chapter 16 is "officer who says Darcy wronged him", not "liar". A changed
-  relation shows the change with its cause, in the link label or the person's text: "Trusts →
-  distrusts" (after Darcy's letter). Old facts stay in readers' minds unless the change is stated.
-- **Last seen.** When a minor person comes back after several chapters, their "Who they are"
-  entry says where they were last seen: "Mr Collins, last seen proposing to Elizabeth at
-  Longbourn".
-- **Where it stands** (end of every chapter): when and where the chapter ends, who is there, what
-  they want, what just happened and why. **Still open**: the stakes the characters face now.
-- **Real places**: when the story moves between real places that matter, a `figure` with the SVG
-  from `scripts/map.py` (`--width 340`) in the chapter that moves, with only that chapter's places,
-  alt text and the caption "Today's borders; places from outside the book". Invented places, or a
-  story that stays in one town, get no map.
-- **The story's own concepts** (ranks, laws, codes, invented words, a magic system;
-  `references/concepts.md`): shown in a diagram in the chapter that introduces each.
+### Chapter recipe: five sections
 
-### Chapter recipe
+Every chapter uses `sections`, with exactly these titles in this order (`npm run validate` checks
+them; the first chapter has no "Before this chapter"):
+
+| Section | Screens | Content and limits |
+|---|---|---|
+| **Before this chapter** | `list` "Before this chapter" | The frame, then the recent past: one row per finished part (name: the part's label and title, "Part I · Human Networks", or "Prologue"), then one row per earlier chapter of this part (name: "Chapter 3"). Text ≤ 18 words, what happened there, as a cause (Fiction, True story), the point it established (Ideas), or what it taught (How-to). ≤ 8 rows, better 6 (more make the type small on a phone); the last row is the chapter just before. A part with more chapters than that: one row for each four of its oldest ("Chapters 1–4"), then the recent ones one by one |
+| **Recap** | `text` "Recap" | The chapter retold as causes, two short paragraphs, ≤ 120 words, at most six names, each with a role. For the PDF, a fuller `text` "Recap" (200–400 words) marked `only: "pdf"`, with the short one marked `only: "app"` |
+| **In short** | `points` "In short" | 2–3 bullets of the chapter's main events (Fiction, True story), claims (Ideas) or advice (How-to) and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
+| **Key moments** | diagrams only (a map's numbered places may stand in a `list` right after it) | Fiction, True story and How-to: see below. Ideas: the chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
+| **Where it stands** | `points` "Where it stands" + `list` "Still open" | Fiction and True story: the four story items (below). How-to: its own four items (below). Ideas: The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
+
+No quiz. No "Terms" list but in Fiction: in Ideas and How-to, concepts live in the mind map and the diagrams of their groups,
+definitions in a branch note or a chart's labels. Every must-carry item (`references/writing-steps.md` step 5) appears in In short,
+the Recap or a Key moments diagram; the blind recall test checks it.
+
+### Fiction
+
+**Books:** novels, plays, short stories. The reader comes back for who is who, who is where, and what
+happens and why. The rest is the table above.
+
+| Part | Content and limits |
+|---|---|
+| Recap, PDF | what happens in full: 150–300 words, events in order, your own words |
+| Key moments, first | `scenes` "Who is where": 3–8 scenes in book order, one `key` (the turning point), ≤ 8 people; scene text one or two sentences ≤ 35 words with the time `{when}` and the place `[where]` woven in, as far as the book gives them (one of each, at least one). `npm run validate` asks for the scenes, or for a `timeline` when the chapter covers years in summary |
+| Key moments, second | `network` "Relations now": in the first chapter that brings the main cast together and when the chapter changes many relations; centre the main character, up to 10 others in ring order, link labels ≤ 4 words, as known at the end of the chapter |
+| Key moments, more | a `figure` map (below); a `timeline` when the chapter jumps in time; a `flow` of causes; one diagram for each group of relations that passes the usefulness test (`references/visuals.md`) |
+| Where it stands, first | `points` "Who they are": 2–4 people: new people first (`tag: "New"` on a first appearance in the book; none in the first chapter), then people whose role or relation changes here; ≤ 25 words each |
+| Where it stands, PDF | `list` "Everyone in this chapter": every named person who appears, who they are and what they do here (≤ 20 words); `list` "Terms", when the story has its own words |
+| Where it stands | **When and where** · **Who is there** · **What they want** · **What just happened**; each ≤ 25 words, from the ledger |
+| Still open | 1–3 stakes the book has raised and not settled, ≤ 16 words each, no hint of the answer |
 
 ```json
-{ "id": "ch3", "number": "03", "title": "Chapter 3", "length": 1719, "screens": [
-  { "type": "summary", "label": "In short", "text": "…", "takeaway": { "label": "Why it matters", "text": "…" } },
-  { "type": "scenes", "people": [ … ], "scenes": [ … ] },
+{ "title": "Where it stands", "screens": [
   { "type": "points", "label": "Who they are", "items": [ { "title": "Mr Darcy", "text": "…", "tag": "New" } ] },
-  { "type": "text", "label": "What happens in full", "paragraphs": [ "…" ], "only": "pdf" },
   { "type": "list", "label": "Everyone in this chapter", "rows": [ … ], "only": "pdf" },
   { "type": "points", "label": "Where it stands", "items": [
     { "title": "When and where", "text": "The night of the Meryton assembly; the Bennets are back at Longbourn." },
@@ -89,55 +97,33 @@ chapter where the book gives it:
 ] }
 ```
 
-| Screen | Limit |
-|---|---|
-| In short | 1–2 sentences, ≤ 35 words; Why it matters: 1 sentence ≤ 20 words, nothing from later chapters |
-| Scenes | 3–8 scenes in book order, one `key` (the turning point), ≤ 8 people; scene text one or two sentences ≤ 35 words with the time `{when}` and the place `[where]` woven in, as far as the book gives them (one of each, at least one) |
-| Who they are | 2–4 people: new people first (`tag: "New"` on a first appearance in the book; none in the first chapter), then people whose role or relation changes here; ≤ 25 words each |
-| Relations now | `network`: in the first chapter that brings the main cast together and when the chapter changes many relations (see above); centre the main character, up to 10 others in ring order, link labels ≤ 4 words |
-| Optional | a `figure` map (see above); a `timeline` when it jumps in time; a `quiz` "Test yourself" (1–2 questions) last |
-| PDF: What happens in full | 150–300 words, events in order, your own words |
-| PDF: Everyone in this chapter | every named person who appears: who they are and what they do here (≤ 20 words) |
-| Where it stands | When and where · Who is there · What they want · What just happened; each ≤ 25 words, from the ledger |
-| Still open | 1–3 stakes the book has raised and not settled, ≤ 16 words each, no hint of the answer |
+There is no cast map, thread tracker or map chapter. What a reader needs to keep sits in the
+chapter where the book gives it:
+
+- **Roles and relations as the reader knows them then.** A role or relation label says only what
+  the book has shown by the end of that chapter, and changes only in the chapter where the book
+  changes it: Wickham in Chapter 16 is "officer who says Darcy wronged him", not "liar". A changed
+  relation shows the change with its cause, in the link label or the person's text: "Trusts →
+  distrusts" (after Darcy's letter). Old facts stay in readers' minds unless the change is stated.
+- **Last seen.** When a minor person comes back after several chapters, their "Who they are"
+  entry says where they were last seen: "Mr Collins, last seen proposing to Elizabeth at
+  Longbourn".
+- **Real places**: when the story moves between real places that matter, a `figure` with the SVG
+  from `scripts/map.py` (`--width 340`) in the chapter that moves, with only that chapter's places,
+  alt text and the caption "Today's borders; places from outside the book". Invented places, or a
+  story that stays in one town, get no map.
+- **The story's own concepts** (ranks, laws, codes, invented words, a magic system;
+  `references/concepts.md`): shown in a diagram in the chapter that introduces each.
 
 **Scenes.** A new scene starts when the place or the time changes; merge very short passages into
 the nearest scene. Order `people` so that people who meet are next to each other (the chart joins
 each scene's people with one line). One-scene extras stay in the scene text, not in `people`.
 Short-story collections: one chapter per story. Plays: one chapter per act.
 
-## True story, Ideas and How-to: the five sections
-
-**Purpose:** a summary to come back to, during the book or after it: the same five sections in
-every chapter, in the book's order. The whole book. **One file, no styles:**
-`src/books/<guide>.json`, without `"guide"` or `"style"`; the chapter opener lists the five
-sections, so a reader can jump to the one they need.
-
-No overview chapter: no "book in one page" and no key concepts chapter. Each concept is shown
-in the chapter that introduces it (`references/concepts.md`). A map of real places, as for Fiction,
-goes in the Key moments of the chapter whose story or argument moves across them.
-
-### Chapter recipe: five sections
-
-Every chapter uses `sections`, with exactly these titles in this order (`npm run validate` checks
-them; the first chapter has no "Before this chapter"):
-
-| Section | Screens | Content and limits |
-|---|---|---|
-| **Before this chapter** | `list` "Before this chapter" | The frame, then the recent past: one row per finished part (name: the part's label and title, "Part I · Human Networks", or "Prologue"), then one row per earlier chapter of this part (name: "Chapter 3"). Text ≤ 18 words, what happened there, as a cause (True story), the point it established (Ideas), or what it taught (How-to). ≤ 8 rows; the last row is the chapter just before |
-| **Recap** | `text` "Recap" | The chapter retold as causes, two short paragraphs, ≤ 120 words, at most six names, each with a role. For the PDF, a fuller `text` "Recap" (200–400 words) marked `only: "pdf"`, with the short one marked `only: "app"` |
-| **In short** | `points` "In short" | 2–3 bullets of the chapter's main events (True story), claims (Ideas) or advice (How-to) and must-carry facts (title ≤ 6 words, text ≤ 25 words), then a last item titled "Takeaway" (one sentence ≤ 20 words). The PDF may add `points` "All key points" (`only: "pdf"`) |
-| **Key moments** | diagrams only | True story and How-to: see below. Ideas: the chapter's structure, drawn (`references/visuals.md`, Key moments): first a `mindmap` "The chapter at a glance" (the outline: the chapter's claims and concepts in its order, with the book's examples and the concepts that serve each under it), then the argument as a `flow` "The argument" (start = the chapter's question; each step follows from the one before; key = its conclusion), then one diagram for each group of relations that passes the usefulness test, in the chapter's order. No set number of diagrams. No text, points, list or quiz screens. PDF-only diagrams may add detail |
-| **Where it stands** | `points` "Where it stands" + `list` "Still open" | True story: the four Fiction items (below). How-to: its own four items (below). Ideas: The question · Established so far · This chapter adds · Where it stops; each ≤ 25 words, from the ledger. Then 1–3 questions the book has raised and not answered yet, or what it says a later chapter will show; ≤ 16 words each. In the last chapter, "Still open" lists the questions the book leaves open, or is left out |
-
-No quiz and no "Terms" list: in Ideas and How-to, concepts live in the mind map and the diagrams of their groups,
-definitions in a branch note or a chart's labels. Every must-carry item (`references/writing-steps.md` step 5) appears in In short,
-the Recap or a Key moments diagram; the blind recall test checks it.
-
 ### True story
 
 **Books:** memoir, biography, diary, narrative history, reportage. The reader comes back for what
-happened and to whom, so Key moments and "Where it stands" follow Fiction. The rest is the table
+happened and to whom, so Key moments and "Where it stands" follow Fiction, without "Who they are" and the cast lists. The rest is the table
 above.
 
 | Part | Content and limits |
@@ -212,7 +198,7 @@ They come from `src/model/lint.js`; a recipe above may be stricter.
 | bars | 8 · 16 bars; real numbers only |
 | mindmap | 6 · 8 branches; titles 4 words; notes 5 words; 3 · 4 leaves of 5 words; centre 8 words |
 | xy | 8 · 12 points; labels 4 words; notes 4 words; axis names 4 words; axis ends 3 words; quadrant names 3 words; 3 · 5 arrows, labels 3 words |
-| True story, Ideas, How-to | the five sections in order; Key moments: diagrams only, at least two on the phone, and in a True story a `scenes` chart or a `timeline`, in How-to a `flow` or a `cycle`; In short ends with "Takeaway" |
+| every chapter | the five sections in order; Key moments: diagrams only, at least two on the phone, and in Fiction and a True story a `scenes` chart or a `timeline`, in How-to a `flow` or a `cycle`; In short ends with "Takeaway" |
 | Where it stands | `points`, exactly the four titles of the type, in order; the chapter's last screen or the one before "Still open" |
 | Still open | `list`, 1–3 rows; the chapter's last screen |
 | any prose | no "and then", no sentence or item that starts with "Then" (timeline times and `{when}` marks excepted) |

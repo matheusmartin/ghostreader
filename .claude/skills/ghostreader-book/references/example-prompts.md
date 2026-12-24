@@ -19,7 +19,7 @@ the author come from the file.
 | "Add this book." + `educated.epub` | Title, author, edition and chapters from the file; True story; `full` |
 | "Add Sapiens, light." + the file | Ideas; one read and at most 3 diagrams for each chapter; no PDF-only detail |
 | "Add Atomic Habits as How-to, standard." + the file | The type is given, so it is not worked out from the book |
-| "Add Emma. I am still reading it." + the file | Fiction, four files; no chapter gives away what comes after it |
+| "Add Emma. I am still reading it." + the file | Fiction; no chapter gives away what comes after it |
 
 ## Your own settings
 

@@ -2,8 +2,8 @@
 
 For the chapter agent. Each line gives the mistake, then what to do. `rules.py chapter` prints this file.
 
-- True story, Ideas or How-to in styles, or Fiction in one style → those three are one file with
-  five sections; Fiction has all four files.
+- A guide in more than one file, or a chapter without the five sections → every guide is one file,
+  and every chapter has the five sections.
 - A memoir or biography written as Ideas because it is true, with "The argument" and "The question"
   → True story: scenes, relations, and what the people want.
 - How-to advice the book does not give, or a step made firmer than the book makes it → only the
@@ -30,11 +30,11 @@ For the chapter agent. Each line gives the mistake, then what to do. `rules.py c
   in order, as the last screens (`npm run validate` reports it).
 - "Still open" with a hint of the answer ("Will Wickham's lies be exposed?") → the stakes as the
   book raises them ("Is Wickham's account of Darcy true?").
-- "Before this chapter" or the "story so far" that loses the book's question and its first
+- "Before this chapter" that loses the book's question and its first
   parts by the late chapters → the frame first, then the chapter before.
 - A bare name ("Kramer", "Mr Collins") on a text screen → a role at its first mention.
-- A must-carry fact only in a second Map chart or an example box → Recall and Layers never show
-  it; put it in "Key points", "In short" or "The logic" too.
+- A must-carry fact only in a PDF-only block → the app never shows it; put it in "In short", the
+  Recap or a diagram too.
 - Key moments all from the end of the chapter → from the start and the middle too.
 - A concept the book defines, or a contrast it builds across chapters, only mentioned in a text
   block → show it in a diagram of the chapter that introduces it (`references/concepts.md`).

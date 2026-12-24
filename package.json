@@ -1,7 +1,7 @@
 {
   "name": "ghostreader",
   "private": true,
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Progressive web app that helps you read a book with charts, infographics and summaries.",
   "type": "module",
   "engines": {

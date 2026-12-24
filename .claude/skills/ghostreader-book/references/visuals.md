@@ -84,10 +84,10 @@ as a `network`.
 
 ## Key moments (Ideas)
 
-For True story and How-to, see their recipes in `references/guides.md`.
+For Fiction, True story and How-to, see their recipes in `references/guides.md`.
 
 The section where the chapter's structure is drawn. Diagrams only: no text, points, list or quiz
-screen.
+screen (one exception, in every type: the list of a map's numbered places, right after the map).
 
 1. **The chapter at a glance**: a `mindmap`, the chapter's outline. `centre` = the chapter's
    question or topic (≤ 8 words). `branches` = its main claims or concepts, in the order the

@@ -14,20 +14,11 @@
 
 /**
  * What a reader comes back to the book for (docs/content-format.md, Book types).
- * fiction: an invented story; four files, one per style · true-story: what happened, and to whom;
- * one file, five sections per chapter · ideas: what the author claims, and how-to: what to do; one
- * file each, the same five sections.
+ * fiction: an invented story · true-story: what happened, and to whom · ideas: what the author
+ * claims · how-to: what to do. Every type is one file, with the same five sections per chapter.
  * @typedef {'fiction' | 'true-story' | 'ideas' | 'how-to'} BookType
  */
 export const BOOK_TYPES = ['fiction', 'true-story', 'ideas', 'how-to'];
-
-/**
- * How the guide summarises, for a reader who comes back to a book after a pause (skill:
- * references/styles.md). map: diagrams first · recap: the story so far, in words · recall: questions
- * before answers · layers: one line, then a paragraph, then the detail. Default: map.
- * @typedef {'map' | 'recap' | 'recall' | 'layers'} Style
- */
-export const STYLES = ['map', 'recap', 'recall', 'layers'];
 
 /**
  * Where a screen or section shows: in the app only, or in the PDF only. Default: both.
@@ -47,10 +38,6 @@ export const STYLES = ['map', 'recap', 'recall', 'layers'];
  *   Edition line for the cover, only when it matters ("Portuguese translation, 2025").
  * @property {string} [upTo]
  *   Last chapter covered ("Chapter 6"), for guides that stop before the end of the book.
- * @property {Style} [style] How the guide summarises (see Style). Default: map.
- * @property {string} [guide]
- *   Fiction only: the guide this file belongs to. It is written in all four styles, one file each, with the
- *   id "<guide>-<style>"; the library shows them as one tile, and the menu chooses the style.
  * @property {boolean} [sample] Demo content: the library marks it as a sample.
  * @property {Source} [source] Where the content comes from. Not shown to the reader.
  * @property {Part[]} parts

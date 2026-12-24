@@ -3,7 +3,7 @@
 
 The work folder (work/<guide>/, never committed) holds what extract_book.py and the fact sheets
 made: source/ (toc.json and one text file per section), facts/<chapter-id>.md and ledger.md.
-The guide is the four files src/books/<guide>-{map,recap,recall,layers}.json.
+The guide is src/books/<guide>.json.
 
 Commands (run from the repository root):
 
@@ -11,14 +11,14 @@ Commands (run from the repository root):
                        files; each chapter has 5-8 "Must carry" items, each with a question,
                        spread over the chapter (not bunched at its end); the ledger has every
                        written chapter.
-  names <guide>        Every name and every number from 11 up on a chapter's screens, in all four
-                       styles, is in the book's text up to and including that chapter. It finds
+  names <guide>        Every name and every number from 11 up on a chapter's screens
+                       is in the book's text up to and including that chapter. It finds
                        outside facts, wrong forms of names, and spoilers (a name the book has not
                        given yet). Confirmed exceptions go one per line in work/<guide>/names-ok.txt.
-  text <guide>         The guide as plain text, for a verifier: --style (default map), --upto
+  text <guide>         The guide as plain text, for a verifier: --upto
                        <chapter-id> (inclusive), --pdf to add the PDF-only blocks. With --only
                        <chapter-id>: every screen of that chapter, app-only and PDF-only ones too.
-  test <guide>         The blind recall test: writes work/<guide>/recall-test/<style>-<chapter>.md
+  test <guide>         The blind recall test: writes work/<guide>/recall-test/<chapter>.md
                        (the guide's app screens up to the chapter, then the must-carry questions of
                        those chapters, without answers) and a -key.md with the answers. Needs --upto.
 
@@ -35,7 +35,6 @@ import re
 import sys
 from pathlib import Path
 
-STYLES = ('map', 'recap', 'recall', 'layers')
 MUST_MIN, MUST_MAX = 5, 8
 KINDS = {'state', 'cause', 'claim', 'concept', 'open'}
 LEDGER_KINDS = {'ideas': {'established', 'open', 'answered', 'promised'}}
@@ -90,22 +89,10 @@ class Source:
 # ------------------------------------------------------------------ the guide
 
 def load_guide(books, guide):
-    """The guide's files by style; the other types are one file, under the key "book"."""
-    single = Path(books) / f'{guide}.json'
-    if single.exists():
-        return {'book': load_json(single)}
-    out = {}
-    for style in STYLES:
-        p = Path(books) / f'{guide}-{style}.json'
-        if p.exists():
-            out[style] = load_json(p)
-    if 'map' not in out:
-        fail(f'no {single} and no Map file {Path(books) / f"{guide}-map.json"}')
-    return out
-
-
-def main_file(guide):
-    return guide.get('book') or guide['map']
+    path = Path(books) / f'{guide}.json'
+    if not path.exists():
+        fail(f'no guide file {path}')
+    return load_json(path)
 
 
 def chapters(book):
@@ -183,7 +170,7 @@ def check_anchor(src, sheet_sources, n, p, p2, where, say):
 
 def cmd_facts(args, guide, work, say):
     src = Source(work)
-    book = main_file(guide)
+    book = guide
     story = book['type'] in ('fiction', 'true-story')  # Fiction and True story: the ledger tracks people
     facts = Path(work) / 'facts'
     chapter_sources = {}
@@ -340,7 +327,7 @@ def cmd_names(args, guide, work, say):
         ok |= {l.strip() for l in ok_file.read_text().splitlines() if l.strip() and not l.startswith('#')}
     facts = Path(work) / 'facts'
     last_source = {}
-    for _, ch, _ in selected(main_file(guide), args.only):
+    for _, ch, _ in selected(guide, args.only):
         p = facts / f'{ch["id"]}.md'
         if not p.exists():
             fail(f'no fact sheet {p}: the names check needs each chapter\'s "source" line')
@@ -350,24 +337,23 @@ def cmd_names(args, guide, work, say):
         last_source[ch['id']] = max(s)
     cache = {}
     whole = src.text_upto(max(e['n'] for e in src.toc))
-    for style, book in guide.items():
-        for _, ch, screens in written(book):
-            if ch['id'] not in last_source:
-                continue
-            n = last_source[ch['id']]
-            if n not in cache:
-                cache[n] = src.text_upto(n)
-            text = cache[n]
-            missing = {}
-            for s in screens:
-                for key, string in strings(s):
-                    for kind, w, first in candidates(string, label=key == 'label'):
-                        if w in ok or (kind, w) in missing:
-                            continue
-                        if not in_book(kind, w, first, text, whole):
-                            missing[(kind, w)] = string
-            for (kind, w), string in missing.items():
-                say(f'{book["id"]} {ch["id"]}: {kind} "{w}" is not in the book up to this chapter (in "{string[:60]}")')
+    for _, ch, screens in written(guide):
+        if ch['id'] not in last_source:
+            continue
+        n = last_source[ch['id']]
+        if n not in cache:
+            cache[n] = src.text_upto(n)
+        text = cache[n]
+        missing = {}
+        for s in screens:
+            for key, string in strings(s):
+                for kind, w, first in candidates(string, label=key == 'label'):
+                    if w in ok or (kind, w) in missing:
+                        continue
+                    if not in_book(kind, w, first, text, whole):
+                        missing[(kind, w)] = string
+        for (kind, w), string in missing.items():
+            say(f'{guide["id"]} {ch["id"]}: {kind} "{w}" is not in the book up to this chapter (in "{string[:60]}")')
 
 
 # ------------------------------------------------------------------ the guide as text
@@ -459,7 +445,7 @@ def chapter_text(book, only):
 
 
 def guide_text(book, upto=None, pdf=False):
-    out = [f'# {book["title"]} · {book.get("style", "map")}']
+    out = [f'# {book["title"]}']
     ids = [c['id'] for _, c, _ in chapters(book)]
     if upto and upto not in ids:
         fail(f'no chapter "{upto}" (chapters: {", ".join(ids)})')
@@ -473,27 +459,17 @@ def guide_text(book, upto=None, pdf=False):
     return '\n\n'.join(out)
 
 
-def pick(guide, style):
-    if 'book' in guide:
-        return guide['book']
-    style = style or 'map'
-    if style not in guide:
-        fail(f'no {style} file')
-    return guide[style]
-
-
 def cmd_text(args, guide, work, say):
     if args.only:
-        print(chapter_text(pick(guide, args.style), args.only))
+        print(chapter_text(guide, args.only))
         return
-    print(guide_text(pick(guide, args.style), args.upto, args.pdf))
+    print(guide_text(guide, args.upto, args.pdf))
 
 
 def cmd_test(args, guide, work, say):
     if not args.upto:
         fail('test needs --upto <chapter-id>')
-    style = 'book' if 'book' in guide else (args.style or 'map')
-    book = pick(guide, args.style)
+    book = guide
     facts = Path(work) / 'facts'
     questions, key = [], []
     for _, ch, _ in written(book):
@@ -506,14 +482,14 @@ def cmd_test(args, guide, work, say):
             break
     out_dir = Path(work) / 'recall-test'
     out_dir.mkdir(exist_ok=True)
-    test = out_dir / f'{style}-{args.upto}.md'
+    test = out_dir / f'{args.upto}.md'
     test.write_text(
         '# Blind recall test\n\nAnswer every question using ONLY the guide below. Do not use anything '
         'you know about the book. When the guide does not give the answer, write "Not in the guide". '
         'One or two sentences per answer.\n\n# Questions\n\n' + '\n'.join(questions)
         + '\n\n---\n\n' + guide_text(book, args.upto) + '\n')
-    (out_dir / f'{style}-{args.upto}-key.md').write_text('# Answer key\n\n' + '\n'.join(key) + '\n')
-    print(f'wrote {test} ({len(questions)} questions) and its key {out_dir / f"{style}-{args.upto}-key.md"}')
+    (out_dir / f'{args.upto}-key.md').write_text('# Answer key\n\n' + '\n'.join(key) + '\n')
+    print(f'wrote {test} ({len(questions)} questions) and its key {out_dir / f"{args.upto}-key.md"}')
 
 
 def main():
@@ -522,7 +498,6 @@ def main():
     ap.add_argument('guide', help='the guide id, e.g. nexus-summary')
     ap.add_argument('--work', help='work folder (default work/<guide>)')
     ap.add_argument('--books', default='src/books')
-    ap.add_argument('--style', choices=STYLES)
     ap.add_argument('--upto', help='last chapter id (text, test)')
     ap.add_argument('--only', help='one chapter id: check or print that chapter alone (facts, names, text)')
     ap.add_argument('--max-diagrams', type=int, help='facts: the most diagrams a chapter may have')

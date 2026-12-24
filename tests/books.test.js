@@ -3,6 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { validateBook } from '../src/model/validate.js';
 import { lintBook } from '../src/model/lint.js';
+import { resolveBookId } from '../src/data/books.js';
 import { CHART_KINDS, SCREEN_TYPES } from '../src/model/format.js';
 
 const files = import.meta.glob('../src/books/*.json', { eager: true, import: 'default' });
@@ -25,30 +26,6 @@ describe('bundled books', () => {
       expect(problems, problems.join('\n')).toEqual([]);
     });
   }
-
-  it('writes Fiction in all four styles, and the other types as one file', () => {
-    const books = Object.values(files);
-    const guides = new Map();
-    for (const b of books) {
-      if (b.type !== 'fiction') {
-        expect(b.guide ?? b.style, `${b.id}: only Fiction has styles`).toBeUndefined();
-        continue;
-      }
-      expect(b.guide, `${b.id}: every Fiction file belongs to a guide ("guide")`).toBeTruthy();
-      guides.set(b.guide, [...(guides.get(b.guide) ?? []), b.style ?? 'map']);
-    }
-    for (const [guide, styles] of guides) expect(styles.sort(), guide).toEqual(['layers', 'map', 'recall', 'recap']);
-  });
-
-  it('keeps title, author, parts and chapters the same across the styles of a guide', () => {
-    const books = Object.values(files).filter((b) => b.guide);
-    const shape = (b) => JSON.stringify([b.title, b.author, b.type, b.upTo,
-      b.parts.map((p) => [p.label, p.title, p.chapters.map((c) => [c.id, c.number, c.title])])]);
-    for (const b of books) {
-      const map = books.find((m) => m.guide === b.guide && m.style === 'map');
-      expect(shape(b), b.id).toBe(shape(map));
-    }
-  });
 });
 
 describe('validateBook', () => {
@@ -109,25 +86,21 @@ describe('validateBook', () => {
   });
 });
 
-describe('style', () => {
-  const base = { format: 1, id: 's', type: 'fiction', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
-  it('accepts the four styles and nothing else', () => {
-    for (const style of ['map', 'recap', 'recall', 'layers']) expect(validateBook({ ...base, style }).errors).toEqual([]);
-    expect(validateBook({ ...base, style: 'fancy' }).errors).toEqual(['"style" must be one of map, recap, recall, layers']);
-  });
-});
-
-describe('guide', () => {
-  const base = { format: 1, type: 'fiction', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
-  it('allows a style and guide on Fiction only', () => {
-    for (const type of ['true-story', 'ideas', 'how-to']) {
-      expect(validateBook({ ...base, type, id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual(['only Fiction has styles: remove "style" and "guide"']);
+describe('one file per guide', () => {
+  it('has no styles: "style" and "guide" are errors in every type', () => {
+    const base = { format: 1, id: 'x', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
+    for (const type of ['fiction', 'true-story', 'ideas', 'how-to']) {
+      expect(validateBook({ ...base, type, guide: 'x', style: 'recap' }).errors).toEqual([
+        '"style" is no longer used (every guide is one file): remove it',
+        '"guide" is no longer used (every guide is one file): remove it',
+      ]);
     }
   });
 
-  it('needs a style and the id "<guide>-<style>"', () => {
-    expect(validateBook({ ...base, id: 'x-recap', guide: 'x', style: 'recap' }).errors).toEqual([]);
-    expect(validateBook({ ...base, id: 'x-recap', guide: 'x' }).errors).toEqual(['a file with "guide" needs "style"']);
-    expect(validateBook({ ...base, id: 'x', guide: 'x', style: 'recap' }).errors).toEqual(['"id" must be "x-recap" ("<guide>-<style>")']);
+  it('opens the book from a link to one of its old style files', () => {
+    expect(resolveBookId('plexus-fiction-recap')).toBe('plexus-fiction');
+    expect(resolveBookId('nexus-summary-map')).toBe('nexus-summary');
+    expect(resolveBookId('plexus-fiction')).toBe('plexus-fiction');
+    expect(resolveBookId('no-such-book-map')).toBeNull();
   });
 });
