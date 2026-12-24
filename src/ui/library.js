@@ -21,12 +21,13 @@ export function renderLibrary(root, opts) {
   const grid = h('div', { class: 'lib-grid', 'aria-busy': 'true' });
   // Only when a new version waits: opens the menu, which has the update.
   const update = h('button', { type: 'button', class: 'lib-update', onclick: () => openMenu() }, 'Update ready');
-  const syncUpdate = () => { update.hidden = !onUpdateReady.ready; };
-  const el = h('div', { class: 'library' },
-    h('header', { class: 'lib-head' },
-      h('h1', null, 'Ghostreader'),
-      update,
-    ),
+  const syncUpdate = () => {
+    update.hidden = !onUpdateReady.ready;
+  };
+  const el = h(
+    'div',
+    { class: 'library' },
+    h('header', { class: 'lib-head' }, h('h1', null, 'Ghostreader'), update),
     grid,
   );
   root.append(el);
@@ -57,7 +58,9 @@ export function renderLibrary(root, opts) {
 }
 
 function brokenCard(loaded) {
-  return h('div', { class: 'book-card broken' },
+  return h(
+    'div',
+    { class: 'book-card broken' },
     h('span', { class: 'label' }, 'Cannot open'),
     h('span', { class: 'bc-title' }, `${loaded.id}.json`),
     h('span', { class: 'bc-error' }, loaded.errors[0] ?? 'Unknown error'),
@@ -67,9 +70,21 @@ function brokenCard(loaded) {
 
 /** The whole card opens the book. The PDF is in the book's menu (ui/book-menu.js). */
 function card(b, opts) {
-  return h('div', { class: 'book-card' },
-    h('button', { type: 'button', class: 'bc-open', 'aria-label': `Read ${b.title} by ${b.author}`, onclick: () => opts.open(b.id) }),
-    h('span', { class: 'bc-top' }, h('span', { class: 'label' }, guideLabel(b)), b.sample ? h('span', { class: 'tag grey' }, 'Sample') : null),
+  return h(
+    'div',
+    { class: 'book-card' },
+    h('button', {
+      type: 'button',
+      class: 'bc-open',
+      'aria-label': `Read ${b.title} by ${b.author}`,
+      onclick: () => opts.open(b.id),
+    }),
+    h(
+      'span',
+      { class: 'bc-top' },
+      h('span', { class: 'label' }, guideLabel(b)),
+      b.sample ? h('span', { class: 'tag grey' }, 'Sample') : null,
+    ),
     h('span', { class: 'bc-title' }, b.title),
     b.subtitle ? h('span', { class: 'bc-sub' }, b.subtitle) : null,
     h('span', { class: 'bc-author' }, b.author),

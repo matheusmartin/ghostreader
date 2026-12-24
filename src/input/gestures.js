@@ -67,7 +67,9 @@ export function lockAxis(dx, dy, slop = SLOP) {
 export function shouldCommit(delta, velocity, size) {
   if (Math.abs(delta) >= size * COMMIT_DISTANCE) return true;
   // A flick counts only when it goes the same way as the drag.
-  return Math.abs(velocity) >= FLICK_VELOCITY && Math.abs(delta) >= FLICK_MIN && Math.sign(velocity) === Math.sign(delta);
+  return (
+    Math.abs(velocity) >= FLICK_VELOCITY && Math.abs(delta) >= FLICK_MIN && Math.sign(velocity) === Math.sign(delta)
+  );
 }
 
 /**
@@ -77,7 +79,9 @@ export function shouldCommit(delta, velocity, size) {
  */
 export function attachSwipe(el, h) {
   let id = null;
-  let x0 = 0, y0 = 0, t0 = 0;
+  let x0 = 0,
+    y0 = 0,
+    t0 = 0;
   let axis = null;
   let samples = [];
 
@@ -159,7 +163,8 @@ export function attachSwipe(el, h) {
  */
 export function attachHold(h) {
   let id = null;
-  let x0 = 0, y0 = 0;
+  let x0 = 0,
+    y0 = 0;
   let timer = 0;
   let held = false;
   /** The pointer type of the last touch: the browser's own long-press menu is stopped for touch and pen only. */
@@ -197,7 +202,11 @@ export function attachHold(h) {
       held = true;
       h.pressEnd();
       // Keep the rest of this touch on the element it started on, not on the menu that now covers it.
-      try { if (target?.isConnected && id !== null) target.setPointerCapture(id); } catch { /* the pointer is already gone */ }
+      try {
+        if (target?.isConnected && id !== null) target.setPointerCapture(id);
+      } catch {
+        /* the pointer is already gone */
+      }
       h.longPress(x0, y0);
     }, HOLD_TIME);
   };

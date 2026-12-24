@@ -47,7 +47,9 @@ export function renderPrint(root, book, opts) {
   }
   if (answers.length > 0) pages.push(answersPage(answers));
 
-  const toolbar = h('div', { class: 'print-toolbar' },
+  const toolbar = h(
+    'div',
+    { class: 'print-toolbar' },
     h('button', { type: 'button', class: 'btn', onclick: () => opts.back() }, 'Back'),
     h('span', { class: 'print-note' }, `${guideLabel(book)} · A4`),
     h('button', { type: 'button', class: 'btn primary', onclick: () => print() }, 'Print or save as PDF'),
@@ -58,15 +60,25 @@ export function renderPrint(root, book, opts) {
   const html = document.documentElement;
   html.classList.add('printing');
   root.append(el);
-  void document.fonts.ready.then(() => requestAnimationFrame(() => { html.dataset.printReady = '1'; }));
+  void document.fonts.ready.then(() =>
+    requestAnimationFrame(() => {
+      html.dataset.printReady = '1';
+    }),
+  );
 
   const offMenu = useMenu({
     label: `${guideLabel(book)} · PDF`,
     title: book.title,
     sub: book.author,
     actions: () => [
-      menuTile('back', 'Back', () => { closeMenu(); opts.back(); }),
-      menuTile('print', 'Print or save', () => { closeMenu(); print(); }),
+      menuTile('back', 'Back', () => {
+        closeMenu();
+        opts.back();
+      }),
+      menuTile('print', 'Print or save', () => {
+        closeMenu();
+        print();
+      }),
     ],
   });
 
@@ -95,8 +107,12 @@ function printPlan(plan, chapters) {
 
 function cover(book, plan) {
   const kicker = guideLabel(book);
-  return h('section', { class: 'pg pg-cover' },
-    h('div', { class: 'jacket' },
+  return h(
+    'section',
+    { class: 'pg pg-cover' },
+    h(
+      'div',
+      { class: 'jacket' },
       h('span', { class: 'label' }, kicker),
       h('h1', { class: 'cover-title' }, book.title),
       book.subtitle ? h('p', { class: 'cover-sub' }, book.subtitle) : null,
@@ -104,14 +120,22 @@ function cover(book, plan) {
       book.edition ? h('p', { class: 'cover-edition' }, book.edition) : null,
     ),
     bookMap(plan),
-    h('nav', { class: 'pcontents', 'aria-label': 'Contents' },
+    h(
+      'nav',
+      { class: 'pcontents', 'aria-label': 'Contents' },
       h('h2', { class: 'label' }, 'Contents'),
       plan.parts.map((part) =>
-        h('div', { class: 'pc-part' },
+        h(
+          'div',
+          { class: 'pc-part' },
           part.kicker ? h('h3', { class: 'pc-kicker' }, part.kicker) : null,
-          h('ol', null,
+          h(
+            'ol',
+            null,
             contentsRows(part).map(({ number, title, later }) =>
-              h('li', { class: later ? 'later' : '' },
+              h(
+                'li',
+                { class: later ? 'later' : '' },
                 h('span', { class: 'pc-num' }, number),
                 h('span', { class: 'pc-title' }, title),
               ),
@@ -128,7 +152,12 @@ function contentsRows(part) {
   const rows = [];
   let run = [];
   const flush = () => {
-    if (run.length) rows.push({ number: run.length === 1 ? run[0] : `${run[0]}–${run[run.length - 1]}`, title: 'Not in this guide yet', later: true });
+    if (run.length)
+      rows.push({
+        number: run.length === 1 ? run[0] : `${run[0]}–${run[run.length - 1]}`,
+        title: 'Not in this guide yet',
+        later: true,
+      });
     run = [];
   };
   for (const ch of part.chapters) {
@@ -143,16 +172,24 @@ function contentsRows(part) {
 
 function chapterPage(ch, part, answers) {
   const quizzes = [];
-  const page = h('section', { class: 'pg pg-chapter' },
-    h('header', { class: 'ph' },
+  const page = h(
+    'section',
+    { class: 'pg pg-chapter' },
+    h(
+      'header',
+      { class: 'ph' },
       h('span', { class: 'ph-num' }, ch.number),
-      h('div', { class: 'ph-text' },
+      h(
+        'div',
+        { class: 'ph-text' },
         part.kicker ? h('span', { class: 'label' }, part.kicker) : null,
         h('h1', { class: `ph-title${ch.title.length > 48 ? ' long' : ''}` }, ch.title),
       ),
     ),
     chapterBlocks(ch, 'pdf').map(({ section, screens }) =>
-      h('div', { class: 'psection' },
+      h(
+        'div',
+        { class: 'psection' },
         section ? h('h2', { class: 'psec' }, section.title) : null,
         screens.map((s) => block(s, quizzes)),
       ),
@@ -171,7 +208,11 @@ function block(s, quizzes) {
       quizzes.push(s);
       el.append(
         h('span', { class: 'label' }, s.label),
-        h('ol', { class: 'pquiz', start: first + 1 }, s.questions.map((q) => h('li', null, rich(q.q)))),
+        h(
+          'ol',
+          { class: 'pquiz', start: first + 1 },
+          s.questions.map((q) => h('li', null, rich(q.q))),
+        ),
         h('p', { class: 'cap' }, 'Answers at the end of the guide'),
       );
       break;
@@ -203,23 +244,35 @@ function block(s, quizzes) {
 }
 
 function answersPage(answers) {
-  return h('section', { class: 'pg pg-answers' },
-    h('header', { class: 'ph' },
+  return h(
+    'section',
+    { class: 'pg pg-answers' },
+    h(
+      'header',
+      { class: 'ph' },
       h('span', { class: 'ph-num' }, 'A'),
-      h('div', { class: 'ph-text' }, h('span', { class: 'label' }, 'Test yourself'), h('h1', { class: 'ph-title' }, 'Answers')),
+      h(
+        'div',
+        { class: 'ph-text' },
+        h('span', { class: 'label' }, 'Test yourself'),
+        h('h1', { class: 'ph-title' }, 'Answers'),
+      ),
     ),
     answers.map((a) => {
       let n = 0;
-      return h('div', { class: 'pblock pans' },
+      return h(
+        'div',
+        { class: 'pblock pans' },
         h('h2', { class: 'psec' }, a.chapter),
-        h('ol', { class: 'pans-list' },
-          a.quizzes.flatMap((q) => q.questions.map((qa) => {
-            n++;
-            return h('li', { value: n },
-              rich(qa.q, 'p', 'pans-q'),
-              rich(qa.a, 'p', 'pans-a'),
-            );
-          })),
+        h(
+          'ol',
+          { class: 'pans-list' },
+          a.quizzes.flatMap((q) =>
+            q.questions.map((qa) => {
+              n++;
+              return h('li', { value: n }, rich(qa.q, 'p', 'pans-q'), rich(qa.a, 'p', 'pans-a'));
+            }),
+          ),
         ),
       );
     }),

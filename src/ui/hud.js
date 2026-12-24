@@ -19,7 +19,9 @@ export class Hud {
 
   /** @param {Plan} plan */
   constructor(plan) {
-    const strip = h('div', { class: 'hud-strip', 'aria-hidden': 'true' },
+    const strip = h(
+      'div',
+      { class: 'hud-strip', 'aria-hidden': 'true' },
       contentChapters(plan).map((ch) => {
         const seg = h('span', { class: 'seg' }, h('span', { class: 'seg-fill' }));
         seg.style.flexGrow = String(ch.count);
@@ -27,9 +29,17 @@ export class Hud {
         return seg;
       }),
     );
-    this.el = h('header', { class: 'hud' },
+    this.el = h(
+      'header',
+      { class: 'hud' },
       strip,
-      h('div', { class: 'hud-where' }, this.#num, h('div', { class: 'hud-text' }, this.#kicker, this.#title, this.#section), this.#pos),
+      h(
+        'div',
+        { class: 'hud-where' },
+        this.#num,
+        h('div', { class: 'hud-text' }, this.#kicker, this.#title, this.#section),
+        this.#pos,
+      ),
     );
   }
 

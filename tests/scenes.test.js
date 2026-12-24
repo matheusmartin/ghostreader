@@ -8,7 +8,11 @@ const chart = {
   focus: ['Nick', 'Daisy'],
   scenes: [
     { text: '{In spring} Nick rents a house in [West Egg].', with: ['Nick'] },
-    { text: '{At dinner} the telephone rings for Tom at [the Buchanans’ house].', with: ['Nick', 'Daisy', 'Tom'], key: true },
+    {
+      text: '{At dinner} the telephone rings for Tom at [the Buchanans’ house].',
+      with: ['Nick', 'Daisy', 'Tom'],
+      key: true,
+    },
     { text: '{After dinner}, on [the porch], Daisy talks.', with: ['Nick', 'Daisy'], off: ['Tom'] },
     { text: '{That night} Nick sees Gatsby on [the lawn].', with: ['Nick', 'Gatsby'] },
   ],
@@ -17,7 +21,10 @@ const chart = {
 describe('scene chart (storyline)', () => {
   it('splits {when} and [where] into styled runs', () => {
     expect(styledRuns('{At dinner} the phone rings in [the hall].')).toEqual([
-      ['At dinner', 'ta'], [' the phone rings in ', ''], ['the hall', 'tb'], ['.', ''],
+      ['At dinner', 'ta'],
+      [' the phone rings in ', ''],
+      ['the hall', 'tb'],
+      ['.', ''],
     ]);
   });
 
@@ -48,14 +55,20 @@ describe('scene chart (storyline)', () => {
   });
 
   it('marks a person away for a scene between two of theirs as gone', () => {
-    const c = { ...chart, scenes: [chart.scenes[1], chart.scenes[0], { ...chart.scenes[2], off: [] , with: ['Daisy', 'Tom']}] };
+    const c = {
+      ...chart,
+      scenes: [chart.scenes[1], chart.scenes[0], { ...chart.scenes[2], off: [], with: ['Daisy', 'Tom'] }],
+    };
     const tom = sceneLayout(c, 340).people.find((p) => p.name === 'Tom');
     expect(tom.points.map((p) => p.state)).toEqual(['in', 'in', 'gone', 'in', 'in']);
   });
 
   it('draws a line through the band of a scene between two absences', () => {
     const scene = (...people) => ({ text: '{One} a [b].', with: people });
-    const c = { ...chart, scenes: [scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom')] };
+    const c = {
+      ...chart,
+      scenes: [scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom')],
+    };
     for (const w of [340, 640]) {
       const L = sceneLayout(c, w);
       const tom = L.people.find((p) => p.name === 'Tom');
@@ -76,9 +89,15 @@ describe('scene chart (storyline)', () => {
   it('keeps every band and name inside the chart, at both widths', () => {
     const big = {
       type: 'scenes',
-      people: ['Wilson', 'Myrtle', 'Tom', 'Nick', 'Catherine', 'The McKees', 'Jordan', 'Daisy'].map((name) => ({ name, tag: 'New' })),
+      people: ['Wilson', 'Myrtle', 'Tom', 'Nick', 'Catherine', 'The McKees', 'Jordan', 'Daisy'].map((name) => ({
+        name,
+        tag: 'New',
+      })),
       scenes: [
-        { text: '{One} a [b].', with: ['Wilson', 'Myrtle', 'Tom', 'Nick', 'Catherine', 'The McKees', 'Jordan', 'Daisy'] },
+        {
+          text: '{One} a [b].',
+          with: ['Wilson', 'Myrtle', 'Tom', 'Nick', 'Catherine', 'The McKees', 'Jordan', 'Daisy'],
+        },
         { text: '{Two} a [b].', with: ['Myrtle', 'Tom'], key: true },
         { text: '{Three} a [b].', with: ['Nick', 'Daisy'], off: ['Jordan'] },
       ],
@@ -108,22 +127,35 @@ describe('names of the people', () => {
     focus: ['Nick', 'Daisy'],
     scenes: [
       { text: '{In the spring of 1922} Nick rents a small house beside a huge mansion in [West Egg].', with: ['Nick'] },
-      { text: '{One warm evening} Tom shows Nick his house at [the Buchanans’ house in East Egg].', with: ['Nick', 'Tom'] },
-      { text: '{At dinner} the telephone rings for Tom at [the Buchanans’ house].', with: ['Nick', 'Daisy', 'Jordan', 'Tom'], off: ["Tom's woman"], key: true },
+      {
+        text: '{One warm evening} Tom shows Nick his house at [the Buchanans’ house in East Egg].',
+        with: ['Nick', 'Tom'],
+      },
+      {
+        text: '{At dinner} the telephone rings for Tom at [the Buchanans’ house].',
+        with: ['Nick', 'Daisy', 'Jordan', 'Tom'],
+        off: ["Tom's woman"],
+        key: true,
+      },
       { text: '{After dinner}, on [the porch], Daisy talks.', with: ['Nick', 'Daisy'] },
       { text: '{That night}, back in [West Egg], Nick sees Gatsby on his lawn.', with: ['Nick', 'Gatsby'] },
     ],
   };
-  const touch = (a, b) =>
-    !(a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0);
+  const touch = (a, b) => !(a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0);
 
   for (const w of [340, 640]) {
     it(`keeps every name off the bands and off the other names (${w} wide)`, () => {
       const L = sceneLayout(gatsby, w);
       const boxes = L.people.map((p) => labelBox(p.label));
       for (const [i, b] of boxes.entries()) {
-        for (const r of L.rows) expect(touch(b, { x0: r.x0, y0: r.band - 17, x1: r.x1, y1: r.band + 17 }), `${L.people[i].name} on scene band`).toBe(false);
-        boxes.forEach((o, j) => j !== i && expect(touch(b, o), `${L.people[i].name} on ${L.people[j].name}`).toBe(false));
+        for (const r of L.rows)
+          expect(
+            touch(b, { x0: r.x0, y0: r.band - 17, x1: r.x1, y1: r.band + 17 }),
+            `${L.people[i].name} on scene band`,
+          ).toBe(false);
+        boxes.forEach(
+          (o, j) => j !== i && expect(touch(b, o), `${L.people[i].name} on ${L.people[j].name}`).toBe(false),
+        );
         expect(b.x0).toBeGreaterThanOrEqual(0);
         expect(b.x1).toBeLessThanOrEqual(w);
       }
@@ -140,7 +172,11 @@ describe('names of the people', () => {
 
 describe('focus in the book file', () => {
   const book = (focus) => ({
-    format: 1, id: 'x', type: 'fiction', title: 'X', author: 'Y',
+    format: 1,
+    id: 'x',
+    type: 'fiction',
+    title: 'X',
+    author: 'Y',
     parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ ...chart, focus }] }] }],
   });
 

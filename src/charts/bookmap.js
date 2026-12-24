@@ -49,18 +49,29 @@ export function bookMap(plan, opts = {}) {
   const labelled = plan.parts.some((p) => p.kicker);
   let i = 0;
 
-  return h('div', { class: `bookmap${labelled ? '' : ' unlabelled'}` },
+  return h(
+    'div',
+    { class: `bookmap${labelled ? '' : ' unlabelled'}` },
     plan.parts.map((part) =>
-      h('div', { class: 'bm-row' },
+      h(
+        'div',
+        { class: 'bm-row' },
         labelled ? h('div', { class: 'bm-label' }, part.label || part.title || '') : null,
-        h('div', { class: 'bm-chips' },
+        h(
+          'div',
+          { class: 'bm-chips' },
           part.chapters.map((ch) => {
             const written = ch.count > 0;
             const cls = `bm-chip${written ? '' : ' later'}${ch === opts.current ? ' key' : ''}`;
             const label = written ? `${ch.number} ${ch.title}` : `${ch.number}, not in this guide yet`;
-            const chip = written && opts.onPick
-              ? h('button', { class: cls, type: 'button', 'aria-label': label, onclick: () => opts.onPick(ch) }, chipNumber(ch.number))
-              : h('span', { class: cls, 'aria-label': label, role: 'img' }, chipNumber(ch.number));
+            const chip =
+              written && opts.onPick
+                ? h(
+                    'button',
+                    { class: cls, type: 'button', 'aria-label': label, onclick: () => opts.onPick(ch) },
+                    chipNumber(ch.number),
+                  )
+                : h('span', { class: cls, 'aria-label': label, role: 'img' }, chipNumber(ch.number));
             if (shares) {
               chip.classList.add('sized');
               chip.style.setProperty('--share', String(shares[i++]));

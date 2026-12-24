@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { buildPlan, contentChapters, locate, nextChapter, nextScreen, prevChapter, prevScreen } from '../src/model/plan.js';
+import {
+  buildPlan,
+  contentChapters,
+  locate,
+  nextChapter,
+  nextScreen,
+  prevChapter,
+  prevScreen,
+} from '../src/model/plan.js';
 
 const book = {
   format: 1,
@@ -14,7 +22,15 @@ const book = {
       label: 'Part I',
       title: 'Start',
       chapters: [
-        { id: 'c1', number: '01', title: 'One', screens: [{ type: 'text', paragraphs: ['a'] }, { type: 'text', paragraphs: ['b'] }] },
+        {
+          id: 'c1',
+          number: '01',
+          title: 'One',
+          screens: [
+            { type: 'text', paragraphs: ['a'] },
+            { type: 'text', paragraphs: ['b'] },
+          ],
+        },
         { id: 'c2', number: '02', title: 'Two (not written)' },
       ],
     },
@@ -28,7 +44,13 @@ const book = {
           title: 'Three',
           sections: [
             { title: 'Idea', screens: [{ type: 'text', paragraphs: ['c'] }] },
-            { title: 'Test', screens: [{ type: 'text', paragraphs: ['d'] }, { type: 'text', paragraphs: ['e'] }] },
+            {
+              title: 'Test',
+              screens: [
+                { type: 'text', paragraphs: ['d'] },
+                { type: 'text', paragraphs: ['e'] },
+              ],
+            },
           ],
         },
         { id: 'c4', number: '04', title: 'Four', opener: false, screens: [{ type: 'text', paragraphs: ['f'] }] },
@@ -43,7 +65,18 @@ const keys = plan.screens.map((s) => s.key);
 describe('buildPlan', () => {
   it('adds the cover, chapter openers and the end around the author screens', () => {
     expect(keys).toEqual(['_cover/0', 'c1/0', 'c1/1', 'c1/2', 'c3/0', 'c3/1', 'c3/2', 'c3/3', 'c4/0', '_end/0']);
-    expect(plan.screens.map((s) => s.content.type)).toEqual(['cover', 'opener', 'text', 'text', 'opener', 'text', 'text', 'text', 'text', 'end']);
+    expect(plan.screens.map((s) => s.content.type)).toEqual([
+      'cover',
+      'opener',
+      'text',
+      'text',
+      'opener',
+      'text',
+      'text',
+      'text',
+      'text',
+      'end',
+    ]);
   });
 
   it('lists chapters without screens in their part but does not navigate to them', () => {
@@ -55,7 +88,10 @@ describe('buildPlan', () => {
   });
 
   it('leaves the kicker empty for a part with no label and no title', () => {
-    const { parts: [part, ...rest], ...book } = plan.book;
+    const {
+      parts: [part, ...rest],
+      ...book
+    } = plan.book;
     const bare = { id: part.id, chapters: part.chapters };
     expect(buildPlan({ ...book, parts: [bare, ...rest] }).parts[0].kicker).toBe('');
   });
@@ -66,7 +102,10 @@ describe('buildPlan', () => {
 
   it('records sections with their first screen and count; the opener has no section', () => {
     const c3 = plan.chapters[2];
-    expect(c3.sections.map((s) => [s.title, s.first, s.count])).toEqual([['Idea', 5, 1], ['Test', 6, 2]]);
+    expect(c3.sections.map((s) => [s.title, s.first, s.count])).toEqual([
+      ['Idea', 5, 1],
+      ['Test', 6, 2],
+    ]);
     expect(plan.screens[4].section).toBeNull();
     expect(plan.screens[7].section?.title).toBe('Test');
     expect(plan.screens[7].inChapter).toBe(3);

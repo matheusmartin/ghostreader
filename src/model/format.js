@@ -332,7 +332,20 @@ export const SCREEN_TYPES = ['summary', 'points', 'steps', 'list', 'quiz', 'text
 /** @typedef {MindmapChart | XYChart | BarsChart | CompareChart | FlowChart | TimelineChart | NetworkChart | ThreadsChart | CycleChart | MatrixChart | BranchesChart | LayersChart} ChartScreen */
 
 /** Every `chart` of a chart screen. */
-export const CHART_KINDS = ['bars', 'compare', 'flow', 'timeline', 'network', 'threads', 'cycle', 'matrix', 'branches', 'layers', 'mindmap', 'xy'];
+export const CHART_KINDS = [
+  'bars',
+  'compare',
+  'flow',
+  'timeline',
+  'network',
+  'threads',
+  'cycle',
+  'matrix',
+  'branches',
+  'layers',
+  'mindmap',
+  'xy',
+];
 
 /**
  * A hand-made diagram as inline SVG, in the app's diagram language

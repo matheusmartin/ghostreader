@@ -31,23 +31,61 @@ describe('bundled books', () => {
 describe('validateBook', () => {
   it('rejects personal data: there is no highlights or notes screen', () => {
     const { errors } = validateBook({
-      format: 1, id: 'x', type: 'ideas', title: 'X', author: 'Y',
-      parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'highlights', label: 'Your highlights', items: [] }] }] }],
+      format: 1,
+      id: 'x',
+      type: 'ideas',
+      title: 'X',
+      author: 'Y',
+      parts: [
+        {
+          id: 'p',
+          chapters: [
+            {
+              id: 'c',
+              number: '1',
+              title: 'One',
+              screens: [{ type: 'highlights', label: 'Your highlights', items: [] }],
+            },
+          ],
+        },
+      ],
     });
-    expect(errors).toEqual(['parts[0].chapters[0].screens[0]: "type" must be one of summary, points, steps, list, quiz, text, scenes, chart, figure']);
+    expect(errors).toEqual([
+      'parts[0].chapters[0].screens[0]: "type" must be one of summary, points, steps, list, quiz, text, scenes, chart, figure',
+    ]);
   });
 
   it('has four types only: the old names are errors', () => {
-    const base = { format: 1, id: 'x', title: 'X', author: 'Y', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'text', paragraphs: ['Text.'] }] }] }] };
-    for (const type of ['fiction', 'true-story', 'ideas', 'how-to']) expect(validateBook({ ...base, type }).errors).toEqual([]);
-    for (const type of ['reading', 'done', 'non-fiction']) expect(validateBook({ ...base, type }).errors).toEqual(['"type" must be one of fiction, true-story, ideas, how-to']);
+    const base = {
+      format: 1,
+      id: 'x',
+      title: 'X',
+      author: 'Y',
+      parts: [
+        {
+          id: 'p',
+          chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'text', paragraphs: ['Text.'] }] }],
+        },
+      ],
+    };
+    for (const type of ['fiction', 'true-story', 'ideas', 'how-to'])
+      expect(validateBook({ ...base, type }).errors).toEqual([]);
+    for (const type of ['reading', 'done', 'non-fiction'])
+      expect(validateBook({ ...base, type }).errors).toEqual([
+        '"type" must be one of fiction, true-story, ideas, how-to',
+      ]);
   });
 
   it('has a check for every screen type and chart kind', () => {
-    const errorsOf = (screen) => validateBook({
-      format: 1, id: 'x', type: 'ideas', title: 'X', author: 'Y',
-      parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [screen] }] }],
-    }).errors;
+    const errorsOf = (screen) =>
+      validateBook({
+        format: 1,
+        id: 'x',
+        type: 'ideas',
+        title: 'X',
+        author: 'Y',
+        parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [screen] }] }],
+      }).errors;
     // A screen with no content has missing fields; a type without a check throws.
     for (const type of SCREEN_TYPES) expect(errorsOf({ type }), type).not.toEqual([]);
     for (const chart of CHART_KINDS) expect(errorsOf({ type: 'chart', chart }), chart).not.toEqual([]);
@@ -66,7 +104,15 @@ describe('validateBook', () => {
           id: 'p',
           theme: 'blue',
           chapters: [
-            { id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short' }, { type: 'chart', chart: 'pie' }] },
+            {
+              id: 'c',
+              number: '1',
+              title: 'One',
+              screens: [
+                { type: 'summary', label: 'In short' },
+                { type: 'chart', chart: 'pie' },
+              ],
+            },
             { id: 'c', number: '2', title: 'Two', screens: [], sections: [] },
           ],
         },
@@ -88,7 +134,20 @@ describe('validateBook', () => {
 
 describe('one file per guide', () => {
   it('has no styles: "style" and "guide" are errors in every type', () => {
-    const base = { format: 1, id: 'x', title: 'T', author: 'A', parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] }] }] };
+    const base = {
+      format: 1,
+      id: 'x',
+      title: 'T',
+      author: 'A',
+      parts: [
+        {
+          id: 'p',
+          chapters: [
+            { id: 'c', number: '1', title: 'One', screens: [{ type: 'summary', label: 'In short', text: 'Text.' }] },
+          ],
+        },
+      ],
+    };
     for (const type of ['fiction', 'true-story', 'ideas', 'how-to']) {
       expect(validateBook({ ...base, type, guide: 'x', style: 'recap' }).errors).toEqual([
         '"style" is no longer used (every guide is one file): remove it',

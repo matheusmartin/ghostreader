@@ -75,7 +75,13 @@ export function styledRuns(text) {
   return smartQuotes(text)
     .split(/(\{[^{}]+\}|\[[^[\]]+\])/)
     .filter(Boolean)
-    .map((m) => (m.startsWith('{') && m.endsWith('}') ? [m.slice(1, -1), 'ta'] : m.startsWith('[') && m.endsWith(']') ? [m.slice(1, -1), 'tb'] : [m, '']));
+    .map((m) =>
+      m.startsWith('{') && m.endsWith('}')
+        ? [m.slice(1, -1), 'ta']
+        : m.startsWith('[') && m.endsWith(']')
+          ? [m.slice(1, -1), 'tb']
+          : [m, ''],
+    );
 }
 
 /**
@@ -227,7 +233,14 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
       const leaves = l < c.scenes.length - 1;
       const yEnd = leaves ? rows[l].band + BAND_H : H - 2;
       points.push({ x: home.get(nm), y: yEnd, state: 'in' });
-      people.push({ name: nm, tag: p.tag, role, points, end: leaves ? { x: home.get(nm), y: yEnd } : undefined, label: { x: 0, y: 0, w: labelW(nm, p.tag) } });
+      people.push({
+        name: nm,
+        tag: p.tag,
+        role,
+        points,
+        end: leaves ? { x: home.get(nm), y: yEnd } : undefined,
+        label: { x: 0, y: 0, w: labelW(nm, p.tag) },
+      });
       firsts.push(f);
     }
 
@@ -273,7 +286,8 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
         if (touchesName(b)) n += 1000;
         let crossed = 0;
         samples.forEach((pts, j) => {
-          if (j !== i) crossed += pts.filter(([x, y]) => x > b.x0 - 1 && x < b.x1 + 1 && y > b.y0 - 1 && y < b.y1 + 1).length;
+          if (j !== i)
+            crossed += pts.filter(([x, y]) => x > b.x0 - 1 && x < b.x1 + 1 && y > b.y0 - 1 && y < b.y1 + 1).length;
         });
         return { n: n + 5 * crossed, crossed };
       };
@@ -338,10 +352,25 @@ export function sceneChart(c, width, withText = width >= SCENE_TEXT_WIDTH) {
       const ry = L.text ? r.y - 10 : (prev.band + r.band) / 2;
       parts.push(s('line', { class: 'rail', x1: 0, y1: ry, x2: L.width, y2: ry }));
     }
-    parts.push(s('rect', { class: r.key ? 'k kb' : 'bt', x: r.x0, y: r.band - BAND_H / 2, width: r.x1 - r.x0, height: BAND_H, rx: BAND_H / 2 }));
+    parts.push(
+      s('rect', {
+        class: r.key ? 'k kb' : 'bt',
+        x: r.x0,
+        y: r.band - BAND_H / 2,
+        width: r.x1 - r.x0,
+        height: BAND_H,
+        rx: BAND_H / 2,
+      }),
+    );
     if (L.text) {
       r.lines.forEach((ln, i) =>
-        parts.push(s('text', { class: 'st', x: 0, y: r.y + 11 + i * SCENE_LH }, ln.map(([t, cl]) => (cl ? s('tspan', { class: cl }, t) : t)))),
+        parts.push(
+          s(
+            'text',
+            { class: 'st', x: 0, y: r.y + 11 + i * SCENE_LH },
+            ln.map(([t, cl]) => (cl ? s('tspan', { class: cl }, t) : t)),
+          ),
+        ),
       );
     } else {
       parts.push(s('circle', { class: r.key ? 'k' : 'scn', cx: 12, cy: r.band, r: 11 }));
@@ -355,9 +384,15 @@ export function sceneChart(c, width, withText = width >= SCENE_TEXT_WIDTH) {
     const cls = p.role === 'ink' ? 'life' : p.role === 'acc' ? 'life acc' : 'life grey';
     p.points.slice(1).forEach((b, i) => {
       const a = p.points[i];
-      const st = a.state === 'gone' || b.state === 'gone' ? ' gone' : a.state === 'off' || b.state === 'off' ? ' dim' : '';
+      const st =
+        a.state === 'gone' || b.state === 'gone' ? ' gone' : a.state === 'off' || b.state === 'off' ? ' dim' : '';
       const m = (a.y + b.y) / 2;
-      parts.push(s('path', { class: cls + st, d: `M ${r1(a.x)} ${r1(a.y)} C ${r1(a.x)} ${r1(m)}, ${r1(b.x)} ${r1(m)}, ${r1(b.x)} ${r1(b.y)}` }));
+      parts.push(
+        s('path', {
+          class: cls + st,
+          d: `M ${r1(a.x)} ${r1(a.y)} C ${r1(a.x)} ${r1(m)}, ${r1(b.x)} ${r1(m)}, ${r1(b.x)} ${r1(b.y)}`,
+        }),
+      );
     });
     if (p.end) parts.push(s('circle', { class: 'dot', cx: p.end.x, cy: p.end.y, r: 3.2 }));
   }
@@ -410,6 +445,11 @@ export function threadChart(c, width) {
       else if (t.appears.includes(col)) parts.push(s('circle', { class: 'past', cx: x(j), cy: y(i), r: 3.2 }));
     });
   });
-  const label = c.threads.map((t) => `${t.name}: chapters ${t.appears.join(', ')}${t.major?.length ? `; major developments in ${t.major.join(', ')}` : ''}`).join('. ');
+  const label = c.threads
+    .map(
+      (t) =>
+        `${t.name}: chapters ${t.appears.join(', ')}${t.major?.length ? `; major developments in ${t.major.join(', ')}` : ''}`,
+    )
+    .join('. ');
   return root('threads', W, H, `Story threads by chapter. ${label}`, parts);
 }

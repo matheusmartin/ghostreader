@@ -1,0 +1,14 @@
+# Generated files, data and files that keep their own format.
+dist/
+work/
+docs/
+public/
+package-lock.json
+*.md
+.claude/
+.github/
+# The book files: the ghostreader-book skill writes them.
+src/books/
+# The lists of the themes: short lines are easy to compare.
+src/styles/themes.css
+index.html

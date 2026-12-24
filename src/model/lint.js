@@ -28,25 +28,74 @@ const GUIDE_MADE = new Set(['S', 'B', 'K', 'W', 'T', 'M']);
 const L = {
   label: 5,
   caption: 16,
-  summary: [50, 80], takeaway: [22, 30],
-  pointsItems: [4, 10], pointTitle: [6, 8], pointText: [30, 45],
-  steps: [6, 10], step: [18, 28],
-  rows: [8, 30], rowName: [6, 8], rowText: [18, 30],
-  questions: [3, 6], question: [24, 30], answer: [30, 40],
+  summary: [50, 80],
+  takeaway: [22, 30],
+  pointsItems: [4, 10],
+  pointTitle: [6, 8],
+  pointText: [30, 45],
+  steps: [6, 10],
+  step: [18, 28],
+  rows: [8, 30],
+  rowName: [6, 8],
+  rowText: [18, 30],
+  questions: [3, 6],
+  question: [24, 30],
+  answer: [30, 40],
   textTotal: [120, 450],
-  bars: [8, 16], barLabel: [5, 6],
-  cmpRows: [5, 8], cmpCell: [10, 14], cmpKey: [12, 14],
-  flowGroups: [3, 3], flowItems: [4, 6], flowItem: [7, 9], flowStart: [12, 14], flowKey: [10, 12], flowGroupLabel: [6, 6],
-  tlItems: [6, 12], tlWhen: [4, 4], tlTitle: [6, 8], tlText: [22, 35],
-  netNodes: [10, 16], netLinks: [10, 18], netName: [4, 4], netNote: [3, 3], netLabel: [4, 4],
-  people: [8, 12], scenes: [8, 12], sceneText: [35, 35], person: [3, 3],
-  threads: [8, 10], threadName: [3, 3], threadText: [15, 15],
-  cycleTitle: [4, 4], cycleText: [6, 8], cycleCentre: [6, 6],
-  mxCols: [4, 6], mxRows: [6, 10], mxCol: [2, 2], mxLabel: [4, 5], mxKey: [12, 14],
-  brStart: [6, 8], brTitle: [5, 6], brText: [8, 12],
-  layerTitle: [3, 3], layerText: [5, 6],
-  mmBranches: [6, 8], mmTitle: [4, 5], mmNote: [5, 6], mmLeaves: [3, 4], mmLeaf: [5, 6], mmCentre: [8, 10],
-  xyPoints: [8, 12], xyLabel: [4, 5], xyNote: [4, 5], xyAxis: [4, 5], xyEnd: [3, 3], xyQuad: [3, 3], xyArrows: [3, 5], xyArrow: [3, 3],
+  bars: [8, 16],
+  barLabel: [5, 6],
+  cmpRows: [5, 8],
+  cmpCell: [10, 14],
+  cmpKey: [12, 14],
+  flowGroups: [3, 3],
+  flowItems: [4, 6],
+  flowItem: [7, 9],
+  flowStart: [12, 14],
+  flowKey: [10, 12],
+  flowGroupLabel: [6, 6],
+  tlItems: [6, 12],
+  tlWhen: [4, 4],
+  tlTitle: [6, 8],
+  tlText: [22, 35],
+  netNodes: [10, 16],
+  netLinks: [10, 18],
+  netName: [4, 4],
+  netNote: [3, 3],
+  netLabel: [4, 4],
+  people: [8, 12],
+  scenes: [8, 12],
+  sceneText: [35, 35],
+  person: [3, 3],
+  threads: [8, 10],
+  threadName: [3, 3],
+  threadText: [15, 15],
+  cycleTitle: [4, 4],
+  cycleText: [6, 8],
+  cycleCentre: [6, 6],
+  mxCols: [4, 6],
+  mxRows: [6, 10],
+  mxCol: [2, 2],
+  mxLabel: [4, 5],
+  mxKey: [12, 14],
+  brStart: [6, 8],
+  brTitle: [5, 6],
+  brText: [8, 12],
+  layerTitle: [3, 3],
+  layerText: [5, 6],
+  mmBranches: [6, 8],
+  mmTitle: [4, 5],
+  mmNote: [5, 6],
+  mmLeaves: [3, 4],
+  mmLeaf: [5, 6],
+  mmCentre: [8, 10],
+  xyPoints: [8, 12],
+  xyLabel: [4, 5],
+  xyNote: [4, 5],
+  xyAxis: [4, 5],
+  xyEnd: [3, 3],
+  xyQuad: [3, 3],
+  xyArrows: [3, 5],
+  xyArrow: [3, 3],
 };
 
 const NAME_CHARS = 22;
@@ -71,25 +120,110 @@ const THEN = /\band then\b|(?:^|[.!?;:]\s+)then\b/i;
 
 // British spelling: whole words.
 const SPELLING = {
-  color: 'colour', colors: 'colours', colored: 'coloured', colorful: 'colourful',
-  favor: 'favour', favors: 'favours', favorite: 'favourite', favorites: 'favourites', favored: 'favoured',
-  honor: 'honour', honors: 'honours', honored: 'honoured', honorable: 'honourable',
-  behavior: 'behaviour', behaviors: 'behaviours', neighbor: 'neighbour', neighbors: 'neighbours', neighborhood: 'neighbourhood',
-  labor: 'labour', harbor: 'harbour', humor: 'humour', rumor: 'rumour', rumors: 'rumours', vigor: 'vigour', valor: 'valour',
-  center: 'centre', centers: 'centres', centered: 'centred', theater: 'theatre', theaters: 'theatres', meter: 'metre', meters: 'metres',
-  defense: 'defence', offense: 'offence', gray: 'grey', traveled: 'travelled', traveling: 'travelling', traveler: 'traveller',
-  canceled: 'cancelled', modeling: 'modelling', jewelry: 'jewellery', catalog: 'catalogue', dialog: 'dialogue',
-  aging: 'ageing', fulfill: 'fulfil', enroll: 'enrol', skeptic: 'sceptic', skeptical: 'sceptical', skepticism: 'scepticism',
-  mold: 'mould', plow: 'plough', amongst: 'among', whilst: 'while', analyze: 'analyse', analyzed: 'analysed',
-  paralyze: 'paralyse', paralyzed: 'paralysed', program: 'programme (but "program" for computer code)', programs: 'programmes',
+  color: 'colour',
+  colors: 'colours',
+  colored: 'coloured',
+  colorful: 'colourful',
+  favor: 'favour',
+  favors: 'favours',
+  favorite: 'favourite',
+  favorites: 'favourites',
+  favored: 'favoured',
+  honor: 'honour',
+  honors: 'honours',
+  honored: 'honoured',
+  honorable: 'honourable',
+  behavior: 'behaviour',
+  behaviors: 'behaviours',
+  neighbor: 'neighbour',
+  neighbors: 'neighbours',
+  neighborhood: 'neighbourhood',
+  labor: 'labour',
+  harbor: 'harbour',
+  humor: 'humour',
+  rumor: 'rumour',
+  rumors: 'rumours',
+  vigor: 'vigour',
+  valor: 'valour',
+  center: 'centre',
+  centers: 'centres',
+  centered: 'centred',
+  theater: 'theatre',
+  theaters: 'theatres',
+  meter: 'metre',
+  meters: 'metres',
+  defense: 'defence',
+  offense: 'offence',
+  gray: 'grey',
+  traveled: 'travelled',
+  traveling: 'travelling',
+  traveler: 'traveller',
+  canceled: 'cancelled',
+  modeling: 'modelling',
+  jewelry: 'jewellery',
+  catalog: 'catalogue',
+  dialog: 'dialogue',
+  aging: 'ageing',
+  fulfill: 'fulfil',
+  enroll: 'enrol',
+  skeptic: 'sceptic',
+  skeptical: 'sceptical',
+  skepticism: 'scepticism',
+  mold: 'mould',
+  plow: 'plough',
+  amongst: 'among',
+  whilst: 'while',
+  analyze: 'analyse',
+  analyzed: 'analysed',
+  paralyze: 'paralyse',
+  paralyzed: 'paralysed',
+  program: 'programme (but "program" for computer code)',
+  programs: 'programmes',
 };
 const IZE = /\b([a-z]{2,})iz(e|es|ed|ing|ation|ations|er|ers)\b/gi;
-const IZE_OK = new Set(['maize', 'baize', 'capsize', 'capsized', 'belize', 'seize', 'seizes', 'seized', 'seizing', 'prize', 'prizes', 'prized', 'assize', 'assizes']);
-const SPOILER = /\b(eventually|ultimately|will turn out|turns out later|in the end|will later|later in the book|will prove)\b/i;
+const IZE_OK = new Set([
+  'maize',
+  'baize',
+  'capsize',
+  'capsized',
+  'belize',
+  'seize',
+  'seizes',
+  'seized',
+  'seizing',
+  'prize',
+  'prizes',
+  'prized',
+  'assize',
+  'assizes',
+]);
+const SPOILER =
+  /\b(eventually|ultimately|will turn out|turns out later|in the end|will later|later in the book|will prove)\b/i;
 /** Keys whose strings are not prose: names, ids and settings. */
-const NOT_PROSE = new Set(['type', 'chart', 'only', 'style', 'tag', 'svg', 'from', 'to', 'with', 'off', 'appears', 'major', 'columns', 'mode', 'unit', 'side']);
+const NOT_PROSE = new Set([
+  'type',
+  'chart',
+  'only',
+  'style',
+  'tag',
+  'svg',
+  'from',
+  'to',
+  'with',
+  'off',
+  'appears',
+  'major',
+  'columns',
+  'mode',
+  'unit',
+  'side',
+]);
 
-const words = (s) => s.replace(/[{}[\]*]/g, '').split(/\s+/).filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+const words = (s) =>
+  s
+    .replace(/[{}[\]*]/g, '')
+    .split(/\s+/)
+    .filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
 
 /**
  * @param {Book} book
@@ -102,7 +236,8 @@ export function lintBook(book) {
     if (text !== undefined && words(text) > max) say(path, `"${field}" has ${words(text)} words; at most ${max}`);
   };
   const count = (path, what, n, max) => {
-    if (n > max) say(path, `${n} ${what}; at most ${max} (split it into two screens, or mark the fuller one only: "pdf")`);
+    if (n > max)
+      say(path, `${n} ${what}; at most ${max} (split it into two screens, or mark the fuller one only: "pdf")`);
   };
   const lab = (path, field, text) => {
     if (text === undefined) return;
@@ -110,28 +245,36 @@ export function lintBook(book) {
     if (/\.\s*$/.test(text)) say(path, `"${field}" ends with a full stop: labels have none`);
     if (!/^[\p{Lu}\p{N}"'‘“(]/u.test(text)) say(path, `"${field}" must start with a capital letter`);
     const ws = text.split(/\s+/).filter((w) => /\p{L}/u.test(w) && !/^(I|II|III|IV|V|VI|Mr|Mrs|Ms|Dr|St|·)$/.test(w));
-    if (ws.length >= 2 && ws.every((w) => /^[\p{Lu}]/u.test(w))) say(path, `"${field}" is in title case: use sentence case ("${sentenceCase(text)}")`);
+    if (ws.length >= 2 && ws.every((w) => /^[\p{Lu}]/u.test(w)))
+      say(path, `"${field}" is in title case: use sentence case ("${sentenceCase(text)}")`);
   };
 
-  const firstWritten = book.parts.flatMap((p) => p.chapters).find((c) => (c.screens ?? c.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf'));
-  book.parts.forEach((part, pi) => part.chapters.forEach((ch, ci) => {
-    const cp = `parts[${pi}].chapters[${ci}]`;
-    if (GUIDE_MADE.has(ch.number)) {
-      say(cp, `number "${ch.number}" marks a guide-made overview chapter ("${ch.title}"): a guide holds only the book's own chapters, so remove it`);
-    }
-    const visit = (s, path, target) => {
-      screen(s, path, s.only ?? target);
-      walkStrings(s, path, (p, text) => style(p, text));
-    };
-    ch.screens?.forEach((s, i) => visit(s, `${cp}.screens[${i}]`, 'app'));
-    ch.sections?.forEach((sec, si) => {
-      const sp = `${cp}.sections[${si}]`;
-      lab(sp, 'title', sec.title);
-      sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
-    });
-    resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
-    fiveSections(ch, cp, firstWritten === ch);
-  }));
+  const firstWritten = book.parts
+    .flatMap((p) => p.chapters)
+    .find((c) => (c.screens ?? c.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf'));
+  book.parts.forEach((part, pi) =>
+    part.chapters.forEach((ch, ci) => {
+      const cp = `parts[${pi}].chapters[${ci}]`;
+      if (GUIDE_MADE.has(ch.number)) {
+        say(
+          cp,
+          `number "${ch.number}" marks a guide-made overview chapter ("${ch.title}"): a guide holds only the book's own chapters, so remove it`,
+        );
+      }
+      const visit = (s, path, target) => {
+        screen(s, path, s.only ?? target);
+        walkStrings(s, path, (p, text) => style(p, text));
+      };
+      ch.screens?.forEach((s, i) => visit(s, `${cp}.screens[${i}]`, 'app'));
+      ch.sections?.forEach((sec, si) => {
+        const sp = `${cp}.sections[${si}]`;
+        lab(sp, 'title', sec.title);
+        sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
+      });
+      resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
+      fiveSections(ch, cp, firstWritten === ch);
+    }),
+  );
   return out;
 
   /** The five sections of a chapter in order, each with the screens it is made of. */
@@ -141,7 +284,10 @@ export function lintBook(book) {
     const want = FIVE_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
     const got = (ch.sections ?? []).map((sec) => sec.title);
     if (got.join('|') !== want.join('|')) {
-      say(cp, `a chapter has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`);
+      say(
+        cp,
+        `a chapter has the sections ${want.map((t) => `"${t}"`).join(', ')}, in this order${first ? ' (no "Before this chapter" in the first chapter)' : ''} (has ${got.length ? got.map((t) => `"${t}"`).join(', ') : 'none'})`,
+      );
       return;
     }
     ch.sections.forEach((sec, si) => {
@@ -160,18 +306,28 @@ export function lintBook(book) {
         case 'In short': {
           kinds((s) => s.type === 'points', 'points');
           const last = app.at(-1);
-          if (last?.type === 'points' && last.items.at(-1)?.title !== 'Takeaway') say(sp, '"In short" ends with an item titled "Takeaway"');
+          if (last?.type === 'points' && last.items.at(-1)?.title !== 'Takeaway')
+            say(sp, '"In short" ends with an item titled "Takeaway"');
           break;
         }
         case 'Key moments': {
           // A map's numbered places may stand in a list right after it.
-          kinds((s, before) => DIAGRAMS.has(s.type) || (s.type === 'list' && before?.type === 'figure'), 'diagrams (charts, figures, scenes)');
+          kinds(
+            (s, before) => DIAGRAMS.has(s.type) || (s.type === 'list' && before?.type === 'figure'),
+            'diagrams (charts, figures, scenes)',
+          );
           const diagrams = app.filter((s) => DIAGRAMS.has(s.type)).length;
           if (diagrams < 2) say(sp, `"Key moments" needs at least two diagrams on the phone (has ${diagrams})`);
-          if (STANDS_TITLES[book.type] === STORY_STANDS && !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))) {
+          if (
+            STANDS_TITLES[book.type] === STORY_STANDS &&
+            !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))
+          ) {
             say(sp, '"Key moments" of a story needs a scenes chart or a timeline on the phone');
           }
-          if (book.type === 'how-to' && !app.some((s) => s.type === 'chart' && (s.chart === 'flow' || s.chart === 'cycle'))) {
+          if (
+            book.type === 'how-to' &&
+            !app.some((s) => s.type === 'chart' && (s.chart === 'flow' || s.chart === 'cycle'))
+          ) {
             say(sp, '"Key moments" of a How-to book needs the steps as a flow or a cycle on the phone');
           }
           break;
@@ -189,19 +345,29 @@ export function lintBook(book) {
     const open = last.label === STILL_OPEN ? last : undefined;
     const stands = screens[open ? n - 2 : n - 1];
     if (stands?.label !== WHERE_IT_STANDS) {
-      say(cp, `the last screens must be "${WHERE_IT_STANDS}" (points: ${titles.map((t) => `"${t}"`).join(', ')}), then optionally "${STILL_OPEN}"`);
+      say(
+        cp,
+        `the last screens must be "${WHERE_IT_STANDS}" (points: ${titles.map((t) => `"${t}"`).join(', ')}), then optionally "${STILL_OPEN}"`,
+      );
     } else if (stands.type !== 'points' || stands.only) {
       say(cp, `"${WHERE_IT_STANDS}" must be a points screen in both the app and the PDF (no "only")`);
     } else {
       const got = stands.items.map((it) => it.title);
-      if (got.join('|') !== titles.join('|')) say(cp, `"${WHERE_IT_STANDS}" needs the items ${titles.map((t) => `"${t}"`).join(', ')}, in this order (has ${got.map((t) => `"${t}"`).join(', ')})`);
+      if (got.join('|') !== titles.join('|'))
+        say(
+          cp,
+          `"${WHERE_IT_STANDS}" needs the items ${titles.map((t) => `"${t}"`).join(', ')}, in this order (has ${got.map((t) => `"${t}"`).join(', ')})`,
+        );
     }
     if (open) {
-      if (open.type !== 'list' || open.only) say(cp, `"${STILL_OPEN}" must be a list screen in both the app and the PDF (no "only")`);
-      else if (open.rows.length < 1 || open.rows.length > STILL_OPEN_ROWS) say(cp, `"${STILL_OPEN}" needs 1–${STILL_OPEN_ROWS} rows (has ${open.rows.length})`);
+      if (open.type !== 'list' || open.only)
+        say(cp, `"${STILL_OPEN}" must be a list screen in both the app and the PDF (no "only")`);
+      else if (open.rows.length < 1 || open.rows.length > STILL_OPEN_ROWS)
+        say(cp, `"${STILL_OPEN}" needs 1–${STILL_OPEN_ROWS} rows (has ${open.rows.length})`);
     }
     screens.forEach((s, i) => {
-      if (i < n - 2 && (s.label === WHERE_IT_STANDS || s.label === STILL_OPEN)) say(cp, `"${s.label}" must be at the end of the chapter`);
+      if (i < n - 2 && (s.label === WHERE_IT_STANDS || s.label === STILL_OPEN))
+        say(cp, `"${s.label}" must be at the end of the chapter`);
     });
   }
 
@@ -213,7 +379,8 @@ export function lintBook(book) {
       if (br) say(path, `British spelling: "${w}" → ${br}`);
     }
     for (const m of text.matchAll(IZE)) {
-      if (!IZE_OK.has(m[0].toLowerCase())) say(path, `British spelling: "${m[0]}" → -ise ("${m[0].replace(/iz/i, 'is')}")`);
+      if (!IZE_OK.has(m[0].toLowerCase()))
+        say(path, `British spelling: "${m[0]}" → -ise ("${m[0].replace(/iz/i, 'is')}")`);
     }
     for (const m of text.matchAll(/["“]([^"”]+)["”]/g)) {
       if (words(m[1]) >= 6) say(path, `possible quotation ("${m[1].slice(0, 30)}…"): paraphrase the book instead`);
@@ -268,7 +435,11 @@ export function lintBook(book) {
         break;
       case 'text': {
         const total = s.paragraphs.reduce((n, para) => n + words(para), 0);
-        if (total > max(L.textTotal)) say(p, `${total} words; at most ${max(L.textTotal)}${t === 0 ? ' on a screen (mark a longer text only: "pdf")' : ''}`);
+        if (total > max(L.textTotal))
+          say(
+            p,
+            `${total} words; at most ${max(L.textTotal)}${t === 0 ? ' on a screen (mark a longer text only: "pdf")' : ''}`,
+          );
         break;
       }
       case 'scenes':
@@ -284,7 +455,9 @@ export function lintBook(book) {
             break;
           case 'compare':
             count(p, 'rows', s.rows.length, max(L.cmpRows));
-            s.rows.forEach((r, i) => r.forEach((cell, k) => limit(`${p}.rows[${i}]`, `column ${k + 1}`, cell, max(L.cmpCell))));
+            s.rows.forEach((r, i) =>
+              r.forEach((cell, k) => limit(`${p}.rows[${i}]`, `column ${k + 1}`, cell, max(L.cmpCell))),
+            );
             limit(p, 'key', s.key, max(L.cmpKey));
             break;
           case 'flow':
@@ -383,7 +556,8 @@ export function lintBook(book) {
     if (s.scenes.length < 2) say(p, 'a scene chart needs at least two scenes');
     s.people.forEach((x, i) => {
       limit(`${p}.people[${i}]`, 'name', x.name, max(L.person));
-      if (x.name.length > NAME_CHARS) say(`${p}.people[${i}]`, `name over ${NAME_CHARS} characters: use the short form the book uses`);
+      if (x.name.length > NAME_CHARS)
+        say(`${p}.people[${i}]`, `name over ${NAME_CHARS} characters: use the short form the book uses`);
     });
     s.scenes.forEach((sc, i) => {
       const sp = `${p}.scenes[${i}]`;
@@ -391,7 +565,11 @@ export function lintBook(book) {
       const when = sc.text.match(/\{[^{}]+\}/g)?.length ?? 0;
       const where = sc.text.match(/\[[^[\]]+\]/g)?.length ?? 0;
       // The time and the place the book gives, one of each; the book may give only one of them.
-      if (when > 1 || where > 1 || when + where === 0) say(sp, `scene text needs the {when} and [where] the book gives: one of each, at least one (has ${when} and ${where})`);
+      if (when > 1 || where > 1 || when + where === 0)
+        say(
+          sp,
+          `scene text needs the {when} and [where] the book gives: one of each, at least one (has ${when} and ${where})`,
+        );
     });
   }
 
@@ -413,7 +591,11 @@ export function lintBook(book) {
       const b = ring.indexOf(l.to);
       if (a >= 0 && b >= 0) {
         const d = Math.abs(a - b);
-        if (d !== 1 && d !== ring.length - 1) say(lp, `"${l.from}" and "${l.to}" are not next to each other on the ring: reorder "nodes" so linked names are neighbours, or link one of them to the centre`);
+        if (d !== 1 && d !== ring.length - 1)
+          say(
+            lp,
+            `"${l.from}" and "${l.to}" are not next to each other on the ring: reorder "nodes" so linked names are neighbours, or link one of them to the centre`,
+          );
       }
     });
   }

@@ -89,11 +89,13 @@ export class Reader {
         // A finger held still opens the menu, anywhere in the app (ui/menu.js).
         tap: () => {},
       }),
-      useMenu(bookMenu(this.plan, {
-        at: () => this.plan.screens[this.#index],
-        jump: (i) => this.jump(i),
-        library: () => this.#opts.exit(),
-      })),
+      useMenu(
+        bookMenu(this.plan, {
+          at: () => this.plan.screens[this.#index],
+          jump: (i) => this.jump(i),
+          library: () => this.#opts.exit(),
+        }),
+      ),
       attachKeys((m) => this.#onMove(m)),
       attachWheel(this.#stage, (m) => this.#onMove(m)),
     );
@@ -129,12 +131,18 @@ export class Reader {
     const i = this.#index;
     const p = this.plan;
     switch (m) {
-      case 'next': return this.#go(nextScreen(p, i), 'y', 1);
-      case 'prev': return this.#go(prevScreen(p, i), 'y', -1);
-      case 'nextChapter': return this.#go(nextChapter(p, i), 'x', 1);
-      case 'prevChapter': return this.#go(prevChapter(p, i), 'x', -1);
-      case 'first': return this.jump(0);
-      case 'last': return this.jump(p.screens.length - 1);
+      case 'next':
+        return this.#go(nextScreen(p, i), 'y', 1);
+      case 'prev':
+        return this.#go(prevScreen(p, i), 'y', -1);
+      case 'nextChapter':
+        return this.#go(nextChapter(p, i), 'x', 1);
+      case 'prevChapter':
+        return this.#go(prevChapter(p, i), 'x', -1);
+      case 'first':
+        return this.jump(0);
+      case 'last':
+        return this.jump(p.screens.length - 1);
     }
   }
 
@@ -209,10 +217,18 @@ export class Reader {
     if (mayCommit && incoming && target !== null && shouldCommit(d, v, g.size)) {
       const remaining = g.size - Math.abs(d);
       const ms = clamp(remaining / Math.max(Math.abs(v), 1.1), 140, 320);
-      this.#animate(g.axis, ms, [[cur, d, -dir * g.size], [incoming, d + dir * g.size, 0]], () => {
-        cur.remove();
-        this.#arrive(target, incoming);
-      });
+      this.#animate(
+        g.axis,
+        ms,
+        [
+          [cur, d, -dir * g.size],
+          [incoming, d + dir * g.size, 0],
+        ],
+        () => {
+          cur.remove();
+          this.#arrive(target, incoming);
+        },
+      );
     } else {
       const from = incoming ? d : rubberBand(d, g.size);
       const layers = [[cur, from, 0]];
@@ -233,10 +249,18 @@ export class Reader {
     const from = this.#current;
     const size = this.#size(axis);
     const incoming = this.#mount(target, axis, dir * size);
-    this.#animate(axis, 300, [[from, 0, -dir * size], [incoming, dir * size, 0]], () => {
-      from.remove();
-      this.#arrive(target, incoming);
-    });
+    this.#animate(
+      axis,
+      300,
+      [
+        [from, 0, -dir * size],
+        [incoming, dir * size, 0],
+      ],
+      () => {
+        from.remove();
+        this.#arrive(target, incoming);
+      },
+    );
   }
 
   /** At the first or last screen: a small push that comes back, so the key press is felt. */
@@ -253,12 +277,17 @@ export class Reader {
       return;
     }
     const anims = layers.map(([el, from, to]) =>
-      el.animate((keyframes ?? [from, to]).map((v) => ({ transform: translate(axis, v) })), { duration: ms, easing: EASE }),
+      el.animate(
+        (keyframes ?? [from, to]).map((v) => ({ transform: translate(axis, v) })),
+        { duration: ms, easing: EASE },
+      ),
     );
     const t = { anims, done };
     this.#transition = t;
     Promise.all(anims.map((a) => a.finished)).then(
-      () => { if (this.#transition === t) this.#settle(); },
+      () => {
+        if (this.#transition === t) this.#settle();
+      },
       () => {},
     );
   }

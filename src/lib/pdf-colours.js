@@ -8,8 +8,24 @@
 
 /** Every colour token that a page can use (styles/tokens.css). */
 export const TOKENS = [
-  'paper', 'card', 'ink', 'body', 'muted', 'faint', 'line', 'hair', 'neg', 'neg-line', 'mark',
-  'ink-box', 'on-acc', 'acc', 'acc-text', 'acc-fg', 'tint', 'sea',
+  'paper',
+  'card',
+  'ink',
+  'body',
+  'muted',
+  'faint',
+  'line',
+  'hair',
+  'neg',
+  'neg-line',
+  'mark',
+  'ink-box',
+  'on-acc',
+  'acc',
+  'acc-text',
+  'acc-fg',
+  'tint',
+  'sea',
 ];
 
 /** In Paper, --acc-fg is the same colour as --acc, but not in every theme. In the built PDF it
@@ -58,7 +74,8 @@ export function colourMap(scheme) {
  * @param {string} hex "#b5432b"
  * @returns {Rgb}
  */
-export const hexColour = (hex) => /** @type {Rgb} */ ([1, 3, 5].map((i) => Number.parseInt(hex.slice(i, i + 2), 16) / 255));
+export const hexColour = (hex) =>
+  /** @type {Rgb} */ ([1, 3, 5].map((i) => Number.parseInt(hex.slice(i, i + 2), 16) / 255));
 
 /** How far a colour in the PDF may be from a token's colour: it is rounded to four digits. */
 const NEAR = 0.6 / 255;
@@ -124,7 +141,11 @@ async function recolourObject(object, map) {
   const after = recolour(before, map);
   if (after === before) return object;
   const out = packed ? await pipe(bytes(after), new CompressionStream('deflate')) : bytes(after);
-  return join(bytes(start.replace(/\/Length \d+/, `/Length ${out.length}`)), out, object.subarray(start.length + length));
+  return join(
+    bytes(start.replace(/\/Length \d+/, `/Length ${out.length}`)),
+    out,
+    object.subarray(start.length + length),
+  );
 }
 
 async function pipe(data, through) {

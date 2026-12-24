@@ -13,12 +13,21 @@ describe('network chart: where a link leaves a node', () => {
   });
 
   it('ends at the pill when the link does not meet the note', () => {
-    for (const [x, y] of [[100, -100], [300, 100], [300, 110]]) expect(linkEnd(noted, x, y)).toEqual(linkEnd(pill, x, y));
+    for (const [x, y] of [
+      [100, -100],
+      [300, 100],
+      [300, 110],
+    ])
+      expect(linkEnd(noted, x, y)).toEqual(linkEnd(pill, x, y));
   });
 
   it('never stops inside the note, in any direction', () => {
     for (let a = 0; a < 360; a++) {
-      const [x, y] = linkEnd(noted, 100 + 300 * Math.cos((a * Math.PI) / 180), 100 + 300 * Math.sin((a * Math.PI) / 180));
+      const [x, y] = linkEnd(
+        noted,
+        100 + 300 * Math.cos((a * Math.PI) / 180),
+        100 + 300 * Math.sin((a * Math.PI) / 180),
+      );
       expect(Math.abs(x - 100) < 22 && y > 112 && y < 124, `${a}°`).toBe(false);
     }
   });

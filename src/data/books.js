@@ -30,7 +30,8 @@ export function loadBook(id) {
   if (!p) {
     p = load().then((raw) => {
       const { book, errors } = validateBook(raw);
-      if (book && book.id !== id) return { id, book: null, errors: [`"id" is "${book.id}" but the file is ${id}.json`] };
+      if (book && book.id !== id)
+        return { id, book: null, errors: [`"id" is "${book.id}" but the file is ${id}.json`] };
       if (!book) {
         console.warn(`Book ${id}.json has errors:\n${errors.join('\n')}`);
         return { id, book: null, errors };

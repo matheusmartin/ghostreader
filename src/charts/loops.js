@@ -60,7 +60,12 @@ export function cycle(c, width) {
     if (s1 - s0 < 0.05) continue;
     const [x0, y0] = point(s0);
     const [x1, y1] = point(s1);
-    arrows.push(s('path', { class: 'ar', d: `M ${x0.toFixed(1)} ${y0.toFixed(1)} A ${rx.toFixed(1)} ${ry.toFixed(1)} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}` }));
+    arrows.push(
+      s('path', {
+        class: 'ar',
+        d: `M ${x0.toFixed(1)} ${y0.toFixed(1)} A ${rx.toFixed(1)} ${ry.toFixed(1)} 0 0 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`,
+      }),
+    );
   }
 
   const nodes = c.nodes.map((nd, i) => {
@@ -68,10 +73,14 @@ export function cycle(c, width) {
     const t = wrapped[i];
     const tw = nd.key ? ' tw' : '';
     const top = b.y + (boxH - (t.title.length * 15 + t.note.length * 13)) / 2 + 11;
-    return s('g', { class: 'node' },
+    return s(
+      'g',
+      { class: 'node' },
       s('rect', { class: nd.key ? 'k' : 'bt', x: b.x, y: b.y, width: b.w, height: b.h, rx: 12 }),
       t.title.map((line, k) => s('text', { class: `t2 tb c${tw}`, x: b.x + b.w / 2, y: top + k * 15 }, line)),
-      t.note.map((line, k) => s('text', { class: `t4 c${tw}`, x: b.x + b.w / 2, y: top + t.title.length * 15 + k * 13 }, line)),
+      t.note.map((line, k) =>
+        s('text', { class: `t4 c${tw}`, x: b.x + b.w / 2, y: top + t.title.length * 15 + k * 13 }, line),
+      ),
     );
   });
 

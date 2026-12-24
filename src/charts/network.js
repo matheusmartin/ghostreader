@@ -44,10 +44,8 @@ export function linkEnd(n, tx, ty) {
   const dy = ty - n.y;
   if (dx === 0 && dy === 0) return [n.x, n.y];
   /** How far along the line it leaves a box around (n.x, n.y): 0 = the middle, 1 = (tx, ty). */
-  const leaves = (halfW, up, down) => Math.min(
-    dx === 0 ? Infinity : halfW / Math.abs(dx),
-    dy === 0 ? Infinity : (dy < 0 ? up : down) / Math.abs(dy),
-  );
+  const leaves = (halfW, up, down) =>
+    Math.min(dx === 0 ? Infinity : halfW / Math.abs(dx), dy === 0 ? Infinity : (dy < 0 ? up : down) / Math.abs(dy));
   let t = leaves(n.w / 2, n.h / 2, n.h / 2);
   if (n.note) t = Math.max(t, leaves(textWidth(n.note, NOTE_FS) / 2 + 3, n.h / 2, n.h / 2 + NOTE_H + 1));
   return [n.x + dx * t, n.y + dy * t];
@@ -70,7 +68,19 @@ export function network(c, width) {
   const mk = (name, centre, key, note, tag) => {
     const fs = centre ? 14 : FS;
     const w = Math.min(W * 0.46, textWidth(name, fs, true) + 22 + (tag ? tagW(tag) + 4 : 0));
-    return { name, note, tag, centre, key, w: Math.max(w, 48), h: centre ? centreH : pillH, x: 0, y: 0, angle: 0, reach: 1 };
+    return {
+      name,
+      note,
+      tag,
+      centre,
+      key,
+      w: Math.max(w, 48),
+      h: centre ? centreH : pillH,
+      x: 0,
+      y: 0,
+      angle: 0,
+      reach: 1,
+    };
   };
 
   const centre = c.centre.map((n, i) => mk(n, true, i === 0));
@@ -134,7 +144,10 @@ export function network(c, width) {
     for (let it = 0; it < 18; it++) {
       const mid = (lo + hi) / 2;
       const pos = fits(mid);
-      if (pos) { lo = mid; best = pos; } else hi = mid;
+      if (pos) {
+        lo = mid;
+        best = pos;
+      } else hi = mid;
     }
     const shift = (arc.a1 - best[best.length - 1] - (best[0] - arc.a0)) / 2;
     arc.nodes.forEach((n, i) => put(n, best[i] + shift));
@@ -143,7 +156,9 @@ export function network(c, width) {
   for (const arc of arcs) {
     if (arc.nodes.length === 0 || spread(arc)) continue;
     // Not enough room: every second node moves inwards, so neighbours sit at different heights.
-    arc.nodes.forEach((n, i) => { n.reach = i % 2 === 1 ? 0.74 : 1; });
+    arc.nodes.forEach((n, i) => {
+      n.reach = i % 2 === 1 ? 0.74 : 1;
+    });
     if (spread(arc)) continue;
     // Still too many: squeeze them in (the screen check reports the overlap).
     const pos = walk(arc, 4);
@@ -152,7 +167,8 @@ export function network(c, width) {
   }
   let overlap = 0;
   const all = [...centre, ...ring];
-  for (let i = 0; i < all.length; i++) for (let j = i + 1; j < all.length; j++) if (overlaps(box(all[i]), box(all[j]), 2)) overlap++;
+  for (let i = 0; i < all.length; i++)
+    for (let j = i + 1; j < all.length; j++) if (overlaps(box(all[i]), box(all[j]), 2)) overlap++;
 
   // Links.
   const links = [];
@@ -175,7 +191,14 @@ export function network(c, width) {
         (1 - t) ** 2 * x1 + 2 * (1 - t) * t * qx + t ** 2 * x2,
         (1 - t) ** 2 * y1 + 2 * (1 - t) * t * qy + t ** 2 * y2,
       ];
-      links.push({ d: `M ${r(x1)} ${r(y1)} Q ${r(qx)} ${r(qy)} ${r(x2)} ${r(y2)}`, at, label: l.label, arrow: !!l.arrow, key: false, pts: sample(at) });
+      links.push({
+        d: `M ${r(x1)} ${r(y1)} Q ${r(qx)} ${r(qy)} ${r(x2)} ${r(y2)}`,
+        at,
+        label: l.label,
+        arrow: !!l.arrow,
+        key: false,
+        pts: sample(at),
+      });
     } else {
       const [x1, y1] = linkEnd(a, b.x, b.y);
       const [x2, y2] = linkEnd(b, a.x, a.y);
@@ -183,7 +206,15 @@ export function network(c, width) {
       const fromCentre = a.centre && !b.centre ? 1 : !a.centre && b.centre ? -1 : 0;
       const base = (t) => [x1 + (x2 - x1) * t, y1 + (y2 - y1) * t];
       const at = fromCentre === -1 ? (t) => base(1 - t) : base;
-      links.push({ d: `M ${r(x1)} ${r(y1)} L ${r(x2)} ${r(y2)}`, at, label: l.label, arrow: !!l.arrow, key: a.key || b.key, spoke: fromCentre !== 0, pts: sample(base) });
+      links.push({
+        d: `M ${r(x1)} ${r(y1)} L ${r(x2)} ${r(y2)}`,
+        at,
+        label: l.label,
+        arrow: !!l.arrow,
+        key: a.key || b.key,
+        spoke: fromCentre !== 0,
+        pts: sample(base),
+      });
     }
   }
 
@@ -198,47 +229,79 @@ export function network(c, width) {
     let best = null;
     let bestScore = Infinity;
     const ts = ln.spoke ? [0.6, 0.68, 0.52, 0.76, 0.44, 0.36] : [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74];
-    for (const t of ts) for (const off of [0, 16, -16, 28, -28]) {
-      // On the line, or just beside it (along the normal) when the line is short or crowded.
-      const [px0, py0] = ln.at(Math.max(0, t - 0.02));
-      const [px1, py1] = ln.at(Math.min(1, t + 0.02));
-      const len = Math.hypot(px1 - px0, py1 - py0) || 1;
-      const [x0, y0] = ln.at(t);
-      const x = x0 + (-(py1 - py0) / len) * off;
-      const y = y0 + ((px1 - px0) / len) * off;
-      const cand = { x: x - lw / 2, y: y - 8, w: lw, h: 16 };
-      let score = Math.abs(t - ts[0]) + Math.abs(off) / 20;
-      score += 10 * pills.filter((p) => overlaps(cand, p, 1)).length;
-      score += 10 * placed.filter((p) => overlaps(cand, p, 2)).length;
-      score += 3 * links.filter((o) => o !== ln && o.pts.some(([px, py]) => px > cand.x && px < cand.x + cand.w && py > cand.y && py < cand.y + cand.h)).length;
-      if (outOf(cand, W, H)) score += 20;
-      if (score < bestScore) {
-        bestScore = score;
-        best = cand;
+    for (const t of ts)
+      for (const off of [0, 16, -16, 28, -28]) {
+        // On the line, or just beside it (along the normal) when the line is short or crowded.
+        const [px0, py0] = ln.at(Math.max(0, t - 0.02));
+        const [px1, py1] = ln.at(Math.min(1, t + 0.02));
+        const len = Math.hypot(px1 - px0, py1 - py0) || 1;
+        const [x0, y0] = ln.at(t);
+        const x = x0 + (-(py1 - py0) / len) * off;
+        const y = y0 + ((px1 - px0) / len) * off;
+        const cand = { x: x - lw / 2, y: y - 8, w: lw, h: 16 };
+        let score = Math.abs(t - ts[0]) + Math.abs(off) / 20;
+        score += 10 * pills.filter((p) => overlaps(cand, p, 1)).length;
+        score += 10 * placed.filter((p) => overlaps(cand, p, 2)).length;
+        score +=
+          3 *
+          links.filter(
+            (o) =>
+              o !== ln &&
+              o.pts.some(([px, py]) => px > cand.x && px < cand.x + cand.w && py > cand.y && py < cand.y + cand.h),
+          ).length;
+        if (outOf(cand, W, H)) score += 20;
+        if (score < bestScore) {
+          bestScore = score;
+          best = cand;
+        }
       }
-    }
     // Only a label on a name or on another label is a fault; lying across a line is fine.
     if (bestScore >= 10) crowded++;
     placed.push(best);
     labels.push({ box: best, text: ln.label });
   }
 
-  const el = root('network', W, H, describe(c),
+  const el = root(
+    'network',
+    W,
+    H,
+    describe(c),
     links.map((ln) => s('path', { class: `${ln.arrow ? 'ar' : 'ln'}${ln.key ? ' strong' : ''}`, d: ln.d })),
     all.map((n) => {
       const p = pill(n);
       const textX = n.tag ? p.x + (p.w - tagW(n.tag) - 4) / 2 : n.x;
-      return s('g', { class: 'node' },
-        s('rect', { class: n.key ? 'k' : n.centre ? 'bi' : 'bt', x: p.x, y: p.y, width: p.w, height: p.h, rx: p.h / 2 }),
-        s('text', { class: `${n.centre ? 't1' : 't2 tb'} c${n.key || n.centre ? ' tw' : ''}`, x: textX, y: n.y + (n.centre ? 5 : 4) }, n.name),
+      return s(
+        'g',
+        { class: 'node' },
+        s('rect', {
+          class: n.key ? 'k' : n.centre ? 'bi' : 'bt',
+          x: p.x,
+          y: p.y,
+          width: p.w,
+          height: p.h,
+          rx: p.h / 2,
+        }),
+        s(
+          'text',
+          {
+            class: `${n.centre ? 't1' : 't2 tb'} c${n.key || n.centre ? ' tw' : ''}`,
+            x: textX,
+            y: n.y + (n.centre ? 5 : 4),
+          },
+          n.name,
+        ),
         n.tag ? tagPill(n.tag, p.x + p.w - tagW(n.tag) - 7, n.y) : null,
         n.note ? s('text', { class: 't4 c', x: n.x, y: p.y + p.h + 10 }, n.note) : null,
       );
     }),
-    labels.map((lb) => s('g', { class: 'link-label' },
-      s('rect', { class: 'bx', x: lb.box.x, y: lb.box.y, width: lb.box.w, height: lb.box.h, rx: 8 }),
-      s('text', { class: 'tl c', x: lb.box.x + lb.box.w / 2, y: lb.box.y + 11.5 }, lb.text),
-    )),
+    labels.map((lb) =>
+      s(
+        'g',
+        { class: 'link-label' },
+        s('rect', { class: 'bx', x: lb.box.x, y: lb.box.y, width: lb.box.w, height: lb.box.h, rx: 8 }),
+        s('text', { class: 'tl c', x: lb.box.x + lb.box.w / 2, y: lb.box.y + 11.5 }, lb.text),
+      ),
+    ),
   );
   el.dataset.overlap = String(overlap + crowded);
   return el;
@@ -254,7 +317,9 @@ export function network(c, width) {
 export function tagPill(tag, x, yMid) {
   const t = tag.toUpperCase();
   const w = textWidth(t, TAG_FS, true) + 10;
-  return s('g', { class: 'tag-pill' },
+  return s(
+    'g',
+    { class: 'tag-pill' },
     s('rect', { class: 'tagbg', x, y: yMid - 6, width: w, height: 12, rx: 6 }),
     s('text', { class: 'tag-t c', x: x + w / 2, y: yMid + 2.7 }, t),
   );

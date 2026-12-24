@@ -45,7 +45,8 @@ export function forgetOldData() {
       localStorage.removeItem(key);
     }
     for (const key of Object.keys(localStorage)) {
-      if (key.startsWith(`${PREFIX}position:`) || key === `${PREFIX}style` || key === `${PREFIX}hint-seen`) localStorage.removeItem(key);
+      if (key.startsWith(`${PREFIX}position:`) || key === `${PREFIX}style` || key === `${PREFIX}hint-seen`)
+        localStorage.removeItem(key);
     }
   } catch {
     /* no storage: nothing to delete */

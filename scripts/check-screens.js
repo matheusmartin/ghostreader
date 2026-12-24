@@ -24,7 +24,10 @@ const SIZES = [
 ];
 
 const root = resolve(import.meta.dirname, '..');
-const all = readdirSync(join(root, 'src/books')).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5)).sort();
+const all = readdirSync(join(root, 'src/books'))
+  .filter((f) => f.endsWith('.json'))
+  .map((f) => f.slice(0, -5))
+  .sort();
 const ids = process.argv.slice(2).length ? process.argv.slice(2) : all;
 
 let chromium;
@@ -35,7 +38,11 @@ try {
   process.exit(2);
 }
 
-const server = await createServer({ root, logLevel: 'silent', server: { port: 5317, strictPort: false, host: '127.0.0.1' } });
+const server = await createServer({
+  root,
+  logLevel: 'silent',
+  server: { port: 5317, strictPort: false, host: '127.0.0.1' },
+});
 await server.listen();
 const base = server.resolvedUrls?.local[0];
 const browser = await chromium.launch();
@@ -65,8 +72,13 @@ for (const id of ids) {
         problems.set(k, entry);
       };
       if (r.overfull) add('FIX', 'too full: split it into two screens or shorten the text');
-      if (r.chartScale < 0.8) add('FIX', `chart too small (drawn at ${Math.round(r.chartScale * 100)}%): fewer rows or nodes, or split it`);
-      if (r.overlap > 0) add('FIX', 'chart overlap: reorder the nodes (linked nodes next to each other), shorten labels, or use fewer links');
+      if (r.chartScale < 0.8)
+        add('FIX', `chart too small (drawn at ${Math.round(r.chartScale * 100)}%): fewer rows or nodes, or split it`);
+      if (r.overlap > 0)
+        add(
+          'FIX',
+          'chart overlap: reorder the nodes (linked nodes next to each other), shorten labels, or use fewer links',
+        );
       for (const text of r.clipped ?? []) add('FIX', `clipped chart text ${text}: use shorter words, or fewer columns`);
       if (!r.overfull && r.fit < 0.86) add('NOTE', `smaller type (${Math.round(r.fit * 100)}%)`);
     }

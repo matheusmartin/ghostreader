@@ -34,30 +34,47 @@ export const DEFAULT_CAPTION = {
  */
 export function renderChart(c, width = PHONE_WIDTH) {
   switch (c.chart) {
-    case 'bars': return bars(c);
-    case 'compare': return compare(c);
-    case 'flow': return flow(c);
-    case 'timeline': return timeline(c);
-    case 'matrix': return matrix(c);
-    case 'branches': return branches(c);
-    case 'network': return network(c, width);
-    case 'threads': return threadChart(c, width);
-    case 'cycle': return cycle(c, width);
-    case 'layers': return layers(c, width);
-    case 'mindmap': return mindmap(c, width);
-    case 'xy': return xy(c, width);
-    default: throw new Error(`No renderer for chart "${c.chart}"`);
+    case 'bars':
+      return bars(c);
+    case 'compare':
+      return compare(c);
+    case 'flow':
+      return flow(c);
+    case 'timeline':
+      return timeline(c);
+    case 'matrix':
+      return matrix(c);
+    case 'branches':
+      return branches(c);
+    case 'network':
+      return network(c, width);
+    case 'threads':
+      return threadChart(c, width);
+    case 'cycle':
+      return cycle(c, width);
+    case 'layers':
+      return layers(c, width);
+    case 'mindmap':
+      return mindmap(c, width);
+    case 'xy':
+      return xy(c, width);
+    default:
+      throw new Error(`No renderer for chart "${c.chart}"`);
   }
 }
 
 /** Data chart: one row per item, bar length to scale. No key element; `focus` bars use the accent. */
 function bars(c) {
   const max = Math.max(1, ...c.data.map((d) => d.value));
-  return h('div', { class: 'chart-bars', role: 'list' },
+  return h(
+    'div',
+    { class: 'chart-bars', role: 'list' },
     c.data.map((d) => {
       const bar = h('span', { class: 'bar' });
       bar.style.setProperty('--w', `${(d.value / max) * 100}%`);
-      return h('div', { class: `bar-row${d.focus ? ' focus' : ''}`, role: 'listitem' },
+      return h(
+        'div',
+        { class: `bar-row${d.focus ? ' focus' : ''}`, role: 'listitem' },
         rich(d.label, 'span', 'bar-label'),
         h('span', { class: 'bar-track' }, bar),
         h('span', { class: 'bar-value' }, d.value.toLocaleString('en-GB')),
@@ -68,9 +85,10 @@ function bars(c) {
 
 /** Two columns compared row by row, with the conclusion as the key element under both. */
 function compare(c) {
-  const cell = (text, col) =>
-    rich(text, 'div', `cmp-cell${c.negative === col ? ' neg' : ''}`);
-  return h('div', { class: 'chart-compare' },
+  const cell = (text, col) => rich(text, 'div', `cmp-cell${c.negative === col ? ' neg' : ''}`);
+  return h(
+    'div',
+    { class: 'chart-compare' },
     h('div', { class: 'cmp-head' }, c.columns[0]),
     h('div', { class: 'cmp-head' }, c.columns[1]),
     c.rows.flatMap(([a, b]) => [cell(a, 0), cell(b, 1)]),
@@ -82,16 +100,22 @@ const arrow = () => h('div', { class: 'flow-arrow', 'aria-hidden': 'true' });
 
 /** Start → groups of points → key conclusion. One group is a simple flow; several, an argument map. */
 function flow(c) {
-  const groups = h('div', { class: 'flow-groups' },
+  const groups = h(
+    'div',
+    { class: 'flow-groups' },
     c.groups.map((g) =>
-      h('div', { class: 'flow-group' },
+      h(
+        'div',
+        { class: 'flow-group' },
         g.label ? rich(g.label, 'div', 'flow-group-label') : null,
         g.items.map((it) => rich(it, 'div', 'flow-item')),
       ),
     ),
   );
   groups.style.setProperty('--n', String(Math.min(c.groups.length, 3)));
-  return h('div', { class: 'chart-flow' },
+  return h(
+    'div',
+    { class: 'chart-flow' },
     c.start ? rich(c.start, 'div', 'flow-start') : null,
     c.start ? arrow() : null,
     groups,
@@ -102,12 +126,18 @@ function flow(c) {
 
 /** Events in order down a line: the time on the left, what happens on the right. */
 function timeline(c) {
-  return h('ol', { class: 'chart-timeline' },
+  return h(
+    'ol',
+    { class: 'chart-timeline' },
     c.items.map((it) =>
-      h('li', { class: `tl-item${it.key ? ' key-item' : ''}` },
+      h(
+        'li',
+        { class: `tl-item${it.key ? ' key-item' : ''}` },
         rich(it.when, 'span', 'tl-when'),
         h('span', { class: 'tl-dot', 'aria-hidden': 'true' }),
-        h('div', { class: 'tl-body' },
+        h(
+          'div',
+          { class: 'tl-body' },
           it.title ? rich(it.title, 'span', 'tl-title') : null,
           rich(it.text, 'p', 'tl-text'),
         ),
@@ -118,16 +148,26 @@ function timeline(c) {
 
 /** Items (rows) against features (columns): a dot for yes, a dash for no. */
 function matrix(c) {
-  const grid = h('div', { class: 'mx-grid', role: 'table' },
-    h('div', { class: 'mx-row mx-headrow', role: 'row' },
+  const grid = h(
+    'div',
+    { class: 'mx-grid', role: 'table' },
+    h(
+      'div',
+      { class: 'mx-row mx-headrow', role: 'row' },
       h('span', { class: 'mx-corner', role: 'columnheader' }),
       c.columns.map((col) => rich(col, 'span', 'mx-head')),
     ),
     c.rows.map((r) =>
-      h('div', { class: `mx-row${r.focus ? ' focus' : ''}`, role: 'row' },
+      h(
+        'div',
+        { class: `mx-row${r.focus ? ' focus' : ''}`, role: 'row' },
         rich(r.label, 'span', 'mx-label'),
         r.cells.map((yes, i) =>
-          h('span', { class: `mx-cell ${yes ? 'yes' : 'no'}`, role: 'cell', 'aria-label': `${c.columns[i]}: ${yes ? 'yes' : 'no'}` }),
+          h('span', {
+            class: `mx-cell ${yes ? 'yes' : 'no'}`,
+            role: 'cell',
+            'aria-label': `${c.columns[i]}: ${yes ? 'yes' : 'no'}`,
+          }),
         ),
       ),
     ),
@@ -138,11 +178,17 @@ function matrix(c) {
 
 /** One situation and the outcomes it can lead to. */
 function branches(c) {
-  return h('div', { class: 'chart-branches' },
+  return h(
+    'div',
+    { class: 'chart-branches' },
     rich(c.start, 'div', 'br-start'),
-    h('ul', { class: 'br-options' },
+    h(
+      'ul',
+      { class: 'br-options' },
       c.options.map((o) =>
-        h('li', { class: `br-opt${o.key ? ' key-opt' : ''}${o.negative ? ' neg' : ''}` },
+        h(
+          'li',
+          { class: `br-opt${o.key ? ' key-opt' : ''}${o.negative ? ' neg' : ''}` },
           rich(o.title, 'span', 'br-title'),
           o.text ? rich(o.text, 'span', 'br-text') : null,
         ),

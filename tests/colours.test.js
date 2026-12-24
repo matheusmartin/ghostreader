@@ -11,7 +11,9 @@ const css = readFileSync(new URL('../src/styles/themes.css', import.meta.url), '
 
 const blocks = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(([, sel, body]) => ({
   selectors: sel.split(',').map((s) => s.trim()),
-  decls: Object.fromEntries([...body.matchAll(/(--[\w-]+|color-scheme)\s*:\s*([^;]+);/g)].map(([, k, v]) => [k, v.trim()])),
+  decls: Object.fromEntries(
+    [...body.matchAll(/(--[\w-]+|color-scheme)\s*:\s*([^;]+);/g)].map(([, k, v]) => [k, v.trim()]),
+  ),
 }));
 
 /** Tokens set by blocks that list one of these selectors on their own. */
@@ -21,7 +23,9 @@ function tokens(...selectors) {
 
 const hex = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
 const lum = (h) => {
-  const [r, g, b] = hex(h).map((v) => v / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
+  const [r, g, b] = hex(h)
+    .map((v) => v / 255)
+    .map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4));
   return 0.2126 * r + 0.7152 * g + 0.0722 * b;
 };
 const ratio = (a, b) => {
@@ -30,14 +34,24 @@ const ratio = (a, b) => {
 };
 /** color-mix(in srgb, a p%, b) */
 const mix = (a, b, p) =>
-  '#' + hex(a).map((v, i) => Math.round(v * p + hex(b)[i] * (1 - p)).toString(16).padStart(2, '0')).join('');
+  '#' +
+  hex(a)
+    .map((v, i) =>
+      Math.round(v * p + hex(b)[i] * (1 - p))
+        .toString(16)
+        .padStart(2, '0'),
+    )
+    .join('');
 
 // Every theme of the theme screen.
 const SCHEMES = PICKER.map((s) => s.id);
 
 it('index.html applies every theme before the first paint', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-  const ok = html.match(/var ok = \[([^\]]*)\]/)?.[1].match(/'[\w-]+'/g)?.map((s) => s.slice(1, -1));
+  const ok = html
+    .match(/var ok = \[([^\]]*)\]/)?.[1]
+    .match(/'[\w-]+'/g)
+    ?.map((s) => s.slice(1, -1));
   expect(ok?.slice().sort()).toEqual([...SCHEMES].sort());
 });
 
@@ -48,7 +62,12 @@ it('every theme of the theme screen has its colours, and no colours are left ove
 
 it('a saved theme that is gone moves to its replacement, in the app and before the first paint', () => {
   const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-  const early = Object.fromEntries([...(html.match(/var replaced = \{([^}]*)\}/)?.[1] ?? '').matchAll(/'([\w-]+)': '([\w-]+)'/g)].map((m) => [m[1], m[2]]));
+  const early = Object.fromEntries(
+    [...(html.match(/var replaced = \{([^}]*)\}/)?.[1] ?? '').matchAll(/'([\w-]+)': '([\w-]+)'/g)].map((m) => [
+      m[1],
+      m[2],
+    ]),
+  );
   expect(early).toEqual(REPLACED);
   for (const [from, to] of Object.entries(REPLACED)) {
     expect(SCHEMES).not.toContain(from);

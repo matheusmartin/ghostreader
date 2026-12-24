@@ -3,12 +3,21 @@
 /** @typedef {'next' | 'prev' | 'nextChapter' | 'prevChapter' | 'first' | 'last' | 'menu'} Move */
 
 const KEYS = {
-  ArrowDown: 'next', PageDown: 'next', ' ': 'next', j: 'next',
-  ArrowUp: 'prev', PageUp: 'prev', k: 'prev',
-  ArrowRight: 'nextChapter', l: 'nextChapter',
-  ArrowLeft: 'prevChapter', h: 'prevChapter',
-  Home: 'first', End: 'last',
-  Escape: 'menu', Enter: 'menu',
+  ArrowDown: 'next',
+  PageDown: 'next',
+  ' ': 'next',
+  j: 'next',
+  ArrowUp: 'prev',
+  PageUp: 'prev',
+  k: 'prev',
+  ArrowRight: 'nextChapter',
+  l: 'nextChapter',
+  ArrowLeft: 'prevChapter',
+  h: 'prevChapter',
+  Home: 'first',
+  End: 'last',
+  Escape: 'menu',
+  Enter: 'menu',
 };
 
 /**
@@ -48,13 +57,17 @@ export function attachKeys(onMove) {
  * @returns {() => void}
  */
 export function attachWheel(el, onMove) {
-  let sumX = 0, sumY = 0;
+  let sumX = 0,
+    sumY = 0;
   let locked = false;
   let quiet;
   const wheel = (e) => {
     e.preventDefault();
     clearTimeout(quiet);
-    quiet = setTimeout(() => { locked = false; sumX = sumY = 0; }, 180);
+    quiet = setTimeout(() => {
+      locked = false;
+      sumX = sumY = 0;
+    }, 180);
     if (locked) return;
     const unit = e.deltaMode === 1 ? 16 : e.deltaMode === 2 ? innerHeight : 1;
     sumX += e.deltaX * unit;

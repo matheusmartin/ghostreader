@@ -1,6 +1,14 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { attachHold, COMMIT_DISTANCE, FLICK_VELOCITY, HOLD_TIME, lockAxis, shouldCommit, SLOP } from '../src/input/gestures.js';
+import {
+  attachHold,
+  COMMIT_DISTANCE,
+  FLICK_VELOCITY,
+  HOLD_TIME,
+  lockAxis,
+  shouldCommit,
+  SLOP,
+} from '../src/input/gestures.js';
 import { moveForKey } from '../src/input/keys.js';
 import { parseRoute, readHash } from '../src/router.js';
 import { readScheme, resolveScheme } from '../src/lib/scheme.js';
@@ -30,7 +38,15 @@ describe('long press (the menu, on every screen)', () => {
   let detach;
   const pointer = (type, init = {}) => {
     const e = new Event(type, { cancelable: true });
-    Object.assign(e, { pointerId: 1, pointerType: 'touch', button: 0, isPrimary: true, clientX: 100, clientY: 200, ...init });
+    Object.assign(e, {
+      pointerId: 1,
+      pointerType: 'touch',
+      button: 0,
+      isPrimary: true,
+      clientX: 100,
+      clientY: 200,
+      ...init,
+    });
     win.dispatchEvent(e);
     return e;
   };
@@ -173,7 +189,13 @@ describe('theme', () => {
         new Function('localStorage', 'matchMedia', 'document', script)(
           { getItem: (k) => (k === 'ghostreader:scheme' ? saved : null) },
           () => ({ matches: dark }),
-          { documentElement: { setAttribute: (_, v) => { applied = v; } } },
+          {
+            documentElement: {
+              setAttribute: (_, v) => {
+                applied = v;
+              },
+            },
+          },
         );
         expect(applied, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : light);
       }

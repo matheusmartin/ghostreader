@@ -12,17 +12,34 @@ const scenes = {
 };
 
 const book = {
-  format: 1, id: 'b', type: 'fiction', title: 'B', author: 'C',
-  parts: [{ id: 'p', chapters: [
-    { id: 'c1', number: '01', title: 'One', screens: [
-      { type: 'summary', label: 'In short', text: 'x' },
-      { type: 'text', label: 'Detailed synopsis', paragraphs: ['long'], only: 'pdf' },
-      scenes,
-    ] },
-    { id: 'c2', number: '02', title: 'Two', sections: [
-      { title: 'For the PDF', only: 'pdf', screens: [{ type: 'text', paragraphs: ['y'] }] },
-    ] },
-  ] }],
+  format: 1,
+  id: 'b',
+  type: 'fiction',
+  title: 'B',
+  author: 'C',
+  parts: [
+    {
+      id: 'p',
+      chapters: [
+        {
+          id: 'c1',
+          number: '01',
+          title: 'One',
+          screens: [
+            { type: 'summary', label: 'In short', text: 'x' },
+            { type: 'text', label: 'Detailed synopsis', paragraphs: ['long'], only: 'pdf' },
+            scenes,
+          ],
+        },
+        {
+          id: 'c2',
+          number: '02',
+          title: 'Two',
+          sections: [{ title: 'For the PDF', only: 'pdf', screens: [{ type: 'text', paragraphs: ['y'] }] }],
+        },
+      ],
+    },
+  ],
 };
 
 describe('only: app or pdf', () => {
@@ -44,18 +61,28 @@ describe('only: app or pdf', () => {
 
 describe('scene lists', () => {
   it('splits scenes into balanced runs of at most four', () => {
-    expect(sceneRuns(scenes.scenes)).toEqual([[0, 2], [2, 5]]);
+    expect(sceneRuns(scenes.scenes)).toEqual([
+      [0, 2],
+      [2, 5],
+    ]);
     expect(sceneRuns([scene(10), scene(10)])).toEqual([[0, 2]]);
     const many = Array.from({ length: 8 }, () => scene(8));
     expect(sceneRuns(many).every(([a, b]) => b - a <= 4)).toBe(true);
-    expect(sceneRuns(many).flatMap(([a, b]) => Array.from({ length: b - a }, (_, i) => a + i))).toEqual([0, 1, 2, 3, 4, 5, 6, 7]);
+    expect(sceneRuns(many).flatMap(([a, b]) => Array.from({ length: b - a }, (_, i) => a + i))).toEqual([
+      0, 1, 2, 3, 4, 5, 6, 7,
+    ]);
   });
 });
 
 describe('thread charts', () => {
   it('splits a long tracker into charts a phone can show', () => {
     const columns = Array.from({ length: 40 }, (_, i) => String(i + 1));
-    const c = { type: 'chart', chart: 'threads', columns, threads: [{ name: 'T', appears: ['1', '25', '40'], major: ['25'] }] };
+    const c = {
+      type: 'chart',
+      chart: 'threads',
+      columns,
+      threads: [{ name: 'T', appears: ['1', '25', '40'], major: ['25'] }],
+    };
     const parts = threadRanges(c);
     expect(parts).toHaveLength(3);
     expect(parts.every((p) => p.columns.length <= THREAD_COLUMNS)).toBe(true);

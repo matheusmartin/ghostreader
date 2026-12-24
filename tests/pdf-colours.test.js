@@ -5,9 +5,12 @@ import { deflateSync, inflateSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
 import { hexColour, parseColour, recolour, recolourPdf, SOURCE_ACC_FG, TOKENS } from '../src/lib/pdf-colours.js';
 
-const read = (name) => readFileSync(new URL(`../src/styles/${name}.css`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+const read = (name) =>
+  readFileSync(new URL(`../src/styles/${name}.css`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 const paperBlock = /\[data-scheme="paper"\]\s*\{([^}]*)\}/.exec(read('themes'))[1];
-const paper = Object.fromEntries([...paperBlock.matchAll(/--([\w-]+):\s*(#\w{6})/g)].map(([, k, v]) => [k, hexColour(v)]));
+const paper = Object.fromEntries(
+  [...paperBlock.matchAll(/--([\w-]+):\s*(#\w{6})/g)].map(([, k, v]) => [k, hexColour(v)]),
+);
 
 const mix = (a, b, share) => a.map((v, i) => v * share + b[i] * (1 - share));
 const source = {
@@ -40,8 +43,9 @@ it('reads computed colours', () => {
 const map = [{ from: hexColour('#b5432b'), to: [0, 0.5, 1] }];
 
 it('changes fills and lines of a known colour, and nothing else', () => {
-  expect(recolour('.7098 .2627 .1686 RG .7098 .2627 .1686 rg\n1 1 1 rg\n5 .7098 .2627 re', map))
-    .toBe('0 0.5 1 RG 0 0.5 1 rg\n1 1 1 rg\n5 .7098 .2627 re');
+  expect(recolour('.7098 .2627 .1686 RG .7098 .2627 .1686 rg\n1 1 1 rg\n5 .7098 .2627 re', map)).toBe(
+    '0 0.5 1 RG 0 0.5 1 rg\n1 1 1 rg\n5 .7098 .2627 re',
+  );
 });
 
 describe('recolourPdf', () => {

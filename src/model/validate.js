@@ -96,14 +96,17 @@ export function validateBook(raw) {
         objList(s, 'data', p, (d, dp) => {
           str(d, 'label', dp);
           bool(d, 'focus', dp);
-          if (typeof d.value !== 'number' || !Number.isFinite(d.value) || d.value < 0) err(dp, '"value" must be a number ≥ 0');
+          if (typeof d.value !== 'number' || !Number.isFinite(d.value) || d.value < 0)
+            err(dp, '"value" must be a number ≥ 0');
         });
         break;
       case 'compare': {
         const cols = s.columns;
-        if (!Array.isArray(cols) || cols.length !== 2 || cols.some((c) => !isStr(c))) err(p, '"columns" must be two strings');
+        if (!Array.isArray(cols) || cols.length !== 2 || cols.some((c) => !isStr(c)))
+          err(p, '"columns" must be two strings');
         arr(s, 'rows', p)?.forEach((r, i) => {
-          if (!Array.isArray(r) || r.length !== 2 || r.some((c) => !isStr(c))) err(`${p}.rows[${i}]`, 'must be two strings');
+          if (!Array.isArray(r) || r.length !== 2 || r.some((c) => !isStr(c)))
+            err(`${p}.rows[${i}]`, 'must be two strings');
         });
         str(s, 'key', p, false);
         if (s.negative !== undefined && s.negative !== 0 && s.negative !== 1) err(p, '"negative" must be 0 or 1');
@@ -119,12 +122,18 @@ export function validateBook(raw) {
         });
         break;
       case 'timeline': {
-        const items = objList(s, 'items', p, (it, ip) => {
-          str(it, 'when', ip);
-          str(it, 'title', ip, false);
-          str(it, 'text', ip);
-          bool(it, 'key', ip);
-        }, 2);
+        const items = objList(
+          s,
+          'items',
+          p,
+          (it, ip) => {
+            str(it, 'when', ip);
+            str(it, 'title', ip, false);
+            str(it, 'text', ip);
+            bool(it, 'key', ip);
+          },
+          2,
+        );
         atMostOneKey(items, p);
         break;
       }
@@ -137,14 +146,20 @@ export function validateBook(raw) {
           str(n, 'tag', np, false);
         });
         const all = names([...centre, ...nodes.map((n) => n.name).filter(isStr)], p, 'name');
-        objList(s, 'links', p, (l, lp) => {
-          str(l, 'from', lp);
-          str(l, 'to', lp);
-          str(l, 'label', lp, false);
-          bool(l, 'arrow', lp);
-          known(all, [l.from, l.to].filter(isStr), lp, 'centre or nodes');
-          if (l.from === l.to) err(lp, 'a link joins two different names');
-        }, 0);
+        objList(
+          s,
+          'links',
+          p,
+          (l, lp) => {
+            str(l, 'from', lp);
+            str(l, 'to', lp);
+            str(l, 'label', lp, false);
+            bool(l, 'arrow', lp);
+            known(all, [l.from, l.to].filter(isStr), lp, 'centre or nodes');
+            if (l.from === l.to) err(lp, 'a link joins two different names');
+          },
+          0,
+        );
         break;
       }
       case 'threads': {
@@ -160,11 +175,17 @@ export function validateBook(raw) {
         break;
       }
       case 'cycle': {
-        const nodes = objList(s, 'nodes', p, (n, np) => {
-          str(n, 'title', np);
-          str(n, 'text', np, false);
-          bool(n, 'key', np);
-        }, 3);
+        const nodes = objList(
+          s,
+          'nodes',
+          p,
+          (n, np) => {
+            str(n, 'title', np);
+            str(n, 'text', np, false);
+            bool(n, 'key', np);
+          },
+          3,
+        );
         if (nodes.length > 6) err(p, 'a cycle takes 3–6 nodes');
         atMostOneKey(nodes, p);
         str(s, 'centre', p, false);
@@ -176,7 +197,8 @@ export function validateBook(raw) {
           str(r, 'label', rp);
           bool(r, 'focus', rp);
           const cells = r.cells;
-          if (!Array.isArray(cells) || cells.some((c) => typeof c !== 'boolean')) err(rp, '"cells" must be a list of true or false');
+          if (!Array.isArray(cells) || cells.some((c) => typeof c !== 'boolean'))
+            err(rp, '"cells" must be a list of true or false');
           else if (cells.length !== cols.length) err(rp, `"cells" needs ${cols.length} values, one per column`);
         });
         str(s, 'key', p, false);
@@ -184,32 +206,50 @@ export function validateBook(raw) {
       }
       case 'branches': {
         str(s, 'start', p);
-        const opts = objList(s, 'options', p, (o, op) => {
-          str(o, 'title', op);
-          str(o, 'text', op, false);
-          bool(o, 'key', op);
-          bool(o, 'negative', op);
-        }, 2);
+        const opts = objList(
+          s,
+          'options',
+          p,
+          (o, op) => {
+            str(o, 'title', op);
+            str(o, 'text', op, false);
+            bool(o, 'key', op);
+            bool(o, 'negative', op);
+          },
+          2,
+        );
         if (opts.length > 4) err(p, 'branches take 2–4 options');
         atMostOneKey(opts, p);
         break;
       }
       case 'layers': {
-        const rings = objList(s, 'rings', p, (r, rp) => {
-          str(r, 'title', rp);
-          str(r, 'text', rp, false);
-        }, 2);
+        const rings = objList(
+          s,
+          'rings',
+          p,
+          (r, rp) => {
+            str(r, 'title', rp);
+            str(r, 'text', rp, false);
+          },
+          2,
+        );
         if (rings.length > 5) err(p, 'layers take 2–5 rings');
         break;
       }
       case 'mindmap': {
         str(s, 'centre', p);
-        const branches = objList(s, 'branches', p, (b, bp) => {
-          str(b, 'title', bp);
-          str(b, 'note', bp, false);
-          optStrList(b, 'leaves', bp);
-          bool(b, 'key', bp);
-        }, 2);
+        const branches = objList(
+          s,
+          'branches',
+          p,
+          (b, bp) => {
+            str(b, 'title', bp);
+            str(b, 'note', bp, false);
+            optStrList(b, 'leaves', bp);
+            bool(b, 'key', bp);
+          },
+          2,
+        );
         names(branches.map((b) => b.title).filter(isStr), p, 'branch title');
         atMostOneKey(branches, p);
         break;
@@ -219,33 +259,58 @@ export function validateBook(raw) {
         if (s.mode !== undefined && s.mode !== 'scale' && s.mode !== 'data') err(p, '"mode" must be "scale" or "data"');
         for (const axis of ['x', 'y']) {
           const a = s[axis];
-          if (!a || typeof a !== 'object') { err(p, `missing "${axis}"`); continue; }
+          if (!a || typeof a !== 'object') {
+            err(p, `missing "${axis}"`);
+            continue;
+          }
           str(a, 'label', `${p}.${axis}`);
           str(a, 'low', `${p}.${axis}`, !data);
           str(a, 'high', `${p}.${axis}`, !data);
           str(a, 'unit', `${p}.${axis}`, false);
         }
-        const points = objList(s, 'points', p, (pt, pp) => {
-          str(pt, 'label', pp);
-          str(pt, 'note', pp, false);
-          bool(pt, 'key', pp);
-          if (pt.side !== undefined && !['right', 'left', 'above', 'below'].includes(pt.side)) err(pp, '"side" must be right, left, above or below');
-          for (const k of ['x', 'y']) {
-            const v = pt[k];
-            if (typeof v !== 'number' || !Number.isFinite(v)) err(pp, `"${k}" must be a number`);
-            else if (!data && (v < 0 || v > 4)) err(pp, `"${k}" must be 0–4 on the book's scale (none, little, some, much, most); use "mode": "data" for the book's numbers`);
-          }
-        }, 2);
+        const points = objList(
+          s,
+          'points',
+          p,
+          (pt, pp) => {
+            str(pt, 'label', pp);
+            str(pt, 'note', pp, false);
+            bool(pt, 'key', pp);
+            if (pt.side !== undefined && !['right', 'left', 'above', 'below'].includes(pt.side))
+              err(pp, '"side" must be right, left, above or below');
+            for (const k of ['x', 'y']) {
+              const v = pt[k];
+              if (typeof v !== 'number' || !Number.isFinite(v)) err(pp, `"${k}" must be a number`);
+              else if (!data && (v < 0 || v > 4))
+                err(
+                  pp,
+                  `"${k}" must be 0–4 on the book's scale (none, little, some, much, most); use "mode": "data" for the book's numbers`,
+                );
+            }
+          },
+          2,
+        );
         const all = names(points.map((pt) => pt.label).filter(isStr), p, 'label');
         atMostOneKey(points, p);
-        if (s.quadrants !== undefined && (!Array.isArray(s.quadrants) || s.quadrants.length !== 4 || s.quadrants.some((q) => typeof q !== 'string'))) err(p, '"quadrants" must be four strings: top left, top right, bottom left, bottom right ("" for none)');
+        if (
+          s.quadrants !== undefined &&
+          (!Array.isArray(s.quadrants) || s.quadrants.length !== 4 || s.quadrants.some((q) => typeof q !== 'string'))
+        )
+          err(p, '"quadrants" must be four strings: top left, top right, bottom left, bottom right ("" for none)');
         if (data && s.quadrants !== undefined) err(p, '"quadrants" are for "scale" mode only');
-        if (s.arrows !== undefined) objList(s, 'arrows', p, (a, ap) => {
-          str(a, 'from', ap);
-          str(a, 'to', ap);
-          str(a, 'label', ap, false);
-          known(all, [a.from, a.to].filter(isStr), ap, 'point labels');
-        }, 0);
+        if (s.arrows !== undefined)
+          objList(
+            s,
+            'arrows',
+            p,
+            (a, ap) => {
+              str(a, 'from', ap);
+              str(a, 'to', ap);
+              str(a, 'label', ap, false);
+              known(all, [a.from, a.to].filter(isStr), ap, 'point labels');
+            },
+            0,
+          );
         break;
       }
       default:
@@ -322,7 +387,8 @@ export function validateBook(raw) {
         });
         atMostOneKey(scenes, p, true);
         for (const n of cast) {
-          if (!scenes.some((sc) => [sc.with, sc.off].some((l) => Array.isArray(l) && l.includes(n)))) err(p, `"${n}" is in no scene`);
+          if (!scenes.some((sc) => [sc.with, sc.off].some((l) => Array.isArray(l) && l.includes(n))))
+            err(p, `"${n}" is in no scene`);
         }
         break;
       }
@@ -330,7 +396,8 @@ export function validateBook(raw) {
         str(s, 'label', p, false);
         str(s, 'alt', p);
         str(s, 'caption', p, false);
-        if (typeof s.svg !== 'string' || !/^\s*<svg[\s>]/.test(s.svg)) err(p, '"svg" must be a string that starts with <svg');
+        if (typeof s.svg !== 'string' || !/^\s*<svg[\s>]/.test(s.svg))
+          err(p, '"svg" must be a string that starts with <svg');
         break;
       case 'chart':
         str(s, 'label', p, false);
@@ -348,7 +415,8 @@ export function validateBook(raw) {
   str(raw, 'id', '');
   if (typeof raw.id === 'string' && !ID.test(raw.id)) err('', '"id" may use only letters, digits and hyphens');
   if (!BOOK_TYPES.includes(raw.type)) err('', `"type" must be one of ${BOOK_TYPES.join(', ')}`);
-  for (const k of ['style', 'guide']) if (raw[k] !== undefined) err('', `"${k}" is no longer used (every guide is one file): remove it`);
+  for (const k of ['style', 'guide'])
+    if (raw[k] !== undefined) err('', `"${k}" is no longer used (every guide is one file): remove it`);
   str(raw, 'title', '');
   str(raw, 'author', '');
   for (const k of ['subtitle', 'edition', 'upTo']) str(raw, k, '', false);
@@ -357,11 +425,16 @@ export function validateBook(raw) {
   if (raw.source !== undefined) {
     if (!isObj(raw.source)) err('', '"source" must be an object');
     else {
-      if (raw.source.kind !== 'book-file' && raw.source.kind !== 'summaries') err('source', '"kind" must be "book-file" or "summaries"');
+      if (raw.source.kind !== 'book-file' && raw.source.kind !== 'summaries')
+        err('source', '"kind" must be "book-file" or "summaries"');
       str(raw.source, 'file', 'source', false);
       str(raw.source, 'skill', 'source', false);
-      if (raw.source.effort !== undefined && !['light', 'standard', 'full'].includes(raw.source.effort)) err('source', '"effort" must be light, standard or full');
-      if (raw.source.written !== undefined && !(typeof raw.source.written === 'string' && DATE.test(raw.source.written))) {
+      if (raw.source.effort !== undefined && !['light', 'standard', 'full'].includes(raw.source.effort))
+        err('source', '"effort" must be light, standard or full');
+      if (
+        raw.source.written !== undefined &&
+        !(typeof raw.source.written === 'string' && DATE.test(raw.source.written))
+      ) {
         err('source', '"written" must be a date, YYYY-MM-DD');
       }
     }
@@ -386,7 +459,8 @@ export function validateBook(raw) {
       uniqueId(ch, cp);
       str(ch, 'number', cp);
       str(ch, 'title', cp);
-      if (ch.length !== undefined && !(typeof ch.length === 'number' && ch.length > 0)) err(cp, '"length" must be a number > 0');
+      if (ch.length !== undefined && !(typeof ch.length === 'number' && ch.length > 0))
+        err(cp, '"length" must be a number > 0');
       bool(ch, 'opener', cp);
       if (ch.screens !== undefined && ch.sections !== undefined) err(cp, 'use "screens" or "sections", not both');
       if (ch.screens !== undefined) {

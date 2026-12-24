@@ -17,7 +17,8 @@ const PATHS = {
  */
 export function icon(name) {
   const t = document.createElement('template');
-  t.innerHTML = '<svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
-    + `${PATHS[name]}</svg>`;
+  t.innerHTML =
+    '<svg class="icon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+    `${PATHS[name]}</svg>`;
   return t.content.firstElementChild;
 }

@@ -21,31 +21,53 @@ const s = (cls, ...children) => h('span', { class: cls }, ...children);
 
 const head = () => [
   s('tp-bar', ...Array.from({ length: 8 }, () => h('i'))),
-  s('tp-head', s('tp-no', '01'), s('tp-title', h('b', null, 'What Is Information?'), s('tp-sub', 'Key moments')), s('tp-count', '9/14')),
+  s(
+    'tp-head',
+    s('tp-no', '01'),
+    s('tp-title', h('b', null, 'What Is Information?'), s('tp-sub', 'Key moments')),
+    s('tp-count', '9/14'),
+  ),
 ];
 
-const comparison = () => s('tp', ...head(),
-  s('tp-two tp-label', s('', 'Naive view'), s('', 'This book')),
-  ...[
-    ['Information represents reality', 'Information connects, creating new realities'],
-    ['Errors are misinformation or disinformation', 'Errors, lies and fictions are information too'],
-    ['Cure for falsehood: more information', 'Truth needs a special effort'],
-  ].map(([a, b]) => s('tp-two', s('tp-card', a), s('tp-card on', b))),
-  s('tp-key', 'Rejecting the naive view does not mean rejecting truth'),
-);
+const comparison = () =>
+  s(
+    'tp',
+    ...head(),
+    s('tp-two tp-label', s('', 'Naive view'), s('', 'This book')),
+    ...[
+      ['Information represents reality', 'Information connects, creating new realities'],
+      ['Errors are misinformation or disinformation', 'Errors, lies and fictions are information too'],
+      ['Cure for falsehood: more information', 'Truth needs a special effort'],
+    ].map(([a, b]) => s('tp-two', s('tp-card', a), s('tp-card on', b))),
+    s('tp-key', 'Rejecting the naive view does not mean rejecting truth'),
+  );
 
-const text = () => s('tp', ...head(),
-  s('tp-label', 'In short'),
-  ...[
-    ['The populist claim', 'Jan-Werner Müller, a German political philosopher, defines populism as claiming to alone represent the people.'],
-    ['Technology sets the scale', 'Rome lacked the means for a mass conversation, and Nero for total control.'],
-    ['Takeaway', 'Judge a democracy by its conversation and its checks on the centre, not by its elections alone.'],
-  ].map(([a, b]) => s('tp-point', h('b', null, a), b)),
-);
+const text = () =>
+  s(
+    'tp',
+    ...head(),
+    s('tp-label', 'In short'),
+    ...[
+      [
+        'The populist claim',
+        'Jan-Werner Müller, a German political philosopher, defines populism as claiming to alone represent the people.',
+      ],
+      ['Technology sets the scale', 'Rome lacked the means for a mass conversation, and Nero for total control.'],
+      ['Takeaway', 'Judge a democracy by its conversation and its checks on the centre, not by its elections alone.'],
+    ].map(([a, b]) => s('tp-point', h('b', null, a), b)),
+  );
 
-const cover = () => s('tp tp-middle',
-  s('tp-cover', s('tp-label', 'Ideas'), s('tp-book', 'Nexus'), 'A Brief History of Information Networks from the Stone Age to AI', h('b', null, 'Yuval Noah Harari')),
-);
+const cover = () =>
+  s(
+    'tp tp-middle',
+    s(
+      'tp-cover',
+      s('tp-label', 'Ideas'),
+      s('tp-book', 'Nexus'),
+      'A Brief History of Information Networks from the Stone Age to AI',
+      h('b', null, 'Yuval Noah Harari'),
+    ),
+  );
 
 /* ---- the screen ---------------------------------------------------------------------------------- */
 
@@ -57,14 +79,28 @@ const cover = () => s('tp tp-middle',
 export function themeScreen(back) {
   const cards = new Map();
   const sample = comparison();
-  const list = h('div', { class: 'ts-list' },
-    h('div', { class: 'ts-grid' }, SCHEMES.map(({ id, name }) => {
-      const thumb = h('span', { class: 'ts-thumb', 'data-scheme': id, 'aria-hidden': 'true' }, sample.cloneNode(true));
-      const card = h('button', { type: 'button', class: 'ts-card', onclick: () => openTheme(id) },
-        h('span', { class: 'ts-ring' }, thumb), h('span', { class: 'ts-name' }, name));
-      cards.set(id, card);
-      return card;
-    })),
+  const list = h(
+    'div',
+    { class: 'ts-list' },
+    h(
+      'div',
+      { class: 'ts-grid' },
+      SCHEMES.map(({ id, name }) => {
+        const thumb = h(
+          'span',
+          { class: 'ts-thumb', 'data-scheme': id, 'aria-hidden': 'true' },
+          sample.cloneNode(true),
+        );
+        const card = h(
+          'button',
+          { type: 'button', class: 'ts-card', onclick: () => openTheme(id) },
+          h('span', { class: 'ts-ring' }, thumb),
+          h('span', { class: 'ts-name' }, name),
+        );
+        cards.set(id, card);
+        return card;
+      }),
+    ),
   );
 
   const range = h('input', { type: 'range', min: 0, max: 1000, value: 0, 'aria-label': 'Go to a colour' });
@@ -72,11 +108,25 @@ export function themeScreen(back) {
   const strip = h('div', { class: 'ts-strip' }, h('span', { class: 'ts-colours' }), knob, range);
   strip.style.setProperty('--strip', `linear-gradient(to right, ${STRIP.join(', ')})`);
 
-  const main = h('div', { class: 'ts-main' },
-    h('header', { class: 'ts-top' }, h('button', { type: 'button', class: 'ts-back', 'aria-label': 'Back to the menu', onclick: () => back() }), h('h2', null, 'Theme')),
-    strip, list);
-  main.querySelector('.ts-back').innerHTML = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
-  const el = h('div', { class: 'theme-screen', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Theme', tabindex: -1 }, main);
+  const main = h(
+    'div',
+    { class: 'ts-main' },
+    h(
+      'header',
+      { class: 'ts-top' },
+      h('button', { type: 'button', class: 'ts-back', 'aria-label': 'Back to the menu', onclick: () => back() }),
+      h('h2', null, 'Theme'),
+    ),
+    strip,
+    list,
+  );
+  main.querySelector('.ts-back').innerHTML =
+    '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+  const el = h(
+    'div',
+    { class: 'theme-screen', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Theme', tabindex: -1 },
+    main,
+  );
 
   const sync = () => {
     const now = schemeInUse();
@@ -126,17 +176,36 @@ export function themeScreen(back) {
     cards.get(id).focus({ preventScroll: true });
   };
   const openTheme = (id) => {
-    const pages = h('div', { class: 'ts-pages', role: 'img', 'aria-label': `Three pages in ${NAMES.get(id)}`, tabindex: 0 },
-      [comparison(), text(), cover()].map((p) => h('span', { class: 'ts-page' }, p)));
+    const pages = h(
+      'div',
+      { class: 'ts-pages', role: 'img', 'aria-label': `Three pages in ${NAMES.get(id)}`, tabindex: 0 },
+      [comparison(), text(), cover()].map((p) => h('span', { class: 'ts-page' }, p)),
+    );
     const close = h('button', { type: 'button', class: 'btn', onclick: closeTheme }, 'Close');
     one = {
-      id, pages,
-      el: h('div', { class: 'ts-one', 'data-scheme': id, role: 'group', 'aria-label': NAMES.get(id) },
+      id,
+      pages,
+      el: h(
+        'div',
+        { class: 'ts-one', 'data-scheme': id, role: 'group', 'aria-label': NAMES.get(id) },
         h('header', { class: 'ts-one-top' }, h('h2', null, NAMES.get(id)), close),
         pages,
         id === getSchemeChoice()
           ? h('p', { class: 'ts-now' }, 'In use')
-          : h('button', { type: 'button', class: 'ts-pick', onclick: () => { setScheme(id); sync(); closeTheme(); } }, 'Use this theme')),
+          : h(
+              'button',
+              {
+                type: 'button',
+                class: 'ts-pick',
+                onclick: () => {
+                  setScheme(id);
+                  sync();
+                  closeTheme();
+                },
+              },
+              'Use this theme',
+            ),
+      ),
     };
     main.inert = true;
     el.append(one.el);
@@ -148,7 +217,11 @@ export function themeScreen(back) {
   const sizes = new ResizeObserver(() => {
     const w = list.querySelector('.ts-thumb').offsetWidth;
     if (w) list.style.setProperty('--scale', String(w / PAGE_WIDTH));
-    if (one) one.pages.style.setProperty('--scale', String(Math.min(1, one.pages.clientHeight / PAGE_HEIGHT, (one.pages.clientWidth - 72) / PAGE_WIDTH)));
+    if (one)
+      one.pages.style.setProperty(
+        '--scale',
+        String(Math.min(1, one.pages.clientHeight / PAGE_HEIGHT, (one.pages.clientWidth - 72) / PAGE_WIDTH)),
+      );
   });
 
   // The keys stay here: the screens and the menu under this one do not get them.

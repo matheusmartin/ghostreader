@@ -40,28 +40,44 @@ export function bookMenu(plan, actions) {
 
   const toc = () => {
     const at = actions.at();
-    return h('nav', { class: 'toc', 'aria-label': 'Contents' },
+    return h(
+      'nav',
+      { class: 'toc', 'aria-label': 'Contents' },
       plan.parts.map((part) =>
-        h('section', { class: 'toc-part' },
+        h(
+          'section',
+          { class: 'toc-part' },
           part.kicker ? h('h3', { class: 'label' }, part.kicker) : null,
-          h('ol', null,
+          h(
+            'ol',
+            null,
             part.chapters.map((ch) => {
               if (ch.count === 0) {
-                return h('li', { class: 'toc-ch later' },
+                return h(
+                  'li',
+                  { class: 'toc-ch later' },
                   h('span', { class: 'toc-num' }, ch.number),
                   h('span', { class: 'toc-title' }, 'Not in this guide yet'),
                 );
               }
               const current = ch === at.chapter;
-              return h('li', { class: `toc-ch${current ? ' current' : ''}` },
-                h('button', { type: 'button', onclick: () => pick(ch.first), 'aria-current': current ? 'true' : null },
+              return h(
+                'li',
+                { class: `toc-ch${current ? ' current' : ''}` },
+                h(
+                  'button',
+                  { type: 'button', onclick: () => pick(ch.first), 'aria-current': current ? 'true' : null },
                   h('span', { class: 'toc-num' }, ch.number),
                   h('span', { class: 'toc-title' }, ch.title),
                 ),
                 ch.sections.length > 0
-                  ? h('ol', { class: 'toc-sections' },
+                  ? h(
+                      'ol',
+                      { class: 'toc-sections' },
                       ch.sections.map((s) =>
-                        h('li', { class: s === at.section ? 'current' : '' },
+                        h(
+                          'li',
+                          { class: s === at.section ? 'current' : '' },
                           h('button', { type: 'button', onclick: () => pick(s.first) }, s.title),
                         ),
                       ),
@@ -80,7 +96,10 @@ export function bookMenu(plan, actions) {
     title: b.title,
     sub: b.author,
     actions: () => [
-      menuTile('library', 'Library', () => { closeMenu(); actions.library(); }),
+      menuTile('library', 'Library', () => {
+        closeMenu();
+        actions.library();
+      }),
       pdfTile(),
     ],
     sections: () => [toc()],

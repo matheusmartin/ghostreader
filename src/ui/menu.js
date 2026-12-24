@@ -49,24 +49,31 @@ let guardUntil = 0;
 export function startMenu() {
   if (el) return;
   ring = h('div', { class: 'hold-ring', 'aria-hidden': 'true' });
-  ring.innerHTML = '<svg viewBox="0 0 80 80"><circle class="track" cx="40" cy="40" r="34"/><circle class="fill" cx="40" cy="40" r="34"/></svg>';
+  ring.innerHTML =
+    '<svg viewBox="0 0 80 80"><circle class="track" cx="40" cy="40" r="34"/><circle class="fill" cx="40" cy="40" r="34"/></svg>';
   ring.style.setProperty('--ring-delay', `${RING_DELAY}ms`);
   ring.style.setProperty('--ring-fill', `${HOLD_TIME - RING_DELAY}ms`);
 
   sheet = h('div', { class: 'menu-sheet', role: 'dialog', 'aria-modal': 'true' });
-  el = h('div', { class: 'menu', hidden: true },
+  el = h(
+    'div',
+    { class: 'menu', hidden: true },
     h('div', { class: 'menu-backdrop', onclick: () => closeMenu() }),
     sheet,
   );
   // On a touch screen the touch that opens the menu is followed by a click at the same place, which
   // would land on the menu that just opened: on the backdrop (closing it) or on a button (jumping
   // to a chapter). Swallow clicks for a moment after the menu opens.
-  el.addEventListener('click', (e) => {
-    if (performance.now() < guardUntil) {
-      e.preventDefault();
-      e.stopPropagation();
-    }
-  }, true);
+  el.addEventListener(
+    'click',
+    (e) => {
+      if (performance.now() < guardUntil) {
+        e.preventDefault();
+        e.stopPropagation();
+      }
+    },
+    true,
+  );
   document.body.append(ring, el);
 
   attachHold({
@@ -80,7 +87,11 @@ export function startMenu() {
     },
     pressEnd: () => ring.classList.remove('on'),
     longPress: () => {
-      try { navigator.vibrate?.(12); } catch { /* no vibration */ }
+      try {
+        navigator.vibrate?.(12);
+      } catch {
+        /* no vibration */
+      }
       openMenu();
     },
   });
@@ -149,14 +160,24 @@ function build() {
   sheet.setAttribute('aria-label', `${p.title} menu`);
   sheet.replaceChildren();
   append(sheet, [
-    h('div', { class: 'menu-top' },
-      h('div', { class: 'menu-head' },
-        h('div', null,
+    h(
+      'div',
+      { class: 'menu-top' },
+      h(
+        'div',
+        { class: 'menu-head' },
+        h(
+          'div',
+          null,
           h('span', { class: 'label' }, p.label),
           h('h2', { class: 'menu-title' }, p.title),
           p.sub ? h('p', { class: 'menu-author' }, p.sub) : null,
         ),
-        h('button', { type: 'button', class: 'menu-close', 'aria-label': 'Close menu', onclick: () => closeMenu() }, icon('close')),
+        h(
+          'button',
+          { type: 'button', class: 'menu-close', 'aria-label': 'Close menu', onclick: () => closeMenu() },
+          icon('close'),
+        ),
       ),
       h('div', { class: 'menu-actions' }, actions()),
     ),
@@ -173,7 +194,12 @@ function build() {
  * @returns {HTMLElement}
  */
 export function menuTile(name, label, onclick, className = '') {
-  return h('button', { type: 'button', class: `menu-tile ${className}`.trim(), onclick }, icon(name), h('span', null, label));
+  return h(
+    'button',
+    { type: 'button', class: `menu-tile ${className}`.trim(), onclick },
+    icon(name),
+    h('span', null, label),
+  );
 }
 
 function openThemes() {

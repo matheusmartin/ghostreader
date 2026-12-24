@@ -33,33 +33,45 @@ function pdfFileName(b) {
 export function pdfLink(b, label, className) {
   const text = h('span', null, label);
   if (import.meta.env.DEV) {
-    return h('a', { class: className, href: printHash(b.id), title: 'Print view (the PDF is built when the app is built)' }, text);
+    return h(
+      'a',
+      { class: className, href: printHash(b.id), title: 'Print view (the PDF is built when the app is built)' },
+      text,
+    );
   }
   const file = { href: `pdf/${encodeURIComponent(b.id)}.pdf`, download: pdfFileName(b), type: 'application/pdf' };
   let busy = false;
-  const link = h('a', { class: className, ...file, onclick: async (e) => {
-    const scheme = schemeInUse();
-    if (scheme === 'paper' && !busy) return;
-    e.preventDefault();
-    if (busy) return;
-    busy = true;
-    text.textContent = 'Making the PDF…';
-    try {
-      const response = await fetch(file.href);
-      if (!response.ok) throw new Error(`${file.href}: ${response.status}`);
-      const pdf = await recolourPdf(new Uint8Array(await response.arrayBuffer()), colourMap(scheme));
-      const url = URL.createObjectURL(pdf);
-      save({ ...file, href: url });
-      setTimeout(() => URL.revokeObjectURL(url), 60_000);
-    } catch (error) {
-      // An old browser, or no connection: let the browser get the file as it is.
-      console.error(error);
-      save(file);
-    } finally {
-      busy = false;
-      text.textContent = label;
-    }
-  } }, text);
+  const link = h(
+    'a',
+    {
+      class: className,
+      ...file,
+      onclick: async (e) => {
+        const scheme = schemeInUse();
+        if (scheme === 'paper' && !busy) return;
+        e.preventDefault();
+        if (busy) return;
+        busy = true;
+        text.textContent = 'Making the PDF…';
+        try {
+          const response = await fetch(file.href);
+          if (!response.ok) throw new Error(`${file.href}: ${response.status}`);
+          const pdf = await recolourPdf(new Uint8Array(await response.arrayBuffer()), colourMap(scheme));
+          const url = URL.createObjectURL(pdf);
+          save({ ...file, href: url });
+          setTimeout(() => URL.revokeObjectURL(url), 60_000);
+        } catch (error) {
+          // An old browser, or no connection: let the browser get the file as it is.
+          console.error(error);
+          save(file);
+        } finally {
+          busy = false;
+          text.textContent = label;
+        }
+      },
+    },
+    text,
+  );
   return link;
 }
 

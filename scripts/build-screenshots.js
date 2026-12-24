@@ -31,7 +31,8 @@ const BORDER = '#c9cacc';
 const root = resolve(import.meta.dirname, '..');
 const out = join(root, 'docs/images');
 const plans = {};
-const planOf = (book) => (plans[book] ??= buildPlan(JSON.parse(readFileSync(join(root, `src/books/${book}.json`), 'utf8'))));
+const planOf = (book) =>
+  (plans[book] ??= buildPlan(JSON.parse(readFileSync(join(root, `src/books/${book}.json`), 'utf8'))));
 
 /** The address of the first screen of a chapter that passes the test. Screens are found by what they
  * are, not by number, so an edit of the book does not move the pictures to other screens. */
@@ -63,15 +64,18 @@ const STILLS = {
   cover: () => `#/read/${BOOK}`,
   menu: () => [chart('ch5', 'flow'), (page) => page.keyboard.press('Escape')],
   theme: () => [chart('ch5', 'flow'), (page) => toTheme(page, 'Nord')],
-  'new-theme': () => [chart('ch5', 'flow'), async (page) => {
-    await (await toTheme(page, 'Nord')).tap();
-    await page.locator('.ts-pick').tap();
-    await page.waitForTimeout(500);
-    for (let i = 0; i < 3 && (await page.locator('html.menu-open').count()); i++) {
-      await page.keyboard.press('Escape');
-      await page.waitForTimeout(400);
-    }
-  }],
+  'new-theme': () => [
+    chart('ch5', 'flow'),
+    async (page) => {
+      await (await toTheme(page, 'Nord')).tap();
+      await page.locator('.ts-pick').tap();
+      await page.waitForTimeout(500);
+      for (let i = 0; i < 3 && (await page.locator('html.menu-open').count()); i++) {
+        await page.keyboard.press('Escape');
+        await page.waitForTimeout(400);
+      }
+    },
+  ],
   opener: () => opener('ch5'),
   before: () => section('ch5', 'Before this chapter'),
   recap: () => section('ch5', 'Recap'),
@@ -91,11 +95,18 @@ const STILLS = {
   'story-map': () => story((s) => s.content.type === 'figure'),
 };
 
-const framed = (png, width) => sharp(png).removeAlpha().extend({ top: width, bottom: width, left: width, right: width, background: BORDER });
+const framed = (png, width) =>
+  sharp(png).removeAlpha().extend({ top: width, bottom: width, left: width, right: width, background: BORDER });
 
 /** Opens an address in a new phone-sized window. */
 async function open(browser, base, hash, scale) {
-  const context = await browser.newContext({ viewport: SIZE, deviceScaleFactor: scale, hasTouch: true, isMobile: true, colorScheme: 'light' });
+  const context = await browser.newContext({
+    viewport: SIZE,
+    deviceScaleFactor: scale,
+    hasTouch: true,
+    isMobile: true,
+    colorScheme: 'light',
+  });
   const page = await context.newPage();
   await page.goto(`${base}${hash}`);
   await page.waitForSelector(hash === '#/' ? '.bc-open' : '.reader');
@@ -110,7 +121,9 @@ async function still(browser, base, name) {
     await act(page);
     await page.waitForTimeout(900);
   }
-  await framed(await page.screenshot(), 2).png({ palette: true, colours: name === 'theme' ? 256 : 128, dither: 0 }).toFile(join(out, `${name}.png`));
+  await framed(await page.screenshot(), 2)
+    .png({ palette: true, colours: name === 'theme' ? 256 : 128, dither: 0 })
+    .toFile(join(out, `${name}.png`));
   await page.context().close();
 }
 
@@ -125,12 +138,21 @@ async function pdf(browser, app) {
     const page = await browser.newPage();
     await page.goto(app);
     const pages = [];
-    for (const [n, theme] of [[1, 'paper'], [6, 'matcha']]) {
+    for (const [n, theme] of [
+      [1, 'paper'],
+      [6, 'matcha'],
+    ]) {
       const map = await page.evaluate(async (id) => (await import('/src/lib/pdf-colours.js')).colourMap(id), theme);
       const themed = join(dir, `${theme}.pdf`);
       writeFileSync(themed, await (await recolourPdf(new Uint8Array(readFileSync(file)), map)).bytes());
-      execFileSync('pdftoppm', ['-r', '120', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String));
-      const sheet = await sharp(join(dir, `${n}.png`)).resize({ height: 620 }).png().toBuffer();
+      execFileSync(
+        'pdftoppm',
+        ['-r', '120', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String),
+      );
+      const sheet = await sharp(join(dir, `${n}.png`))
+        .resize({ height: 620 })
+        .png()
+        .toBuffer();
       pages.push(await framed(sheet, 2).png().toBuffer());
     }
     await page.close();
@@ -138,7 +160,8 @@ async function pdf(browser, app) {
     const [w, h] = [SIZE.width * 2, SIZE.height * 2];
     const both = await sharp({ create: { width: w, height: h, channels: 3, background: '#e9eaec' } })
       .composite(pages.map((input, i) => ({ input, left: Math.round((w - width) / 2), top: 24 + i * 648 })))
-      .png().toBuffer();
+      .png()
+      .toBuffer();
     await framed(both, 2).png({ palette: true, colours: 256 }).toFile(join(out, 'pdf.png'));
   } finally {
     rmSync(dir, { recursive: true });
@@ -177,8 +200,18 @@ await browser.close();
 await server.close();
 
 // Every picture in the README exists, and every picture in the folder is in the README.
-const shown = new Set([...readFileSync(join(root, 'README.md'), 'utf8').matchAll(/docs\/images\/([\w.-]+)/g)].map((m) => m[1]));
+const shown = new Set(
+  [...readFileSync(join(root, 'README.md'), 'utf8').matchAll(/docs\/images\/([\w.-]+)/g)].map((m) => m[1]),
+);
 const files = new Set(readdirSync(out));
-for (const f of shown) if (!files.has(f)) { failed++; console.log(`README.md shows ${f}, but docs/images/ does not have it`); }
-for (const f of files) if (!shown.has(f)) { failed++; console.log(`docs/images/${f} is not in README.md: show it or delete it`); }
+for (const f of shown)
+  if (!files.has(f)) {
+    failed++;
+    console.log(`README.md shows ${f}, but docs/images/ does not have it`);
+  }
+for (const f of files)
+  if (!shown.has(f)) {
+    failed++;
+    console.log(`docs/images/${f} is not in README.md: show it or delete it`);
+  }
 process.exit(failed ? 1 : 0);

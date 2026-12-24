@@ -56,7 +56,11 @@ const SCENES_PER_SCREEN = 4;
 /** Most chapter columns in one thread chart on a phone. */
 export const THREAD_COLUMNS = 18;
 
-const words = (s) => s.replace(/[{}[\]*]/g, '').split(/\s+/).filter(Boolean).length;
+const words = (s) =>
+  s
+    .replace(/[{}[\]*]/g, '')
+    .split(/\s+/)
+    .filter(Boolean).length;
 
 /**
  * Splits n items into balanced runs so no run exceeds the limits. Returns [from, to) pairs.
@@ -192,7 +196,17 @@ export function buildPlan(book) {
 
   const pseudoPart = (id) => ({ id, kicker: '', chapters: [] });
   const pseudoChapter = (kind, part) => {
-    const ch = { id: `_${kind}`, kind, number: '', title: book.title, part, first: -1, count: 0, sections: [], order: chapters.length };
+    const ch = {
+      id: `_${kind}`,
+      kind,
+      number: '',
+      title: book.title,
+      part,
+      first: -1,
+      count: 0,
+      sections: [],
+      order: chapters.length,
+    };
     part.chapters.push(ch);
     chapters.push(ch);
     return ch;
@@ -209,8 +223,16 @@ export function buildPlan(book) {
 
   function planChapter(ch, part) {
     const pc = {
-      id: ch.id, kind: 'chapter', number: ch.number, title: ch.title, length: ch.length,
-      part, first: -1, count: 0, sections: [], order: -1,
+      id: ch.id,
+      kind: 'chapter',
+      number: ch.number,
+      title: ch.title,
+      length: ch.length,
+      part,
+      first: -1,
+      count: 0,
+      sections: [],
+      order: -1,
     };
     const blocks = chapterBlocks(ch, 'app');
     if (!blocks.some((b) => b.screens.length > 0)) return pc;

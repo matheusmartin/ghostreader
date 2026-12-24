@@ -50,21 +50,35 @@ export function renderScreen(ps, ctx) {
   const c = ps.content;
   const body = h('div', { class: 'screen-body' });
   switch (c.type) {
-    case 'cover': cover(body, ctx); break;
-    case 'opener': opener(body, ps, ctx); break;
-    case 'end': end(body, ctx); break;
-    case 'scene-list': sceneList(body, c); break;
-    default: renderBlock(body, c);
+    case 'cover':
+      cover(body, ctx);
+      break;
+    case 'opener':
+      opener(body, ps, ctx);
+      break;
+    case 'end':
+      end(body, ctx);
+      break;
+    case 'scene-list':
+      sceneList(body, c);
+      break;
+    default:
+      renderBlock(body, c);
   }
   const ch = ps.chapter;
-  const where = ch.kind === 'chapter' ? `${ch.number} ${ch.title}, screen ${ps.inChapter + 1} of ${ch.count}` : ch.title;
-  return h('section', {
-    class: 'screen',
-    'data-type': c.type,
-    'data-key': ps.key,
-    'aria-roledescription': 'screen',
-    'aria-label': where,
-  }, body);
+  const where =
+    ch.kind === 'chapter' ? `${ch.number} ${ch.title}, screen ${ps.inChapter + 1} of ${ch.count}` : ch.title;
+  return h(
+    'section',
+    {
+      class: 'screen',
+      'data-type': c.type,
+      'data-key': ps.key,
+      'aria-roledescription': 'screen',
+      'aria-label': where,
+    },
+    body,
+  );
 }
 
 // ---- screens the plan adds --------------------------------------------------------------------
@@ -72,8 +86,11 @@ export function renderScreen(ps, ctx) {
 function cover(body, ctx) {
   const b = ctx.plan.book;
   const kicker = guideLabel(b);
-  add(body,
-    h('div', { class: 'jacket' },
+  add(
+    body,
+    h(
+      'div',
+      { class: 'jacket' },
       h('div', { class: 'jacket-top' }, label(kicker, 'span'), b.sample ? tag('Sample', 'grey') : null),
       h('h1', { class: `cover-title${b.title.length > 28 ? ' long' : ''}` }, b.title),
       b.subtitle ? h('p', { class: 'cover-sub' }, b.subtitle) : null,
@@ -88,17 +105,26 @@ function opener(body, ps, ctx) {
   const ch = ps.chapter;
   const long = ch.title.length > 42;
   const rest = ch.count - 1;
-  add(body,
-    h('header', { class: 'opener-head' },
+  add(
+    body,
+    h(
+      'header',
+      { class: 'opener-head' },
       h('div', { class: 'opener-num' }, ch.number),
       ch.part.kicker ? label(ch.part.kicker, 'span') : null,
       h('h1', { class: `opener-title${long ? ' long' : ''}` }, ch.title),
     ),
     ch.sections.length > 0
-      ? h('ol', { class: 'opener-sections' },
+      ? h(
+          'ol',
+          { class: 'opener-sections' },
           ch.sections.map((s) =>
-            h('li', null,
-              h('button', { type: 'button', onclick: () => ctx.jump(s.first) },
+            h(
+              'li',
+              null,
+              h(
+                'button',
+                { type: 'button', onclick: () => ctx.jump(s.first) },
                 h('span', { class: 'os-title' }, s.title),
                 h('span', { class: 'os-count' }, s.count === 1 ? '1 screen' : `${s.count} screens`),
               ),
@@ -111,12 +137,21 @@ function opener(body, ps, ctx) {
 
 function end(body, ctx) {
   const b = ctx.plan.book;
-  add(body,
-    h('div', { class: 'end' },
+  add(
+    body,
+    h(
+      'div',
+      { class: 'end' },
       label('The end', 'span'),
       h('h1', { class: 'end-title' }, b.title),
-      h('p', { class: 'end-text' }, b.upTo ? `This guide covers the book to ${b.upTo}.` : 'You have reached the end of the guide.'),
-      h('div', { class: 'end-actions' },
+      h(
+        'p',
+        { class: 'end-text' },
+        b.upTo ? `This guide covers the book to ${b.upTo}.` : 'You have reached the end of the guide.',
+      ),
+      h(
+        'div',
+        { class: 'end-actions' },
         h('button', { type: 'button', class: 'btn primary', onclick: () => ctx.exit() }, 'Back to the library'),
         h('button', { type: 'button', class: 'btn', onclick: () => ctx.jump(0) }, 'Back to the cover'),
       ),
@@ -136,18 +171,25 @@ function sceneList(body, v) {
  * @returns {HTMLElement}
  */
 function sceneItems(src, from, to) {
-  return h('ol', { class: 'scene-list', start: from + 1 },
-    src.scenes.slice(from, to).map((sc, k) =>
-      h('li', { class: `scene${sc.key ? ' key-scene' : ''}` },
-        h('span', { class: 'scene-n', 'aria-hidden': 'true' }, String(from + k + 1)),
-        h('div', { class: 'scene-body' }, sceneText(sc.text, 'p', 'scene-text')),
+  return h(
+    'ol',
+    { class: 'scene-list', start: from + 1 },
+    src.scenes
+      .slice(from, to)
+      .map((sc, k) =>
+        h(
+          'li',
+          { class: `scene${sc.key ? ' key-scene' : ''}` },
+          h('span', { class: 'scene-n', 'aria-hidden': 'true' }, String(from + k + 1)),
+          h('div', { class: 'scene-body' }, sceneText(sc.text, 'p', 'scene-text')),
+        ),
       ),
-    ),
   );
 }
 
 /** What the marks of the scene chart mean: on a phone (numbered bands) and in the PDF (scene text). */
-export const SCENE_CAPTION = 'Scenes from top to bottom. Lines meet when people share a scene · dotted: from a distance · faint: away';
+export const SCENE_CAPTION =
+  'Scenes from top to bottom. Lines meet when people share a scene · dotted: from a distance · faint: away';
 
 /**
  * "Who is where": the scene chart of a scenes block.
@@ -176,8 +218,11 @@ export function renderBlock(body, s, opts = {}) {
   const width = opts.width ?? PHONE_WIDTH;
   switch (s.type) {
     case 'summary':
-      add(body,
-        h('div', { class: 'core' },
+      add(
+        body,
+        h(
+          'div',
+          { class: 'core' },
           label(s.label, 'span'),
           rich(s.text, 'p', 'core-text'),
           s.takeaway
@@ -188,11 +233,16 @@ export function renderBlock(body, s, opts = {}) {
       break;
 
     case 'points':
-      add(body,
+      add(
+        body,
         label(s.label),
-        h('div', { class: `points ${s.style === 'box' ? 'boxed' : 'barred'}` },
+        h(
+          'div',
+          { class: `points ${s.style === 'box' ? 'boxed' : 'barred'}` },
           s.items.map((it) =>
-            h('div', { class: 'point' },
+            h(
+              'div',
+              { class: 'point' },
               h('div', { class: 'point-title' }, rich(it.title), it.tag ? tag(it.tag) : null),
               rich(it.text, 'p', 'point-text'),
             ),
@@ -202,15 +252,28 @@ export function renderBlock(body, s, opts = {}) {
       break;
 
     case 'steps':
-      add(body, label(s.label), h('ol', { class: 'steps' }, s.steps.map((st) => h('li', null, rich(st)))));
+      add(
+        body,
+        label(s.label),
+        h(
+          'ol',
+          { class: 'steps' },
+          s.steps.map((st) => h('li', null, rich(st))),
+        ),
+      );
       break;
 
     case 'list':
-      add(body,
+      add(
+        body,
         label(s.label),
-        h('ul', { class: 'rows' },
+        h(
+          'ul',
+          { class: 'rows' },
           s.rows.map((r) =>
-            h('li', null,
+            h(
+              'li',
+              null,
               h('span', { class: 'row-name' }, rich(r.name)),
               rich(r.text, 'span', 'row-text'),
               r.meta ? h('span', { class: 'row-meta' }, r.meta) : null,
@@ -221,13 +284,18 @@ export function renderBlock(body, s, opts = {}) {
       break;
 
     case 'quiz':
-      add(body,
+      add(
+        body,
         label(s.label),
-        h('ol', { class: 'quiz' },
+        h(
+          'ol',
+          { class: 'quiz' },
           s.questions.map((q, i) => {
             const answer = rich(q.a, 'p', 'quiz-a');
             answer.hidden = true;
-            const button = h('button', { type: 'button', class: 'quiz-q', 'aria-expanded': 'false' },
+            const button = h(
+              'button',
+              { type: 'button', class: 'quiz-q', 'aria-expanded': 'false' },
               h('span', { class: 'quiz-n' }, `Q${i + 1}`),
               rich(q.q, 'span', 'quiz-text'),
             );
@@ -242,20 +310,25 @@ export function renderBlock(body, s, opts = {}) {
       break;
 
     case 'text':
-      add(body, s.label ? label(s.label) : '', h('div', { class: 'prose' }, s.paragraphs.map((p) => rich(p, 'p'))));
+      add(
+        body,
+        s.label ? label(s.label) : '',
+        h(
+          'div',
+          { class: 'prose' },
+          s.paragraphs.map((p) => rich(p, 'p')),
+        ),
+      );
       break;
 
     case 'scenes':
-      add(body,
-        label(s.label ?? 'Who is where'),
-        sceneFigure(s, width),
-        h('p', { class: 'cap' }, SCENE_CAPTION),
-      );
+      add(body, label(s.label ?? 'Who is where'), sceneFigure(s, width), h('p', { class: 'cap' }, SCENE_CAPTION));
       break;
 
     case 'chart': {
       const caption = s.caption ?? DEFAULT_CAPTION[s.chart];
-      add(body,
+      add(
+        body,
         s.label ? label(s.label) : '',
         h('div', { class: `figure${isSvgChart(s.chart) ? ' svg-figure' : ''}` }, renderChart(s, width)),
         caption ? h('p', { class: 'cap' }, caption) : null,
@@ -269,7 +342,8 @@ export function renderBlock(body, s, opts = {}) {
         svg.setAttribute('role', 'img');
         svg.setAttribute('aria-label', s.alt);
       }
-      add(body,
+      add(
+        body,
         s.label ? label(s.label) : '',
         h('div', { class: 'figure svg-figure' }, svg ?? h('p', { class: 'cap' }, 'This diagram could not be drawn.')),
         s.caption ? h('p', { class: 'cap' }, s.caption) : null,

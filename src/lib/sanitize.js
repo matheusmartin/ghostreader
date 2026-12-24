@@ -1,7 +1,23 @@
 // Inline SVG from a book file is content, not code: keep shapes and text, drop anything that can
 // run script, load a resource or restyle the page.
 
-const DROP = new Set(['script', 'foreignobject', 'iframe', 'object', 'embed', 'style', 'link', 'image', 'audio', 'video', 'animate', 'animatemotion', 'animatetransform', 'set', 'a']);
+const DROP = new Set([
+  'script',
+  'foreignobject',
+  'iframe',
+  'object',
+  'embed',
+  'style',
+  'link',
+  'image',
+  'audio',
+  'video',
+  'animate',
+  'animatemotion',
+  'animatetransform',
+  'set',
+  'a',
+]);
 
 /**
  * @param {string} source
@@ -21,7 +37,8 @@ export function sanitizeSvg(source) {
       const name = attr.name.toLowerCase();
       const value = attr.value.trim().toLowerCase();
       const external = (name === 'href' || name === 'xlink:href') && !value.startsWith('#');
-      if (name.startsWith('on') || name === 'style' || external || value.includes('javascript:')) el.removeAttribute(attr.name);
+      if (name.startsWith('on') || name === 'style' || external || value.includes('javascript:'))
+        el.removeAttribute(attr.name);
     }
   };
   walk(svg);
