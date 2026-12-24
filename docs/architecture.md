@@ -170,6 +170,9 @@ scripts/
 
 - `vite.config.js` has two groups of tests. `logic` (`model/`, `data/`, `services/`) runs in Node.js. `ui` (`app/`) runs
   in happy-dom. `npx vitest run --project ui` runs one group.
+- Each file with code has a test file next to it. The exceptions are `main.jsx`, the types in `Platform.js`,
+  the constants in `charts/Widths.js`, and `testing/`.
+- A test of a service that needs the DOM starts with `// @vitest-environment happy-dom`.
 - A UI test renders a component with a `FakePlatform`. It finds elements by their role and their name. Example:
   `src/app/pages/ReaderPage.test.jsx` presses keys and picks a chapter in the menu.
 - `src/app/screens/Block.test.jsx` draws one screen of each type in the books, for the app and for the PDF.
