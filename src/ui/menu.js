@@ -5,7 +5,6 @@
 //   actions     the screen's own buttons, then the app's: full screen, install, update
 //   theme       one row that opens the theme screen
 //   sections    the screen's own sections (a book: contents)
-//   help        the gestures
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
 
@@ -26,17 +25,12 @@ import { themeScreen, themeInUse } from './theme-screen.js';
  * @property {() => MenuPart[]} [actions]
  *   Each part is built when the menu opens, so it shows the state at that time.
  * @property {() => MenuPart[]} [sections]
- * @property {[string, string][]} [help] Gesture → what it does.
  * @property {() => void} [closed] The menu closed.
  */
-
-/** Help lines that every screen shows. */
-export const HOLD_HELP = ['Hold anywhere', 'This menu (Esc on a keyboard)'];
 
 const DEFAULT_PAGE = {
   label: 'Menu',
   title: 'Ghostreader',
-  help: [HOLD_HELP],
 };
 
 /** The hold ring appears only after this long (ms), so taps and swipes do not flash it. */
@@ -172,9 +166,6 @@ function build() {
     h('div', { class: 'menu-actions' }, actions()),
     themeRow(),
     p.sections?.() ?? [],
-    p.help?.length
-      ? h('dl', { class: 'menu-help' }, p.help.flatMap(([dt, dd]) => [h('dt', null, dt), h('dd', null, dd)]))
-      : null,
   ]);
 }
 

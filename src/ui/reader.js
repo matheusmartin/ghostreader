@@ -8,7 +8,6 @@
 
 import { h } from '../lib/dom.js';
 import { prefersReducedMotion } from '../lib/device.js';
-import { getFlag, setFlag } from '../lib/storage.js';
 import { attachSwipe, shouldCommit } from '../input/gestures.js';
 import { attachKeys, attachWheel } from '../input/keys.js';
 import { nextChapter, nextScreen, prevChapter, prevScreen } from '../model/plan.js';
@@ -50,8 +49,6 @@ export class Reader {
   #ctx;
   #stage;
   #hud;
-  /** The gesture hint, until the first move. */
-  #hint = null;
   /** Index of the current screen in `plan.screens`, and its element. */
   #index;
   #current = null;
@@ -69,14 +66,7 @@ export class Reader {
     this.#ctx = { plan, jump: (i) => this.jump(i), exit: () => opts.exit() };
     this.#stage = h('main', { class: 'stage' });
     this.#hud = new Hud(plan);
-    if (!getFlag('hint-seen')) {
-      this.#hint = h('div', { class: 'hint-toast', role: 'status' },
-        h('b', null, 'Swipe up'), ' for the next screen, ',
-        h('b', null, 'left'), ' for the next chapter. ',
-        h('b', null, 'Hold'), ' anywhere for the menu.',
-      );
-    }
-    this.el = h('div', { class: 'reader' }, this.#stage, this.#hud.el, this.#hint);
+    this.el = h('div', { class: 'reader' }, this.#stage, this.#hud.el);
   }
 
   get plan() {
@@ -175,13 +165,6 @@ export class Reader {
     const ps = this.plan.screens[index];
     this.#hud.update(ps);
     this.#opts.arrived(ps);
-    if (this.#hint) {
-      const hint = this.#hint;
-      hint.addEventListener('transitionend', () => hint.remove(), { once: true });
-      hint.classList.add('gone');
-      setFlag('hint-seen');
-      this.#hint = null;
-    }
   }
 
   // ---- drag ------------------------------------------------------------------------------------

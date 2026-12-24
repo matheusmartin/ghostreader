@@ -13,16 +13,14 @@
 }
 
 .lib-head h1 { font-size: 2.3rem; line-height: 1; letter-spacing: -.02em; }
-/* The pointer to the menu: a tap opens it too. */
-.lib-hint {
-  display: inline-flex;
-  align-items: center;
+/* Shown only when a new version waits: a tap opens the menu, which has the update. */
+.lib-update {
   min-height: 44px;
   margin-top: 6px;
   font-size: .88rem;
-  color: var(--body);
+  font-weight: 700;
+  color: var(--acc-text);
 }
-.lib-hint b { color: var(--acc-text); }
 
 .lib-grid {
   display: grid;

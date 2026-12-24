@@ -123,31 +123,6 @@
 .hud.quiet { background: transparent; }
 .hud.quiet::after, .hud.quiet .hud-where { opacity: 0; }
 
-
-/* ---- first-time gesture hint ------------------------------------------------------------------ */
-
-.hint-toast {
-  position: absolute;
-  left: 50%;
-  bottom: calc(var(--safe-b) + 22px);
-  transform: translateX(-50%);
-  width: max-content;
-  max-width: calc(100% - 40px);
-  padding: 10px 16px;
-  border-radius: 14px;
-  background: var(--ink);
-  color: var(--paper);
-  font-size: .85rem;
-  line-height: 1.35;
-  text-align: center;
-  pointer-events: none;
-  z-index: 3;
-  animation: hint-in .4s .6s both;
-  transition: opacity .3s;
-}
-.hint-toast.gone { opacity: 0; }
-@keyframes hint-in { from { opacity: 0; transform: translate(-50%, 8px); } }
-
 /* ---- menu: one for the whole app (ui/menu.js), over every screen --------------------------------- */
 
 .menu { position: fixed; inset: 0; z-index: 20; }
@@ -256,19 +231,6 @@ html.menu-open, html.menu-open body { overflow: hidden; }
 }
 .toc-sections li.current button { color: var(--acc-text); font-weight: 700; }
 
-.menu-help {
-  display: grid;
-  grid-template-columns: auto 1fr;
-  gap: 6px 16px;
-  margin-top: 22px;
-  padding: 14px 16px;
-  border-radius: var(--r);
-  background: var(--tint);
-  font-size: .85rem;
-}
-.menu-help dt { font-weight: 700; }
-.menu-help dd { color: var(--body); }
-
 @media (prefers-reduced-motion: reduce) {
-  .menu-sheet, .menu-backdrop, .seg-fill, .hint-toast { transition: none; animation: none; }
+  .menu-sheet, .menu-backdrop, .seg-fill { transition: none; animation: none; }
 }

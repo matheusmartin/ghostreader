@@ -14,7 +14,7 @@ import { bookMap } from '../charts/bookmap.js';
 import { PRINT_WIDTH, renderChart, DEFAULT_CAPTION } from '../charts/charts.js';
 import { buildPlan, chapterBlocks, hasBlocks, threadList } from '../model/plan.js';
 import { guideLabel, renderBlock, SCENE_CAPTION, sceneFigure } from '../screens/render.js';
-import { closeMenu, HOLD_HELP, useMenu } from '../ui/menu.js';
+import { closeMenu, useMenu } from '../ui/menu.js';
 
 /** @import { Book, QuizScreen } from '../model/format.js' */
 
@@ -68,7 +68,6 @@ export function renderPrint(root, book, opts) {
       h('button', { type: 'button', class: 'btn primary', onclick: () => { closeMenu(); print(); } }, 'Print or save as PDF'),
       h('button', { type: 'button', class: 'btn', onclick: () => { closeMenu(); opts.back(); } }, 'Back'),
     ],
-    help: [HOLD_HELP],
   });
 
   return {
