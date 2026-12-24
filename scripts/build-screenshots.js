@@ -235,8 +235,9 @@ async function gif(browser, base, name) {
     .toFile(join(out, `${name}.gif`));
 }
 
-/** Three pages of the built PDF, side by side, each in another theme: the cover and the start of
- * Chapter 1. The app's own code changes the colours. */
+/** Two pages of the built PDF, one above the other, each in another theme: the cover and the start of
+ * Chapter 1. The picture has the size of a phone screen, like all the others. The app's own code
+ * changes the colours. */
 async function pdf(browser, app) {
   const file = join(root, `dist/pdf/${BOOK}.pdf`);
   if (!existsSync(file)) throw new Error('no PDF in dist/pdf: run `npm run build` first');
@@ -245,15 +246,21 @@ async function pdf(browser, app) {
     const page = await browser.newPage();
     await page.goto(app);
     const pages = [];
-    for (const [n, theme] of [[1, 'paper'], [6, 'matcha'], [7, 'dusk']]) {
+    for (const [n, theme] of [[1, 'paper'], [6, 'matcha']]) {
       const map = await page.evaluate(async (id) => (await import('/src/lib/pdf-colours.js')).colourMap(id), theme);
       const themed = join(dir, `${theme}.pdf`);
       writeFileSync(themed, await (await recolourPdf(new Uint8Array(readFileSync(file)), map)).bytes());
-      execFileSync('pdftoppm', ['-r', '80', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String));
-      pages.push(framed(join(dir, `${n}.png`), 2).png().toBuffer());
+      execFileSync('pdftoppm', ['-r', '120', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String));
+      const sheet = await sharp(join(dir, `${n}.png`)).resize({ height: 620 }).png().toBuffer();
+      pages.push(await framed(sheet, 2).png().toBuffer());
     }
     await page.close();
-    await sharp(await Promise.all(pages), { join: { across: 3 } }).png({ palette: true, colours: 256 }).toFile(join(out, 'pdf.png'));
+    const { width } = await sharp(pages[0]).metadata();
+    const [w, h] = [SIZE.width * 2, SIZE.height * 2];
+    const both = await sharp({ create: { width: w, height: h, channels: 3, background: '#e9eaec' } })
+      .composite(pages.map((input, i) => ({ input, left: Math.round((w - width) / 2), top: 24 + i * 648 })))
+      .png().toBuffer();
+    await framed(both, 2).png({ palette: true, colours: 256 }).toFile(join(out, 'pdf.png'));
   } finally {
     rmSync(dir, { recursive: true });
   }

@@ -43,61 +43,125 @@ flowchart LR
 
 ### Open a book and move
 
-| Tap a book, then swipe up | Swipe up: next screen | Swipe left: next chapter |
-|:---:|:---:|:---:|
-| <img src="docs/images/open.gif" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"> | <img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"> | <img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"> |
+<table>
+  <tr>
+    <th width="50%" align="center">Tap a book, then swipe up</th>
+    <th width="50%" align="center">Swipe up: next screen</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/open.gif" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"></td>
+    <td width="50%" align="center"><img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Swipe left: next chapter</th>
+    <th width="50%" align="center">Hold a finger still: menu</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"></td>
+    <td width="50%" align="center"><img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"></td>
+  </tr>
+</table>
 
-Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
-
-### Get a chapter back
-
-| 1. The sections | 2. Before this chapter | 3. Recap |
-|:---:|:---:|:---:|
-| <img src="docs/images/opener.png" width="240" alt="The first screen of Chapter 5, with its five sections"> | <img src="docs/images/before.png" width="240" alt="One line for each earlier chapter"> | <img src="docs/images/recap.png" width="240" alt="The chapter in two paragraphs"> |
-
-| 4. In short | 5. Key moments | 6. Where it stands |
-|:---:|:---:|:---:|
-| <img src="docs/images/in-short.png" width="240" alt="Three main points and the takeaway"> | <img src="docs/images/mind-map.png" width="240" alt="A mind map of the chapter, the first of its diagrams"> | <img src="docs/images/where-it-stands.png" width="240" alt="The question, established so far, this chapter adds, where it stops"> |
-
-### See the ideas as diagrams
-
-| Timeline | Comparison | Loop |
-|:---:|:---:|:---:|
-| <img src="docs/images/timeline.png" width="240" alt="A timeline from the Stone Age to 1960"> | <img src="docs/images/compare.png" width="240" alt="Chernobyl and Three Mile Island compared, row by row"> | <img src="docs/images/cycle.png" width="240" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement"> |
-
-| Matrix | Choices | Numbers |
-|:---:|:---:|:---:|
-| <img src="docs/images/matrix.png" width="240" alt="Six examples in a table of three kinds of reality"> | <img src="docs/images/branches.png" width="240" alt="Three ways to tell a founding story"> | <img src="docs/images/bars.png" width="240" alt="A bar chart of child survival, from Goethe's family to Germany in 2020"> |
-
-### Follow a story
-
-| Who is where | What happens |
-|:---:|:---:|
-| <img src="docs/images/scenes.png" width="240" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene"> | <img src="docs/images/what-happens.png" width="240" alt="The text of the next scenes, with the same numbers as the bands"> |
-
-| Relations now | Places on a map |
-|:---:|:---:|
-| <img src="docs/images/relations.png" width="240" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer"> | <img src="docs/images/story-map.png" width="240" alt="A map of the American East Coast with seven numbered places, from Asheville to New York"> |
-
-### Hold a finger still for the menu
-
-| Go to any section | Choose one of 156 themes |
-|:---:|:---:|
-| <img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"> | <img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"> |
-
-On a computer, press Esc.
+Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel, and press Esc for
+the menu.
 
 To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
 Screen** in Safari on an iPhone or iPad.
 
-### Download the PDF in your theme
+### Get a chapter back
 
-<p align="center">
-  <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF, each in another theme: the cover with the contents, and two pages of Chapter 1">
-</p>
+<table>
+  <tr>
+    <th width="50%" align="center">1. The sections</th>
+    <th width="50%" align="center">2. Before this chapter</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/opener.png" width="240" alt="The first screen of Chapter 5, with its five sections"></td>
+    <td width="50%" align="center"><img src="docs/images/before.png" width="240" alt="One line for each earlier chapter"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">3. Recap</th>
+    <th width="50%" align="center">4. In short</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/recap.png" width="240" alt="The chapter in two paragraphs"></td>
+    <td width="50%" align="center"><img src="docs/images/in-short.png" width="240" alt="Three main points and the takeaway"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">5. Key moments</th>
+    <th width="50%" align="center">6. Where it stands</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/mind-map.png" width="240" alt="A mind map of the chapter, the first of its diagrams"></td>
+    <td width="50%" align="center"><img src="docs/images/where-it-stands.png" width="240" alt="The question, established so far, this chapter adds, where it stops"></td>
+  </tr>
+</table>
 
-Open a book, hold a finger still, then tap **Download PDF**. The PDF has the colours of the theme you
-use. For a light page to print, pick a light theme first.
+### See the ideas as diagrams
+
+<table>
+  <tr>
+    <th width="50%" align="center">Timeline</th>
+    <th width="50%" align="center">Comparison</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/timeline.png" width="240" alt="A timeline from the Stone Age to 1960"></td>
+    <td width="50%" align="center"><img src="docs/images/compare.png" width="240" alt="Chernobyl and Three Mile Island compared, row by row"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Loop</th>
+    <th width="50%" align="center">Matrix</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/cycle.png" width="240" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement"></td>
+    <td width="50%" align="center"><img src="docs/images/matrix.png" width="240" alt="Six examples in a table of three kinds of reality"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Choices</th>
+    <th width="50%" align="center">Numbers</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/branches.png" width="240" alt="Three ways to tell a founding story"></td>
+    <td width="50%" align="center"><img src="docs/images/bars.png" width="240" alt="A bar chart of child survival, from Goethe's family to Germany in 2020"></td>
+  </tr>
+</table>
+
+### Follow a story
+
+<table>
+  <tr>
+    <th width="50%" align="center">Who is where</th>
+    <th width="50%" align="center">What happens</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/scenes.png" width="240" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene"></td>
+    <td width="50%" align="center"><img src="docs/images/what-happens.png" width="240" alt="The text of the next scenes, with the same numbers as the bands"></td>
+  </tr>
+  <tr>
+    <th width="50%" align="center">Relations now</th>
+    <th width="50%" align="center">Places on a map</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/relations.png" width="240" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer"></td>
+    <td width="50%" align="center"><img src="docs/images/story-map.png" width="240" alt="A map of the American East Coast with seven numbered places, from Asheville to New York"></td>
+  </tr>
+</table>
+
+### Choose the colours and download the PDF
+
+<table>
+  <tr>
+    <th width="50%" align="center">Choose one of 156 themes</th>
+    <th width="50%" align="center">The PDF has the same colours</th>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"></td>
+    <td width="50%" align="center"><img src="docs/images/pdf.png" width="240" alt="Two pages of the Nexus PDF, each in another theme: the cover with the contents, and the first page of Chapter 1"></td>
+  </tr>
+</table>
+
+Both are in the menu. For the PDF, open a book first, then tap **Download PDF** in the menu. For a light
+page to print, pick a light theme first.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 
