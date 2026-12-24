@@ -105,8 +105,10 @@ Swipe down or right to go back. On a computer, use the arrow keys or the mouse w
 |:---:|:---:|
 | <img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"> | <img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"> |
 
-On a computer, press Esc. The menu also has full screen, **Install app** (for offline use) and **Share
-this screen**.
+On a computer, press Esc.
+
+To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
+Screen** in Safari on an iPhone or iPad.
 
 ### Download the PDF in your theme
 
@@ -114,7 +116,8 @@ this screen**.
   <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF, each in another theme: the cover with the contents, and two pages of Chapter 1">
 </p>
 
-The PDF has the colours of the theme you use. For a light page to print, pick a light theme first.
+Open a book, hold a finger still, then tap **Download PDF**. The PDF has the colours of the theme you
+use. For a light page to print, pick a light theme first.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 

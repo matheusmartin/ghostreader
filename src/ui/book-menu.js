@@ -1,12 +1,11 @@
-// The reader's part of the menu (ui/menu.js): the library, the cover, the PDF, a link to this
-// screen, and the contents (parts, chapters, sections). Chapters not written yet show
-// only their number.
+// The reader's part of the menu (ui/menu.js): the library, the PDF, and the contents
+// (parts, chapters, sections). Chapters not written yet show only their number.
 
 import { h } from '../lib/dom.js';
 import { guideLabel } from '../screens/render.js';
 import { pdfLink } from '../lib/pdf.js';
-import { shareLink } from '../lib/share.js';
-import { closeMenu } from './menu.js';
+import { icon } from './icons.js';
+import { closeMenu, menuTile } from './menu.js';
 
 /**
  * @import { Plan, PlanScreen } from '../model/plan.js'
@@ -27,30 +26,16 @@ import { closeMenu } from './menu.js';
  */
 export function bookMenu(plan, actions) {
   const b = plan.book;
-  let shareTimer = 0;
 
   const pick = (index) => {
     closeMenu();
     actions.jump(index);
   };
 
-  /** The address bar always names the current screen (main.js), so the link is the page address. */
-  const shareButton = () => {
-    const label = 'Share this screen';
-    const button = h('button', { type: 'button', class: 'btn' }, label);
-    const flash = (text) => {
-      button.textContent = text;
-      clearTimeout(shareTimer);
-      shareTimer = setTimeout(() => { button.textContent = label; }, 2400);
-    };
-    button.addEventListener('click', async () => {
-      const ch = actions.at().chapter;
-      const title = ch.kind === 'chapter' ? `${b.title} · ${ch.number} ${ch.title}` : b.title;
-      const result = await shareLink(location.href, title);
-      if (result === 'copied') flash('Link copied');
-      else if (result === 'failed') flash('Copy the address to share');
-    });
-    return button;
+  const pdfTile = () => {
+    const link = pdfLink(b, 'Download PDF', 'menu-tile');
+    link.prepend(icon('download'));
+    return link;
   };
 
   const toc = () => {
@@ -95,12 +80,9 @@ export function bookMenu(plan, actions) {
     title: b.title,
     sub: b.author,
     actions: () => [
-      h('button', { type: 'button', class: 'btn primary', onclick: () => { closeMenu(); actions.library(); } }, 'Library'),
-      h('button', { type: 'button', class: 'btn', onclick: () => pick(0) }, 'Cover'),
-      pdfLink(b, 'Download PDF'),
-      shareButton(),
+      menuTile('library', 'Library', () => { closeMenu(); actions.library(); }),
+      pdfTile(),
     ],
     sections: () => [toc()],
-    closed: () => clearTimeout(shareTimer),
   };
 }

@@ -26,13 +26,14 @@ function pdfFileName(b) {
 
 /**
  * @param {Book} b
- * @param {string} [label='PDF']
- * @param {string} [className='btn']
+ * @param {string} label
+ * @param {string} className
  * @returns {HTMLAnchorElement}
  */
-export function pdfLink(b, label = 'PDF', className = 'btn') {
+export function pdfLink(b, label, className) {
+  const text = h('span', null, label);
   if (import.meta.env.DEV) {
-    return h('a', { class: className, href: printHash(b.id), title: 'Print view (the PDF is built when the app is built)' }, label);
+    return h('a', { class: className, href: printHash(b.id), title: 'Print view (the PDF is built when the app is built)' }, text);
   }
   const file = { href: `pdf/${encodeURIComponent(b.id)}.pdf`, download: pdfFileName(b), type: 'application/pdf' };
   let busy = false;
@@ -42,7 +43,7 @@ export function pdfLink(b, label = 'PDF', className = 'btn') {
     e.preventDefault();
     if (busy) return;
     busy = true;
-    link.textContent = 'Making the PDF…';
+    text.textContent = 'Making the PDF…';
     try {
       const response = await fetch(file.href);
       if (!response.ok) throw new Error(`${file.href}: ${response.status}`);
@@ -56,9 +57,9 @@ export function pdfLink(b, label = 'PDF', className = 'btn') {
       save(file);
     } finally {
       busy = false;
-      link.textContent = label;
+      text.textContent = label;
     }
-  } }, label);
+  } }, text);
   return link;
 }
 

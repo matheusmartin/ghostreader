@@ -2,18 +2,17 @@
 // keyboard). It is the one way to every setting and action, on every screen:
 //
 //   head        what this screen is (the library, a book, a book's PDF)
-//   actions     the screen's own buttons, then the app's: full screen, install, update
-//   theme       one row that opens the theme screen
+//   actions     one row of equal tiles: the screen's own, then the app's (theme, update)
 //   sections    the screen's own sections (a book: contents)
 //
 // Each screen gives its part with useMenu() and takes it back when it closes.
 
 import { append, h } from '../lib/dom.js';
-import { canFullscreen, isFullscreen, isInstalled, toggleFullscreen } from '../lib/device.js';
 import { attachHold, HOLD_TIME } from '../input/gestures.js';
 import { moveForKey } from '../input/keys.js';
-import { applyUpdate, installPrompt, onUpdateReady } from '../pwa.js';
-import { themeScreen, themeInUse } from './theme-screen.js';
+import { applyUpdate, onUpdateReady } from '../pwa.js';
+import { icon } from './icons.js';
+import { themeScreen } from './theme-screen.js';
 
 /** @typedef {HTMLElement | null} MenuPart */
 
@@ -25,7 +24,6 @@ import { themeScreen, themeInUse } from './theme-screen.js';
  * @property {() => MenuPart[]} [actions]
  *   Each part is built when the menu opens, so it shows the state at that time.
  * @property {() => MenuPart[]} [sections]
- * @property {() => void} [closed] The menu closed.
  */
 
 const DEFAULT_PAGE = {
@@ -42,7 +40,6 @@ let page = DEFAULT_PAGE;
 let el = null;
 let sheet;
 let ring;
-let fsButton = null;
 /** The theme screen, while it is open over the menu. */
 let themes = null;
 /** Until this time (ms) the menu ignores clicks: see open(). */
@@ -98,9 +95,7 @@ export function startMenu() {
     toggleMenu();
   });
 
-  document.addEventListener('fullscreenchange', syncFs);
   onUpdateReady.subscribe(refreshActions);
-  installPrompt.subscribe(refreshActions);
 }
 
 /**
@@ -142,7 +137,6 @@ export function closeMenu() {
   el.classList.remove('open');
   el.hidden = true;
   document.documentElement.classList.remove('menu-open');
-  page.closed?.();
 }
 
 function toggleMenu() {
@@ -155,34 +149,42 @@ function build() {
   sheet.setAttribute('aria-label', `${p.title} menu`);
   sheet.replaceChildren();
   append(sheet, [
-    h('div', { class: 'menu-head' },
-      h('div', null,
-        h('span', { class: 'label' }, p.label),
-        h('h2', { class: 'menu-title' }, p.title),
-        p.sub ? h('p', { class: 'menu-author' }, p.sub) : null,
+    h('div', { class: 'menu-top' },
+      h('div', { class: 'menu-head' },
+        h('div', null,
+          h('span', { class: 'label' }, p.label),
+          h('h2', { class: 'menu-title' }, p.title),
+          p.sub ? h('p', { class: 'menu-author' }, p.sub) : null,
+        ),
+        h('button', { type: 'button', class: 'menu-close', 'aria-label': 'Close menu', onclick: () => closeMenu() }, icon('close')),
       ),
-      h('button', { type: 'button', class: 'btn icon', 'aria-label': 'Close menu', onclick: () => closeMenu() }, 'Close'),
+      h('div', { class: 'menu-actions' }, actions()),
     ),
-    h('div', { class: 'menu-actions' }, actions()),
-    themeRow(),
     p.sections?.() ?? [],
   ]);
 }
 
-function themeRow() {
-  const now = h('span', { class: 'theme-now' }, themeInUse());
-  const row = h('button', { type: 'button', class: 'theme-row', onclick: () => {
-    themes = themeScreen(() => {
-      closeThemes();
-      now.textContent = themeInUse();
-      row.focus({ preventScroll: true });
-    });
-    sheet.inert = true;
-    el.append(themes.el);
-    themes.opened();
-  } }, h('b', null, 'Theme'), now);
-  row.insertAdjacentHTML('beforeend', '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>');
-  return row;
+/**
+ * One of the menu's buttons: an icon over a short label. All of them have the same shape and size.
+ * @param {Parameters<typeof icon>[0]} name
+ * @param {string} label
+ * @param {() => void} onclick
+ * @param {string} [className]
+ * @returns {HTMLElement}
+ */
+export function menuTile(name, label, onclick, className = '') {
+  return h('button', { type: 'button', class: `menu-tile ${className}`.trim(), onclick }, icon(name), h('span', null, label));
+}
+
+function openThemes() {
+  themes = themeScreen(() => {
+    closeThemes();
+    // The buttons can be new since the theme screen opened: see refreshActions().
+    sheet.querySelector('.menu-theme')?.focus({ preventScroll: true });
+  });
+  sheet.inert = true;
+  el.append(themes.el);
+  themes.opened();
 }
 
 function closeThemes() {
@@ -195,31 +197,18 @@ function closeThemes() {
 
 /** The screen's buttons, then the app's. */
 function actions() {
-  fsButton = canFullscreen() && !isInstalled()
-    ? h('button', { type: 'button', class: 'btn', onclick: () => void toggleFullscreen().then(syncFs) }, '')
-    : null;
-  syncFs();
   return [
     ...(page.actions?.() ?? []),
-    fsButton,
-    installPrompt.event && !isInstalled()
-      ? h('button', { type: 'button', class: 'btn', onclick: () => void installPrompt.show() }, 'Install app')
-      : null,
-    onUpdateReady.ready
-      ? h('button', { type: 'button', class: 'btn primary', onclick: () => applyUpdate() }, 'Update app')
-      : null,
+    menuTile('theme', 'Theme', openThemes, 'menu-theme'),
+    onUpdateReady.ready ? menuTile('update', 'Update app', () => applyUpdate()) : null,
   ];
 }
 
-/** An update or the install prompt came while the menu is open: show its button now. */
+/** An update came while the menu is open: show its button now. */
 function refreshActions() {
   if (!isMenuOpen()) return;
   const row = sheet.querySelector('.menu-actions');
   if (!row) return;
   row.replaceChildren();
   append(row, actions());
-}
-
-function syncFs() {
-  if (fsButton) fsButton.textContent = isFullscreen() ? 'Exit full screen' : 'Full screen';
 }
