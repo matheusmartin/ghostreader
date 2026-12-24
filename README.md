@@ -1,12 +1,5 @@
 # Ghostreader
 
-Ghostreader brings a book back to you after a pause. It shows each chapter as a short series of
-screens: a recap, the main points and diagrams. You swipe through them, then you go back to the book.
-
-## Overview
-
-### What it does
-
 You stop reading a book for some weeks. When you open it again, you do not remember who did what, or
 what the author has shown so far. Ghostreader has a **guide** for the book. Open the last chapter you
 read, swipe through it, and continue the book.
@@ -30,7 +23,7 @@ The books in this table are examples of the types. The library has five books no
 every chapter: *Sexus*, *Plexus* and *Nexus* by Henry Miller (Fiction), and *Nexus* by Yuval Noah Harari and
 *Christmas: A Biography* by Judith Flanders (Ideas).
 
-### How it does it
+## How it does it
 
 ```mermaid
 flowchart LR

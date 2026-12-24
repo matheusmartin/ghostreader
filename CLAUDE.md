@@ -14,7 +14,7 @@ commit or pull request as the change, without being asked. Before you finish, go
 | A field, a screen type, a chart type or a limit of the book files | `docs/content-format.md`, and the skill's `references/` |
 | A colour, a colour rule or a theme | `docs/design.md`; the number of themes is also in `README.md` |
 | The skill: inputs, effort levels, prompts, steps | its `SKILL.md` and `references/`, and "Add a book" in `README.md` |
-| The books in the library | the sentence about the library in "Overview", `README.md` |
+| The books in the library | the sentence about the library in the opening text, `README.md` |
 
 Check each statement against the code. Remove what is no longer true; do not only add. In your last
 message, say which documents and pictures you changed, or that none needed a change.
@@ -23,8 +23,9 @@ message, say which documents and pictures you changed, or that none needed a cha
 
 It is for a person who wants to use the app, not for a developer. Keep these sections, in this order:
 
-1. **Title and one short paragraph.** No picture here. Do not link to the deployed app or mention it in the README.
-2. **Overview**: what the app does, then how it does it. Short text and one diagram.
+1. **Title, then what the app does.** Start directly with the text: no introduction, heading, picture or table of
+   contents before it. Do not link to the deployed app or mention it in the README.
+2. **How it does it**: short text and one diagram.
 3. **Use the app**: mostly GIFs and screenshots, in tables of two or three, each with a heading of a few
    words. Use a GIF for an action (swipe, menu, theme) and a screenshot for a screen. Write text only for
    what a picture cannot show, one or two lines. Do not add paragraphs or tables that explain a picture.
