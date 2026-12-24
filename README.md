@@ -1,24 +1,5 @@
 # Ghostreader
 
-Ghostreader brings a book back to you after a pause. It shows each chapter as a short series of
-screens: a recap, the main points and diagrams. You swipe through them, then you go back to the book.
-
-**[Open the app](https://matheusmartin.github.io/ghostreader/)** · works on a phone, a tablet and a
-computer, and offline
-
-<p align="center">
-  <img src="docs/images/reading.gif" width="300" alt="Swiping up through Chapter 5 of the Nexus guide, swiping left to Chapter 6, then holding a finger still to open the menu">
-</p>
-
-- [Overview](#overview)
-- [Use the app](#use-the-app)
-- [Add a book](#add-a-book)
-- [Documentation](#documentation)
-
-## Overview
-
-### What it does
-
 You stop reading a book for some weeks. When you open it again, you do not remember who did what, or
 what the author has shown so far. Ghostreader has a **guide** for the book. Open the last chapter you
 read, swipe through it, and continue the book.
@@ -42,7 +23,7 @@ The books in this table are examples of the types. The library has five books no
 every chapter: *Sexus*, *Plexus* and *Nexus* by Henry Miller (Fiction), and *Nexus* by Yuval Noah Harari and
 *Christmas: A Biography* by Judith Flanders (Ideas).
 
-### How it does it
+## How it does it
 
 ```mermaid
 flowchart LR
@@ -56,68 +37,71 @@ flowchart LR
    every claim against the book's text.
 2. **The guide is data.** It is a JSON file with text and chart data. It has no page design.
 3. **The app draws the screens** from that file. The same file also makes the PDF.
-4. **GitHub Pages publishes the app.** It is a static site: it has no server, no account and no AI at
-   reading time.
+4. **The app needs only its files.** It has no server, no account and no AI at reading time.
 
 ## Use the app
 
-### Open a book and move
+Tap a book in the library to open it at its cover. Swipe up for the next screen, or left for the next
+chapter. Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
 
-| Tap a book, then swipe up | Swipe up: next screen | Swipe left: next chapter |
-|:---:|:---:|:---:|
-| <img src="docs/images/open.gif" width="240" alt="A tap on Nexus by Yuval Noah Harari in the library opens its cover; a swipe up goes to the Prologue"> | <img src="docs/images/screen.gif" width="240" alt="Three swipes up, through a mind map, an argument and an x/y chart"> | <img src="docs/images/chapter.gif" width="240" alt="Three swipes left, from Chapter 4 to Chapter 7"> |
+<p align="center">
+  <img src="docs/images/library.png" width="150" alt="The library: a card for each book">
+  <img src="docs/images/cover.png" width="150" alt="The cover of Nexus by Yuval Noah Harari, with a map of its chapters">
+</p>
 
-Swipe down or right to go back. On a computer, use the arrow keys or the mouse wheel.
+Each chapter starts with a list of its sections. They first remind you of the earlier chapters, then take
+you through this one: a recap, the main points, the key moments, and where the book stands at the end.
 
-### Get a chapter back
+<p align="center">
+  <img src="docs/images/opener.png" width="150" alt="The first screen of Chapter 5, with its five sections">
+  <img src="docs/images/before.png" width="150" alt="One line for each earlier chapter">
+  <img src="docs/images/recap.png" width="150" alt="The chapter in two paragraphs">
+  <img src="docs/images/in-short.png" width="150" alt="Three main points and the takeaway">
+</p>
 
-| 1. The sections | 2. Before this chapter | 3. Recap |
-|:---:|:---:|:---:|
-| <img src="docs/images/opener.png" width="240" alt="The first screen of Chapter 5, with its five sections"> | <img src="docs/images/before.png" width="240" alt="One line for each earlier chapter"> | <img src="docs/images/recap.png" width="240" alt="The chapter in two paragraphs"> |
+<p align="center">
+  <img src="docs/images/mind-map.png" width="150" alt="A mind map of the chapter, the first of its diagrams">
+  <img src="docs/images/where-it-stands.png" width="150" alt="The question, established so far, this chapter adds, where it stops">
+</p>
 
-| 4. In short | 5. Key moments | 6. Where it stands |
-|:---:|:---:|:---:|
-| <img src="docs/images/in-short.png" width="240" alt="Three main points and the takeaway"> | <img src="docs/images/mind-map.png" width="240" alt="A mind map of the chapter, the first of its diagrams"> | <img src="docs/images/where-it-stands.png" width="240" alt="The question, established so far, this chapter adds, where it stops"> |
+The key moments are diagrams. Each one has the form that suits the idea: a timeline for events, a loop for
+a cause that feeds itself, a matrix for a comparison of many things.
 
-### See the ideas as diagrams
+<p align="center">
+  <img src="docs/images/timeline.png" width="150" alt="A timeline from the Stone Age to 1960">
+  <img src="docs/images/compare.png" width="150" alt="Chernobyl and Three Mile Island compared, row by row">
+  <img src="docs/images/cycle.png" width="150" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement">
+  <img src="docs/images/matrix.png" width="150" alt="Six examples in a table of three kinds of reality">
+</p>
 
-| Timeline | Comparison | Loop |
-|:---:|:---:|:---:|
-| <img src="docs/images/timeline.png" width="240" alt="A timeline from the Stone Age to 1960"> | <img src="docs/images/compare.png" width="240" alt="Chernobyl and Three Mile Island compared, row by row"> | <img src="docs/images/cycle.png" width="240" alt="A loop of four steps: outrage promoted, YouTubers rewarded, more extreme videos, more engagement"> |
+<p align="center">
+  <img src="docs/images/branches.png" width="150" alt="Three ways to tell a founding story">
+  <img src="docs/images/bars.png" width="150" alt="A bar chart of child survival, from Goethe's family to Germany in 2020">
+</p>
 
-| Matrix | Choices | Numbers |
-|:---:|:---:|:---:|
-| <img src="docs/images/matrix.png" width="240" alt="Six examples in a table of three kinds of reality"> | <img src="docs/images/branches.png" width="240" alt="Three ways to tell a founding story"> | <img src="docs/images/bars.png" width="240" alt="A bar chart of child survival, from Goethe's family to Germany in 2020"> |
+A story has its own diagrams. They show who is together in each scene, what happens there, how the people
+relate to each other now, and where the places are.
 
-### Follow a story
+<p align="center">
+  <img src="docs/images/scenes.png" width="150" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene">
+  <img src="docs/images/what-happens.png" width="150" alt="The text of the next scenes, with the same numbers as the bands">
+  <img src="docs/images/relations.png" width="150" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer">
+  <img src="docs/images/story-map.png" width="150" alt="A map of the American East Coast with seven numbered places, from Asheville to New York">
+</p>
 
-| Who is where | What happens |
-|:---:|:---:|
-| <img src="docs/images/scenes.png" width="240" alt="Chapter 14 of Plexus: one line for each person; the lines meet in a numbered band when the people share a scene"> | <img src="docs/images/what-happens.png" width="240" alt="The text of the next scenes, with the same numbers as the bands"> |
+For everything else, hold a finger still on any screen, or press Esc on a computer. The menu changes the
+theme. In a book, it also takes you to any section and downloads the PDF in the colours of your theme. For
+a light page to print, pick a light theme first.
 
-| Relations now | Places on a map |
-|:---:|:---:|
-| <img src="docs/images/relations.png" width="240" alt="Henry in the centre, with labelled links to the people round him; an arrow from Mr Rawlins says Feeds the writer"> | <img src="docs/images/story-map.png" width="240" alt="A map of the American East Coast with seven numbered places, from Asheville to New York"> |
-
-### Hold a finger still for the menu
-
-| Go to any section | Choose one of 156 themes |
-|:---:|:---:|
-| <img src="docs/images/menu.gif" width="240" alt="A long press opens the menu; a tap in the contents goes to Key moments in Chapter 2"> | <img src="docs/images/theme.gif" width="240" alt="The theme screen scrolls through the colours; a tap on Nord, then on Use this theme, changes the app"> |
-
-On a computer, press Esc.
+<p align="center">
+  <img src="docs/images/menu.png" width="150" alt="The menu of a book: Library, Download PDF, Theme, and the contents">
+  <img src="docs/images/theme.png" width="150" alt="The theme screen: a small page in each theme, and a strip of colours at the top">
+  <img src="docs/images/new-theme.png" width="150" alt="A diagram of Chapter 5 in the Nord theme">
+  <img src="docs/images/pdf.png" width="150" alt="Two pages of the Nexus PDF, each in another theme: the cover with the contents, and the first page of Chapter 1">
+</p>
 
 To install the app, use your browser: **Install app** in Chrome's menu, or **Share**, then **Add to Home
 Screen** in Safari on an iPhone or iPad.
-
-### Download the PDF in your theme
-
-<p align="center">
-  <img src="docs/images/pdf.png" width="760" alt="Three pages of the Nexus PDF, each in another theme: the cover with the contents, and two pages of Chapter 1">
-</p>
-
-Open a book, hold a finger still, then tap **Download PDF**. The PDF has the colours of the theme you
-use. For a light page to print, pick a light theme first.
 
 The pictures of a story show *Plexus* by Henry Miller. The others show *Nexus* by Yuval Noah Harari.
 
@@ -129,7 +113,7 @@ You do not write a guide by hand. The **ghostreader-book** skill in this reposit
 
 - **The book file**: EPUB, PDF, TXT, Markdown or HTML. The skill does not work from a title only. It
   cannot read a DRM-protected EPUB or a scanned PDF.
-- **[Claude Code](https://code.claude.com/docs)**, opened in your copy of this repository.
+- **Claude Code**, opened in your copy of this repository.
 - On your own computer: Node 22.13 or later with `npm install` done, and Python 3.9 or later. PDF books
   also need `poppler-utils` or `pypdf`.
 
@@ -158,8 +142,7 @@ You do not write a guide by hand. The **ghostreader-book** skill in this reposit
    npm run dev
    ```
 
-4. **Publish it.** Merge the new file in `src/books/` into `main`. GitHub then builds the app and the
-   PDF, and publishes them ([one-time setup](docs/development.md#deploy)).
+4. **Add it to the library.** Merge the new file in `src/books/` into `main`.
 
 ### Choose the detail and the cost
 
@@ -185,14 +168,5 @@ All the prompts:
 [example-prompts.md](.claude/skills/ghostreader-book/references/example-prompts.md). How the skill
 works: [SKILL.md](.claude/skills/ghostreader-book/SKILL.md).
 
-**Copyright.** The repository and the site are public. A guide uses its own words. The book file and its
+**Copyright.** The repository is public. A guide uses its own words. The book file and its
 text stay in `work/`, which git ignores. Never commit them.
-
-## Documentation
-
-| Read this | To |
-|---|---|
-| [docs/development.md](docs/development.md) | Run, test, change and deploy the app |
-| [docs/content-format.md](docs/content-format.md) | Know the format of a guide file: types, screens and charts |
-| [docs/design.md](docs/design.md) | Know the colour rules and the themes, or add a theme |
-| [The skill](.claude/skills/ghostreader-book/SKILL.md) | Know how a guide is written and checked |

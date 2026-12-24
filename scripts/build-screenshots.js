@@ -2,9 +2,9 @@
 // Makes the README's pictures in docs/images/ from the app itself, on a Vite dev server.
 //
 //   npm run build:screenshots                  every picture
-//   npm run build:screenshots -- menu theme    only these (the names in STILLS and GIFS, or pdf)
+//   npm run build:screenshots -- menu theme    only these (the names in STILLS, or pdf)
 //
-// To add a picture: add an entry to STILLS (one screen) or GIFS (a series of actions), run the
+// To add a picture: add an entry to STILLS, run the
 // script with its name, and show the file in README.md. `pdf` needs a build (npm run build) and
 // poppler-utils (pdftoppm).
 //
@@ -45,8 +45,33 @@ const section = (ch, title) => at(ch, (s) => s.section?.title === title);
 const chart = (ch, kind) => at(ch, (s) => s.content.chart === kind);
 const story = (test) => at(STORY_CHAPTER, test, STORY);
 
-/** One screen each: name → address. */
+/** Opens the menu, then the theme screen, with this theme in the middle of the list. Returns its card. */
+async function toTheme(page, name) {
+  await page.keyboard.press('Escape');
+  await page.waitForTimeout(700);
+  await page.locator('.menu-theme').tap();
+  await page.waitForTimeout(700);
+  const card = page.locator(`.ts-card:has(.ts-name:text-is("${name}"))`);
+  await card.evaluate((e) => e.scrollIntoView({ block: 'center' }));
+  await page.waitForTimeout(300);
+  return card;
+}
+
+/** One screen each: name → address, or [address, what to do there before the picture]. */
 const STILLS = {
+  library: () => '#/',
+  cover: () => `#/read/${BOOK}`,
+  menu: () => [chart('ch5', 'flow'), (page) => page.keyboard.press('Escape')],
+  theme: () => [chart('ch5', 'flow'), (page) => toTheme(page, 'Nord')],
+  'new-theme': () => [chart('ch5', 'flow'), async (page) => {
+    await (await toTheme(page, 'Nord')).tap();
+    await page.locator('.ts-pick').tap();
+    await page.waitForTimeout(500);
+    for (let i = 0; i < 3 && (await page.locator('html.menu-open').count()); i++) {
+      await page.keyboard.press('Escape');
+      await page.waitForTimeout(400);
+    }
+  }],
   opener: () => opener('ch5'),
   before: () => section('ch5', 'Before this chapter'),
   recap: () => section('ch5', 'Recap'),
@@ -66,152 +91,6 @@ const STILLS = {
   'story-map': () => story((s) => s.content.type === 'figure'),
 };
 
-/** Moving pictures: name → first address and the actions. `f` is the finger (see finger()). */
-const GIFS = {
-  // The whole app in one picture, at the top of the README.
-  reading: [() => opener('ch5'), async (f) => {
-    await f.wait(1500);
-    for (const ms of [1300, 1500, 1500, 1900, 1700]) await f.up(ms);
-    await f.left(1500);
-    await f.hold(2400);
-  }],
-  open: [() => '#/', async (f) => {
-    await f.wait(1300);
-    await f.tap('.book-card:has-text("Harari") .bc-open', 1600);
-    await f.up(1500);
-  }],
-  screen: [() => section('ch5', 'In short'), async (f) => {
-    await f.wait(1200);
-    for (let i = 0; i < 3; i++) await f.up(1300);
-  }],
-  chapter: [() => opener('ch4'), async (f) => {
-    await f.wait(1200);
-    for (let i = 0; i < 3; i++) await f.left(1200);
-  }],
-  menu: [() => chart('ch5', 'flow'), async (f) => {
-    await f.wait(1000);
-    await f.hold(1500);
-    const target = '.toc-ch:has-text("Stories: Unlimited") .toc-sections button:has-text("Key moments")';
-    await f.scroll('.menu-sheet', target, 6, 50);
-    await f.tap(target, 1900);
-  }],
-  theme: [() => chart('ch5', 'flow'), async (f) => {
-    await f.wait(1000);
-    await f.hold(1000);
-    await f.tap('.menu-theme', 1100);
-    const target = '.ts-card:has(.ts-name:text-is("Nord"))';
-    await f.scroll('.ts-list', target, 10, 90);
-    await f.tap(target, 1300);
-    await f.tap('.ts-pick', 900);
-    await f.closeMenu(1900);
-  }],
-};
-
-/** Acts on the page like a finger, shows where it is, and collects frames: { png, ms }. */
-async function finger(page) {
-  const frames = [];
-  const cdp = await page.context().newCDPSession(page);
-  await cdp.send('Animation.enable');
-  await page.evaluate(() => {
-    const dot = document.createElement('div');
-    dot.id = 'finger';
-    dot.style.cssText = 'position:fixed;z-index:99999;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;'
-      + 'background:rgba(40,60,120,.35);border:2px solid rgba(40,60,120,.6);box-sizing:border-box;pointer-events:none;display:none';
-    document.body.append(dot);
-  });
-  const shot = async (ms) => { frames.push({ png: await page.screenshot(), ms }); };
-  const show = (x, y) => page.evaluate(([l, t]) => {
-    const { style } = document.getElementById('finger');
-    style.display = l === null ? 'none' : 'block';
-    style.left = `${l}px`;
-    style.top = `${t}px`;
-  }, [x, y]);
-  const hide = () => show(null, null);
-  const touch = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y }] });
-  const speed = (playbackRate) => cdp.send('Animation.setPlaybackRate', { playbackRate });
-
-  const swipe = async (x0, y0, x1, y1, ms) => {
-    await show(x0, y0);
-    await shot(150);
-    await touch('touchStart', x0, y0);
-    for (let i = 1; i <= 6; i++) {
-      const x = x0 + ((x1 - x0) * i) / 6;
-      const y = y0 + ((y1 - y0) * i) / 6;
-      await touch('touchMove', x, y);
-      await show(x, y);
-      await shot(40);
-    }
-    // The slide runs at a tenth of its speed while the frames are taken.
-    await speed(0.1);
-    await touch('touchEnd');
-    await hide();
-    for (let i = 0; i < 6; i++) {
-      await page.waitForTimeout(330);
-      await shot(50);
-    }
-    await speed(1);
-    await page.waitForTimeout(450);
-    await shot(ms);
-  };
-  const menuOpen = () => page.evaluate(() => document.documentElement.classList.contains('menu-open'));
-
-  return {
-    frames,
-    wait: shot,
-    up: (ms) => swipe(250, 520, 250, 230, ms),
-    left: (ms) => swipe(300, 430, 70, 430, ms),
-    async tap(selector, ms) {
-      const target = page.locator(selector).first();
-      await target.scrollIntoViewIfNeeded();
-      const r = await target.boundingBox();
-      const [x, y] = [r.x + r.width / 2, r.y + r.height / 2];
-      await show(x, y);
-      await shot(450);
-      await hide();
-      await page.touchscreen.tap(x, y);
-      await page.waitForTimeout(700);
-      await shot(ms);
-    },
-    /** A long press: opens the menu, at its top. */
-    async hold(ms) {
-      await show(180, 470);
-      await touch('touchStart', 180, 470);
-      for (let i = 0; i < 9 && !(await menuOpen()); i++) {
-        await shot(80);
-        await page.waitForTimeout(20);
-      }
-      await page.waitForFunction(() => document.documentElement.classList.contains('menu-open'), null, { timeout: 3000 });
-      await page.waitForTimeout(600);
-      await touch('touchEnd');
-      await hide();
-      await page.waitForTimeout(600);
-      await page.evaluate(() => { document.querySelector('.menu-sheet').scrollTop = 0; });
-      await page.waitForTimeout(100);
-      await shot(ms);
-    },
-    /** Scrolls a list until the target is in the middle. */
-    async scroll(list, target, steps, ms) {
-      const box = page.locator(list);
-      const from = await box.evaluate((e) => e.scrollTop);
-      const a = await box.boundingBox();
-      const b = await page.locator(target).first().boundingBox();
-      const by = b.y + b.height / 2 - (a.y + a.height / 2);
-      for (let i = 1; i <= steps; i++) {
-        await box.evaluate((e, top) => { e.scrollTop = top; }, from + (by * i) / steps);
-        await page.waitForTimeout(60);
-        await shot(i < steps ? ms : 650);
-      }
-    },
-    async closeMenu(ms) {
-      for (let i = 0; i < 3 && (await menuOpen()); i++) {
-        await page.keyboard.press('Escape');
-        await page.waitForTimeout(400);
-      }
-      await shot(ms);
-    },
-  };
-}
-
 const framed = (png, width) => sharp(png).removeAlpha().extend({ top: width, bottom: width, left: width, right: width, background: BORDER });
 
 /** Opens an address in a new phone-sized window. */
@@ -225,25 +104,19 @@ async function open(browser, base, hash, scale) {
 }
 
 async function still(browser, base, name) {
-  const page = await open(browser, base, STILLS[name](), 2);
-  await framed(await page.screenshot(), 2).png({ palette: true, colours: 128, dither: 0 }).toFile(join(out, `${name}.png`));
+  const [address, act] = [STILLS[name]()].flat();
+  const page = await open(browser, base, address, 2);
+  if (act) {
+    await act(page);
+    await page.waitForTimeout(900);
+  }
+  await framed(await page.screenshot(), 2).png({ palette: true, colours: name === 'theme' ? 256 : 128, dither: 0 }).toFile(join(out, `${name}.png`));
   await page.context().close();
 }
 
-async function gif(browser, base, name) {
-  const [start, act] = GIFS[name];
-  const page = await open(browser, base, start(), 1);
-  const f = await finger(page);
-  await act(f);
-  await page.context().close();
-  const pages = await Promise.all(f.frames.map(({ png }) => framed(png, 1).png().toBuffer()));
-  await sharp(pages, { join: { animated: true } })
-    .gif({ delay: f.frames.map(({ ms }) => ms), loop: 0, colours: name === 'theme' ? 256 : 128, dither: 0 })
-    .toFile(join(out, `${name}.gif`));
-}
-
-/** Three pages of the built PDF, side by side, each in another theme: the cover and the start of
- * Chapter 1. The app's own code changes the colours. */
+/** Two pages of the built PDF, one above the other, each in another theme: the cover and the start of
+ * Chapter 1. The picture has the size of a phone screen, like all the others. The app's own code
+ * changes the colours. */
 async function pdf(browser, app) {
   const file = join(root, `dist/pdf/${BOOK}.pdf`);
   if (!existsSync(file)) throw new Error('no PDF in dist/pdf: run `npm run build` first');
@@ -252,21 +125,27 @@ async function pdf(browser, app) {
     const page = await browser.newPage();
     await page.goto(app);
     const pages = [];
-    for (const [n, theme] of [[1, 'paper'], [6, 'matcha'], [7, 'dusk']]) {
+    for (const [n, theme] of [[1, 'paper'], [6, 'matcha']]) {
       const map = await page.evaluate(async (id) => (await import('/src/lib/pdf-colours.js')).colourMap(id), theme);
       const themed = join(dir, `${theme}.pdf`);
       writeFileSync(themed, await (await recolourPdf(new Uint8Array(readFileSync(file)), map)).bytes());
-      execFileSync('pdftoppm', ['-r', '80', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String));
-      pages.push(framed(join(dir, `${n}.png`), 2).png().toBuffer());
+      execFileSync('pdftoppm', ['-r', '120', '-png', '-singlefile', '-f', n, '-l', n, themed, join(dir, String(n))].map(String));
+      const sheet = await sharp(join(dir, `${n}.png`)).resize({ height: 620 }).png().toBuffer();
+      pages.push(await framed(sheet, 2).png().toBuffer());
     }
     await page.close();
-    await sharp(await Promise.all(pages), { join: { across: 3 } }).png({ palette: true, colours: 256 }).toFile(join(out, 'pdf.png'));
+    const { width } = await sharp(pages[0]).metadata();
+    const [w, h] = [SIZE.width * 2, SIZE.height * 2];
+    const both = await sharp({ create: { width: w, height: h, channels: 3, background: '#e9eaec' } })
+      .composite(pages.map((input, i) => ({ input, left: Math.round((w - width) / 2), top: 24 + i * 648 })))
+      .png().toBuffer();
+    await framed(both, 2).png({ palette: true, colours: 256 }).toFile(join(out, 'pdf.png'));
   } finally {
     rmSync(dir, { recursive: true });
   }
 }
 
-const all = [...Object.keys(STILLS), ...Object.keys(GIFS), 'pdf'];
+const all = [...Object.keys(STILLS), 'pdf'];
 const asked = process.argv.slice(2);
 const unknown = asked.filter((n) => !all.includes(n));
 if (unknown.length) {
@@ -285,8 +164,7 @@ const worker = async () => {
   for (let name = queue.shift(); name; name = queue.shift()) {
     try {
       if (name === 'pdf') await pdf(browser, app);
-      else if (STILLS[name]) await still(browser, app, name);
-      else await gif(browser, app, name);
+      else await still(browser, app, name);
       console.log(`${name}: done`);
     } catch (e) {
       failed++;
