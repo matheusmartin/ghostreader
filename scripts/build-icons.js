@@ -7,6 +7,9 @@
 //   apple-touch-icon.png     iPhone and iPad home screen: 180 px full square (iOS rounds the corners)
 //   icon-monochrome-512.png  themed icons: one colour on transparent; only the alpha counts
 //
+// It also writes docs/images/logo.png, the logo at the top of README.md: the icon and the word
+// "Ghostreader" on transparent. The word's colour is readable on GitHub's light and dark pages.
+//
 // The picture is the book map from the cover screen: one row per part, one chip per chapter.
 // Part 1 is read (teal), part 2 is being read (amber, then the current chapter in orange), part 3
 // is still to come (navy). Run after a change to the drawing:
@@ -23,6 +26,7 @@ const TILE = ['#2a3a66', '#0d1324']; // gradient, top left to bottom right
 const READ = ['#19c2b0', '#ffb020']; // part 1 teal, part 2 amber
 const CURRENT = '#ff6a3d';
 const TO_COME = '#34446e';
+const WORD = '#0f9488'; // the logo's word: the teal of part 1, darker
 
 // Chip widths per row (part); 12 px between chips, 34 px between rows. The grid is 320 x 248,
 // centred on the 512 grid, so its corners stay inside Android's safe circle (radius 205).
@@ -94,5 +98,15 @@ await png(ICON, 512, 'icon-512.png');
 await png(MASKABLE, 512, 'icon-maskable-512.png');
 await png(FULL, 180, 'apple-touch-icon.png');
 await png(MONO, 512, 'icon-monochrome-512.png');
+
+// The logo: 360 px high, as wide as the word needs.
+await page.setViewportSize({ width: 1400, height: 360 });
+await page.setContent(
+  `<html><body style="margin:0;background:transparent"><div id="logo" style="display:inline-flex;align-items:center;` +
+  `gap:40px;height:360px;padding:0 20px;font:600 150px 'Helvetica Neue',Helvetica,Arial,sans-serif;letter-spacing:-3px;` +
+  `color:${WORD}">${ICON.replace('<svg ', '<svg width="320" height="320" ')}<span>Ghostreader</span></div></body></html>`,
+);
+await page.locator('#logo').screenshot({ path: join(root, 'docs/images/logo.png'), omitBackground: true });
+console.log('build-icons: docs/images/logo.png');
 await browser.close();
 console.log('build-icons: icon.svg');
