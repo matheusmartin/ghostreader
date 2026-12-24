@@ -96,25 +96,27 @@ yet. The print view shows the theme in use.
 
 The test of a file is next to it. Example: `src/model/lint.test.js` tests `src/model/lint.js`.
 Two tests have the name of their subject: `model/plan_expand.test.js` (how one block becomes many screens) and
-`model/chart_rules.test.js` (the rules of the charts, in `validate.js` and `lint.js`).
+`model/chart_rules.test.js` (the rules of the charts, in `validate_chart.js` and `lint_chart.js`).
 
 ```
 src/
   books/               the book files (docs/content-format.md)
   model/
     format.js          the book format: JSDoc types, and the lists of types, screens and charts
-    validate.js        checks a book file and lists every problem
-    lint.js            writing rules for book files: limits, style, spelling, spoilers
+    validate.js        checks a book file and lists every problem; validate_screen.js and validate_chart.js check the
+                       screens and the charts, with the checks of field_checks.js
+    lint.js            writing rules for book files: sections, style, spelling, spoilers; lint_screen.js and
+                       lint_chart.js check the limits of lint_report.js
     plan.js            book → flat list of screens with part, chapter and section; navigation
-    print_plan.js       book → chapters and blocks of the PDF
+    print_plan.js      book → chapters and blocks of the PDF
     route.js           the addresses
     text.js            the marks in a text: **bold**, {when}, [where]; typographic quotes
     schemes.js         the list of the themes, and the theme for a saved choice
-    scene_layout.js     the places of the lines and names of a scenes chart
-    network_layout.js   the places of the names and links of a cast map or a concept map
-    svg_text.js         text width, line breaks and boxes for the SVG charts
-    book_map.js         the sizes of the chapters on the book map
-    pdf_file.js         the address and the name of a book's PDF
+    scene_layout.js    the places of the lines and names of a scenes chart
+    network_layout.js  the places of the names and links of a cast map or a concept map
+    svg_text.js        text width, line breaks and boxes for the SVG charts
+    book_map.js        the sizes of the chapters on the book map
+    pdf_file.js        the address and the name of a book's PDF
   data/books.js        finds and loads the book files; opens old links to style files
   services/
     gestures.js        swipe (axis lock, drag, commit or spring back) and long press
@@ -129,7 +131,7 @@ src/
     main.jsx           start
     app.jsx            the page of the address, the hold ring and the menu
     platform.js        what the app needs from the browser; browser_platform.js gives it
-    menu_host.js        the state of the menu, and usePageMenu: the part of a page
+    menu_host.js       the state of the menu, and usePageMenu: the part of a page
     tokens.css themes.css base.css   the tokens, the themes (docs/design.md), the base look of the HTML elements
     pages/             the library, the reader (and screen_slider.js), the PDF pages, the screen check
     screens/           one component per screen type; screen.jsx is the frame, block.jsx chooses the component

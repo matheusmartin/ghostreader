@@ -65,7 +65,8 @@ For example, to add a chart type `pyramid`:
 
 1. `src/model/format.js`: add it to `ChartScreen` and `CHART_KINDS` (a screen: `Screen` and
    `SCREEN_TYPES`).
-2. `src/model/validate.js` and `src/model/lint.js`: check its fields and its limits.
+2. `src/model/validate_chart.js` and `src/model/lint_chart.js`: check its fields and its limits. A screen:
+   `validate_screen.js` and `lint_screen.js`. The limits are in `lint_report.js`.
 3. `src/app/charts/pyramid.jsx`: a component that draws it, with its look in `pyramid.css`. Add it to
    `src/app/charts/chart.jsx`. A screen: a component in `src/app/screens/`, and `src/app/screens/block.jsx`.
 4. `src/app/pages/print_page.jsx`: only if the PDF needs a different layout.

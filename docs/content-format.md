@@ -154,7 +154,7 @@ The PDF is built with the app (`npm run build` writes `dist/pdf/<id>.pdf`; see [
 One screen holds one piece of information. If a screen is too full, the app makes its type up to
 28 % smaller; in development, a screen that still does not fit gets a red line at the bottom.
 Split it into two screens instead. `npm run check:screens` checks every screen at three phone and
-tablet sizes, and `npm run validate` checks word and item limits (`src/model/lint.js`).
+tablet sizes, and `npm run validate` checks word and item limits (`src/model/lint_report.js`).
 PDF-only blocks have looser limits.
 
 Text fields accept `**bold**`. Straight quotes become typographic quotes.
