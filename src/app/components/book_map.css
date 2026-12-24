@@ -44,7 +44,8 @@
   color: var(--ink);
 }
 
-/* The share includes the gap after the chip (.3em of the row = .375em here), so a full row does not wrap. */
+/* The share includes the gap after the chip (.3em of the row = .375em here), so
+   a full row does not wrap. */
 .bm-chip.sized {
   flex: 0 1 calc(var(--share) * (100% + 0.375em) - 0.376em);
 }

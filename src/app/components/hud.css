@@ -2,7 +2,8 @@
   position: absolute;
   inset: 0 0 auto 0;
   height: calc(var(--safe-t) + var(--hud-h));
-  padding: calc(var(--safe-t) + 8px) calc(var(--safe-r) + 16px) 0 calc(var(--safe-l) + 16px);
+  padding: calc(var(--safe-t) + 8px) calc(var(--safe-r) + 16px) 0
+    calc(var(--safe-l) + 16px);
   background: var(--paper);
   pointer-events: none;
   z-index: 2;

@@ -1,5 +1,6 @@
-// The main screen: every book in src/books, one tile each. A book opens at its cover.
-// Everything else (the theme) is in the menu: hold anywhere (components/menu.jsx).
+// The main screen: every book in src/books, one tile each. A book opens at its
+// cover. Everything else (the theme) is in the menu: hold anywhere
+// (components/menu.jsx).
 
 import { useEffect, useState } from 'preact/hooks';
 import { BookCard, BrokenBookCard } from '../components/book_card.jsx';
@@ -20,7 +21,9 @@ import './library_page.css';
  * @returns {JSX.Element}
  */
 export function LibraryPage({ platform, onOpen }) {
-  const [books, setBooks] = useState(/** @type {LoadedBook[] | 'failed' | null} */ (null));
+  const [books, setBooks] = useState(
+    /** @type {LoadedBook[] | 'failed' | null} */ (null),
+  );
   usePageMenu({ label: 'Library', title: 'Ghostreader' });
 
   useEffect(() => {
@@ -50,18 +53,25 @@ export function LibraryPage({ platform, onOpen }) {
  * @returns {JSX.Element}
  */
 function Books({ books, onOpen }) {
-  if (books.length === 0) return <p class="lib-empty">No books yet. Add a book file to src/books.</p>;
+  if (books.length === 0) {
+    return <p class="lib-empty">No books yet. Add a book file to src/books.</p>;
+  }
   return (
     <>
       {books.map(({ id, book, errors }) =>
-        book ? <BookCard book={book} onOpen={() => onOpen(id)} /> : <BrokenBookCard id={id} errors={errors} />,
+        book ? (
+          <BookCard book={book} onOpen={() => onOpen(id)} />
+        ) : (
+          <BrokenBookCard id={id} errors={errors} />
+        ),
       )}
     </>
   );
 }
 
 /**
- * The books did not load: no connection, or the page is older than the last deploy. A new load corrects both.
+ * The books did not load: no connection, or the page is older than the last
+ * deploy. A new load corrects both.
  * @param {object} props
  * @param {() => void} props.onRetry
  * @returns {JSX.Element}

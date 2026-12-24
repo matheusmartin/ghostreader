@@ -7,7 +7,9 @@ afterEach(cleanup);
 it('shows a comparison, a text and a cover of a book', () => {
   render(<ComparisonPage />);
   expect(screen.getByText('Naive view')).toBeTruthy();
-  expect(screen.getByText('Truth needs a special effort').className).toBe('tp-card on');
+  expect(screen.getByText('Truth needs a special effort').className).toBe(
+    'tp-card on',
+  );
   cleanup();
   render(<TextPage />);
   expect(screen.getByText('Technology sets the scale')).toBeTruthy();

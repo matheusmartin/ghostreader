@@ -8,13 +8,19 @@ import { ThemeScreen } from './theme_screen.jsx';
  * @param {string} name
  * @returns {HTMLElement} The card of a theme in the list.
  */
-const card = (name) => /** @type {HTMLElement} */ (screen.getByText(name, { selector: '.ts-name' }).parentElement);
+function card(name) {
+  return /** @type {HTMLElement} */ (
+    screen.getByText(name, { selector: '.ts-name' }).parentElement
+  );
+}
 
 afterEach(cleanup);
 
 describe('ThemeScreen', () => {
   it('shows every theme, with the focus on the one in use', () => {
-    const { container } = render(<ThemeScreen theme={new FakeTheme()} onBack={() => {}} />);
+    const { container } = render(
+      <ThemeScreen theme={new FakeTheme()} onBack={() => {}} />,
+    );
     expect(container.querySelectorAll('.ts-card')).toHaveLength(SCHEMES.length);
     expect(card('Paper').getAttribute('aria-current')).toBe('true');
     expect(document.activeElement).toBe(card('Paper'));

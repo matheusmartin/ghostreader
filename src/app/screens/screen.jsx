@@ -22,7 +22,8 @@ import './screen.css';
  * @param {object} props
  * @param {PlanScreen} props.at
  * @param {ScreenContext} props.context
- * @param {Ref<HTMLElement>} [props.screenRef] The element, for `fitScreen` and the moves of the reader.
+ * @param {Ref<HTMLElement>} [props.screenRef] The element, for `fitScreen` and
+ *     the moves of the reader.
  * @returns {JSX.Element}
  */
 export function Screen({ at, context, screenRef }) {

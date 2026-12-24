@@ -1,8 +1,8 @@
-// Charts drawn from data. HTML and CSS charts (bars, compare, flow, timeline, matrix, branches)
-// reflow to any width; SVG charts (network, threads, cycle, layers, mindmap, xy, and the scene chart) are laid
-// out for a design width: 340 on a phone, 640 in the PDF.
-// The design system: one key element (accent) per diagram, soft rounded shapes, labels inside the
-// shapes, no legends.
+// Charts drawn from data. HTML and CSS charts (bars, compare, flow, timeline,
+// matrix, branches) reflow to any width; SVG charts (network, threads, cycle,
+// layers, mindmap, xy, and the scene chart) are laid out for a design width:
+// 340 on a phone, 640 in the PDF. The design system: one key element (accent)
+// per diagram, soft rounded shapes, labels inside the shapes, no legends.
 
 import { Bars } from './bars.jsx';
 import { Branches } from './branches.jsx';
@@ -32,10 +32,13 @@ const SVG_KINDS = ['network', 'threads', 'cycle', 'layers', 'mindmap', 'xy'];
  * @param {ChartKind} kind
  * @returns {boolean}
  */
-export const isSvgChart = (kind) => SVG_KINDS.includes(kind);
+export function isSvgChart(kind) {
+  return SVG_KINDS.includes(kind);
+}
 
 /**
- * Caption used when the author gives none: data charts say what their marks mean.
+ * Caption used when the author gives none: data charts say what their marks
+ * mean.
  * @type {Partial<Record<ChartKind, string>>}
  */
 export const DEFAULT_CAPTION = {
@@ -75,6 +78,8 @@ export function Chart({ chart, width }) {
     case 'xy':
       return <XY chart={chart} width={width} />;
     default:
-      throw new Error(`No component for chart "${/** @type {{ chart: string }} */ (chart).chart}"`);
+      throw new Error(
+        `No component for chart "${/** @type {{ chart: string }} */ (chart).chart}"`,
+      );
   }
 }

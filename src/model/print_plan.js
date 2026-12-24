@@ -1,5 +1,6 @@
-// The content of the PDF: the chapters with a block for it, the rows of the contents, and the numbers of the quiz
-// questions. app/pages/print_page.jsx shows it.
+// The content of the PDF: the chapters with a block for it, the rows of the
+// contents, and the numbers of the quiz questions. app/pages/print_page.jsx
+// shows it.
 
 import { buildPlan, chapterBlocks } from './plan.js';
 
@@ -11,7 +12,8 @@ import { buildPlan, chapterBlocks } from './plan.js';
 /**
  * @typedef {object} PrintBlock
  * @property {Screen} screen
- * @property {number} firstQuestion The number of the first question of a quiz, which goes on from the quiz before.
+ * @property {number} firstQuestion The number of the first question of a quiz,
+ *     which goes on from the quiz before.
  */
 
 /**
@@ -24,7 +26,8 @@ import { buildPlan, chapterBlocks } from './plan.js';
 
 /**
  * @typedef {object} PrintPlan
- * @property {Plan} plan The plan with "written" meaning "has content in the PDF", for the cover's book map.
+ * @property {Plan} plan The plan with "written" meaning "has content in the
+ *     PDF", for the cover's book map.
  * @property {PrintChapter[]} chapters
  */
 
@@ -39,13 +42,19 @@ export function buildPrintPlan(book) {
   book.parts.forEach((part, i) => {
     for (const chapter of part.chapters) {
       const printed = printChapter(chapter, plan.parts[i].kicker);
-      if (printed.sections.some((s) => s.blocks.length > 0)) written.set(chapter.id, printed);
+      if (printed.sections.some((s) => s.blocks.length > 0)) {
+        written.set(chapter.id, printed);
+      }
     }
   });
   const parts = plan.parts.map((p) => {
     /** @type {PlanPart} */
     const part = { ...p, chapters: [] };
-    part.chapters = p.chapters.map((c) => ({ ...c, part, count: written.has(c.id) ? 1 : 0 }));
+    part.chapters = p.chapters.map((c) => ({
+      ...c,
+      part,
+      count: written.has(c.id) ? 1 : 0,
+    }));
     return part;
   });
   return { plan: { ...plan, parts }, chapters: [...written.values()] };
@@ -60,17 +69,19 @@ function printChapter(chapter, kicker) {
   /** @type {QuizScreen[]} */
   const quizzes = [];
   let firstQuestion = 1;
-  const sections = chapterBlocks(chapter, 'pdf').map(({ section, screens }) => ({
-    section,
-    blocks: screens.map((screen) => {
-      const block = { screen, firstQuestion };
-      if (screen.type === 'quiz') {
-        quizzes.push(screen);
-        firstQuestion += screen.questions.length;
-      }
-      return block;
+  const sections = chapterBlocks(chapter, 'pdf').map(
+    ({ section, screens }) => ({
+      section,
+      blocks: screens.map((screen) => {
+        const block = { screen, firstQuestion };
+        if (screen.type === 'quiz') {
+          quizzes.push(screen);
+          firstQuestion += screen.questions.length;
+        }
+        return block;
+      }),
     }),
-  }));
+  );
   return { chapter, kicker, sections, quizzes };
 }
 
@@ -82,7 +93,8 @@ function printChapter(chapter, kicker) {
  */
 
 /**
- * Contents rows: written chapters one by one; a run of unwritten ones as one row ("07–61").
+ * Contents rows: written chapters one by one; a run of unwritten ones as one
+ * row ("07–61").
  * @param {PlanPart} part
  * @returns {ContentsRow[]}
  */
@@ -93,7 +105,8 @@ export function contentsRows(part) {
   let run = [];
   const flush = () => {
     if (run.length > 0) {
-      const number = run.length === 1 ? run[0] : `${run[0]}–${run[run.length - 1]}`;
+      const number =
+        run.length === 1 ? run[0] : `${run[0]}–${run[run.length - 1]}`;
       rows.push({ number, title: 'Not in this guide yet', later: true });
     }
     run = [];

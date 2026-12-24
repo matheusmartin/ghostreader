@@ -17,8 +17,9 @@ describe('network chart: where a link leaves a node', () => {
       [100, -100],
       [300, 100],
       [300, 110],
-    ])
+    ]) {
       expect(linkEnd(noted, x, y)).toEqual(linkEnd(pill, x, y));
+    }
   });
 
   it('never stops inside the note, in any direction', () => {

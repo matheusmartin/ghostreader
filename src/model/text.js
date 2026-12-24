@@ -1,5 +1,6 @@
-// The marks in the text of the books. Text goes into the page as text, never as HTML: these functions split it into
-// parts, and app/components/rich.jsx shows them.
+// The marks in the text of the books. Text goes into the page as text, never as
+// HTML: these functions split it into parts, and app/components/rich.jsx shows
+// them.
 
 /**
  * Typographic quotes and apostrophes, as The Economist style sets them.
@@ -28,13 +29,17 @@ export function richRuns(text) {
     .filter((run) => run.text !== '');
 }
 
-/** @typedef {string | { kind: 'when' | 'where' | 'bold'; parts: SceneRun[] }} SceneRun */
+/**
+ * @typedef {string | { kind: 'when' | 'where' | 'bold'; parts: SceneRun[] }}
+ *     SceneRun
+ */
 
 const SCENE_MARK = /\{([^{}]+)\}|\[([^[\]]+)\]|\*\*(.+?)\*\*/;
 
 /**
  * Scene text: {when}, [where] and **bold**. A mark can be inside another one.
- * "{That night} Maude waits in [the kitchen]." The marks are part of the sentence.
+ * "{That night} Maude waits in [the kitchen]." The marks are part of the
+ * sentence.
  * @param {string} text
  * @returns {SceneRun[]}
  */
@@ -44,7 +49,8 @@ export function sceneTextRuns(text) {
     const m = SCENE_MARK.exec(rest);
     if (!m) return rest ? [rest] : [];
     const [all, when, where, bold] = m;
-    const kind = when !== undefined ? 'when' : where !== undefined ? 'where' : 'bold';
+    const kind =
+      when !== undefined ? 'when' : where !== undefined ? 'where' : 'bold';
     const before = rest.slice(0, m.index);
     return [
       ...(before ? [before] : []),

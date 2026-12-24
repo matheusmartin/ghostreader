@@ -12,10 +12,20 @@ describe('Matrix', () => {
     ];
     render(
       <Matrix
-        chart={{ type: 'chart', chart: 'matrix', columns: ['Moves people', 'Keeps order'], rows, key: 'Both' }}
+        chart={{
+          type: 'chart',
+          chart: 'matrix',
+          columns: ['Moves people', 'Keeps order'],
+          rows,
+          key: 'Both',
+        }}
       />,
     );
-    expect(screen.getAllByRole('cell').map((cell) => cell.getAttribute('aria-label'))).toEqual([
+    expect(
+      screen
+        .getAllByRole('cell')
+        .map((cell) => cell.getAttribute('aria-label')),
+    ).toEqual([
       'Moves people: yes',
       'Keeps order: no',
       'Moves people: no',

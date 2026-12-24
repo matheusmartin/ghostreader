@@ -11,16 +11,26 @@ describe('Svg', () => {
   });
 
   it('puts the lines of a text around its middle', () => {
-    const { container } = render(lines(['One', 'Two', 'Three'], 50, 100, 10, 'c'));
-    expect([...container.querySelectorAll('tspan')].map((line) => line.getAttribute('y'))).toEqual([
-      '90',
-      '100',
-      '110',
-    ]);
+    const { container } = render(
+      lines(['One', 'Two', 'Three'], 50, 100, 10, 'c'),
+    );
+    expect(
+      [...container.querySelectorAll('tspan')].map((line) =>
+        line.getAttribute('y'),
+      ),
+    ).toEqual(['90', '100', '110']);
   });
 
   it('gives a chart its size, its name and its collisions', () => {
-    const { container } = render(root({ kind: 'cycle', width: 340.4, height: 99.1, label: 'A loop', overlap: 2 }));
+    const { container } = render(
+      root({
+        kind: 'cycle',
+        width: 340.4,
+        height: 99.1,
+        label: 'A loop',
+        overlap: 2,
+      }),
+    );
     const svg = container.firstElementChild;
     expect(svg?.getAttribute('viewBox')).toBe('0 0 340 100');
     expect(svg?.getAttribute('aria-label')).toBe('A loop');

@@ -11,6 +11,10 @@ it('is a heading, or a text in another element', () => {
       Part I
     </Label>,
   );
-  expect(screen.getByRole('heading', { level: 2, name: 'Recap' }).className).toBe('label');
-  expect(screen.getByText('Part I').outerHTML).toBe('<span class="hud-kicker label">Part I</span>');
+  expect(
+    screen.getByRole('heading', { level: 2, name: 'Recap' }).className,
+  ).toBe('label');
+  expect(screen.getByText('Part I').outerHTML).toBe(
+    '<span class="hud-kicker label">Part I</span>',
+  );
 });

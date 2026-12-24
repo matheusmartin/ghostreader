@@ -1,4 +1,11 @@
-import { cleanup, fireEvent, render, screen, waitFor, within } from '@testing-library/preact';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  waitFor,
+  within,
+} from '@testing-library/preact';
 import { afterEach, describe, expect, it } from 'vitest';
 import { App } from './app.jsx';
 import { BOOK } from './testing/book.js';
@@ -10,28 +17,33 @@ afterEach(cleanup);
  * @param {string} key
  * @returns {boolean}
  */
-const press = (key) => fireEvent.keyDown(document.body, { key });
+function press(key) {
+  return fireEvent.keyDown(document.body, { key });
+}
 
 /**
  * @param {string} [hash]
  * @returns {FakePlatform}
  */
-const start = (hash) => {
+function start(hash) {
   const platform = new FakePlatform({ hash, books: [BOOK] });
   render(<App platform={platform} />);
   return platform;
-};
+}
 
 /**
- * Opens the menu, and waits until it accepts clicks: it ignores them for a moment after it opens.
+ * Opens the menu, and waits until it accepts clicks: it ignores them for a
+ * moment after it opens.
  * @param {FakePlatform} platform
  */
-const openMenu = (platform) => {
+function openMenu(platform) {
   press('Escape');
   platform.time += 1000;
-};
+}
 
-const library = () => screen.findByRole('button', { name: 'Read The Book by A Writer' });
+function library() {
+  return screen.findByRole('button', { name: 'Read The Book by A Writer' });
+}
 
 describe('addresses', () => {
   it('opens a book from the library in full screen, and Library goes back to it', async () => {
@@ -59,7 +71,9 @@ describe('addresses', () => {
     const platform = start('#/read/book');
     await screen.findByRole('main');
     press('ArrowRight');
-    await waitFor(() => expect(platform.address.hash()).toBe('#/read/book/ch1/1'));
+    await waitFor(() =>
+      expect(platform.address.hash()).toBe('#/read/book/ch1/1'),
+    );
     press('ArrowLeft');
     await waitFor(() => expect(platform.address.hash()).toBe('#/read/book'));
   });
@@ -78,7 +92,9 @@ describe('addresses', () => {
 
   it('shows the pages of the PDF', async () => {
     const platform = start('#/print/book');
-    fireEvent.click(await screen.findByRole('button', { name: 'Print or save as PDF' }));
+    fireEvent.click(
+      await screen.findByRole('button', { name: 'Print or save as PDF' }),
+    );
     expect(platform.calls).toEqual(['print']);
     expect(document.title).toBe('The Book – PDF – Ghostreader');
     expect(screen.getByRole('heading', { name: 'Title 2' })).toBeTruthy();
@@ -92,7 +108,8 @@ describe('menu', () => {
   it('opens with Esc and Enter, and closes with Esc, the button and a click next to it', async () => {
     const platform = start();
     await library();
-    const menu = () => screen.queryByRole('dialog', { name: 'Ghostreader menu' });
+    const menu = () =>
+      screen.queryByRole('dialog', { name: 'Ghostreader menu' });
     expect(menu()).toBeNull();
     press('Enter');
     expect(menu()).toBeTruthy();
@@ -102,7 +119,9 @@ describe('menu', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Close menu' }));
     expect(menu()).toBeNull();
     openMenu(platform);
-    fireEvent.click(/** @type {Element} */ (document.querySelector('.menu-backdrop')));
+    fireEvent.click(
+      /** @type {Element} */ (document.querySelector('.menu-backdrop')),
+    );
     expect(menu()).toBeNull();
   });
 
@@ -111,7 +130,9 @@ describe('menu', () => {
     await library();
     press('Escape');
     fireEvent.click(screen.getByRole('button', { name: 'Close menu' }));
-    expect(screen.getByRole('dialog', { name: 'Ghostreader menu' })).toBeTruthy();
+    expect(
+      screen.getByRole('dialog', { name: 'Ghostreader menu' }),
+    ).toBeTruthy();
   });
 
   it('leaves Enter on a button to the button', async () => {
@@ -126,23 +147,35 @@ describe('menu', () => {
     openMenu(platform);
     fireEvent.click(screen.getByRole('button', { name: 'Theme' }));
     const themes = within(screen.getByRole('dialog', { name: 'Theme' }));
-    expect(themes.getByRole('button', { name: 'Paper' }).getAttribute('aria-current')).toBe('true');
+    expect(
+      themes
+        .getByRole('button', { name: 'Paper' })
+        .getAttribute('aria-current'),
+    ).toBe('true');
 
     fireEvent.click(themes.getByRole('button', { name: 'Nord' }));
-    fireEvent.keyDown(screen.getByRole('button', { name: 'Close' }), { key: 'Escape' });
+    fireEvent.keyDown(screen.getByRole('button', { name: 'Close' }), {
+      key: 'Escape',
+    });
     expect(platform.theme.picked).toBe('auto');
-    expect(document.activeElement).toBe(themes.getByRole('button', { name: 'Nord' }));
+    expect(document.activeElement).toBe(
+      themes.getByRole('button', { name: 'Nord' }),
+    );
 
     fireEvent.click(themes.getByRole('button', { name: 'Nord' }));
     fireEvent.click(themes.getByRole('button', { name: 'Use this theme' }));
     expect(platform.theme.picked).toBe('nord');
-    expect(themes.getByRole('button', { name: 'Nord' }).getAttribute('aria-current')).toBe('true');
+    expect(
+      themes.getByRole('button', { name: 'Nord' }).getAttribute('aria-current'),
+    ).toBe('true');
     fireEvent.click(themes.getByRole('button', { name: 'Nord' }));
     expect(themes.getByText('In use')).toBeTruthy();
     fireEvent.click(themes.getByRole('button', { name: 'Close' }));
 
     fireEvent.click(themes.getByRole('button', { name: 'Back to the menu' }));
     expect(screen.queryByRole('dialog', { name: 'Theme' })).toBeNull();
-    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Theme' }));
+    expect(document.activeElement).toBe(
+      screen.getByRole('button', { name: 'Theme' }),
+    );
   });
 });

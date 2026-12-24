@@ -8,7 +8,8 @@ import './opener.css';
  */
 
 /**
- * The first screen of a chapter: its number, its title and its sections. A tap on a section goes to it.
+ * The first screen of a chapter: its number, its title and its sections. A tap
+ * on a section goes to it.
  * @param {object} props
  * @param {PlanChapter} props.chapter
  * @param {ScreenContext} props.context
@@ -20,7 +21,13 @@ export function Opener({ chapter, context }) {
       <header class="opener-head">
         <div class="opener-num">{chapter.number}</div>
         {chapter.part.kicker && <Label as="span">{chapter.part.kicker}</Label>}
-        <h1 class={chapter.title.length > 42 ? 'opener-title long' : 'opener-title'}>{chapter.title}</h1>
+        <h1
+          class={
+            chapter.title.length > 42 ? 'opener-title long' : 'opener-title'
+          }
+        >
+          {chapter.title}
+        </h1>
       </header>
       {chapter.sections.length > 0 ? (
         <ol class="opener-sections">
@@ -44,4 +51,6 @@ export function Opener({ chapter, context }) {
  * @param {number} n
  * @returns {string}
  */
-const screenCount = (n) => (n === 1 ? '1 screen' : `${n} screens`);
+function screenCount(n) {
+  return n === 1 ? '1 screen' : `${n} screens`;
+}

@@ -1,5 +1,6 @@
-// The menu: one for the whole app, opened by holding a finger still anywhere (hold_ring.jsx), or with Esc or Enter on a
-// keyboard. It is the one way to every setting and action, on every screen:
+// The menu: one for the whole app, opened by holding a finger still anywhere
+// (hold_ring.jsx), or with Esc or Enter on a keyboard. It is the one way to
+// every setting and action, on every screen:
 //
 //   head        what this screen is (the library, a book, a book's PDF)
 //   actions     one row of equal tiles: the page's own, then the app's (theme)
@@ -36,7 +37,12 @@ export function Menu({ platform }) {
     const key = (e) => {
       if (moveForKey(e) !== 'menu') return;
       const t = e.target instanceof HTMLElement ? e.target : null;
-      if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+      if (
+        t &&
+        (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))
+      ) {
+        return;
+      }
       // Enter on a button or a link belongs to it; Esc always works.
       if (e.key === 'Enter' && t?.closest('button, a[href]')) return;
       e.preventDefault();
@@ -53,8 +59,11 @@ export function Menu({ platform }) {
     void el.offsetHeight; // start the slide-in from the closed state
     el.classList.add('open');
     if (sheet.current) sheet.current.scrollTop = 0;
-    // The current chapter, if any; 'nearest' keeps the top of the menu (actions) in view when it can.
-    el.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
+    // The current chapter, if any; 'nearest' keeps the top of the menu
+    // (actions) in view when it can.
+    el.querySelector('[aria-current="true"]')?.scrollIntoView({
+      block: 'nearest',
+    });
     return () => {
       el.classList.remove('open');
       document.documentElement.classList.remove('menu-open');
@@ -62,11 +71,14 @@ export function Menu({ platform }) {
     };
   }, [isOpen]);
 
-  // Back from the theme screen: the focus goes to the button that opened it, when the sheet can have the focus again.
+  // Back from the theme screen: the focus goes to the button that opened it,
+  // when the sheet can have the focus again.
   const wentBack = useRef(false);
   useLayoutEffect(() => {
     if (!themes && wentBack.current) {
-      /** @type {HTMLElement | null | undefined} */ (sheet.current?.querySelector('.menu-theme'))?.focus({
+      /** @type {HTMLElement | null | undefined} */ (
+        sheet.current?.querySelector('.menu-theme')
+      )?.focus({
         preventScroll: true,
       });
     }
@@ -113,7 +125,12 @@ export function Menu({ platform }) {
               </div>
               <div class="menu-actions">
                 {page.actions?.()}
-                <MenuTile icon="theme" label="Theme" onClick={() => setThemes(true)} class="menu-theme" />
+                <MenuTile
+                  icon="theme"
+                  label="Theme"
+                  onClick={() => setThemes(true)}
+                  class="menu-theme"
+                />
               </div>
             </div>
             {page.sections?.()}

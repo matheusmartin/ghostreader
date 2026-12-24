@@ -1,6 +1,12 @@
-// The scene chart ("who is where") of Fiction and True story. model/scene_layout.js explains it and gives the layout.
+// The scene chart ("who is where") of Fiction and True story.
+// model/scene_layout.js explains it and gives the layout.
 
-import { BAND_H, SCENE_LH, sceneLayout, tagW } from '../../model/scene_layout.js';
+import {
+  BAND_H,
+  SCENE_LH,
+  sceneLayout,
+  tagW,
+} from '../../model/scene_layout.js';
 import { root, s } from './svg.js';
 import { TagPill } from './tag_pill.jsx';
 import './scene_chart.css';
@@ -13,7 +19,8 @@ import './scene_chart.css';
 /**
  * @param {object} props
  * @param {ScenesScreen} props.chart
- * @param {number} props.width The design width. A wide chart has the text of the scenes in it.
+ * @param {number} props.width The design width. A wide chart has the text of
+ *     the scenes in it.
  * @returns {JSX.Element}
  */
 export function SceneChart({ chart, width }) {
@@ -25,7 +32,9 @@ export function SceneChart({ chart, width }) {
     if (j) {
       const prev = L.rows[j - 1];
       const ry = L.text ? r.y - 10 : (prev.band + r.band) / 2;
-      parts.push(s('line', { class: 'rail', x1: 0, y1: ry, x2: L.width, y2: ry }));
+      parts.push(
+        s('line', { class: 'rail', x1: 0, y1: ry, x2: L.width, y2: ry }),
+      );
     }
     parts.push(
       s('rect', {
@@ -48,19 +57,32 @@ export function SceneChart({ chart, width }) {
         ),
       );
     } else {
-      parts.push(s('circle', { class: r.key ? 'k' : 'scn', cx: 12, cy: r.band, r: 11 }));
-      parts.push(s('text', { class: `t2 tb c${r.key ? ' tw' : ''}`, x: 12, y: r.band + 4 }, String(j + 1)));
+      parts.push(
+        s('circle', { class: r.key ? 'k' : 'scn', cx: 12, cy: r.band, r: 11 }),
+      );
+      parts.push(
+        s(
+          'text',
+          { class: `t2 tb c${r.key ? ' tw' : ''}`, x: 12, y: r.band + 4 },
+          String(j + 1),
+        ),
+      );
     }
   });
   // Lines: grey first, so the focus lines are on top.
   const order = { grey: 0, acc: 1, ink: 2 };
   const lines = [...L.people].sort((a, b) => order[a.role] - order[b.role]);
   for (const p of lines) {
-    const cls = p.role === 'ink' ? 'life' : p.role === 'acc' ? 'life acc' : 'life grey';
+    const cls =
+      p.role === 'ink' ? 'life' : p.role === 'acc' ? 'life acc' : 'life grey';
     p.points.slice(1).forEach((b, i) => {
       const a = p.points[i];
       const st =
-        a.state === 'gone' || b.state === 'gone' ? ' gone' : a.state === 'off' || b.state === 'off' ? ' dim' : '';
+        a.state === 'gone' || b.state === 'gone'
+          ? ' gone'
+          : a.state === 'off' || b.state === 'off'
+            ? ' dim'
+            : '';
       const m = (a.y + b.y) / 2;
       parts.push(
         s('path', {
@@ -69,24 +91,47 @@ export function SceneChart({ chart, width }) {
         }),
       );
     });
-    if (p.end) parts.push(s('circle', { class: 'dot', cx: p.end.x, cy: p.end.y, r: 3.2 }));
+    if (p.end) {
+      parts.push(
+        s('circle', { class: 'dot', cx: p.end.x, cy: p.end.y, r: 3.2 }),
+      );
+    }
   }
   // Names, over the lines.
   for (const p of L.people) {
     const tw = tagW(p.tag);
     const nw = p.label.w - tw;
     const tx = p.label.x - p.label.w / 2 + nw / 2;
-    parts.push(s('text', { class: 't2 tb c halo', x: tx, y: p.label.y }, p.name));
-    if (p.tag) parts.push(<TagPill tag={p.tag} x={tx + nw / 2 + 5} yMid={p.label.y - 4} />);
+    parts.push(
+      s('text', { class: 't2 tb c halo', x: tx, y: p.label.y }, p.name),
+    );
+    if (p.tag) {
+      parts.push(
+        <TagPill tag={p.tag} x={tx + nw / 2 + 5} yMid={p.label.y - 4} />,
+      );
+    }
   }
   const label = chart.scenes
-    .map((sc, j) => `Scene ${j + 1}: ${[...sc.with, ...(sc.off ?? []).map((o) => `${o} (at a distance)`)].join(', ')}`)
+    .map(
+      (sc, j) =>
+        `Scene ${j + 1}: ${[...sc.with, ...(sc.off ?? []).map((o) => `${o} (at a distance)`)].join(', ')}`,
+    )
     .join('. ');
-  return root({ kind: 'scenes', width: L.width, height: L.height, label: `Who is in each scene. ${label}` }, parts);
+  return root(
+    {
+      kind: 'scenes',
+      width: L.width,
+      height: L.height,
+      label: `Who is in each scene. ${label}`,
+    },
+    parts,
+  );
 }
 
 /**
  * @param {number} v
  * @returns {number}
  */
-const r1 = (v) => Math.round(v * 10) / 10;
+function r1(v) {
+  return Math.round(v * 10) / 10;
+}

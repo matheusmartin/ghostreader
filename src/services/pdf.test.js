@@ -6,11 +6,23 @@ import { recolourPdf } from './pdf_colours.js';
 /** @import { Book } from '../model/format.js' */
 
 /** @type {Book} */
-const BOOK = { format: 1, id: 'book', type: 'ideas', title: 'The Book', author: 'A Writer', parts: [] };
+const BOOK = {
+  format: 1,
+  id: 'book',
+  type: 'ideas',
+  title: 'The Book',
+  author: 'A Writer',
+  parts: [],
+};
 
-vi.mock('./pdf_colours.js', () => ({ colourMap: (/** @type {string} */ id) => id, recolourPdf: vi.fn() }));
+vi.mock('./pdf_colours.js', () => ({
+  colourMap: (/** @type {string} */ id) => id,
+  recolourPdf: vi.fn(),
+}));
 
-/** The links that the browser followed: the address and the name of the file. */
+/**
+ * The links that the browser followed: the address and the name of the file.
+ */
 /** @type {string[][]} */
 let saved = [];
 

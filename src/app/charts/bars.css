@@ -1,5 +1,6 @@
-/* Every row uses the columns of the chart (subgrid): all bars have the same scale, and the value
-   column is as wide as the widest value. A long label wraps. */
+/* Every row uses the columns of the chart (subgrid): all bars have the same
+   scale, and the value column is as wide as the widest value. A long label
+   wraps. */
 .chart-bars {
   display: grid;
   grid-template-columns: minmax(min-content, 40%) 1fr max-content;

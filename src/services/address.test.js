@@ -15,7 +15,8 @@ describe('Address', () => {
     expect(changed).not.toHaveBeenCalled();
   });
 
-  // A browser sends no `hashchange` here, but happy-dom does: a test of that needs a real browser.
+  // A browser sends no `hashchange` here, but happy-dom does: a test of that
+  // needs a real browser.
   it('changes the address of a screen with no new page in the history', () => {
     const pages = history.length;
     noteHash('#/book/nexus/ch1');

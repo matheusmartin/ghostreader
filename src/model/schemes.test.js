@@ -5,7 +5,10 @@ import { readScheme, resolveScheme } from './schemes.js';
 /** @import { SchemeChoice } from './schemes.js' */
 
 describe('theme', () => {
-  /** @type {[saved: string | null, choice: SchemeChoice, light: string, dark: string][]} */
+  /**
+   * @type {[saved: string | null, choice: SchemeChoice, light: string, dark:
+   *     string][]}
+   */
   const choices = [
     // saved, the choice, the theme in light mode, in dark mode
     [null, 'auto', 'paper', 'dusk'],
@@ -14,7 +17,8 @@ describe('theme', () => {
     ['nord', 'nord', 'nord', 'nord'],
     ['paper', 'paper', 'paper', 'paper'],
     ['zenburnesque', 'dashboard', 'dashboard', 'dashboard'],
-    ['matcha dracula', 'matcha', 'matcha', 'matcha'], // a day and night pair, no longer offered
+    // a day and night pair, no longer offered
+    ['matcha dracula', 'matcha', 'matcha', 'matcha'],
   ];
 
   it('uses the picked theme always, and Paper or Dusk before a pick', () => {
@@ -26,17 +30,25 @@ describe('theme', () => {
   });
 
   it('theme.js applies the same theme before the first paint', () => {
-    const script = readFileSync(new URL('../../public/theme.js', import.meta.url), 'utf8');
+    const script = readFileSync(
+      new URL('../../public/theme.js', import.meta.url),
+      'utf8',
+    );
     for (const [saved, , light, night] of choices) {
       for (const dark of [false, true]) {
         /** @type {Record<string, string>} */
         const dataset = {};
         new Function('localStorage', 'matchMedia', 'document', script)(
-          { getItem: (/** @type {string} */ k) => (k === 'ghostreader:scheme' ? saved : null) },
+          {
+            getItem: (/** @type {string} */ k) =>
+              k === 'ghostreader:scheme' ? saved : null,
+          },
           () => ({ matches: dark }),
           { documentElement: { dataset } },
         );
-        expect(dataset.scheme, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : light);
+        expect(dataset.scheme, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(
+          dark ? night : light,
+        );
       }
     }
   });

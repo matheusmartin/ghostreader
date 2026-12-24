@@ -14,15 +14,22 @@ describe('text widths', () => {
 
 describe('wrap', () => {
   it('makes lines that are not wider than the limit, with all the words', () => {
-    const text = 'The history of information networks from the stone age to now';
+    const text =
+      'The history of information networks from the stone age to now';
     const lines = wrap(text, 100, 11);
     expect(lines.length).toBeGreaterThan(1);
-    for (const line of lines) expect(textWidth(line, 11)).toBeLessThanOrEqual(100);
+    for (const line of lines) {
+      expect(textWidth(line, 11)).toBeLessThanOrEqual(100);
+    }
     expect(lines.join(' ')).toBe(text);
   });
 
   it('gives a word that is too long its own line', () => {
-    expect(wrap('An incomprehensibility here', 30, 11)).toEqual(['An', 'incomprehensibility', 'here']);
+    expect(wrap('An incomprehensibility here', 30, 11)).toEqual([
+      'An',
+      'incomprehensibility',
+      'here',
+    ]);
     expect(wrap('  ', 30, 11)).toEqual([]);
   });
 });

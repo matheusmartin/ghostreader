@@ -1,5 +1,13 @@
 import { describe, expect, it } from 'vitest';
-import { buildPlan, contentChapters, locate, nextChapter, nextScreen, prevChapter, prevScreen } from './plan.js';
+import {
+  buildPlan,
+  contentChapters,
+  locate,
+  nextChapter,
+  nextScreen,
+  prevChapter,
+  prevScreen,
+} from './plan.js';
 
 /** @import { Book } from './format.js' */
 
@@ -48,7 +56,13 @@ const book = {
             },
           ],
         },
-        { id: 'c4', number: '04', title: 'Four', opener: false, screens: [{ type: 'text', paragraphs: ['f'] }] },
+        {
+          id: 'c4',
+          number: '04',
+          title: 'Four',
+          opener: false,
+          screens: [{ type: 'text', paragraphs: ['f'] }],
+        },
       ],
     },
   ],
@@ -59,7 +73,18 @@ const keys = plan.screens.map((s) => s.key);
 
 describe('buildPlan', () => {
   it('adds the cover, chapter openers and the end around the author screens', () => {
-    expect(keys).toEqual(['_cover/0', 'c1/0', 'c1/1', 'c1/2', 'c3/0', 'c3/1', 'c3/2', 'c3/3', 'c4/0', '_end/0']);
+    expect(keys).toEqual([
+      '_cover/0',
+      'c1/0',
+      'c1/1',
+      'c1/2',
+      'c3/0',
+      'c3/1',
+      'c3/2',
+      'c3/3',
+      'c4/0',
+      '_end/0',
+    ]);
     expect(plan.screens.map((s) => s.content.type)).toEqual([
       'cover',
       'opener',
@@ -78,7 +103,13 @@ describe('buildPlan', () => {
     const c2 = plan.parts[0].chapters[1];
     expect(c2.count).toBe(0);
     expect(c2.order).toBe(-1);
-    expect(plan.chapters.map((c) => c.id)).toEqual(['_cover', 'c1', 'c3', 'c4', '_end']);
+    expect(plan.chapters.map((c) => c.id)).toEqual([
+      '_cover',
+      'c1',
+      'c3',
+      'c4',
+      '_end',
+    ]);
     expect(contentChapters(plan).map((c) => c.id)).toEqual(['c1', 'c3', 'c4']);
   });
 
@@ -88,11 +119,16 @@ describe('buildPlan', () => {
       ...book
     } = plan.book;
     const bare = { id: part.id, chapters: part.chapters };
-    expect(buildPlan({ ...book, parts: [bare, ...rest] }).parts[0].kicker).toBe('');
+    expect(buildPlan({ ...book, parts: [bare, ...rest] }).parts[0].kicker).toBe(
+      '',
+    );
   });
 
   it('builds the part kicker', () => {
-    expect(plan.parts.map((p) => p.kicker)).toEqual(['Part I · Start', 'Middle']);
+    expect(plan.parts.map((p) => p.kicker)).toEqual([
+      'Part I · Start',
+      'Middle',
+    ]);
   });
 
   it('records sections with their first screen and count; the opener has no section', () => {

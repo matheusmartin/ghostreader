@@ -14,7 +14,12 @@ import { richRuns, sceneTextRuns } from '../../model/text.js';
  * @param {boolean} [props.hidden]
  * @returns {JSX.Element}
  */
-export function Rich({ text, as: Element = 'span', class: className, hidden = false }) {
+export function Rich({
+  text,
+  as: Element = 'span',
+  class: className,
+  hidden = false,
+}) {
   return (
     <Element class={className} hidden={hidden}>
       {richRuns(text).map((run) => (run.bold ? <b>{run.text}</b> : run.text))}
@@ -23,7 +28,8 @@ export function Rich({ text, as: Element = 'span', class: className, hidden = fa
 }
 
 /**
- * Scene text: {when} in the accent colour and bold, [where] in bold, and **bold**.
+ * Scene text: {when} in the accent colour and bold, [where] in bold, and
+ * **bold**.
  * @param {object} props
  * @param {string} props.text
  * @param {string} [props.class]
@@ -39,5 +45,9 @@ export function SceneText({ text, class: className }) {
  */
 function sceneRun(run) {
   if (typeof run === 'string') return run;
-  return <b class={run.kind === 'bold' ? undefined : run.kind}>{run.parts.map(sceneRun)}</b>;
+  return (
+    <b class={run.kind === 'bold' ? undefined : run.kind}>
+      {run.parts.map(sceneRun)}
+    </b>
+  );
 }

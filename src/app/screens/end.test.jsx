@@ -11,16 +11,22 @@ describe('End', () => {
     const jump = vi.fn();
     const exit = vi.fn();
     render(<End context={{ plan: buildPlan(BOOK), jump, exit }} />);
-    expect(screen.getByText('You have reached the end of the guide.')).toBeTruthy();
+    expect(
+      screen.getByText('You have reached the end of the guide.'),
+    ).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Back to the cover' }));
     expect(jump).toHaveBeenCalledWith(0);
-    fireEvent.click(screen.getByRole('button', { name: 'Back to the library' }));
+    fireEvent.click(
+      screen.getByRole('button', { name: 'Back to the library' }),
+    );
     expect(exit).toHaveBeenCalledOnce();
   });
 
   it('says where a guide stops that does not cover the whole book', () => {
     const plan = buildPlan({ ...BOOK, upTo: 'Chapter 6' });
     render(<End context={{ plan, jump: () => {}, exit: () => {} }} />);
-    expect(screen.getByText('This guide covers the book to Chapter 6.')).toBeTruthy();
+    expect(
+      screen.getByText('This guide covers the book to Chapter 6.'),
+    ).toBeTruthy();
   });
 });

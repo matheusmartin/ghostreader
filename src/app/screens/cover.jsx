@@ -16,7 +16,10 @@ export function Cover({ context }) {
   return (
     <>
       <Jacket book={context.plan.book} />
-      <BookMap plan={context.plan} onPick={(chapter) => context.jump(chapter.first)} />
+      <BookMap
+        plan={context.plan}
+        onPick={(chapter) => context.jump(chapter.first)}
+      />
     </>
   );
 }

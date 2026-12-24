@@ -38,7 +38,12 @@ function Question({ number, question, answer }) {
   const [open, setOpen] = useState(false);
   return (
     <li>
-      <button type="button" class="quiz-q" aria-expanded={open} onClick={() => setOpen(!open)}>
+      <button
+        type="button"
+        class="quiz-q"
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+      >
         <span class="quiz-n">{`Q${number}`}</span>
         <Rich class="quiz-text" text={question} />
       </button>

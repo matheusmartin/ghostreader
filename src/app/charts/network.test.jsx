@@ -25,8 +25,9 @@ describe('Network', () => {
       />,
     );
     expect(screen.getByRole('img').getAttribute('data-kind')).toBe('network');
-    for (const text of ['Henry', 'Mona', 'Maude', 'His wife', 'loves', 'NEW'])
+    for (const text of ['Henry', 'Mona', 'Maude', 'His wife', 'loves', 'NEW']) {
       expect(screen.getByText(text)).toBeTruthy();
+    }
     expect(container.querySelectorAll('path.ar')).toHaveLength(1);
     expect(container.querySelectorAll('path.ln')).toHaveLength(1);
     expect(container.querySelectorAll('rect.k')).toHaveLength(1);

@@ -11,10 +11,27 @@ describe('Branches', () => {
       { title: 'War', negative: true },
       { title: 'Wait' },
     ];
-    render(<Branches chart={{ type: 'chart', chart: 'branches', start: 'A border dispute', options }} />);
+    render(
+      <Branches
+        chart={{
+          type: 'chart',
+          chart: 'branches',
+          start: 'A border dispute',
+          options,
+        }}
+      />,
+    );
     expect(screen.getByText('A border dispute')).toBeTruthy();
     const items = screen.getAllByRole('listitem');
-    expect(items.map((item) => item.textContent)).toEqual(['PeaceThey talk.', 'War', 'Wait']);
-    expect(items.map((item) => item.className)).toEqual(['br-opt key-opt', 'br-opt neg', 'br-opt']);
+    expect(items.map((item) => item.textContent)).toEqual([
+      'PeaceThey talk.',
+      'War',
+      'Wait',
+    ]);
+    expect(items.map((item) => item.className)).toEqual([
+      'br-opt key-opt',
+      'br-opt neg',
+      'br-opt',
+    ]);
   });
 });

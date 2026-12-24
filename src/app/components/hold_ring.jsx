@@ -1,4 +1,5 @@
-// Hold a finger still anywhere, on every screen: a ring fills under it, then the menu opens.
+// Hold a finger still anywhere, on every screen: a ring fills under it, then
+// the menu opens.
 
 import { useContext, useLayoutEffect, useRef } from 'preact/hooks';
 import { attachHold, HOLD_TIME } from '../../services/gestures.js';
@@ -10,10 +11,16 @@ import './hold_ring.css';
  * @import { Platform } from '../platform.js'
  */
 
-/** The ring appears only after this long (ms), so taps and swipes do not flash it. */
+/**
+ * The ring appears only after this long (ms), so taps and swipes do not flash
+ * it.
+ */
 const RING_DELAY = 150;
 
-const TIMES = { '--ring-delay': `${RING_DELAY}ms`, '--ring-fill': `${HOLD_TIME - RING_DELAY}ms` };
+const TIMES = {
+  '--ring-delay': `${RING_DELAY}ms`,
+  '--ring-fill': `${HOLD_TIME - RING_DELAY}ms`,
+};
 
 /**
  * @param {object} props

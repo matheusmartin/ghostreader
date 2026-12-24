@@ -35,8 +35,14 @@ describe('forgetOldData', () => {
   });
 
   it('deletes the reading places and the old settings, and nothing of another app', () => {
-    for (const name of ['ghostreader:position:nexus', 'ghostreader:style', 'ghostwriter:hint-seen', 'trackula.theme'])
+    for (const name of [
+      'ghostreader:position:nexus',
+      'ghostreader:style',
+      'ghostwriter:hint-seen',
+      'trackula.theme',
+    ]) {
       localStorage.setItem(name, '1');
+    }
     forgetOldData();
     expect(Object.keys(localStorage)).toEqual(['trackula.theme']);
   });

@@ -1,4 +1,5 @@
-// Makes the SVG elements of the charts. The layout of a chart gives numbers with many decimals: `s` rounds them.
+// Makes the SVG elements of the charts. The layout of a chart gives numbers
+// with many decimals: `s` rounds them.
 
 import { h } from 'preact';
 
@@ -21,13 +22,15 @@ export function s(tag, attrs, ...children) {
 }
 
 /**
- * The root of a chart: viewBox units are CSS pixels at the chart's design width.
+ * The root of a chart: viewBox units are CSS pixels at the chart's design
+ * width.
  * @param {object} chart
  * @param {string} chart.kind
  * @param {number} chart.width
  * @param {number} chart.height
  * @param {string} chart.label
- * @param {number} [chart.overlap] The collisions that the layout could not avoid, for the screen check.
+ * @param {number} [chart.overlap] The collisions that the layout could not
+ *     avoid, for the screen check.
  * @param {...ComponentChild[]} children
  * @returns {JSX.Element}
  */

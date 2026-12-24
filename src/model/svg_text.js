@@ -1,25 +1,25 @@
-// Helpers for the layout of the SVG charts: text widths, wrapping and box geometry.
-// Text widths come from Helvetica metrics (Arial and Liberation Sans have the same widths), so a
-// layout is the same on every device and in the PDF, and can be tested without a browser.
+// Helpers for the layout of the SVG charts: text widths, wrapping and box
+// geometry. Text widths come from Helvetica metrics (Arial and Liberation Sans
+// have the same widths), so a layout is the same on every device and in the
+// PDF, and can be tested without a browser.
 
-// ---- text widths ------------------------------------------------------------------------------
-
+// ---- text widths ------------------------------------------------------------
 // Helvetica advance widths per 1000 units: regular and bold.
 const LOWER_R = [
-  556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556, 556, 556, 333, 500, 278, 556, 500, 722,
-  500, 500, 500,
+  556, 556, 500, 556, 556, 278, 556, 556, 222, 222, 500, 222, 833, 556, 556,
+  556, 556, 333, 500, 278, 556, 500, 722, 500, 500, 500,
 ];
 const LOWER_B = [
-  556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611, 611, 611, 389, 556, 333, 611, 556, 778,
-  556, 556, 500,
+  556, 611, 556, 611, 556, 333, 611, 611, 278, 278, 556, 278, 889, 611, 611,
+  611, 611, 389, 556, 333, 611, 556, 778, 556, 556, 500,
 ];
 const UPPER_R = [
-  667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944,
-  667, 667, 611,
+  667, 667, 722, 722, 667, 611, 778, 722, 278, 500, 667, 556, 833, 722, 778,
+  667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611,
 ];
 const UPPER_B = [
-  722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778, 667, 778, 722, 667, 611, 722, 667, 944,
-  667, 667, 611,
+  722, 722, 722, 722, 667, 611, 778, 722, 278, 556, 722, 611, 833, 722, 778,
+  667, 778, 722, 667, 611, 722, 667, 944, 667, 667, 611,
 ];
 /** @type {Record<string, number>} */
 const PUNCT = {
@@ -48,7 +48,8 @@ const PUNCT = {
 };
 
 /**
- * Width in px of `text` at `size` px. A 4 % margin covers Helvetica Neue and font hinting.
+ * Width in px of `text` at `size` px. A 4 % margin covers Helvetica Neue and
+ * font hinting.
  * @param {string} text
  * @param {number} size
  * @param {boolean} [bold=false]
@@ -67,7 +68,8 @@ export function textWidth(text, size, bold = false) {
 }
 
 /**
- * Wraps text into lines no wider than `max`. A word longer than a line gets a line of its own.
+ * Wraps text into lines no wider than `max`. A word longer than a line gets a
+ * line of its own.
  * @param {string} text
  * @param {number} max
  * @param {number} size
@@ -89,7 +91,7 @@ export function wrap(text, max, size, bold = false) {
   return lines;
 }
 
-// ---- geometry -----------------------------------------------------------------------------------
+// ---- geometry ---------------------------------------------------------------
 
 /**
  * @typedef {object} Box
@@ -105,8 +107,14 @@ export function wrap(text, max, size, bold = false) {
  * @param {number} [pad=0]
  * @returns {boolean}
  */
-export const overlaps = (a, b, pad = 0) =>
-  !(a.x + a.w + pad <= b.x || b.x + b.w + pad <= a.x || a.y + a.h + pad <= b.y || b.y + b.h + pad <= a.y);
+export function overlaps(a, b, pad = 0) {
+  return !(
+    a.x + a.w + pad <= b.x ||
+    b.x + b.w + pad <= a.x ||
+    a.y + a.h + pad <= b.y ||
+    b.y + b.h + pad <= a.y
+  );
+}
 
 /**
  * @param {Box} b
@@ -114,7 +122,9 @@ export const overlaps = (a, b, pad = 0) =>
  * @param {number} y
  * @returns {boolean}
  */
-export const inside = (b, x, y) => x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h;
+export function inside(b, x, y) {
+  return x > b.x && x < b.x + b.w && y > b.y && y < b.y + b.h;
+}
 
 /**
  * @param {Box} b
@@ -122,7 +132,9 @@ export const inside = (b, x, y) => x > b.x && x < b.x + b.w && y > b.y && y < b.
  * @param {number} h
  * @returns {boolean}
  */
-export const outOf = (b, w, h) => b.x < 0 || b.y < 0 || b.x + b.w > w || b.y + b.h > h;
+export function outOf(b, w, h) {
+  return b.x < 0 || b.y < 0 || b.x + b.w > w || b.y + b.h > h;
+}
 
 /**
  * @param {number} v
@@ -130,7 +142,12 @@ export const outOf = (b, w, h) => b.x < 0 || b.y < 0 || b.x + b.w > w || b.y + b
  * @param {number} hi
  * @returns {number}
  */
-export const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+export function clamp(v, lo, hi) {
+  return Math.min(hi, Math.max(lo, v));
+}
 
-/** The most accent colour behind the text of a ring in a layers chart. src/app/themes.test.js checks the text on it. */
+/**
+ * The most accent colour behind the text of a ring in a layers chart.
+ * src/app/themes.test.js checks the text on it.
+ */
 export const LAYER_MAX = 0.27;

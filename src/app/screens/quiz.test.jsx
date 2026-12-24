@@ -5,7 +5,15 @@ import { Quiz } from './quiz.jsx';
 afterEach(cleanup);
 
 it('shows the answer of a question after a tap, and hides it after another', () => {
-  render(<Quiz screen={{ type: 'quiz', label: 'Test yourself', questions: [{ q: 'Who?', a: 'Nick.' }] }} />);
+  render(
+    <Quiz
+      screen={{
+        type: 'quiz',
+        label: 'Test yourself',
+        questions: [{ q: 'Who?', a: 'Nick.' }],
+      }}
+    />,
+  );
   const question = screen.getByRole('button', { name: /Who\?/ });
   const answer = screen.getByText('Nick.');
   expect(answer.hidden).toBe(true);

@@ -10,12 +10,14 @@ const text = plan.screens.filter((at) => at.chapter.id === 'ch2')[1];
 
 /**
  * @param {Element} container
- * @returns {string[]} The part of each chapter that the reader read, from 0 to 1.
+ * @returns {string[]} The part of each chapter that the reader read, from 0 to
+ *     1.
  */
-const fills = (container) =>
-  [...container.querySelectorAll('.seg')].map((segment) =>
+function fills(container) {
+  return [...container.querySelectorAll('.seg')].map((segment) =>
     /** @type {HTMLElement} */ (segment).style.getPropertyValue('--fill'),
   );
+}
 
 afterEach(cleanup);
 
@@ -29,7 +31,9 @@ describe('Hud', () => {
   });
 
   it('has only the strip on the cover and on the first screen of a chapter', () => {
-    const { container, rerender } = render(<Hud plan={plan} at={plan.screens[0]} />);
+    const { container, rerender } = render(
+      <Hud plan={plan} at={plan.screens[0]} />,
+    );
     expect(container.querySelector('.hud.quiet')).toBeTruthy();
     expect(container.querySelector('.hud-where')?.textContent).toBe('');
     expect(fills(container)).toEqual(['0', '0']);
@@ -40,7 +44,9 @@ describe('Hud', () => {
 
   it('keeps its last text while it fades out', () => {
     const { container, rerender } = render(<Hud plan={plan} at={text} />);
-    rerender(<Hud plan={plan} at={/** @type {typeof text} */ (plan.screens.at(-1))} />);
+    rerender(
+      <Hud plan={plan} at={/** @type {typeof text} */ (plan.screens.at(-1))} />,
+    );
     expect(container.querySelector('.hud.quiet')).toBeTruthy();
     expect(screen.getByText('Title 2')).toBeTruthy();
   });

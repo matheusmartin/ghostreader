@@ -18,7 +18,8 @@ import { ReaderPage } from './pages/reader_page.jsx';
 
 /**
  * The page of an address, when its book is loaded.
- * @typedef {{ name: 'library' } | { name: 'read'; plan: Plan; start: number } | { name: 'print'; book: Book } | { name: 'check'; plan: Plan }} Page
+ * @typedef {{ name: 'library' } | { name: 'read'; plan: Plan; start: number } |
+ *     { name: 'print'; book: Book } | { name: 'check'; plan: Plan }} Page
  */
 
 /**
@@ -46,17 +47,24 @@ export function App({ platform }) {
 function CurrentPage({ platform }) {
   const { address } = platform;
   const { page, visit } = usePage(platform);
-  /** True when the reader was opened from the library, so "back" can use the browser history. */
+  /**
+   * True when the reader was opened from the library, so "back" can use the
+   * browser history.
+   */
   const openedFromLibrary = useRef(false);
   useLayoutEffect(() => {
     if (!page) return;
     if (page.name === 'library') openedFromLibrary.current = false;
-    document.title = page.name === 'print' ? `${page.book.title} – PDF – Ghostreader` : 'Ghostreader';
+    document.title =
+      page.name === 'print'
+        ? `${page.book.title} – PDF – Ghostreader`
+        : 'Ghostreader';
   }, [page]);
 
   /** @param {string} bookId */
   const open = (bookId) => {
-    // Full screen needs the tap that opens the book, so ask now, before the route changes.
+    // Full screen needs the tap that opens the book, so ask now, before the
+    // route changes.
     void platform.enterFullscreen();
     openedFromLibrary.current = true;
     address.go(readHash(bookId));
@@ -77,13 +85,20 @@ function CurrentPage({ platform }) {
           plan={page.plan}
           start={page.start}
           onExit={leave}
-          // Keep the address in step with the screen: a reload, a bookmark or a shared link opens the
-          // same screen. Nothing is saved.
+          // Keep the address in step with the screen: a reload, a bookmark or a
+          // shared link opens the same screen. Nothing is saved.
           onArrive={(at) => address.note(screenHash(page.plan.book, at))}
         />
       );
     case 'print':
-      return <PrintPage key={visit} platform={platform} book={page.book} onBack={leave} />;
+      return (
+        <PrintPage
+          key={visit}
+          platform={platform}
+          book={page.book}
+          onBack={leave}
+        />
+      );
     case 'check':
       return <CheckPage key={visit} plan={page.plan} />;
     default:
@@ -98,16 +113,22 @@ function CurrentPage({ platform }) {
  * @returns {string}
  */
 function screenHash(book, { chapter, inChapter }) {
-  return chapter.kind === 'cover' ? readHash(book.id) : readHash(book.id, chapter.id, inChapter);
+  return chapter.kind === 'cover'
+    ? readHash(book.id)
+    : readHash(book.id, chapter.id, inChapter);
 }
 
 /**
  * The page of the address. While a book loads, the page before it stays.
  * @param {Platform} platform
- * @returns {{ page: Page | null; visit: number }} `visit` changes at each new address, so each visit has a new page.
+ * @returns {{ page: Page | null; visit: number }} `visit` changes at each new
+ *     address, so each visit has a new page.
  */
 function usePage({ address, books }) {
-  const [state, setState] = useState({ page: /** @type {Page | null} */ (null), visit: 0 });
+  const [state, setState] = useState({
+    page: /** @type {Page | null} */ (null),
+    visit: 0,
+  });
   useLayoutEffect(() => {
     let visit = 0;
     const show = async () => {
@@ -121,7 +142,9 @@ function usePage({ address, books }) {
       const resolved = books.resolve(route.bookId);
       if (resolved && resolved !== route.bookId) {
         const rest = address.hash().split('/').slice(3).join('/');
-        address.replace(`#/${route.name}/${encodeURIComponent(resolved)}${rest ? `/${rest}` : ''}`);
+        address.replace(
+          `#/${route.name}/${encodeURIComponent(resolved)}${rest ? `/${rest}` : ''}`,
+        );
         return;
       }
       // Without a connection the book does not load: the library then says so.
@@ -141,8 +164,12 @@ function usePage({ address, books }) {
         setState({ page: { name: 'check', plan }, visit });
         return;
       }
-      // A link or a reload can name a screen; otherwise the book opens at its cover.
-      const start = (route.chapterId !== null ? locate(plan, route.chapterId, route.n ?? 0) : null) ?? 0;
+      // A link or a reload can name a screen; otherwise the book opens at its
+      // cover.
+      const start =
+        (route.chapterId !== null
+          ? locate(plan, route.chapterId, route.n ?? 0)
+          : null) ?? 0;
       setState({ page: { name: 'read', plan, start }, visit });
     };
     const stop = address.onChange(() => void show());

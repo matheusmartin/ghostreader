@@ -23,12 +23,19 @@ describe('XY', () => {
         width={340}
       />,
     );
-    const name = 'Truth against Order: Science (most truth, little order); Church (no truth, most order).';
+    const name =
+      'Truth against Order: Science (most truth, little order); Church (no truth, most order).';
     expect(screen.getByRole('img', { name })).toBeTruthy();
-    for (const text of ['Little', 'Strong', 'Myth', 'Doubt']) expect(screen.getByText(text)).toBeTruthy();
+    for (const text of ['Little', 'Strong', 'Myth', 'Doubt']) {
+      expect(screen.getByText(text)).toBeTruthy();
+    }
     const [science, church] = container.querySelectorAll('circle');
-    expect(Number(science.getAttribute('cx'))).toBeGreaterThan(Number(church.getAttribute('cx')));
-    expect(Number(science.getAttribute('cy'))).toBeGreaterThan(Number(church.getAttribute('cy')));
+    expect(Number(science.getAttribute('cx'))).toBeGreaterThan(
+      Number(church.getAttribute('cx')),
+    );
+    expect(Number(science.getAttribute('cy'))).toBeGreaterThan(
+      Number(church.getAttribute('cy')),
+    );
     expect(science.classList.contains('k')).toBe(true);
     expect(container.querySelectorAll('.ara')).toHaveLength(1);
   });
@@ -50,6 +57,8 @@ describe('XY', () => {
         width={340}
       />,
     );
-    for (const text of ['1990', '2024', '$1.3bn', '$1,500bn']) expect(screen.getByText(text)).toBeTruthy();
+    for (const text of ['1990', '2024', '$1.3bn', '$1,500bn']) {
+      expect(screen.getByText(text)).toBeTruthy();
+    }
   });
 });

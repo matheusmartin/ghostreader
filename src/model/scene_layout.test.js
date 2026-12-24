@@ -13,16 +13,21 @@ import { validateBook } from './validate.js';
  * @param {string} name
  * @returns {import("./scene_layout.js").PersonLine}
  */
-const person = (layout, name) => {
+function person(layout, name) {
   const line = layout.people.find((p) => p.name === name);
   if (!line) throw new Error(`${name} is not in the chart`);
   return line;
-};
+}
 
 /** @type {ScenesScreen} */
 const chart = {
   type: 'scenes',
-  people: [{ name: 'Nick', tag: 'New' }, { name: 'Daisy' }, { name: 'Tom' }, { name: 'Gatsby', tag: 'New' }],
+  people: [
+    { name: 'Nick', tag: 'New' },
+    { name: 'Daisy' },
+    { name: 'Tom' },
+    { name: 'Gatsby', tag: 'New' },
+  ],
   focus: ['Nick', 'Daisy'],
   scenes: [
     { text: '{In spring} Nick rents a house in [West Egg].', with: ['Nick'] },
@@ -31,8 +36,15 @@ const chart = {
       with: ['Nick', 'Daisy', 'Tom'],
       key: true,
     },
-    { text: '{After dinner}, on [the porch], Daisy talks.', with: ['Nick', 'Daisy'], off: ['Tom'] },
-    { text: '{That night} Nick sees Gatsby on [the lawn].', with: ['Nick', 'Gatsby'] },
+    {
+      text: '{After dinner}, on [the porch], Daisy talks.',
+      with: ['Nick', 'Daisy'],
+      off: ['Tom'],
+    },
+    {
+      text: '{That night} Nick sees Gatsby on [the lawn].',
+      with: ['Nick', 'Gatsby'],
+    },
   ],
 };
 
@@ -47,19 +59,34 @@ describe('scene chart (storyline)', () => {
   });
 
   it('wraps runs and keeps punctuation with the run before it', () => {
-    const lines = wrapRuns(styledRuns('{At dinner} the phone rings in [the hall].'), 90, 12);
+    const lines = wrapRuns(
+      styledRuns('{At dinner} the phone rings in [the hall].'),
+      90,
+      12,
+    );
     expect(lines.length).toBeGreaterThan(1);
-    expect(lines.map((l) => l.map(([t]) => t).join('')).join(' ')).toBe('At dinner the phone rings in the hall.');
+    expect(lines.map((l) => l.map(([t]) => t).join('')).join(' ')).toBe(
+      'At dinner the phone rings in the hall.',
+    );
     expect(lines[lines.length - 1].at(-1)).toEqual(['.', '']);
   });
 
   it('draws the first focus person in ink, the second in the accent colour, the others grey', () => {
-    const roles = Object.fromEntries(sceneLayout(chart, 340).people.map((p) => [p.name, p.role]));
-    expect(roles).toEqual({ Nick: 'ink', Daisy: 'acc', Tom: 'grey', Gatsby: 'grey' });
+    const roles = Object.fromEntries(
+      sceneLayout(chart, 340).people.map((p) => [p.name, p.role]),
+    );
+    expect(roles).toEqual({
+      Nick: 'ink',
+      Daisy: 'acc',
+      Tom: 'grey',
+      Gatsby: 'grey',
+    });
   });
 
   it('uses the first two people when there is no focus', () => {
-    const roles = sceneLayout({ ...chart, focus: undefined }, 340).people.map((p) => p.role);
+    const roles = sceneLayout({ ...chart, focus: undefined }, 340).people.map(
+      (p) => p.role,
+    );
     expect(roles).toEqual(['ink', 'acc', 'grey', 'grey']);
   });
 
@@ -75,10 +102,20 @@ describe('scene chart (storyline)', () => {
   it('marks a person away for a scene between two of theirs as gone', () => {
     const c = {
       ...chart,
-      scenes: [chart.scenes[1], chart.scenes[0], { ...chart.scenes[2], off: [], with: ['Daisy', 'Tom'] }],
+      scenes: [
+        chart.scenes[1],
+        chart.scenes[0],
+        { ...chart.scenes[2], off: [], with: ['Daisy', 'Tom'] },
+      ],
     };
     const tom = person(sceneLayout(c, 340), 'Tom');
-    expect(tom.points.map((p) => p.state)).toEqual(['in', 'in', 'gone', 'in', 'in']);
+    expect(tom.points.map((p) => p.state)).toEqual([
+      'in',
+      'in',
+      'gone',
+      'in',
+      'in',
+    ]);
   });
 
   it('draws a line through the band of a scene between two absences', () => {
@@ -89,15 +126,33 @@ describe('scene chart (storyline)', () => {
     const scene = (...people) => ({ text: '{One} a [b].', with: people });
     const c = {
       ...chart,
-      scenes: [scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom'), scene('Nick'), scene('Nick', 'Tom')],
+      scenes: [
+        scene('Nick', 'Tom'),
+        scene('Nick'),
+        scene('Nick', 'Tom'),
+        scene('Nick'),
+        scene('Nick', 'Tom'),
+      ],
     };
     for (const w of [340, 640]) {
       const L = sceneLayout(c, w);
       const tom = person(L, 'Tom');
-      expect(tom.points.map((p) => p.state)).toEqual(['in', 'in', 'gone', 'in', 'in', 'gone', 'in', 'in']);
+      expect(tom.points.map((p) => p.state)).toEqual([
+        'in',
+        'in',
+        'gone',
+        'in',
+        'in',
+        'gone',
+        'in',
+        'in',
+      ]);
       const [top, bottom] = tom.points.slice(3, 5);
       expect(top.x).toBe(bottom.x);
-      expect([top.y, bottom.y]).toEqual([L.rows[2].band - 17, L.rows[2].band + 17]);
+      expect([top.y, bottom.y]).toEqual([
+        L.rows[2].band - 17,
+        L.rows[2].band + 17,
+      ]);
     }
   });
 
@@ -112,14 +167,32 @@ describe('scene chart (storyline)', () => {
     /** @type {ScenesScreen} */
     const big = {
       type: 'scenes',
-      people: ['Wilson', 'Myrtle', 'Tom', 'Nick', 'Catherine', 'The McKees', 'Jordan', 'Daisy'].map((name) => ({
+      people: [
+        'Wilson',
+        'Myrtle',
+        'Tom',
+        'Nick',
+        'Catherine',
+        'The McKees',
+        'Jordan',
+        'Daisy',
+      ].map((name) => ({
         name,
         tag: 'New',
       })),
       scenes: [
         {
           text: '{One} a [b].',
-          with: ['Wilson', 'Myrtle', 'Tom', 'Nick', 'Catherine', 'The McKees', 'Jordan', 'Daisy'],
+          with: [
+            'Wilson',
+            'Myrtle',
+            'Tom',
+            'Nick',
+            'Catherine',
+            'The McKees',
+            'Jordan',
+            'Daisy',
+          ],
         },
         { text: '{Two} a [b].', with: ['Myrtle', 'Tom'], key: true },
         { text: '{Three} a [b].', with: ['Nick', 'Daisy'], off: ['Jordan'] },
@@ -135,22 +208,29 @@ describe('scene chart (storyline)', () => {
         expect(p.label.x - p.label.w / 2).toBeGreaterThanOrEqual(0);
         expect(p.label.x + p.label.w / 2).toBeLessThanOrEqual(w);
         expect(p.label.y).toBeGreaterThan(8);
-        for (const pt of p.points) expect(Number.isFinite(pt.x) && Number.isFinite(pt.y)).toBe(true);
+        for (const pt of p.points) {
+          expect(Number.isFinite(pt.x) && Number.isFinite(pt.y)).toBe(true);
+        }
       }
     }
   });
 });
 
 describe('names of the people', () => {
-  // Chapter 1 of the Gatsby sample: Jordan, Daisy and Tom's woman enter at the dinner (scene 3),
-  // Gatsby in the last scene.
+  // Chapter 1 of the Gatsby sample: Jordan, Daisy and Tom's woman enter at the
+  // dinner (scene 3), Gatsby in the last scene.
   /** @type {ScenesScreen} */
   const gatsby = {
     type: 'scenes',
-    people: ['Nick', 'Daisy', 'Jordan', 'Tom', "Tom's woman", 'Gatsby'].map((name) => ({ name, tag: 'New' })),
+    people: ['Nick', 'Daisy', 'Jordan', 'Tom', "Tom's woman", 'Gatsby'].map(
+      (name) => ({ name, tag: 'New' }),
+    ),
     focus: ['Nick', 'Daisy'],
     scenes: [
-      { text: '{In the spring of 1922} Nick rents a small house beside a huge mansion in [West Egg].', with: ['Nick'] },
+      {
+        text: '{In the spring of 1922} Nick rents a small house beside a huge mansion in [West Egg].',
+        with: ['Nick'],
+      },
       {
         text: '{One warm evening} Tom shows Nick his house at [the Buchanans’ house in East Egg].',
         with: ['Nick', 'Tom'],
@@ -161,25 +241,38 @@ describe('names of the people', () => {
         off: ["Tom's woman"],
         key: true,
       },
-      { text: '{After dinner}, on [the porch], Daisy talks.', with: ['Nick', 'Daisy'] },
-      { text: '{That night}, back in [West Egg], Nick sees Gatsby on his lawn.', with: ['Nick', 'Gatsby'] },
+      {
+        text: '{After dinner}, on [the porch], Daisy talks.',
+        with: ['Nick', 'Daisy'],
+      },
+      {
+        text: '{That night}, back in [West Egg], Nick sees Gatsby on his lawn.',
+        with: ['Nick', 'Gatsby'],
+      },
     ],
   };
   /** @type {(a: LabelBox, b: LabelBox) => boolean} */
-  const touch = (a, b) => !(a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0);
+  const touch = (a, b) =>
+    !(a.x1 <= b.x0 || b.x1 <= a.x0 || a.y1 <= b.y0 || b.y1 <= a.y0);
 
   for (const w of [340, 640]) {
     it(`keeps every name off the bands and off the other names (${w} wide)`, () => {
       const L = sceneLayout(gatsby, w);
       const boxes = L.people.map((p) => labelBox(p.label));
       for (const [i, b] of boxes.entries()) {
-        for (const r of L.rows)
+        for (const r of L.rows) {
           expect(
             touch(b, { x0: r.x0, y0: r.band - 17, x1: r.x1, y1: r.band + 17 }),
             `${L.people[i].name} on scene band`,
           ).toBe(false);
+        }
         boxes.forEach(
-          (o, j) => j !== i && expect(touch(b, o), `${L.people[i].name} on ${L.people[j].name}`).toBe(false),
+          (o, j) =>
+            j !== i &&
+            expect(
+              touch(b, o),
+              `${L.people[i].name} on ${L.people[j].name}`,
+            ).toBe(false),
         );
         expect(b.x0).toBeGreaterThanOrEqual(0);
         expect(b.x1).toBeLessThanOrEqual(w);
@@ -206,7 +299,19 @@ describe('focus in the book file', () => {
     type: 'fiction',
     title: 'X',
     author: 'Y',
-    parts: [{ id: 'p', chapters: [{ id: 'c', number: '1', title: 'One', screens: [{ ...chart, focus }] }] }],
+    parts: [
+      {
+        id: 'p',
+        chapters: [
+          {
+            id: 'c',
+            number: '1',
+            title: 'One',
+            screens: [{ ...chart, focus }],
+          },
+        ],
+      },
+    ],
   });
 
   it('accepts 1 or 2 names from people', () => {
@@ -215,7 +320,9 @@ describe('focus in the book file', () => {
   });
 
   it('rejects more than 2 names, or a name not in people', () => {
-    expect(validateBook(book(['Nick', 'Daisy', 'Tom'])).errors.join()).toMatch(/1 or 2 names/);
+    expect(validateBook(book(['Nick', 'Daisy', 'Tom'])).errors.join()).toMatch(
+      /1 or 2 names/,
+    );
     expect(validateBook(book(['Jay'])).errors.join()).toMatch(/Jay/);
   });
 });

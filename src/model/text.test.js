@@ -17,17 +17,22 @@ describe('richRuns', () => {
 
 describe('sceneTextRuns', () => {
   it('finds the time and the place', () => {
-    expect(sceneTextRuns('{That night} Maude waits in [the kitchen].')).toEqual([
-      { kind: 'when', parts: ['That night'] },
-      ' Maude waits in ',
-      { kind: 'where', parts: ['the kitchen'] },
-      '.',
-    ]);
+    expect(sceneTextRuns('{That night} Maude waits in [the kitchen].')).toEqual(
+      [
+        { kind: 'when', parts: ['That night'] },
+        ' Maude waits in ',
+        { kind: 'where', parts: ['the kitchen'] },
+        '.',
+      ],
+    );
   });
 
   it('finds a mark inside another one', () => {
     expect(sceneTextRuns('[the **old** house]')).toEqual([
-      { kind: 'where', parts: ['the ', { kind: 'bold', parts: ['old'] }, ' house'] },
+      {
+        kind: 'where',
+        parts: ['the ', { kind: 'bold', parts: ['old'] }, ' house'],
+      },
     ]);
   });
 });

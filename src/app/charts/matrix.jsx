@@ -16,7 +16,11 @@ import './matrix.css';
 export function Matrix({ chart }) {
   return (
     <div class="chart-matrix">
-      <div class="mx-grid" role="table" style={{ '--cols': String(chart.columns.length) }}>
+      <div
+        class="mx-grid"
+        role="table"
+        style={{ '--cols': String(chart.columns.length) }}
+      >
         <div class="mx-row mx-headrow" role="row">
           <span class="mx-corner" role="columnheader" />
           {chart.columns.map((column) => (

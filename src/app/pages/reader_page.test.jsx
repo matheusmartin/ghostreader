@@ -1,4 +1,10 @@
-import { cleanup, fireEvent, render, screen, within } from '@testing-library/preact';
+import {
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+  within,
+} from '@testing-library/preact';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { buildPlan } from '../../model/plan.js';
 import { Menu } from '../components/menu.jsx';
@@ -15,7 +21,9 @@ afterEach(cleanup);
  * @param {string} key
  * @returns {boolean}
  */
-const press = (key) => fireEvent.keyDown(document.body, { key });
+function press(key) {
+  return fireEvent.keyDown(document.body, { key });
+}
 
 describe('reader', () => {
   /** @type {FakePlatform} */
@@ -27,7 +35,10 @@ describe('reader', () => {
   /** @type {() => void} */
   let close;
   const last = () => arrived.mock.lastCall?.[0].key;
-  /** Opens the menu, and waits until it accepts clicks: it ignores them for a moment after it opens. */
+  /**
+   * Opens the menu, and waits until it accepts clicks: it ignores them for a
+   * moment after it opens.
+   */
   const openMenu = () => {
     press('Escape');
     platform.time += 1000;
@@ -44,7 +55,15 @@ describe('reader', () => {
      */
     const app = (open) => (
       <MenuContext.Provider value={menu}>
-        {open && <ReaderPage platform={platform} plan={plan} start={0} onExit={exit} onArrive={arrived} />}
+        {open && (
+          <ReaderPage
+            platform={platform}
+            plan={plan}
+            start={0}
+            onExit={exit}
+            onArrive={arrived}
+          />
+        )}
         <Menu platform={platform} />
       </MenuContext.Provider>
     );
@@ -78,7 +97,10 @@ describe('reader', () => {
     const sheet = within(screen.getByRole('dialog', { name: 'The Book menu' }));
     expect(sheet.getByRole('button', { name: 'Theme' })).toBeTruthy();
     fireEvent.click(
-      within(sheet.getByRole('navigation', { name: 'Contents' })).getByRole('button', { name: /Title 2/ }),
+      within(sheet.getByRole('navigation', { name: 'Contents' })).getByRole(
+        'button',
+        { name: /Title 2/ },
+      ),
     );
     expect(menu.isOpen).toBe(false);
     expect(last()).toBe('ch2/0');
@@ -101,7 +123,9 @@ describe('reader', () => {
     close();
     expect(platform.calls).toEqual(['awake', 'asleep']);
     press('Escape');
-    expect(screen.getByRole('dialog', { name: 'Ghostreader menu' })).toBeTruthy();
+    expect(
+      screen.getByRole('dialog', { name: 'Ghostreader menu' }),
+    ).toBeTruthy();
     expect(screen.queryByRole('navigation', { name: 'Contents' })).toBeNull();
   });
 });

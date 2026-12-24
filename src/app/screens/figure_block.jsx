@@ -17,7 +17,8 @@ import { Label } from '../components/label.jsx';
 export function FigureBlock({ screen }) {
   const box = useRef(/** @type {HTMLDivElement | null} */ (null));
   const svg = useMemo(() => sanitiseSvg(screen.svg), [screen.svg]);
-  // The clean element goes in as it is. A second parse of its text could change what the sanitiser checked.
+  // The clean element goes in as it is. A second parse of its text could change
+  // what the sanitiser checked.
   useLayoutEffect(() => {
     if (!svg) return;
     svg.setAttribute('role', 'img');

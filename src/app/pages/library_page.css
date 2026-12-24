@@ -1,11 +1,13 @@
 .library {
-  /* A long press opens the menu (components/menu.jsx), not text selection or the link menu. */
+  /* A long press opens the menu (components/menu.jsx), not text selection or
+     the link menu. */
   -webkit-user-select: none;
   user-select: none;
   -webkit-touch-callout: none;
   max-width: 68rem;
   margin: 0 auto;
-  padding: calc(var(--safe-t) + 28px) calc(var(--safe-r) + 18px) calc(var(--safe-b) + 32px) calc(var(--safe-l) + 18px);
+  padding: calc(var(--safe-t) + 28px) calc(var(--safe-r) + 18px)
+    calc(var(--safe-b) + 32px) calc(var(--safe-l) + 18px);
 }
 
 .lib-head h1 {

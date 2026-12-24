@@ -32,7 +32,8 @@ export function goBack() {
 }
 
 /**
- * @param {() => void} handler Runs each time the browser goes to another address.
+ * @param {() => void} handler Runs each time the browser goes to another
+ *     address.
  * @returns {() => void} Stops it.
  */
 export function onHashChange(handler) {

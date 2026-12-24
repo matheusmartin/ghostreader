@@ -17,7 +17,11 @@ import { TYPE_NAMES } from './format.js';
  * @returns {PdfFile}
  */
 export function pdfFile(book) {
-  return { href: `pdf/${encodeURIComponent(book.id)}.pdf`, download: fileName(book), type: 'application/pdf' };
+  return {
+    href: `pdf/${encodeURIComponent(book.id)}.pdf`,
+    download: fileName(book),
+    type: 'application/pdf',
+  };
 }
 
 /**
@@ -28,7 +32,12 @@ export function pdfFile(book) {
 function fileName(b) {
   const surname = b.author.trim().split(/\s+/).pop();
   const type = TYPE_NAMES[b.type].replace(/\b\w/g, (c) => c.toUpperCase());
-  const name = [surname, `${b.title}${b.year ? ` (${b.year})` : ''}`, type, b.upTo ? `to ${b.upTo}` : '']
+  const name = [
+    surname,
+    `${b.title}${b.year ? ` (${b.year})` : ''}`,
+    type,
+    b.upTo ? `to ${b.upTo}` : '',
+  ]
     .filter(Boolean)
     .join(' - ');
   return `${name.replace(/[/\\:*?"<>|]/g, '')}.pdf`;

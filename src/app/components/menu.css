@@ -27,7 +27,8 @@ html.menu-open body {
   isolation: isolate; /* .menu-top stays under the theme screen */
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 0 calc(var(--safe-r) + 20px) calc(var(--safe-b) + 20px) calc(var(--safe-l) + 20px);
+  padding: 0 calc(var(--safe-r) + 20px) calc(var(--safe-b) + 20px)
+    calc(var(--safe-l) + 20px);
   border-radius: 20px 20px 0 0;
   background: var(--paper);
   box-shadow: 0 -8px 30px rgb(0 0 0 / 0.18);
@@ -45,7 +46,8 @@ html.menu-open body {
   transform: none;
 }
 
-/* The title and the buttons stay in view: the menu opens at the current chapter, far down the contents. */
+/* The title and the buttons stay in view: the menu opens at the current
+   chapter, far down the contents. */
 .menu-top {
   position: sticky;
   top: 0;

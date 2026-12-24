@@ -1,6 +1,11 @@
 // @vitest-environment happy-dom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import { enterFullscreen, keepAwake, prefersReducedMotion, vibrate } from './device.js';
+import {
+  enterFullscreen,
+  keepAwake,
+  prefersReducedMotion,
+  vibrate,
+} from './device.js';
 
 /** The media queries that the device matches. */
 /** @type {string[]} */
@@ -8,14 +13,23 @@ let matching = [];
 
 beforeEach(() => {
   matching = [];
-  vi.stubGlobal('matchMedia', (/** @type {string} */ query) => ({ matches: matching.includes(query) }));
+  vi.stubGlobal('matchMedia', (/** @type {string} */ query) => ({
+    matches: matching.includes(query),
+  }));
 });
 
 afterEach(() => {
   vi.unstubAllGlobals();
-  for (const name of ['wakeLock', 'vibrate']) Reflect.deleteProperty(navigator, name);
-  for (const name of ['fullscreenEnabled', 'fullscreenElement', 'visibilityState'])
+  for (const name of ['wakeLock', 'vibrate']) {
+    Reflect.deleteProperty(navigator, name);
+  }
+  for (const name of [
+    'fullscreenEnabled',
+    'fullscreenElement',
+    'visibilityState',
+  ]) {
     Reflect.deleteProperty(document, name);
+  }
   Reflect.deleteProperty(document.documentElement, 'requestFullscreen');
 });
 

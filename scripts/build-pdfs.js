@@ -1,13 +1,16 @@
 #!/usr/bin/env node
-// Builds one A4 PDF per book: dist/pdf/<book>.pdf. Run after `vite build` (npm run build does).
-// It serves dist/, opens #/print/<book> in Chromium (Playwright) and saves each page as a PDF, in
-// the colours of Paper. The app changes them to the reader's theme (src/services/pdf_colours.js).
+// Builds one A4 PDF per book: dist/pdf/<book>.pdf. Run after `vite build` (npm
+// run build does). It serves dist/, opens #/print/<book> in Chromium
+// (Playwright) and saves each page as a PDF, in the colours of Paper. The app
+// changes them to the reader's theme (src/services/pdf_colours.js).
 //
 //   node scripts/build-pdfs.js            every book in src/books
 //   node scripts/build-pdfs.js nexus-summary
-//   SKIP_PDF=1 npm run build               build the app without PDFs (no Chromium needed)
+//   SKIP_PDF=1 npm run build               build the app without PDFs (no
+//       Chromium needed)
 //
-// Exit codes: 0 = done, 1 = a book failed, 2 = setup error (no dist/, no Chromium).
+// Exit codes: 0 = done, 1 = a book failed, 2 = setup error (no dist/, no
+// Chromium).
 
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -36,7 +39,9 @@ let chromium;
 try {
   ({ chromium } = await import('playwright'));
 } catch {
-  console.error('build-pdfs: Playwright is not installed. Run `npm install`, or set SKIP_PDF=1.');
+  console.error(
+    'build-pdfs: Playwright is not installed. Run `npm install`, or set SKIP_PDF=1.',
+  );
   process.exit(2);
 }
 
@@ -65,7 +70,11 @@ for (const id of ids) {
   page.on('pageerror', (e) => errors.push(e.message));
   try {
     await page.goto(`${base}#/print/${encodeURIComponent(id)}`);
-    await page.waitForFunction(() => document.documentElement.dataset.printReady === '1', null, { timeout: 30_000 });
+    await page.waitForFunction(
+      () => document.documentElement.dataset.printReady === '1',
+      null,
+      { timeout: 30_000 },
+    );
     const colour = await page.evaluate((accFg) => {
       const root = document.documentElement;
       root.dataset.scheme = 'paper';
@@ -73,7 +82,10 @@ for (const id of ids) {
       return getComputedStyle(root).getPropertyValue('--muted').trim();
     }, SOURCE_ACC_FG);
     if (errors.length) throw new Error(errors.join('; '));
-    const title = await page.$eval('.pg-cover .cover-title', (el) => el.textContent ?? '');
+    const title = await page.$eval(
+      '.pg-cover .cover-title',
+      (el) => el.textContent ?? '',
+    );
     const out = join(dist, 'pdf', `${id}.pdf`);
     await page.pdf({
       path: out,
@@ -88,7 +100,9 @@ for (const id of ids) {
         <span>${escape(title)}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>`,
     });
     const pages = await countPages(out);
-    console.log(`build-pdfs: ${id}.pdf  ${pages} pages  ${(statSync(out).size / 1024).toFixed(0)} KB`);
+    console.log(
+      `build-pdfs: ${id}.pdf  ${pages} pages  ${(statSync(out).size / 1024).toFixed(0)} KB`,
+    );
   } catch (e) {
     failed++;
     console.error(`build-pdfs: ${id} failed: ${e.message.split('\n')[0]}`);
@@ -101,7 +115,10 @@ await server.close();
 process.exit(failed ? 1 : 0);
 
 function escape(s) {
-  return s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  return s.replace(
+    /[&<>"]/g,
+    (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c],
+  );
 }
 
 async function countPages(file) {

@@ -6,12 +6,19 @@
  * @param {number} n
  * @returns {Chapter}
  */
-const chapter = (n) => ({
-  id: `ch${n}`,
-  number: String(n),
-  title: `Title ${n}`,
-  sections: [{ title: 'Recap', screens: [{ type: 'text', paragraphs: [`Text of chapter ${n}`] }] }],
-});
+function chapter(n) {
+  return {
+    id: `ch${n}`,
+    number: String(n),
+    title: `Title ${n}`,
+    sections: [
+      {
+        title: 'Recap',
+        screens: [{ type: 'text', paragraphs: [`Text of chapter ${n}`] }],
+      },
+    ],
+  };
+}
 
 /**
  * Two chapters. Each one has its opener and one screen of text.

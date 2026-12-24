@@ -3,7 +3,12 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { BOOK } from '../testing/book.js';
 import { Jacket } from './jacket.jsx';
 
-const LONG = { ...BOOK, title: 'A Brief History of Information Networks', sample: true, edition: 'Second edition' };
+const LONG = {
+  ...BOOK,
+  title: 'A Brief History of Information Networks',
+  sample: true,
+  edition: 'Second edition',
+};
 
 afterEach(cleanup);
 
@@ -11,7 +16,9 @@ describe('Jacket', () => {
   it('shows the type, the title and the author', () => {
     const { container } = render(<Jacket book={BOOK} />);
     expect(container.textContent).toBe('IdeasThe BookA Writer');
-    expect(screen.getByRole('heading', { name: 'The Book' }).className).toBe('cover-title');
+    expect(screen.getByRole('heading', { name: 'The Book' }).className).toBe(
+      'cover-title',
+    );
   });
 
   it('has a smaller title and the sample tag on a screen, but not in the PDF', () => {

@@ -1,11 +1,13 @@
-// Theme (called "scheme" in the code). The theme that the reader picks is kept on this device and always
-// used. Before a pick ('auto'), the app follows the device: Paper in light mode, Dusk in dark mode.
-// public/theme.js applies the theme before the first paint, with the same rules, so it never flashes.
+// Theme (called "scheme" in the code). The theme that the reader picks is kept
+// on this device and always used. Before a pick ('auto'), the app follows the
+// device: Paper in light mode, Dusk in dark mode. public/theme.js applies the
+// theme before the first paint, with the same rules, so it never flashes.
 
 /**
- * The themes (app/themes.css), in the order of the theme screen: a rainbow by base colour, pink
- * and red to violet, then the themes without a colour. The base colour is the page's if the page
- * is colourful, else the accent's. Each three run from light to dark: one row on a phone.
+ * The themes (app/themes.css), in the order of the theme screen: a rainbow by
+ * base colour, pink and red to violet, then the themes without a colour. The
+ * base colour is the page's if the page is colourful, else the accent's. Each
+ * three run from light to dark: one row on a phone.
  */
 export const SCHEMES = [
   { id: 'riso-pink', name: 'Riso Pink' },
@@ -167,8 +169,9 @@ export const SCHEMES = [
 ];
 
 /**
- * The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended.
- * It need not change for a new theme that stands among themes of its colour.
+ * The colour strip of the theme screen, left to right: the base colours of
+ * SCHEMES, blended. It need not change for a new theme that stands among themes
+ * of its colour.
  */
 export const STRIP = [
   '#e56d97',
@@ -227,8 +230,9 @@ export const STRIP = [
 ];
 
 /**
- * Themes of earlier versions that were too similar to another one, and the theme that replaces each.
- * A choice saved on the device moves to the replacement.
+ * Themes of earlier versions that were too similar to another one, and the
+ * theme that replaces each. A choice saved on the device moves to the
+ * replacement.
  */
 export const REPLACED = /** @type {Record<string, string>} */ ({
   'ayu-light': 'gruvbox-light',
@@ -240,7 +244,10 @@ export const REPLACED = /** @type {Record<string, string>} */ ({
   zenburnesque: 'dashboard',
 });
 
-/** @typedef {string} SchemeChoice The id of a theme, or 'auto' until the reader picks one. */
+/**
+ * @typedef {string} SchemeChoice The id of a theme, or 'auto' until the reader
+ *     picks one.
+ */
 
 /** @type {string[]} */
 const IDS = SCHEMES.map((s) => s.id);
@@ -248,7 +255,8 @@ const IDS = SCHEMES.map((s) => s.id);
 /**
  * @param {SchemeChoice} choice
  * @param {boolean} deviceDark
- * @returns {string} The id of a theme: the one picked, always. Before a pick, Paper, or Dusk in dark mode.
+ * @returns {string} The id of a theme: the one picked, always. Before a pick,
+ *     Paper, or Dusk in dark mode.
  */
 export function resolveScheme(choice, deviceDark) {
   if (choice === 'auto') return deviceDark ? 'dusk' : 'paper';
@@ -256,8 +264,9 @@ export function resolveScheme(choice, deviceDark) {
 }
 
 /**
- * The saved setting as a theme of this version. Themes that are gone give their replacement. The app
- * could once save two ids, for day and night: the first one counts. public/theme.js does the same.
+ * The saved setting as a theme of this version. Themes that are gone give their
+ * replacement. The app could once save two ids, for day and night: the first
+ * one counts. public/theme.js does the same.
  * @param {string | null} saved
  * @returns {SchemeChoice}
  */

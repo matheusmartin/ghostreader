@@ -1,13 +1,17 @@
-// The PDF: the whole book on A4 pages, built from the same book file as the app.
+// The PDF: the whole book on A4 pages, built from the same book file as the
+// app.
 //
 //   cover       title, author, book map and contents
-//   chapters    one page (or more) per chapter: every block for the PDF, including the ones
-//               marked only: "pdf" (detail the phone screens leave out), in a wider layout
+//   chapters    one page (or more) per chapter: every block for the PDF,
+//               including the ones marked only: "pdf" (detail the phone screens
+//               leave out), in a wider layout
 //   answers     the answers of every "Test yourself", by chapter
 //
-// scripts/build-pdfs.js opens #/print/<book> in Chromium and saves it as dist/pdf/<book>.pdf.
-// That file has Paper's colours; services/pdf.js changes them to the reader's theme at the download.
-// In a browser, the pages show the reader's theme, and the toolbar's button opens the print dialog ("Save as PDF").
+// scripts/build-pdfs.js opens #/print/<book> in Chromium and saves it as
+// dist/pdf/<book>.pdf. That file has Paper's colours; services/pdf.js changes
+// them to the reader's theme at the download. In a browser, the pages show the
+// reader's theme, and the toolbar's button opens the print dialog ("Save as
+// PDF").
 
 import { useLayoutEffect, useMemo } from 'preact/hooks';
 import { guideLabel } from '../../model/format.js';
@@ -90,7 +94,10 @@ export function PrintPage({ platform, book, onBack }) {
   );
 }
 
-/** Tells scripts/build-pdfs.js when the page is ready: `data-print-ready` on the root element. */
+/**
+ * Tells scripts/build-pdfs.js when the page is ready: `data-print-ready` on the
+ * root element.
+ */
 function usePrintReady() {
   useLayoutEffect(() => {
     const html = document.documentElement;
@@ -154,7 +161,9 @@ function PageHead({ number, label, title }) {
       <span class="ph-num">{number}</span>
       <div class="ph-text">
         {label && <Label as="span">{label}</Label>}
-        <h1 class={title.length > 48 ? 'ph-title long' : 'ph-title'}>{title}</h1>
+        <h1 class={title.length > 48 ? 'ph-title long' : 'ph-title'}>
+          {title}
+        </h1>
       </div>
     </header>
   );
@@ -189,13 +198,18 @@ function ChapterPage({ printed }) {
 }
 
 /**
- * A block in its layout for the PDF. Most are the same as on a phone, in a wider design width.
+ * A block in its layout for the PDF. Most are the same as on a phone, in a
+ * wider design width.
  * @param {PrintBlock} block
  * @returns {ComponentChildren}
  */
 function printBlock({ screen, firstQuestion }) {
-  if (screen.type === 'quiz') return <Questions screen={screen} first={firstQuestion} />;
-  if (screen.type === 'scenes') return <Scenes screen={screen} width={PRINT_WIDTH} labelAs="span" />;
+  if (screen.type === 'quiz') {
+    return <Questions screen={screen} first={firstQuestion} />;
+  }
+  if (screen.type === 'scenes') {
+    return <Scenes screen={screen} width={PRINT_WIDTH} labelAs="span" />;
+  }
   if (screen.type === 'chart' && screen.chart === 'threads') {
     const list = threadList(screen);
     return (

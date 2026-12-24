@@ -11,7 +11,12 @@ const CHART = {
   people: [{ name: 'Henry' }, { name: 'Mona' }, { name: 'Tom', tag: 'New' }],
   scenes: [
     { text: '{At noon} Henry meets Tom in [the bar].', with: ['Henry', 'Tom'] },
-    { text: '{That night} Mona calls [home].', with: ['Henry'], off: ['Mona'], key: true },
+    {
+      text: '{That night} Mona calls [home].',
+      with: ['Henry'],
+      off: ['Mona'],
+      key: true,
+    },
   ],
 };
 
@@ -20,7 +25,8 @@ afterEach(cleanup);
 describe('SceneChart', () => {
   it('says who is in each scene, and who is only at a distance', () => {
     render(<SceneChart chart={CHART} width={PHONE_WIDTH} />);
-    const name = 'Who is in each scene. Scene 1: Henry, Tom. Scene 2: Henry, Mona (at a distance)';
+    const name =
+      'Who is in each scene. Scene 1: Henry, Tom. Scene 2: Henry, Mona (at a distance)';
     expect(screen.getByRole('img', { name })).toBeTruthy();
   });
 
@@ -29,13 +35,17 @@ describe('SceneChart', () => {
     expect(screen.getByText('1')).toBeTruthy();
     expect(screen.queryByText('At noon')).toBeNull();
     cleanup();
-    const { container } = render(<SceneChart chart={CHART} width={PRINT_WIDTH} />);
+    const { container } = render(
+      <SceneChart chart={CHART} width={PRINT_WIDTH} />,
+    );
     expect(screen.queryByText('1')).toBeNull();
     expect(container.textContent).toContain('At noon');
   });
 
   it('draws the main character, the second person and the others in their colours, and a dot for who leaves', () => {
-    const { container } = render(<SceneChart chart={CHART} width={PHONE_WIDTH} />);
+    const { container } = render(
+      <SceneChart chart={CHART} width={PHONE_WIDTH} />,
+    );
     expect(container.querySelector('.life:not(.acc, .grey)')).toBeTruthy();
     expect(container.querySelector('.life.acc')).toBeTruthy();
     expect(container.querySelector('.life.grey')).toBeTruthy();

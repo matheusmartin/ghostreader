@@ -6,8 +6,12 @@ afterEach(cleanup);
 
 describe('Rich', () => {
   it('has typographic quotes and bold words, and no HTML from the text', () => {
-    const { container } = render(<Rich as="p" class="core-text" text={`It's **not** <i>new</i>`} />);
-    expect(container.innerHTML).toBe('<p class="core-text">It’s <b>not</b> &lt;i&gt;new&lt;/i&gt;</p>');
+    const { container } = render(
+      <Rich as="p" class="core-text" text={`It's **not** <i>new</i>`} />,
+    );
+    expect(container.innerHTML).toBe(
+      '<p class="core-text">It’s <b>not</b> &lt;i&gt;new&lt;/i&gt;</p>',
+    );
   });
 });
 

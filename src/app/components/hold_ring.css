@@ -1,4 +1,5 @@
-/* Long press, on every screen: a ring fills under the finger, then the menu opens. */
+/* Long press, on every screen: a ring fills under the finger, then the menu
+   opens. */
 .hold-ring {
   position: fixed;
   left: 0;
@@ -41,7 +42,8 @@
 }
 
 .hold-ring.on .fill {
-  animation: hold-fill var(--ring-fill, 450ms) linear var(--ring-delay, 150ms) forwards;
+  animation: hold-fill var(--ring-fill, 450ms) linear var(--ring-delay, 150ms)
+    forwards;
 }
 
 @keyframes hold-fill {

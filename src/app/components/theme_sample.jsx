@@ -1,18 +1,27 @@
-// The sample pages of the theme screen. They use the tokens of themes.css through data-scheme, so they are never out of
-// date.
+// The sample pages of the theme screen. They use the tokens of themes.css
+// through data-scheme, so they are never out of date.
 
 import './theme_sample.css';
 
 /** @import { JSX } from 'preact' */
 
-/** The size that the sample pages are drawn at (px), before they are scaled down; as in theme_sample.css. */
+/**
+ * The size that the sample pages are drawn at (px), before they are scaled
+ * down; as in theme_sample.css.
+ */
 export const PAGE_WIDTH = 390;
 export const PAGE_HEIGHT = 640;
 
 /** @type {[naive: string, book: string][]} */
 const VIEWS = [
-  ['Information represents reality', 'Information connects, creating new realities'],
-  ['Errors are misinformation or disinformation', 'Errors, lies and fictions are information too'],
+  [
+    'Information represents reality',
+    'Information connects, creating new realities',
+  ],
+  [
+    'Errors are misinformation or disinformation',
+    'Errors, lies and fictions are information too',
+  ],
   ['Cure for falsehood: more information', 'Truth needs a special effort'],
 ];
 
@@ -22,8 +31,14 @@ const POINTS = [
     'The populist claim',
     'Jan-Werner Müller, a German political philosopher, defines populism as claiming to alone represent the people.',
   ],
-  ['Technology sets the scale', 'Rome lacked the means for a mass conversation, and Nero for total control.'],
-  ['Takeaway', 'Judge a democracy by its conversation and its checks on the centre, not by its elections alone.'],
+  [
+    'Technology sets the scale',
+    'Rome lacked the means for a mass conversation, and Nero for total control.',
+  ],
+  [
+    'Takeaway',
+    'Judge a democracy by its conversation and its checks on the centre, not by its elections alone.',
+  ],
 ];
 
 /** @returns {JSX.Element} */
@@ -62,7 +77,9 @@ export function ComparisonPage() {
           <span class="tp-card on">{book}</span>
         </span>
       ))}
-      <span class="tp-key">Rejecting the naive view does not mean rejecting truth</span>
+      <span class="tp-key">
+        Rejecting the naive view does not mean rejecting truth
+      </span>
     </span>
   );
 }
@@ -89,7 +106,8 @@ export function CoverPage() {
     <span class="tp tp-middle">
       <span class="tp-cover">
         <span class="tp-label">Ideas</span>
-        <span class="tp-book">Nexus</span>A Brief History of Information Networks from the Stone Age to AI
+        <span class="tp-book">Nexus</span>A Brief History of Information
+        Networks from the Stone Age to AI
         <b>Yuval Noah Harari</b>
       </span>
     </span>

@@ -1,9 +1,13 @@
-// The icons of the menu: lines in the colour of the text, 24 × 24. The text or the aria-label beside
-// an icon says what it does, so a screen reader skips the icon.
+// The icons of the menu: lines in the colour of the text, 24 × 24. The text or
+// the aria-label beside an icon says what it does, so a screen reader skips the
+// icon.
 
 /** @import { JSX } from 'preact' */
 
-/** @typedef {'library' | 'download' | 'theme' | 'print' | 'back' | 'close'} IconName */
+/**
+ * @typedef {'library' | 'download' | 'theme' | 'print' | 'back' | 'close'}
+ *     IconName
+ */
 
 /** @type {Record<IconName, JSX.Element>} */
 const SHAPES = {

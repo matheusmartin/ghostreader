@@ -7,7 +7,10 @@ import { Label } from '../components/label.jsx';
  * @import { ScenesScreen } from '../../model/format.js'
  */
 
-/** What the marks of the scene chart mean: on a phone (numbered bands) and in the PDF (scene text). */
+/**
+ * What the marks of the scene chart mean: on a phone (numbered bands) and in
+ * the PDF (scene text).
+ */
 const CAPTION =
   'Scenes from top to bottom. Lines meet when people share a scene · dotted: from a distance · faint: away';
 

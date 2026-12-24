@@ -45,7 +45,8 @@
   height: 44px;
 }
 
-/* The strip: a colour bar and a knob to look at, and an invisible range input over them to use. */
+/* The strip: a colour bar and a knob to look at, and an invisible range input
+   over them to use. */
 .ts-strip {
   position: relative;
   flex: none;
@@ -96,7 +97,8 @@
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
-  padding: 2px calc(var(--safe-r) + 12px) calc(var(--safe-b) + 24px) calc(var(--safe-l) + 12px);
+  padding: 2px calc(var(--safe-r) + 12px) calc(var(--safe-b) + 24px)
+    calc(var(--safe-l) + 12px);
 }
 
 .ts-grid {
@@ -129,7 +131,8 @@
   border-color: var(--ink);
 }
 
-/* The size does not depend on the content, so a sample off the screen need not be drawn. */
+/* The size does not depend on the content, so a sample off the screen need not
+   be drawn. */
 .ts-thumb {
   display: block;
   position: relative;

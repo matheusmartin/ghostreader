@@ -1,11 +1,18 @@
-import { act, cleanup, fireEvent, render, screen } from '@testing-library/preact';
+import {
+  act,
+  cleanup,
+  fireEvent,
+  render,
+  screen,
+} from '@testing-library/preact';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { MenuContext, MenuHost } from '../menu_host.js';
 import { FakePlatform } from '../testing/fake_platform.js';
 import { Menu } from './menu.jsx';
 
 /**
- * Renders the menu and opens it. The time then passes, so the menu takes clicks.
+ * Renders the menu and opens it. The time then passes, so the menu takes
+ * clicks.
  * @returns {{ menu: MenuHost; platform: FakePlatform }}
  */
 function openMenu() {
@@ -54,7 +61,9 @@ describe('Menu', () => {
     expect(menu.isOpen).toBe(false);
     act(() => menu.open());
     platform.time += 1000;
-    fireEvent.click(/** @type {Element} */ (document.querySelector('.menu-backdrop')));
+    fireEvent.click(
+      /** @type {Element} */ (document.querySelector('.menu-backdrop')),
+    );
     expect(menu.isOpen).toBe(false);
   });
 
@@ -63,7 +72,9 @@ describe('Menu', () => {
     act(() => menu.close());
     act(() => menu.open());
     platform.time += 100;
-    fireEvent.click(/** @type {Element} */ (document.querySelector('.menu-backdrop')));
+    fireEvent.click(
+      /** @type {Element} */ (document.querySelector('.menu-backdrop')),
+    );
     fireEvent.click(screen.getByRole('button', { name: 'Close menu' }));
     expect(menu.isOpen).toBe(true);
   });
@@ -72,7 +83,9 @@ describe('Menu', () => {
     const { menu } = openMenu();
     fireEvent.keyDown(document.body, { key: 'Escape' });
     expect(menu.isOpen).toBe(false);
-    fireEvent.keyDown(screen.getByRole('button', { name: 'Below' }), { key: 'Enter' });
+    fireEvent.keyDown(screen.getByRole('button', { name: 'Below' }), {
+      key: 'Enter',
+    });
     expect(menu.isOpen).toBe(false);
     fireEvent.keyDown(document.body, { key: 'Enter' });
     expect(menu.isOpen).toBe(true);
@@ -84,6 +97,8 @@ describe('Menu', () => {
     expect(screen.getByRole('dialog', { name: 'Theme' })).toBeTruthy();
     fireEvent.click(screen.getByRole('button', { name: 'Back to the menu' }));
     expect(screen.queryByRole('dialog', { name: 'Theme' })).toBeNull();
-    expect(document.activeElement).toBe(screen.getByRole('button', { name: 'Theme' }));
+    expect(document.activeElement).toBe(
+      screen.getByRole('button', { name: 'Theme' }),
+    );
   });
 });

@@ -1,14 +1,23 @@
-// The theme screen, opened from the menu's Theme button and drawn over the menu:
+// The theme screen, opened from the menu's Theme button and drawn over the
+// menu:
 //
-//   strip    one gradient of the themes' base colours. It and the list move together.
-//   list     every theme as a small page of a book, in the theme's own colours, in rainbow order
+//   strip    one gradient of the themes' base colours. It and the list move
+//            together.
+//   list     every theme as a small page of a book, in the theme's own colours,
+//            in rainbow order
 //   one theme (a tap on the list)  three larger pages and one button to use it
 
 import { useLayoutEffect, useRef, useState } from 'preact/hooks';
 import { SCHEMES, STRIP } from '../../model/schemes.js';
 import { Button } from './button.jsx';
 import { Icon } from './icon.jsx';
-import { ComparisonPage, CoverPage, PAGE_HEIGHT, PAGE_WIDTH, TextPage } from './theme_sample.jsx';
+import {
+  ComparisonPage,
+  CoverPage,
+  PAGE_HEIGHT,
+  PAGE_WIDTH,
+  TextPage,
+} from './theme_sample.jsx';
 import './theme_screen.css';
 
 /**
@@ -18,7 +27,9 @@ import './theme_screen.css';
 
 /** @typedef {(typeof SCHEMES)[number]} Scheme */
 
-const GRADIENT = { '--strip': `linear-gradient(to right, ${STRIP.join(', ')})` };
+const GRADIENT = {
+  '--strip': `linear-gradient(to right, ${STRIP.join(', ')})`,
+};
 
 /**
  * @param {object} props
@@ -36,24 +47,32 @@ export function ThemeScreen({ theme, onBack }) {
    * @param {string} id
    * @returns {HTMLElement | null}
    */
-  const cardOf = (id) => /** @type {HTMLElement | null} */ (list.current?.querySelector(`[data-theme="${id}"]`));
+  const cardOf = (id) =>
+    /** @type {HTMLElement | null} */ (
+      list.current?.querySelector(`[data-theme="${id}"]`)
+    );
 
   // The screen opens at the theme in use.
   useLayoutEffect(() => {
     const card = cardOf(theme.inUse());
     if (!card || !list.current) return;
-    list.current.scrollTop = card.offsetTop - (list.current.clientHeight - card.offsetHeight) / 2;
+    list.current.scrollTop =
+      card.offsetTop - (list.current.clientHeight - card.offsetHeight) / 2;
     card.focus({ preventScroll: true });
   }, [theme]);
 
-  // After the larger pages close, the focus goes back to the card of their theme.
+  // After the larger pages close, the focus goes back to the card of their
+  // theme.
   const closed = useRef(/** @type {Scheme | null} */ (null));
   useLayoutEffect(() => {
-    if (!one && closed.current) cardOf(closed.current.id)?.focus({ preventScroll: true });
+    if (!one && closed.current) {
+      cardOf(closed.current.id)?.focus({ preventScroll: true });
+    }
     closed.current = one;
   }, [one]);
 
-  // The keys stay here: the screens and the menu under this one do not get them.
+  // The keys stay here: the screens and the menu under this one do not get
+  // them.
   /** @param {KeyboardEvent} e */
   const key = (e) => {
     e.stopPropagation();
@@ -64,10 +83,23 @@ export function ThemeScreen({ theme, onBack }) {
   };
 
   return (
-    <div class="theme-screen" role="dialog" aria-modal="true" aria-label="Theme" tabIndex={-1} onKeyDown={key}>
+    <div
+      class="theme-screen"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Theme"
+      tabIndex={-1}
+      onKeyDown={key}
+    >
       <div class="ts-main" inert={one !== null}>
         <header class="ts-top">
-          <button type="button" class="ts-back" title="Back to the menu" aria-label="Back to the menu" onClick={onBack}>
+          <button
+            type="button"
+            class="ts-back"
+            title="Back to the menu"
+            aria-label="Back to the menu"
+            onClick={onBack}
+          >
             <Icon name="back" stroke={2.2} />
           </button>
           <h2>Theme</h2>
@@ -91,7 +123,8 @@ export function ThemeScreen({ theme, onBack }) {
 }
 
 /**
- * The strip of the base colours. The start of the strip is the start of the list, and one moves the other.
+ * The strip of the base colours. The start of the strip is the start of the
+ * list, and one moves the other.
  * @param {object} props
  * @param {RefObject<HTMLDivElement>} props.list
  * @returns {JSX.Element}
@@ -106,12 +139,16 @@ function Strip({ list }) {
     if (!el || !input) return;
     /** @param {number} part 0 at the start, 1 at the end. */
     const moveKnob = (part) => {
-      const at = Math.min(STRIP.length - 1, Math.max(0, Math.round(part * (STRIP.length - 1))));
+      const at = Math.min(
+        STRIP.length - 1,
+        Math.max(0, Math.round(part * (STRIP.length - 1))),
+      );
       knob.current?.style.setProperty('--at', String(part));
       knob.current?.style.setProperty('--colour', STRIP[at]);
     };
     const scrollable = () => Math.max(1, el.scrollHeight - el.clientHeight);
-    let sliding = false; // the scroll event that follows a move of the strip must not move the strip
+    // the scroll event that follows a move of the strip must not move the strip
+    let sliding = false;
     const slide = () => {
       const part = Number(input.value) / 1000;
       const to = Math.round(part * scrollable());
@@ -141,7 +178,14 @@ function Strip({ list }) {
     <div class="ts-strip" style={GRADIENT}>
       <span class="ts-colours" />
       <span class="ts-knob" ref={knob} />
-      <input type="range" min={0} max={1000} defaultValue="0" aria-label="Go to a colour" ref={range} />
+      <input
+        type="range"
+        min={0}
+        max={1000}
+        defaultValue="0"
+        aria-label="Go to a colour"
+        ref={range}
+      />
     </div>
   );
 }
@@ -156,8 +200,12 @@ function Strip({ list }) {
 function ThemeList({ listRef, now, onPick }) {
   // The pages are drawn at one size and scaled to the space they have.
   useScale(listRef, (list) => {
-    const thumb = /** @type {HTMLElement | null} */ (list.querySelector('.ts-thumb'));
-    return thumb && thumb.offsetWidth > 0 ? thumb.offsetWidth / PAGE_WIDTH : null;
+    const thumb = /** @type {HTMLElement | null} */ (
+      list.querySelector('.ts-thumb')
+    );
+    return thumb && thumb.offsetWidth > 0
+      ? thumb.offsetWidth / PAGE_WIDTH
+      : null;
   });
   return (
     <div class="ts-list" ref={listRef}>
@@ -195,15 +243,32 @@ function ThemeList({ listRef, now, onPick }) {
 function OneTheme({ scheme, inUse, onClose, onUse }) {
   const pages = useRef(/** @type {HTMLDivElement | null} */ (null));
   const close = useRef(/** @type {HTMLButtonElement | null} */ (null));
-  useScale(pages, (el) => Math.min(1, el.clientHeight / PAGE_HEIGHT, (el.clientWidth - 72) / PAGE_WIDTH));
+  useScale(pages, (el) =>
+    Math.min(
+      1,
+      el.clientHeight / PAGE_HEIGHT,
+      (el.clientWidth - 72) / PAGE_WIDTH,
+    ),
+  );
   useLayoutEffect(() => close.current?.focus({ preventScroll: true }), []);
   return (
-    <div class="ts-one" data-scheme={scheme.id} role="group" aria-label={scheme.name}>
+    <div
+      class="ts-one"
+      data-scheme={scheme.id}
+      role="group"
+      aria-label={scheme.name}
+    >
       <header class="ts-one-top">
         <h2>{scheme.name}</h2>
         <Button text="Close" onClick={onClose} buttonRef={close} />
       </header>
-      <div class="ts-pages" role="img" aria-label={`Three pages in ${scheme.name}`} tabIndex={0} ref={pages}>
+      <div
+        class="ts-pages"
+        role="img"
+        aria-label={`Three pages in ${scheme.name}`}
+        tabIndex={0}
+        ref={pages}
+      >
         {[<ComparisonPage />, <TextPage />, <CoverPage />].map((page) => (
           <span class="ts-page">{page}</span>
         ))}
@@ -220,7 +285,8 @@ function OneTheme({ scheme, inUse, onClose, onUse }) {
 }
 
 /**
- * Keeps the scale of the sample pages in the CSS variable `--scale` of an element, each time its size changes.
+ * Keeps the scale of the sample pages in the CSS variable `--scale` of an
+ * element, each time its size changes.
  * @param {RefObject<HTMLElement>} ref
  * @param {(el: HTMLElement) => number | null} scaleOf Null: no change.
  */

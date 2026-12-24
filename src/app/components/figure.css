@@ -9,7 +9,8 @@
   margin-top: -0.4em;
 }
 
-/* Draw for a phone: viewBox about 340 wide; text sizes below are in viewBox units.               */
+/* Draw for a phone: viewBox about 340 wide; text sizes below are in viewBox
+   units. */
 .figure svg {
   display: block;
   width: 100%;
@@ -18,7 +19,8 @@
   font-family: var(--font);
 }
 
-/* A hand-made figure takes all the free height of its screen, and keeps its proportions. */
+/* A hand-made figure takes all the free height of its screen, and keeps its
+   proportions. */
 .svg-figure {
   flex: 1 1 auto;
   min-height: 0;
@@ -174,8 +176,9 @@
   text-anchor: end;
 }
 
-/* Same classes as hand-made figures, plus these. Text sizes are in viewBox units (CSS px at the   */
-/* design width: 340 on a phone, 640 in the PDF).                                                  */
+/* Same classes as hand-made figures, plus these. Text sizes are in viewBox
+   units (CSS px at the */
+/* design width: 340 on a phone, 640 in the PDF). */
 .figure svg .t4 {
   font-size: 10px;
   fill: var(--muted);

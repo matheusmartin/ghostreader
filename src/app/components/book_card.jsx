@@ -9,7 +9,8 @@ import './book_card.css';
  */
 
 /**
- * A book in the library. The whole card opens the book. The PDF is in the menu of the book.
+ * A book in the library. The whole card opens the book. The PDF is in the menu
+ * of the book.
  * @param {object} props
  * @param {Book} props.book
  * @param {() => void} props.onOpen
@@ -18,7 +19,12 @@ import './book_card.css';
 export function BookCard({ book, onOpen }) {
   return (
     <div class="book-card">
-      <button type="button" class="bc-open" aria-label={`Read ${book.title} by ${book.author}`} onClick={onOpen} />
+      <button
+        type="button"
+        class="bc-open"
+        aria-label={`Read ${book.title} by ${book.author}`}
+        onClick={onOpen}
+      />
       <span class="bc-top">
         <Label as="span">{guideLabel(book)}</Label>
         {book.sample && <Tag text="Sample" grey />}
@@ -43,7 +49,9 @@ export function BrokenBookCard({ id, errors }) {
       <Label as="span">Cannot open</Label>
       <span class="bc-title">{`${id}.json`}</span>
       <span class="bc-error">{errors[0] ?? 'Unknown error'}</span>
-      {errors.length > 1 && <span class="bc-error">{`and ${errors.length - 1} more problems`}</span>}
+      {errors.length > 1 && (
+        <span class="bc-error">{`and ${errors.length - 1} more problems`}</span>
+      )}
     </div>
   );
 }

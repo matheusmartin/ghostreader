@@ -11,13 +11,26 @@ describe('Mindmap', () => {
       { title: 'List', note: 'Tax' },
     ];
     const { container } = render(
-      <Mindmap chart={{ type: 'chart', chart: 'mindmap', centre: 'Networks', branches }} width={340} />,
+      <Mindmap
+        chart={{
+          type: 'chart',
+          chart: 'mindmap',
+          centre: 'Networks',
+          branches,
+        }}
+        width={340}
+      />,
     );
-    const chart = screen.getByRole('img', { name: 'A mind map of Networks: Myth (The Bible, Rome); List.' });
+    const chart = screen.getByRole('img', {
+      name: 'A mind map of Networks: Myth (The Bible, Rome); List.',
+    });
     expect(chart.getAttribute('data-overlap')).toBe('0');
     expect(container.querySelectorAll('path.ln')).toHaveLength(2);
     expect(container.querySelectorAll('path.strong')).toHaveLength(1);
-    const [key, other] = [container.querySelector('rect.k'), container.querySelector('rect.bt')];
+    const [key, other] = [
+      container.querySelector('rect.k'),
+      container.querySelector('rect.bt'),
+    ];
     expect(key?.getAttribute('x')).toBe('0');
     expect(Number(other?.getAttribute('x'))).toBeGreaterThan(170);
   });

@@ -11,8 +11,9 @@ import './menu_tile.css';
  */
 
 /**
- * The menu's button that downloads the PDF of a book, in the colours of the theme in use. In development there is no
- * built PDF, so it opens the print view.
+ * The menu's button that downloads the PDF of a book, in the colours of the
+ * theme in use. In development there is no built PDF, so it opens the print
+ * view.
  * @param {object} props
  * @param {Platform} props.platform
  * @param {Book} props.book
@@ -22,7 +23,11 @@ export function PdfTile({ platform, book }) {
   const [busy, setBusy] = useState(false);
   if (!platform.hasPdfs) {
     return (
-      <a class="menu-tile" href={printHash(book.id)} title="Print view (the PDF is built when the app is built)">
+      <a
+        class="menu-tile"
+        href={printHash(book.id)}
+        title="Print view (the PDF is built when the app is built)"
+      >
         <Icon name="download" />
         <span>Download PDF</span>
       </a>
@@ -31,7 +36,8 @@ export function PdfTile({ platform, book }) {
 
   /** @param {MouseEvent} event */
   const download = async (event) => {
-    // The built file has the colours of Paper: the browser downloads it as it is.
+    // The built file has the colours of Paper: the browser downloads it as it
+    // is.
     if (platform.theme.inUse() === 'paper' && !busy) return;
     event.preventDefault();
     if (busy) return;
@@ -40,7 +46,11 @@ export function PdfTile({ platform, book }) {
     setBusy(false);
   };
   return (
-    <a class="menu-tile" {...pdfFile(book)} onClick={(event) => void download(event)}>
+    <a
+      class="menu-tile"
+      {...pdfFile(book)}
+      onClick={(event) => void download(event)}
+    >
       <Icon name="download" />
       <span>{busy ? 'Making the PDF…' : 'Download PDF'}</span>
     </a>

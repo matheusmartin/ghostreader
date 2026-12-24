@@ -8,7 +8,8 @@ import './scene_list.css';
  */
 
 /**
- * The scenes of a scenes block as a numbered list. The numbers match the bands of the scene chart.
+ * The scenes of a scenes block as a numbered list. The numbers match the bands
+ * of the scene chart.
  * @param {object} props
  * @param {SceneListScreen} props.screen
  * @returns {JSX.Element}

@@ -3,20 +3,29 @@
   <head>
     <meta charset="utf-8" />
     <!-- viewport-fit=cover: draw under the notch and the home indicator; the CSS keeps text in the safe area. -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
 
     <!-- The deploy (.github/workflows/deploy.yml) replaces the next line with the Content Security Policy. Only the
          deployed app has it. -->
     <!-- content-security-policy -->
 
-    <meta name="description" content="Read books with charts, infographics and summaries." />
+    <meta
+      name="description"
+      content="Read books with charts, infographics and summaries."
+    />
     <meta name="theme-color" content="#fafafa" />
     <!-- The theme before the first paint, so it never flashes. Not a module: the browser runs it before it draws. -->
     <script src="theme.js"></script>
     <!-- iPhone and iPad: full screen when opened from the home screen. -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta
+      name="apple-mobile-web-app-status-bar-style"
+      content="black-translucent"
+    />
     <meta name="apple-mobile-web-app-title" content="Ghostreader" />
     <link rel="manifest" href="manifest.webmanifest" />
     <link rel="icon" href="icons/icon.svg" type="image/svg+xml" />
@@ -25,7 +34,13 @@
   </head>
   <body>
     <!-- Arrow head for SVG figures (classes ar, ara). It takes the colour of the line. -->
-    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+    <svg
+      width="0"
+      height="0"
+      style="position: absolute"
+      aria-hidden="true"
+      focusable="false"
+    >
       <defs>
         <marker
           id="arw"

@@ -8,7 +8,8 @@ import './compare.css';
  */
 
 /**
- * Two columns compared row by row, with the conclusion as the key element under both.
+ * Two columns compared row by row, with the conclusion as the key element under
+ * both.
  * @param {object} props
  * @param {CompareChart} props.chart
  * @returns {JSX.Element}
@@ -20,7 +21,11 @@ export function Compare({ chart }) {
       <div class="cmp-head">{chart.columns[1]}</div>
       {chart.rows.map((row) =>
         row.map((text, column) => (
-          <Rich as="div" class={chart.negative === column ? 'cmp-cell neg' : 'cmp-cell'} text={text} />
+          <Rich
+            as="div"
+            class={chart.negative === column ? 'cmp-cell neg' : 'cmp-cell'}
+            text={text}
+          />
         )),
       )}
       {chart.key && <KeyElement class="cmp-key" text={chart.key} />}

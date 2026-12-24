@@ -18,7 +18,9 @@ export function Branches({ chart }) {
       <Rich as="div" class="br-start" text={chart.start} />
       <ul class="br-options">
         {chart.options.map((option) => (
-          <li class={`br-opt${option.key ? ' key-opt' : ''}${option.negative ? ' neg' : ''}`}>
+          <li
+            class={`br-opt${option.key ? ' key-opt' : ''}${option.negative ? ' neg' : ''}`}
+          >
             <Rich class="br-title" text={option.title} />
             {option.text && <Rich class="br-text" text={option.text} />}
           </li>

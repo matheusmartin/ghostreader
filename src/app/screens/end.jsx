@@ -20,7 +20,9 @@ export function End({ context }) {
       <Label as="span">The end</Label>
       <h1 class="end-title">{book.title}</h1>
       <p class="end-text">
-        {book.upTo ? `This guide covers the book to ${book.upTo}.` : 'You have reached the end of the guide.'}
+        {book.upTo
+          ? `This guide covers the book to ${book.upTo}.`
+          : 'You have reached the end of the guide.'}
       </p>
       <div class="end-actions">
         <Button text="Back to the library" onClick={context.exit} primary />

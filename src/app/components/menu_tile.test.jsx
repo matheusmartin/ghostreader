@@ -6,7 +6,14 @@ afterEach(cleanup);
 
 it('is a button with an icon and a label', () => {
   const onClick = vi.fn();
-  render(<MenuTile icon="theme" label="Theme" onClick={onClick} class="menu-theme" />);
+  render(
+    <MenuTile
+      icon="theme"
+      label="Theme"
+      onClick={onClick}
+      class="menu-theme"
+    />,
+  );
   const tile = screen.getByRole('button', { name: 'Theme' });
   fireEvent.click(tile);
   expect(onClick).toHaveBeenCalledOnce();

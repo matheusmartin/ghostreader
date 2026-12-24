@@ -9,10 +9,12 @@ import './jacket.css';
  */
 
 /**
- * The jacket of a book: its type, title and author. It is on the cover screen and on the first page of the PDF.
+ * The jacket of a book: its type, title and author. It is on the cover screen
+ * and on the first page of the PDF.
  * @param {object} props
  * @param {Book} props.book
- * @param {boolean} [props.printed] True in the PDF: a long title has no smaller type, and a sample book has no tag.
+ * @param {boolean} [props.printed] True in the PDF: a long title has no smaller
+ *     type, and a sample book has no tag.
  * @returns {JSX.Element}
  */
 export function Jacket({ book, printed = false }) {
@@ -27,7 +29,15 @@ export function Jacket({ book, printed = false }) {
           {book.sample && <Tag text="Sample" grey />}
         </div>
       )}
-      <h1 class={!printed && book.title.length > 28 ? 'cover-title long' : 'cover-title'}>{book.title}</h1>
+      <h1
+        class={
+          !printed && book.title.length > 28
+            ? 'cover-title long'
+            : 'cover-title'
+        }
+      >
+        {book.title}
+      </h1>
       {book.subtitle && <p class="cover-sub">{book.subtitle}</p>}
       <p class="cover-author">{book.author}</p>
       {book.edition && <p class="cover-edition">{book.edition}</p>}

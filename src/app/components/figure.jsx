@@ -1,5 +1,6 @@
-// The box of a chart or of a hand-made figure, and the caption under it. figure.css has the app's diagram language: the
-// classes that the charts and the figures of the book files use.
+// The box of a chart or of a hand-made figure, and the caption under it.
+// figure.css has the app's diagram language: the classes that the charts and
+// the figures of the book files use.
 
 import './figure.css';
 
@@ -7,7 +8,8 @@ import './figure.css';
 
 /**
  * @param {object} props
- * @param {boolean} [props.svg] True for an SVG: it takes the free height of the screen and keeps its proportions.
+ * @param {boolean} [props.svg] True for an SVG: it takes the free height of the
+ *     screen and keeps its proportions.
  * @param {Ref<HTMLDivElement>} [props.figureRef]
  * @param {ComponentChildren} [props.children]
  * @returns {JSX.Element}

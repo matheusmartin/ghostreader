@@ -1,6 +1,11 @@
 // @vitest-environment happy-dom
 import { beforeEach, describe, expect, it, vi } from 'vitest';
-import { getSchemeChoice, schemeInUse, setScheme, startScheme } from './scheme.js';
+import {
+  getSchemeChoice,
+  schemeInUse,
+  setScheme,
+  startScheme,
+} from './scheme.js';
 
 /** True while the device is in dark mode. */
 let dark = false;
@@ -11,8 +16,12 @@ beforeEach(() => {
   localStorage.clear();
   dark = false;
   device = new EventTarget();
-  vi.stubGlobal('matchMedia', () => ({ matches: dark, addEventListener: device.addEventListener.bind(device) }));
-  document.head.innerHTML = '<style>[data-scheme="nord"] { --paper: #2e3440; }</style><meta name="theme-color">';
+  vi.stubGlobal('matchMedia', () => ({
+    matches: dark,
+    addEventListener: device.addEventListener.bind(device),
+  }));
+  document.head.innerHTML =
+    '<style>[data-scheme="nord"] { --paper: #2e3440; }</style><meta name="theme-color">';
 });
 
 describe('Scheme', () => {
@@ -39,6 +48,10 @@ describe('Scheme', () => {
   it('gives the bars of the browser the colour of the page', () => {
     startScheme();
     setScheme('nord');
-    expect(document.querySelector('meta[name="theme-color"]')?.getAttribute('content')).toBe('#2e3440');
+    expect(
+      document
+        .querySelector('meta[name="theme-color"]')
+        ?.getAttribute('content'),
+    ).toBe('#2e3440');
   });
 });

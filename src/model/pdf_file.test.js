@@ -4,7 +4,14 @@ import { pdfFile } from './pdf_file.js';
 /** @import { Book } from './format.js' */
 
 /** @type {Book} */
-const book = { format: 1, id: 'nexus', type: 'ideas', title: 'Nexus', author: 'Yuval Noah Harari', parts: [] };
+const book = {
+  format: 1,
+  id: 'nexus',
+  type: 'ideas',
+  title: 'Nexus',
+  author: 'Yuval Noah Harari',
+  parts: [],
+};
 
 it('names the file with the surname, the title, the year, the type and the limit', () => {
   expect(pdfFile({ ...book, year: 2024, upTo: 'Chapter 3' })).toEqual({
@@ -15,5 +22,7 @@ it('names the file with the surname, the title, the year, the type and the limit
 });
 
 it('leaves out the characters that a file name cannot have', () => {
-  expect(pdfFile({ ...book, title: 'What? A/B: "C"' }).download).toBe('Harari - What AB C - Ideas.pdf');
+  expect(pdfFile({ ...book, title: 'What? A/B: "C"' }).download).toBe(
+    'Harari - What AB C - Ideas.pdf',
+  );
 });

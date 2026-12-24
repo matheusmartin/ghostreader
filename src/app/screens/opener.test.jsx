@@ -12,8 +12,12 @@ describe('Opener', () => {
     const chapter = plan.chapters.find((c) => c.id === 'ch1');
     if (!chapter) throw new Error('no chapter');
     const jump = vi.fn();
-    render(<Opener chapter={chapter} context={{ plan, jump, exit: () => {} }} />);
-    expect(screen.getByRole('heading', { name: 'Title 1' }).className).toBe('opener-title');
+    render(
+      <Opener chapter={chapter} context={{ plan, jump, exit: () => {} }} />,
+    );
+    expect(screen.getByRole('heading', { name: 'Title 1' }).className).toBe(
+      'opener-title',
+    );
     fireEvent.click(screen.getByRole('button', { name: /Recap/ }));
     expect(jump).toHaveBeenCalledWith(chapter.sections[0].first);
     expect(screen.getByText('1 screen')).toBeTruthy();
@@ -41,7 +45,12 @@ describe('Opener', () => {
     });
     const chapter = plan.chapters.find((c) => c.id === 'c');
     if (!chapter) throw new Error('no chapter');
-    render(<Opener chapter={chapter} context={{ plan, jump: () => {}, exit: () => {} }} />);
+    render(
+      <Opener
+        chapter={chapter}
+        context={{ plan, jump: () => {}, exit: () => {} }}
+      />,
+    );
     expect(screen.getByText('2 screens')).toBeTruthy();
     expect(screen.getByRole('heading').className).toBe('opener-title long');
   });

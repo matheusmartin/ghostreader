@@ -1,21 +1,30 @@
 import { beforeEach, describe, expect, it } from 'vitest';
 import { fitScreen } from './fit.js';
 
-/** The height of the text at its full size, in a screen of 100 px. happy-dom does no layout. */
+/**
+ * The height of the text at its full size, in a screen of 100 px. happy-dom
+ * does no layout.
+ */
 let full = 0;
 /** @type {HTMLElement} */
 let screen;
 
 /** @returns {number} */
-const fit = () => Number(body().style.getPropertyValue('--fit'));
+function fit() {
+  return Number(body().style.getPropertyValue('--fit'));
+}
 /** @returns {HTMLElement} */
-const body = () => /** @type {HTMLElement} */ (screen.firstElementChild);
+function body() {
+  return /** @type {HTMLElement} */ (screen.firstElementChild);
+}
 
 beforeEach(() => {
   screen = document.createElement('section');
   screen.innerHTML = '<div class="screen-body"></div>';
   Object.defineProperty(body(), 'clientHeight', { value: 100 });
-  Object.defineProperty(body(), 'scrollHeight', { get: () => Math.max(100, full * fit() ** 2) });
+  Object.defineProperty(body(), 'scrollHeight', {
+    get: () => Math.max(100, full * fit() ** 2),
+  });
 });
 
 describe('fitScreen', () => {

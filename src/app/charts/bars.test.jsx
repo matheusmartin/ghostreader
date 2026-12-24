@@ -10,7 +10,9 @@ describe('Bars', () => {
       { label: 'Rome', value: 12500, focus: true },
       { label: 'Athens', value: 5000 },
     ];
-    const { container } = render(<Bars chart={{ type: 'chart', chart: 'bars', data }} />);
+    const { container } = render(
+      <Bars chart={{ type: 'chart', chart: 'bars', data }} />,
+    );
     const [rome, athens] = screen.getAllByRole('listitem');
     expect(rome.textContent).toBe('Rome12,500');
     expect(rome.classList.contains('focus')).toBe(true);

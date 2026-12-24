@@ -1,34 +1,49 @@
-// Content checks for a valid book (run validate.js first). Each problem is "<path>: <message>".
-// They enforce the writing rules of the ghostreader-book skill that a program can check:
+// Content checks for a valid book (run validate.js first). Each problem is
+// "<path>: <message>". They enforce the writing rules of the ghostreader-book
+// skill that a program can check:
 //
-//   limits      words per field and items per block, strict for phone screens (one screen must
-//               fit without scrolling) and looser for blocks marked only: "pdf"
-//   style       sentence-case labels without a full stop; Mr, Mrs, Dr, St without points;
-//               British spelling (-ise, colour, centre…); no quotations from the book
-//   spoilers    with "upTo": no words that look past the limit ("eventually", "in the end")
-//   charts      scene text with the {when} and [where] the book gives; ring links between neighbours
-//   structure   only the book's own chapters: no guide-made overview chapter (S, B, K, W, T, M)
+//   limits      words per field and items per block, strict for phone screens
+//               (one screen must fit without scrolling) and looser for blocks
+//               marked only: "pdf"
+//   style       sentence-case labels without a full stop; Mr, Mrs, Dr, St
+//               without points; British spelling (-ise, colour, centre…); no
+//               quotations from the book
+//   spoilers    with "upTo": no words that look past the limit ("eventually",
+//               "in the end")
+//   charts      scene text with the {when} and [where] the book gives; ring
+//               links between neighbours
+//   structure   only the book's own chapters: no guide-made overview chapter
+//               (S, B, K, W, T, M)
 //   resume      every written chapter ends with "Where it stands" (four fixed
-//               parts) and, optionally, "Still open": the screens a reader returns to
-//   causes      events are linked by cause ("because", "so"), not by time alone ("and then")
-//   sections    chapters have five sections, in order: Before this chapter (not in the first
-//               chapter), Recap, In short, Key moments (diagrams only, and the list of places of a
-//               map; in Fiction and True story, with a scenes chart or a timeline; in How-to, with a
+//               parts) and, optionally, "Still open": the screens a reader
+//               returns to
+//   causes      events are linked by cause ("because", "so"), not by time alone
+//               ("and then")
+//   sections    chapters have five sections, in order: Before this chapter (not
+//               in the first chapter), Recap, In short, Key moments (diagrams
+//               only, and the list of places of a map; in Fiction and True
+//               story, with a scenes chart or a timeline; in How-to, with a
 //               flow or a cycle), Where it stands
 //
 // `npm run validate` fails on any problem in a bundled book.
 
-/** @import { Book, BookType, Chapter, NetworkChart, Only, ScenesScreen, Screen } from './format.js' */
+/**
+ * @import { Book, BookType, Chapter, NetworkChart, Only, ScenesScreen, Screen }
+ *     from './format.js'
+ */
 
 /** @typedef {[app: number, pdf: number]} Limit */
 
 /**
- * Numbers of the overview chapters earlier skill versions added (Where you stopped, The book in
- * one page, Key concepts, Who's who, Story threads, map). A guide has only the book's chapters.
+ * Numbers of the overview chapters earlier skill versions added (Where you
+ * stopped, The book in one page, Key concepts, Who's who, Story threads, map).
+ * A guide has only the book's chapters.
  */
 const GUIDE_MADE = new Set(['S', 'B', 'K', 'W', 'T', 'M']);
 
-/** Most words or items: one number, or [on a phone screen, in a PDF-only block]. */
+/**
+ * Most words or items: one number, or [on a phone screen, in a PDF-only block].
+ */
 const L = /** @type {const} */ ({
   label: 5,
   caption: 16,
@@ -105,24 +120,45 @@ const L = /** @type {const} */ ({
 const NAME_CHARS = 22;
 
 /**
- * The resume screens at the end of every written chapter (skill: references/resume.md).
- * "Where it stands" has these four parts, in this order.
+ * The resume screens at the end of every written chapter (skill:
+ * references/resume.md). "Where it stands" has these four parts, in this order.
  */
 const WHERE_IT_STANDS = 'Where it stands';
 const STILL_OPEN = 'Still open';
-const STORY_STANDS = ['When and where', 'Who is there', 'What they want', 'What just happened'];
+const STORY_STANDS = [
+  'When and where',
+  'Who is there',
+  'What they want',
+  'What just happened',
+];
 /** @type {Record<BookType, string[]>} */
 const STANDS_TITLES = {
   fiction: STORY_STANDS,
   'true-story': STORY_STANDS,
-  ideas: ['The question', 'Established so far', 'This chapter adds', 'Where it stops'],
+  ideas: [
+    'The question',
+    'Established so far',
+    'This chapter adds',
+    'Where it stops',
+  ],
   'how-to': ['The goal', 'Steps so far', 'This chapter adds', 'What to try'],
 };
 const STILL_OPEN_ROWS = 3;
-/** The sections of every chapter, in this order (skill: references/guides.md). */
-const FIVE_SECTIONS = ['Before this chapter', 'Recap', 'In short', 'Key moments', 'Where it stands'];
+/**
+ * The sections of every chapter, in this order (skill: references/guides.md).
+ */
+const FIVE_SECTIONS = [
+  'Before this chapter',
+  'Recap',
+  'In short',
+  'Key moments',
+  'Where it stands',
+];
 const DIAGRAMS = new Set(['chart', 'figure', 'scenes']);
-/** "and then", or a sentence or item that starts with "Then": order without a cause. */
+/**
+ * "and then", or a sentence or item that starts with "Then": order without a
+ * cause.
+ */
 const THEN = /\band then\b|(?:^|[.!?;:]\s+)then\b/i;
 
 // British spelling: whole words.
@@ -231,11 +267,12 @@ const NOT_PROSE = new Set([
  * @param {string} s
  * @returns {number}
  */
-const words = (s) =>
-  s
+function words(s) {
+  return s
     .replace(/[{}[\]*]/g, '')
     .split(/\s+/)
     .filter((w) => /[\p{L}\p{N}]/u.test(w)).length;
+}
 
 /**
  * @param {Book} book
@@ -248,29 +285,55 @@ export function lintBook(book) {
   const say = (path, msg) => {
     out.push(path ? `${path}: ${msg}` : msg);
   };
-  /** @type {(path: string, field: string, text: string | undefined, max: number) => void} */
+  /**
+   * @type {(path: string, field: string, text: string | undefined, max: number)
+   *     => void}
+   */
   const limit = (path, field, text, max) => {
-    if (text !== undefined && words(text) > max) say(path, `"${field}" has ${words(text)} words; at most ${max}`);
+    if (text !== undefined && words(text) > max) {
+      say(path, `"${field}" has ${words(text)} words; at most ${max}`);
+    }
   };
   /** @type {(path: string, what: string, n: number, max: number) => void} */
   const count = (path, what, n, max) => {
-    if (n > max)
-      say(path, `${n} ${what}; at most ${max} (split it into two screens, or mark the fuller one only: "pdf")`);
+    if (n > max) {
+      say(
+        path,
+        `${n} ${what}; at most ${max} (split it into two screens, or mark the fuller one only: "pdf")`,
+      );
+    }
   };
   /** @type {(path: string, field: string, text: string | undefined) => void} */
   const lab = (path, field, text) => {
     if (text === undefined) return;
     limit(path, field, text, L.label);
-    if (/\.\s*$/.test(text)) say(path, `"${field}" ends with a full stop: labels have none`);
-    if (!/^[\p{Lu}\p{N}"'‘“(]/u.test(text)) say(path, `"${field}" must start with a capital letter`);
-    const ws = text.split(/\s+/).filter((w) => /\p{L}/u.test(w) && !/^(I|II|III|IV|V|VI|Mr|Mrs|Ms|Dr|St|·)$/.test(w));
-    if (ws.length >= 2 && ws.every((w) => /^[\p{Lu}]/u.test(w)))
-      say(path, `"${field}" is in title case: use sentence case ("${sentenceCase(text)}")`);
+    if (/\.\s*$/.test(text)) {
+      say(path, `"${field}" ends with a full stop: labels have none`);
+    }
+    if (!/^[\p{Lu}\p{N}"'‘“(]/u.test(text)) {
+      say(path, `"${field}" must start with a capital letter`);
+    }
+    const ws = text
+      .split(/\s+/)
+      .filter(
+        (w) =>
+          /\p{L}/u.test(w) && !/^(I|II|III|IV|V|VI|Mr|Mrs|Ms|Dr|St|·)$/.test(w),
+      );
+    if (ws.length >= 2 && ws.every((w) => /^[\p{Lu}]/u.test(w))) {
+      say(
+        path,
+        `"${field}" is in title case: use sentence case ("${sentenceCase(text)}")`,
+      );
+    }
   };
 
   const firstWritten = book.parts
     .flatMap((p) => p.chapters)
-    .find((c) => (c.screens ?? c.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf'));
+    .find((c) =>
+      (c.screens ?? c.sections?.flatMap((sec) => sec.screens) ?? []).some(
+        (s) => s.only !== 'pdf',
+      ),
+    );
   book.parts.forEach((part, pi) =>
     part.chapters.forEach((ch, ci) => {
       const cp = `parts[${pi}].chapters[${ci}]`;
@@ -289,24 +352,36 @@ export function lintBook(book) {
       ch.sections?.forEach((sec, si) => {
         const sp = `${cp}.sections[${si}]`;
         lab(sp, 'title', sec.title);
-        sec.screens.forEach((s, i) => visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'));
+        sec.screens.forEach((s, i) =>
+          visit(s, `${sp}.screens[${i}]`, sec.only === 'pdf' ? 'pdf' : 'app'),
+        );
       });
-      resume(ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [], cp);
+      resume(
+        ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? [],
+        cp,
+      );
       fiveSections(ch, cp, firstWritten === ch);
     }),
   );
   return out;
 
   /**
-   * The five sections of a chapter in order, each with the screens it is made of.
+   * The five sections of a chapter in order, each with the screens it is made
+   * of.
    * @param {Chapter} ch
    * @param {string} cp
    * @param {boolean} first True for the first written chapter of the book.
    */
   function fiveSections(ch, cp, first) {
-    const written = (ch.screens ?? ch.sections?.flatMap((sec) => sec.screens) ?? []).some((s) => s.only !== 'pdf');
+    const written = (
+      ch.screens ??
+      ch.sections?.flatMap((sec) => sec.screens) ??
+      []
+    ).some((s) => s.only !== 'pdf');
     if (!written) return;
-    const want = FIVE_SECTIONS.filter((t) => !(first && t === 'Before this chapter'));
+    const want = FIVE_SECTIONS.filter(
+      (t) => !(first && t === 'Before this chapter'),
+    );
     const got = (ch.sections ?? []).map((sec) => sec.title);
     if (got.join('|') !== want.join('|')) {
       say(
@@ -318,13 +393,21 @@ export function lintBook(book) {
     ch.sections?.forEach((sec, si) => {
       const sp = `${cp}.sections[${si}]`;
       const app = sec.screens.filter((s) => s.only !== 'pdf');
-      /** @type {(ok: (s: Screen, before?: Screen) => boolean, what: string) => void} */
+      /**
+       * @type {(ok: (s: Screen, before?: Screen) => boolean, what: string) =>
+       *     void}
+       */
       const kinds = (ok, what) => {
-        if (!sec.screens.every((s, i) => ok(s, sec.screens[i - 1]))) say(sp, `"${sec.title}" holds ${what} only`);
+        if (!sec.screens.every((s, i) => ok(s, sec.screens[i - 1]))) {
+          say(sp, `"${sec.title}" holds ${what} only`);
+        }
       };
       switch (sec.title) {
         case 'Before this chapter':
-          kinds((s) => s.type === 'list', 'a list: one row per earlier part, then per earlier chapter of this part');
+          kinds(
+            (s) => s.type === 'list',
+            'a list: one row per earlier part, then per earlier chapter of this part',
+          );
           break;
         case 'Recap':
           kinds((s) => s.type === 'text', 'text');
@@ -332,38 +415,66 @@ export function lintBook(book) {
         case 'In short': {
           kinds((s) => s.type === 'points', 'points');
           const last = app.at(-1);
-          if (last?.type === 'points' && last.items.at(-1)?.title !== 'Takeaway')
+          if (
+            last?.type === 'points' &&
+            last.items.at(-1)?.title !== 'Takeaway'
+          ) {
             say(sp, '"In short" ends with an item titled "Takeaway"');
+          }
           break;
         }
         case 'Key moments': {
           // A map's numbered places may stand in a list right after it.
           kinds(
-            (s, before) => DIAGRAMS.has(s.type) || (s.type === 'list' && before?.type === 'figure'),
+            (s, before) =>
+              DIAGRAMS.has(s.type) ||
+              (s.type === 'list' && before?.type === 'figure'),
             'diagrams (charts, figures, scenes)',
           );
           const diagrams = app.filter((s) => DIAGRAMS.has(s.type)).length;
-          if (diagrams < 2) say(sp, `"Key moments" needs at least two diagrams on the phone (has ${diagrams})`);
+          if (diagrams < 2) {
+            say(
+              sp,
+              `"Key moments" needs at least two diagrams on the phone (has ${diagrams})`,
+            );
+          }
           if (
             STANDS_TITLES[book.type] === STORY_STANDS &&
-            !app.some((s) => s.type === 'scenes' || (s.type === 'chart' && s.chart === 'timeline'))
+            !app.some(
+              (s) =>
+                s.type === 'scenes' ||
+                (s.type === 'chart' && s.chart === 'timeline'),
+            )
           ) {
-            say(sp, '"Key moments" of a story needs a scenes chart or a timeline on the phone');
+            say(
+              sp,
+              '"Key moments" of a story needs a scenes chart or a timeline on the phone',
+            );
           }
           if (
             book.type === 'how-to' &&
-            !app.some((s) => s.type === 'chart' && (s.chart === 'flow' || s.chart === 'cycle'))
+            !app.some(
+              (s) =>
+                s.type === 'chart' &&
+                (s.chart === 'flow' || s.chart === 'cycle'),
+            )
           ) {
-            say(sp, '"Key moments" of a How-to book needs the steps as a flow or a cycle on the phone');
+            say(
+              sp,
+              '"Key moments" of a How-to book needs the steps as a flow or a cycle on the phone',
+            );
           }
           break;
         }
+        default:
+        // The other sections have no rule for their screens.
       }
     });
   }
 
   /**
-   * A written chapter ends with "Where it stands", then optionally "Still open", in app and PDF.
+   * A written chapter ends with "Where it stands", then optionally "Still
+   * open", in app and PDF.
    * @param {Screen[]} screens
    * @param {string} cp
    */
@@ -380,24 +491,39 @@ export function lintBook(book) {
         `the last screens must be "${WHERE_IT_STANDS}" (points: ${titles.map((t) => `"${t}"`).join(', ')}), then optionally "${STILL_OPEN}"`,
       );
     } else if (stands.type !== 'points' || stands.only) {
-      say(cp, `"${WHERE_IT_STANDS}" must be a points screen in both the app and the PDF (no "only")`);
+      say(
+        cp,
+        `"${WHERE_IT_STANDS}" must be a points screen in both the app and the PDF (no "only")`,
+      );
     } else {
       const got = stands.items.map((it) => it.title);
-      if (got.join('|') !== titles.join('|'))
+      if (got.join('|') !== titles.join('|')) {
         say(
           cp,
           `"${WHERE_IT_STANDS}" needs the items ${titles.map((t) => `"${t}"`).join(', ')}, in this order (has ${got.map((t) => `"${t}"`).join(', ')})`,
         );
+      }
     }
     if (open) {
-      if (open.type !== 'list' || open.only)
-        say(cp, `"${STILL_OPEN}" must be a list screen in both the app and the PDF (no "only")`);
-      else if (open.rows.length < 1 || open.rows.length > STILL_OPEN_ROWS)
-        say(cp, `"${STILL_OPEN}" needs 1–${STILL_OPEN_ROWS} rows (has ${open.rows.length})`);
+      if (open.type !== 'list' || open.only) {
+        say(
+          cp,
+          `"${STILL_OPEN}" must be a list screen in both the app and the PDF (no "only")`,
+        );
+      } else if (open.rows.length < 1 || open.rows.length > STILL_OPEN_ROWS) {
+        say(
+          cp,
+          `"${STILL_OPEN}" needs 1–${STILL_OPEN_ROWS} rows (has ${open.rows.length})`,
+        );
+      }
     }
     screens.forEach((s, i) => {
-      if (i < n - 2 && (s.label === WHERE_IT_STANDS || s.label === STILL_OPEN))
+      if (
+        i < n - 2 &&
+        (s.label === WHERE_IT_STANDS || s.label === STILL_OPEN)
+      ) {
         say(cp, `"${s.label}" must be at the end of the chapter`);
+      }
     });
   }
 
@@ -413,19 +539,40 @@ export function lintBook(book) {
       if (br) say(path, `British spelling: "${w}" → ${br}`);
     }
     for (const m of text.matchAll(IZE)) {
-      if (!IZE_OK.has(m[0].toLowerCase()))
-        say(path, `British spelling: "${m[0]}" → -ise ("${m[0].replace(/iz/i, 'is')}")`);
+      if (!IZE_OK.has(m[0].toLowerCase())) {
+        say(
+          path,
+          `British spelling: "${m[0]}" → -ise ("${m[0].replace(/iz/i, 'is')}")`,
+        );
+      }
     }
     for (const m of text.matchAll(/["“]([^"”]+)["”]/g)) {
-      if (words(m[1]) >= 6) say(path, `possible quotation ("${m[1].slice(0, 30)}…"): paraphrase the book instead`);
+      if (words(m[1]) >= 6) {
+        say(
+          path,
+          `possible quotation ("${m[1].slice(0, 30)}…"): paraphrase the book instead`,
+        );
+      }
     }
     if (book.upTo) {
       const sp = text.replace(/\{[^{}]*\}/g, '').match(SPOILER);
-      if (sp) say(path, `"${sp[0]}" looks past the limit (upTo ${book.upTo}): leave it out`);
+      if (sp) {
+        say(
+          path,
+          `"${sp[0]}" looks past the limit (upTo ${book.upTo}): leave it out`,
+        );
+      }
     }
-    // Time marks ({Then}) and timeline "when" fields may order events; prose must say why.
-    if (!/\.when$/.test(path) && THEN.test(text.replace(/\{[^{}]*\}/g, '').trim())) {
-      say(path, `"then" orders events without a cause: say why ("because", "so"), or cut it`);
+    // Time marks ({Then}) and timeline "when" fields may order events; prose
+    // must say why.
+    if (
+      !/\.when$/.test(path) &&
+      THEN.test(text.replace(/\{[^{}]*\}/g, '').trim())
+    ) {
+      say(
+        path,
+        `"then" orders events without a cause: say why ("because", "so"), or cut it`,
+      );
     }
   }
 
@@ -460,7 +607,9 @@ export function lintBook(book) {
         break;
       case 'steps':
         count(p, 'steps', s.steps.length, max(L.steps));
-        s.steps.forEach((st, i) => limit(`${p}.steps[${i}]`, 'step', st, max(L.step)));
+        s.steps.forEach((st, i) =>
+          limit(`${p}.steps[${i}]`, 'step', st, max(L.step)),
+        );
         break;
       case 'list':
         count(p, 'rows', s.rows.length, max(L.rows));
@@ -478,11 +627,12 @@ export function lintBook(book) {
         break;
       case 'text': {
         const total = s.paragraphs.reduce((n, para) => n + words(para), 0);
-        if (total > max(L.textTotal))
+        if (total > max(L.textTotal)) {
           say(
             p,
             `${total} words; at most ${max(L.textTotal)}${t === 0 ? ' on a screen (mark a longer text only: "pdf")' : ''}`,
           );
+        }
         break;
       }
       case 'scenes':
@@ -494,12 +644,21 @@ export function lintBook(book) {
         switch (s.chart) {
           case 'bars':
             count(p, 'bars', s.data.length, max(L.bars));
-            s.data.forEach((d, i) => limit(`${p}.data[${i}]`, 'label', d.label, max(L.barLabel)));
+            s.data.forEach((d, i) =>
+              limit(`${p}.data[${i}]`, 'label', d.label, max(L.barLabel)),
+            );
             break;
           case 'compare':
             count(p, 'rows', s.rows.length, max(L.cmpRows));
             s.rows.forEach((r, i) =>
-              r.forEach((cell, k) => limit(`${p}.rows[${i}]`, `column ${k + 1}`, cell, max(L.cmpCell))),
+              r.forEach((cell, k) =>
+                limit(
+                  `${p}.rows[${i}]`,
+                  `column ${k + 1}`,
+                  cell,
+                  max(L.cmpCell),
+                ),
+              ),
             );
             limit(p, 'key', s.key, max(L.cmpKey));
             break;
@@ -508,9 +667,26 @@ export function lintBook(book) {
             limit(p, 'start', s.start, max(L.flowStart));
             limit(p, 'key', s.key, max(L.flowKey));
             s.groups.forEach((g, i) => {
-              count(`${p}.groups[${i}]`, 'items', g.items.length, max(L.flowItems));
-              limit(`${p}.groups[${i}]`, 'label', g.label, max(L.flowGroupLabel));
-              g.items.forEach((it, k) => limit(`${p}.groups[${i}].items[${k}]`, 'item', it, max(L.flowItem)));
+              count(
+                `${p}.groups[${i}]`,
+                'items',
+                g.items.length,
+                max(L.flowItems),
+              );
+              limit(
+                `${p}.groups[${i}]`,
+                'label',
+                g.label,
+                max(L.flowGroupLabel),
+              );
+              g.items.forEach((it, k) =>
+                limit(
+                  `${p}.groups[${i}].items[${k}]`,
+                  'item',
+                  it,
+                  max(L.flowItem),
+                ),
+              );
             });
             break;
           case 'timeline':
@@ -541,8 +717,12 @@ export function lintBook(book) {
           case 'matrix':
             count(p, 'columns', s.columns.length, max(L.mxCols));
             count(p, 'rows', s.rows.length, max(L.mxRows));
-            s.columns.forEach((c, i) => limit(p, `columns[${i}]`, c, max(L.mxCol)));
-            s.rows.forEach((r, i) => limit(`${p}.rows[${i}]`, 'label', r.label, max(L.mxLabel)));
+            s.columns.forEach((c, i) =>
+              limit(p, `columns[${i}]`, c, max(L.mxCol)),
+            );
+            s.rows.forEach((r, i) =>
+              limit(`${p}.rows[${i}]`, 'label', r.label, max(L.mxLabel)),
+            );
             limit(p, 'key', s.key, max(L.mxKey));
             break;
           case 'branches':
@@ -566,7 +746,9 @@ export function lintBook(book) {
               limit(bp, 'title', b.title, max(L.mmTitle));
               limit(bp, 'note', b.note, max(L.mmNote));
               count(bp, 'leaves', b.leaves?.length ?? 0, max(L.mmLeaves));
-              b.leaves?.forEach((l, k) => limit(bp, `leaves[${k}]`, l, max(L.mmLeaf)));
+              b.leaves?.forEach((l, k) =>
+                limit(bp, `leaves[${k}]`, l, max(L.mmLeaf)),
+              );
             });
             break;
           case 'xy':
@@ -580,16 +762,24 @@ export function lintBook(book) {
               limit(`${p}.points[${i}]`, 'label', pt.label, max(L.xyLabel));
               limit(`${p}.points[${i}]`, 'note', pt.note, max(L.xyNote));
             });
-            s.quadrants?.forEach((q, i) => limit(p, `quadrants[${i}]`, q, max(L.xyQuad)));
+            s.quadrants?.forEach((q, i) =>
+              limit(p, `quadrants[${i}]`, q, max(L.xyQuad)),
+            );
             count(p, 'arrows', s.arrows?.length ?? 0, max(L.xyArrows));
-            s.arrows?.forEach((a, i) => limit(`${p}.arrows[${i}]`, 'label', a.label, max(L.xyArrow)));
+            s.arrows?.forEach((a, i) =>
+              limit(`${p}.arrows[${i}]`, 'label', a.label, max(L.xyArrow)),
+            );
             break;
           default:
-            throw new Error(`No limits for chart "${/** @type {{ chart: string }} */ (s).chart}"`);
+            throw new Error(
+              `No limits for chart "${/** @type {{ chart: string }} */ (s).chart}"`,
+            );
         }
         break;
       default:
-        throw new Error(`No limits for screen "${/** @type {{ type: string }} */ (s).type}"`);
+        throw new Error(
+          `No limits for screen "${/** @type {{ type: string }} */ (s).type}"`,
+        );
     }
   }
 
@@ -604,20 +794,26 @@ export function lintBook(book) {
     if (s.scenes.length < 2) say(p, 'a scene chart needs at least two scenes');
     s.people.forEach((x, i) => {
       limit(`${p}.people[${i}]`, 'name', x.name, max(L.person));
-      if (x.name.length > NAME_CHARS)
-        say(`${p}.people[${i}]`, `name over ${NAME_CHARS} characters: use the short form the book uses`);
+      if (x.name.length > NAME_CHARS) {
+        say(
+          `${p}.people[${i}]`,
+          `name over ${NAME_CHARS} characters: use the short form the book uses`,
+        );
+      }
     });
     s.scenes.forEach((sc, i) => {
       const sp = `${p}.scenes[${i}]`;
       limit(sp, 'text', sc.text, max(L.sceneText));
       const when = sc.text.match(/\{[^{}]+\}/g)?.length ?? 0;
       const where = sc.text.match(/\[[^[\]]+\]/g)?.length ?? 0;
-      // The time and the place the book gives, one of each; the book may give only one of them.
-      if (when > 1 || where > 1 || when + where === 0)
+      // The time and the place the book gives, one of each; the book may give
+      // only one of them.
+      if (when > 1 || where > 1 || when + where === 0) {
         say(
           sp,
           `scene text needs the {when} and [where] the book gives: one of each, at least one (has ${when} and ${where})`,
         );
+      }
     });
   }
 
@@ -633,23 +829,28 @@ export function lintBook(book) {
     const named = [...c.centre.map((name) => ({ name })), ...c.nodes];
     for (const n of named) {
       limit(p, `name "${n.name}"`, n.name, max(L.netName));
-      if (n.name.length > NAME_CHARS) say(p, `name "${n.name}" is over ${NAME_CHARS} characters`);
+      if (n.name.length > NAME_CHARS) {
+        say(p, `name "${n.name}" is over ${NAME_CHARS} characters`);
+      }
       limit(p, `note of "${n.name}"`, n.note, max(L.netNote));
     }
     const ring = c.nodes.map((n) => n.name);
     c.links.forEach((l, i) => {
       const lp = `${p}.links[${i}]`;
       limit(lp, 'label', l.label, max(L.netLabel));
-      if (l.label && l.label.length > NAME_CHARS) say(lp, `label over ${NAME_CHARS} characters`);
+      if (l.label && l.label.length > NAME_CHARS) {
+        say(lp, `label over ${NAME_CHARS} characters`);
+      }
       const a = ring.indexOf(l.from);
       const b = ring.indexOf(l.to);
       if (a >= 0 && b >= 0) {
         const d = Math.abs(a - b);
-        if (d !== 1 && d !== ring.length - 1)
+        if (d !== 1 && d !== ring.length - 1) {
           say(
             lp,
             `"${l.from}" and "${l.to}" are not next to each other on the ring: reorder "nodes" so linked names are neighbours, or link one of them to the centre`,
           );
+        }
       }
     });
   }
@@ -665,10 +866,12 @@ export function lintBook(book) {
 function walkStrings(v, path, f, key = '') {
   if (NOT_PROSE.has(key)) return;
   if (typeof v === 'string') f(path, v);
-  else if (Array.isArray(v)) v.forEach((x, i) => walkStrings(x, `${path}[${i}]`, f, key));
-  else if (v && typeof v === 'object') {
+  else if (Array.isArray(v)) {
+    v.forEach((x, i) => walkStrings(x, `${path}[${i}]`, f, key));
+  } else if (v && typeof v === 'object') {
     for (const [k, x] of Object.entries(v)) {
-      // Network names are names, not prose; their notes and link labels are prose.
+      // Network names are names, not prose; their notes and link labels are
+      // prose.
       if (k === 'centre' && Array.isArray(x)) continue;
       if (k === 'name' && path.includes('.nodes[')) continue;
       walkStrings(x, `${path}.${k}`, f, k);
@@ -680,4 +883,9 @@ function walkStrings(v, path, f, key = '') {
  * @param {string} s
  * @returns {string}
  */
-const sentenceCase = (s) => s.replace(/(\s)(\p{Lu})(\p{Ll})/gu, (_m, sp, a, b) => `${sp}${a.toLowerCase()}${b}`);
+function sentenceCase(s) {
+  return s.replace(
+    /(\s)(\p{Lu})(\p{Ll})/gu,
+    (_m, sp, a, b) => `${sp}${a.toLowerCase()}${b}`,
+  );
+}

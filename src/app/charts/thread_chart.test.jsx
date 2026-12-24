@@ -11,9 +11,18 @@ describe('ThreadChart', () => {
       { name: 'Love', appears: ['2'] },
     ];
     const { container } = render(
-      <ThreadChart chart={{ type: 'chart', chart: 'threads', columns: ['1', '2', '3'], threads }} width={340} />,
+      <ThreadChart
+        chart={{
+          type: 'chart',
+          chart: 'threads',
+          columns: ['1', '2', '3'],
+          threads,
+        }}
+        width={340}
+      />,
     );
-    const label = 'Money: chapters 1, 2, 3; major developments in 3. Love: chapters 2';
+    const label =
+      'Money: chapters 1, 2, 3; major developments in 3. Love: chapters 2';
     expect(screen.getByRole('img').getAttribute('aria-label')).toContain(label);
     expect(container.querySelectorAll('.past')).toHaveLength(3);
     expect(container.querySelectorAll('.yes')).toHaveLength(1);
@@ -23,7 +32,12 @@ describe('ThreadChart', () => {
     const columns = Array.from({ length: 40 }, (_, i) => String(i + 1));
     render(
       <ThreadChart
-        chart={{ type: 'chart', chart: 'threads', columns, threads: [{ name: 'Money', appears: ['1'] }] }}
+        chart={{
+          type: 'chart',
+          chart: 'threads',
+          columns,
+          threads: [{ name: 'Money', appears: ['1'] }],
+        }}
         width={340}
       />,
     );

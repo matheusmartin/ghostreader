@@ -7,7 +7,8 @@ import './bars.css';
  */
 
 /**
- * Data chart: one row per item, bar length to scale. No key element; `focus` bars use the accent.
+ * Data chart: one row per item, bar length to scale. No key element; `focus`
+ * bars use the accent.
  * @param {object} props
  * @param {BarsChart} props.chart
  * @returns {JSX.Element}

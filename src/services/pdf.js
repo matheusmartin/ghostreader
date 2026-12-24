@@ -1,5 +1,6 @@
-// The download of a book's PDF. It is built at deploy time (scripts/build-pdfs.js), in the colours of Paper. In another
-// theme, the app changes them before it saves the file.
+// The download of a book's PDF. It is built at deploy time
+// (scripts/build-pdfs.js), in the colours of Paper. In another theme, the app
+// changes them before it saves the file.
 
 import { pdfFile } from '../model/pdf_file.js';
 import { colourMap, recolourPdf } from './pdf_colours.js';
@@ -19,7 +20,10 @@ export async function downloadPdf(book, scheme) {
   try {
     const response = await fetch(file.href);
     if (!response.ok) throw new Error(`${file.href}: ${response.status}`);
-    const pdf = await recolourPdf(new Uint8Array(await response.arrayBuffer()), colourMap(scheme));
+    const pdf = await recolourPdf(
+      new Uint8Array(await response.arrayBuffer()),
+      colourMap(scheme),
+    );
     const url = URL.createObjectURL(pdf);
     save({ ...file, href: url });
     setTimeout(() => URL.revokeObjectURL(url), 60_000);

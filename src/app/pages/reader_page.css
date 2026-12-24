@@ -12,6 +12,7 @@
   position: absolute;
   inset: 0;
   overflow: hidden;
-  /* The app handles every touch on the stage: no scroll, zoom, pull-to-refresh or back swipe. */
+  /* The app handles every touch on the stage: no scroll, zoom, pull-to-refresh
+     or back swipe. */
   touch-action: none;
 }

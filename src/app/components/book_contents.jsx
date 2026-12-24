@@ -7,12 +7,13 @@ import './book_contents.css';
  */
 
 /**
- * The contents of a book in the menu: parts, chapters and sections. A chapter that is not written yet shows only its
- * number.
+ * The contents of a book in the menu: parts, chapters and sections. A chapter
+ * that is not written yet shows only its number.
  * @param {object} props
  * @param {Plan} props.plan
  * @param {PlanScreen} props.at The screen that the reader shows.
- * @param {(index: number) => void} props.onPick Gets the index of a screen in the plan.
+ * @param {(index: number) => void} props.onPick Gets the index of a screen in
+ *     the plan.
  * @returns {JSX.Element}
  */
 export function BookContents({ plan, at, onPick }) {
@@ -51,7 +52,11 @@ function Chapter({ chapter, at, onPick }) {
   const current = chapter === at.chapter;
   return (
     <li class={current ? 'toc-ch current' : 'toc-ch'}>
-      <button type="button" onClick={() => onPick(chapter.first)} aria-current={current ? 'true' : undefined}>
+      <button
+        type="button"
+        onClick={() => onPick(chapter.first)}
+        aria-current={current ? 'true' : undefined}
+      >
         <span class="toc-num">{chapter.number}</span>
         <span class="toc-title">{chapter.title}</span>
       </button>

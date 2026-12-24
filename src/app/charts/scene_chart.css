@@ -1,4 +1,5 @@
-/* Scene chart (storyline): one line per person; the lines meet in a band (.bt, key: .k.kb). */
+/* Scene chart (storyline): one line per person; the lines meet in a band (.bt,
+   key: .k.kb). */
 .figure svg .k.kb {
   fill-opacity: 0.24;
   stroke-width: 1.4;

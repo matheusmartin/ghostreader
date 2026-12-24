@@ -18,7 +18,8 @@ import { Summary } from './summary.jsx';
  * One screen that the author wrote. The print view uses it for most blocks too.
  * @param {object} props
  * @param {Screen} props.screen
- * @param {number} [props.width] Design width of SVG charts: PHONE_WIDTH or PRINT_WIDTH.
+ * @param {number} [props.width] Design width of SVG charts: PHONE_WIDTH or
+ *     PRINT_WIDTH.
  * @returns {JSX.Element}
  */
 export function Block({ screen, width = PHONE_WIDTH }) {
@@ -42,6 +43,8 @@ export function Block({ screen, width = PHONE_WIDTH }) {
     case 'figure':
       return <FigureBlock screen={screen} />;
     default:
-      throw new Error(`No component for screen "${/** @type {{ type: string }} */ (screen).type}"`);
+      throw new Error(
+        `No component for screen "${/** @type {{ type: string }} */ (screen).type}"`,
+      );
   }
 }

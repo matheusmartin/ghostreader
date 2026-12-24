@@ -10,6 +10,8 @@ it('runs its action, and the main one looks different', () => {
   render(<Button text="Close" onClick={() => {}} />);
   fireEvent.click(screen.getByRole('button', { name: 'Open' }));
   expect(onClick).toHaveBeenCalledOnce();
-  expect(screen.getByRole('button', { name: 'Open' }).className).toBe('btn primary');
+  expect(screen.getByRole('button', { name: 'Open' }).className).toBe(
+    'btn primary',
+  );
   expect(screen.getByRole('button', { name: 'Close' }).className).toBe('btn');
 });

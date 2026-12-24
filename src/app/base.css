@@ -5,7 +5,8 @@
 }
 
 html {
-  /* One fluid base size: about 15 px on a phone, up to 21 px on a tablet. Screens size everything in em. */
+  /* One fluid base size: about 15 px on a phone, up to 21 px on a tablet.
+     Screens size everything in em. */
   font-size: clamp(15px, calc(10.5px + 1.15vmin), 21px);
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;

@@ -1,11 +1,14 @@
-// Code checks. Prettier does the format. Run: npm run lint. See CLAUDE.md, "Dependencies between layers".
+// Code checks. Prettier does the format. Run: npm run lint. See CLAUDE.md,
+// "Dependencies between layers".
 import js from '@eslint/js';
 import jsdoc from 'eslint-plugin-jsdoc';
 import globals from 'globals';
 
 /**
- * A rule that lets a layer import only from the listed folders of `src/`, and from no package.
- * @param {string[]} allowed The other layers that this layer can use, for example `["model"]`.
+ * A rule that lets a layer import only from the listed folders of `src/`, and
+ * from no package.
+ * @param {string[]} allowed The other layers that this layer can use, for
+ *     example `["model"]`.
  * @returns {import('eslint').Linter.RuleEntry}
  */
 function onlyImports(allowed) {
@@ -14,7 +17,11 @@ function onlyImports(allowed) {
     'error',
     {
       patterns: [
-        { regex: '^(?![./])', message: 'This layer uses no package. See CLAUDE.md, "Dependencies between layers".' },
+        {
+          regex: '^(?![./])',
+          message:
+            'This layer uses no package. See CLAUDE.md, "Dependencies between layers".',
+        },
         ...others
           .filter((layer) => !allowed.includes(layer))
           .map((layer) => ({
@@ -39,7 +46,10 @@ export default [
       globals: globals.es2024,
     },
     rules: {
-      'no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
+      'no-unused-vars': [
+        'error',
+        { argsIgnorePattern: '^_', varsIgnorePattern: '^_' },
+      ],
       eqeqeq: ['error', 'always', { null: 'ignore' }],
       'prefer-const': 'error',
       'no-var': 'error',
@@ -47,7 +57,11 @@ export default [
         'error',
         {
           publicOnly: true,
-          require: { FunctionDeclaration: true, ClassDeclaration: true, ArrowFunctionExpression: true },
+          require: {
+            FunctionDeclaration: true,
+            ClassDeclaration: true,
+            ArrowFunctionExpression: true,
+          },
         },
       ],
       'jsdoc/require-param': ['error', { checkDestructured: false }],
@@ -62,7 +76,10 @@ export default [
     },
   },
   // No browser API: the tests of these layers run in Node.js.
-  { files: ['src/model/**'], rules: { 'no-restricted-imports': onlyImports([]) } },
+  {
+    files: ['src/model/**'],
+    rules: { 'no-restricted-imports': onlyImports([]) },
+  },
   {
     files: ['src/data/**'],
     languageOptions: { globals: { console: 'readonly' } },
@@ -82,7 +99,13 @@ export default [
   },
   { files: ['*.config.js'], languageOptions: { globals: globals.node } },
   // Playwright runs parts of the scripts inside the page.
-  { files: ['scripts/**/*.js'], languageOptions: { globals: { ...globals.node, ...globals.browser } } },
+  {
+    files: ['scripts/**/*.js'],
+    languageOptions: { globals: { ...globals.node, ...globals.browser } },
+  },
   // The script that index.html loads as it is, and the service worker.
-  { files: ['public/**/*.js'], languageOptions: { sourceType: 'script', globals: globals.browser } },
+  {
+    files: ['public/**/*.js'],
+    languageOptions: { sourceType: 'script', globals: globals.browser },
+  },
 ];

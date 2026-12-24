@@ -2,8 +2,8 @@
   position: absolute;
   inset: 0;
   display: flex;
-  padding: calc(var(--safe-t) + var(--hud-h) + 10px) calc(var(--safe-r) + 24px) calc(var(--safe-b) + 20px)
-    calc(var(--safe-l) + 24px);
+  padding: calc(var(--safe-t) + var(--hud-h) + 10px) calc(var(--safe-r) + 24px)
+    calc(var(--safe-b) + 20px) calc(var(--safe-l) + 24px);
   background: var(--paper);
   will-change: transform;
   contain: layout paint;
@@ -32,7 +32,8 @@
   font-size: calc(1rem * var(--fit, 1));
 }
 
-/* In development, a screen that is still too full after fitting gets a red edge. */
+/* In development, a screen that is still too full after fitting gets a red
+   edge. */
 .screen.overfull::after {
   content: '';
   position: absolute;
@@ -41,7 +42,8 @@
   background: #d33;
 }
 
-/* Screen content. Every size is in em of .screen-body, so fitScreen() can scale a full screen. */
+/* Screen content. Every size is in em of .screen-body, so fitScreen() can scale
+   a full screen. */
 .screen-body > .label {
   margin-bottom: -0.3em;
 }

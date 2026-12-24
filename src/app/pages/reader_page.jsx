@@ -1,7 +1,14 @@
-// Book read mode. The stage shows one screen at a time. screen_slider.js moves the screens; this page gives it the
-// input: swipes, keys and the wheel.
+// Book read mode. The stage shows one screen at a time. screen_slider.js moves
+// the screens; this page gives it the input: swipes, keys and the wheel.
 
-import { useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from 'preact/hooks';
+import {
+  useEffect,
+  useLayoutEffect,
+  useMemo,
+  useReducer,
+  useRef,
+  useState,
+} from 'preact/hooks';
 import { guideLabel } from '../../model/format.js';
 import { attachSwipe } from '../../services/gestures.js';
 import { attachKeys, attachWheel } from '../../services/keys.js';
@@ -29,7 +36,8 @@ import './reader_page.css';
  * @param {Plan} props.plan
  * @param {number} props.start The index of the first screen to show.
  * @param {() => void} props.onExit Leaves the book (back to the library).
- * @param {(at: PlanScreen) => void} props.onArrive Runs on every arrival at a screen.
+ * @param {(at: PlanScreen) => void} props.onArrive Runs on every arrival at a
+ *     screen.
  * @returns {JSX.Element}
  */
 export function ReaderPage({ platform, plan, start, onExit, onArrive }) {
@@ -40,13 +48,23 @@ export function ReaderPage({ platform, plan, start, onExit, onArrive }) {
       new ScreenSlider({
         plan,
         start,
-        size: (axis) => (axis === 'x' ? stage.current?.clientWidth : stage.current?.clientHeight) ?? 0,
+        size: (axis) =>
+          (axis === 'x'
+            ? stage.current?.clientWidth
+            : stage.current?.clientHeight) ?? 0,
         reducedMotion: platform.reducedMotion,
         changed: () => redraw(undefined),
         arrived: onArrive,
       }),
   );
-  const context = useMemo(() => ({ plan, jump: (/** @type {number} */ i) => slider.jump(i), exit: onExit }), [slider]);
+  const context = useMemo(
+    () => ({
+      plan,
+      jump: (/** @type {number} */ i) => slider.jump(i),
+      exit: onExit,
+    }),
+    [slider],
+  );
 
   const menu = usePageMenu({
     label: guideLabel(plan.book),
@@ -81,7 +99,8 @@ export function ReaderPage({ platform, plan, start, onExit, onArrive }) {
     const el = /** @type {HTMLElement} */ (stage.current);
     /** @param {Move} m */
     const move = (m) => {
-      // Esc and Enter open and close the menu everywhere in the app (components/menu.jsx).
+      // Esc and Enter open and close the menu everywhere in the app
+      // (components/menu.jsx).
       if (m !== 'menu' && !menu.isOpen) slider.move(m);
     };
     const refit = () => slider.refit();
@@ -93,7 +112,8 @@ export function ReaderPage({ platform, plan, start, onExit, onArrive }) {
         move: (_axis, d) => slider.dragMove(d),
         end: (_axis, d, v) => slider.dragEnd(d, v),
         cancel: () => slider.dragCancel(),
-        // A tap does nothing on its own: buttons inside a screen (quiz, book map) handle their taps.
+        // A tap does nothing on its own: buttons inside a screen (quiz, book
+        // map) handle their taps.
         tap: () => {},
       }),
       attachKeys(move),
@@ -111,7 +131,12 @@ export function ReaderPage({ platform, plan, start, onExit, onArrive }) {
     <div class="reader">
       <main class="stage" ref={stage}>
         {slider.slides.map((slide) => (
-          <SlideView key={slide.id} slide={slide} slider={slider} context={context} />
+          <SlideView
+            key={slide.id}
+            slide={slide}
+            slider={slider}
+            context={context}
+          />
         ))}
       </main>
       <Hud plan={plan} at={slider.at} />
@@ -120,7 +145,8 @@ export function ReaderPage({ platform, plan, start, onExit, onArrive }) {
 }
 
 /**
- * A screen on the stage. It gives its element to the slider, which places, fits and moves it.
+ * A screen on the stage. It gives its element to the slider, which places, fits
+ * and moves it.
  * @param {object} props
  * @param {Slide} props.slide
  * @param {ScreenSlider} props.slider
@@ -134,7 +160,13 @@ function SlideView({ slide, slider, context }) {
   }, [slide, slider]);
   // The content does not change: a move of the reader does not draw it again.
   return useMemo(
-    () => <Screen at={context.plan.screens[slide.index]} context={context} screenRef={el} />,
+    () => (
+      <Screen
+        at={context.plan.screens[slide.index]}
+        context={context}
+        screenRef={el}
+      />
+    ),
     [slide, context],
   );
 }

@@ -1,7 +1,14 @@
-// The plan's handling of the PDF-only marks and of blocks that become several screens.
+// The plan's handling of the PDF-only marks and of blocks that become several
+// screens.
 
 import { describe, expect, it } from 'vitest';
-import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } from './plan.js';
+import {
+  buildPlan,
+  chapterBlocks,
+  sceneRuns,
+  threadRanges,
+  THREAD_COLUMNS,
+} from './plan.js';
 
 /** @import { Book, ScenesScreen, ThreadsChart } from './format.js' */
 
@@ -10,7 +17,13 @@ import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } fro
  * @param {boolean} [key]
  * @returns {{ text: string; with: string[]; key: boolean; }}
  */
-const scene = (words, key = false) => ({ text: `{Then} ${'word '.repeat(words - 3)}at [home].`, with: ['A'], key });
+function scene(words, key = false) {
+  return {
+    text: `{Then} ${'word '.repeat(words - 3)}at [home].`,
+    with: ['A'],
+    key,
+  };
+}
 
 /** @type {ScenesScreen} */
 const scenes = {
@@ -36,7 +49,12 @@ const book = {
           title: 'One',
           screens: [
             { type: 'summary', label: 'In short', text: 'x' },
-            { type: 'text', label: 'Detailed synopsis', paragraphs: ['long'], only: 'pdf' },
+            {
+              type: 'text',
+              label: 'Detailed synopsis',
+              paragraphs: ['long'],
+              only: 'pdf',
+            },
             scenes,
           ],
         },
@@ -44,7 +62,13 @@ const book = {
           id: 'c2',
           number: '02',
           title: 'Two',
-          sections: [{ title: 'For the PDF', only: 'pdf', screens: [{ type: 'text', paragraphs: ['y'] }] }],
+          sections: [
+            {
+              title: 'For the PDF',
+              only: 'pdf',
+              screens: [{ type: 'text', paragraphs: ['y'] }],
+            },
+          ],
         },
       ],
     },
@@ -56,16 +80,30 @@ describe('only: app or pdf', () => {
     const plan = buildPlan(book);
     const c1 = plan.chapters.find((c) => c.id === 'c1');
     if (!c1) throw new Error('no chapter c1');
-    const types = plan.screens.slice(c1.first, c1.first + c1.count).map((s) => s.content.type);
-    expect(types).toEqual(['opener', 'summary', 'scenes', 'scene-list', 'scene-list']);
+    const types = plan.screens
+      .slice(c1.first, c1.first + c1.count)
+      .map((s) => s.content.type);
+    expect(types).toEqual([
+      'opener',
+      'summary',
+      'scenes',
+      'scene-list',
+      'scene-list',
+    ]);
     // A chapter with PDF content only is "not in this guide yet" in the app.
     expect(plan.parts[0].chapters.find((c) => c.id === 'c2')?.count).toBe(0);
   });
 
   it('gives the PDF every block that is not app-only', () => {
     const ch = book.parts[0].chapters[0];
-    expect(chapterBlocks(ch, 'pdf')[0].screens.map((s) => s.type)).toEqual(['summary', 'text', 'scenes']);
-    expect(chapterBlocks(book.parts[0].chapters[1], 'pdf')[0].section?.title).toBe('For the PDF');
+    expect(chapterBlocks(ch, 'pdf')[0].screens.map((s) => s.type)).toEqual([
+      'summary',
+      'text',
+      'scenes',
+    ]);
+    expect(
+      chapterBlocks(book.parts[0].chapters[1], 'pdf')[0].section?.title,
+    ).toBe('For the PDF');
   });
 });
 
@@ -78,9 +116,11 @@ describe('scene lists', () => {
     expect(sceneRuns([scene(10), scene(10)])).toEqual([[0, 2]]);
     const many = Array.from({ length: 8 }, () => scene(8));
     expect(sceneRuns(many).every(([a, b]) => b - a <= 4)).toBe(true);
-    expect(sceneRuns(many).flatMap(([a, b]) => Array.from({ length: b - a }, (_, i) => a + i))).toEqual([
-      0, 1, 2, 3, 4, 5, 6, 7,
-    ]);
+    expect(
+      sceneRuns(many).flatMap(([a, b]) =>
+        Array.from({ length: b - a }, (_, i) => a + i),
+      ),
+    ).toEqual([0, 1, 2, 3, 4, 5, 6, 7]);
   });
 });
 
@@ -97,7 +137,10 @@ describe('thread charts', () => {
     const parts = threadRanges(c);
     expect(parts).toHaveLength(3);
     expect(parts.every((p) => p.columns.length <= THREAD_COLUMNS)).toBe(true);
-    expect(parts[1].threads[0]).toMatchObject({ appears: ['25'], major: ['25'] });
+    expect(parts[1].threads[0]).toMatchObject({
+      appears: ['25'],
+      major: ['25'],
+    });
     expect(parts[0].label).toBe('Story threads · 1–14');
   });
 });

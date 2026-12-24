@@ -5,7 +5,14 @@ import { MenuContext, MenuHost } from '../menu_host.js';
 import { FakePlatform } from '../testing/fake_platform.js';
 import { HoldRing } from './hold_ring.jsx';
 
-const FINGER = { pointerId: 1, pointerType: 'touch', isPrimary: true, button: 0, clientX: 120, clientY: 300 };
+const FINGER = {
+  pointerId: 1,
+  pointerType: 'touch',
+  isPrimary: true,
+  button: 0,
+  clientX: 120,
+  clientY: 300,
+};
 
 /**
  * @returns {{ menu: MenuHost; platform: FakePlatform; ring: HTMLElement }}
@@ -18,7 +25,11 @@ function renderRing() {
       <HoldRing platform={platform} />
     </MenuContext.Provider>,
   );
-  return { menu, platform, ring: /** @type {HTMLElement} */ (container.querySelector('.hold-ring')) };
+  return {
+    menu,
+    platform,
+    ring: /** @type {HTMLElement} */ (container.querySelector('.hold-ring')),
+  };
 }
 
 describe('HoldRing', () => {

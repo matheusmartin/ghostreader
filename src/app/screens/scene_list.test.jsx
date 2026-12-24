@@ -24,7 +24,13 @@ it('shows the scenes of its part of the chapter, with the numbers of the chart',
     />,
   );
   const items = screen.getAllByRole('listitem');
-  expect(items.map((item) => item.textContent)).toEqual(['2At night two.', '3Three.']);
-  expect(items.map((item) => item.className)).toEqual(['scene key-scene', 'scene']);
+  expect(items.map((item) => item.textContent)).toEqual([
+    '2At night two.',
+    '3Three.',
+  ]);
+  expect(items.map((item) => item.className)).toEqual([
+    'scene key-scene',
+    'scene',
+  ]);
   expect(screen.getByRole('list').getAttribute('start')).toBe('2');
 });
