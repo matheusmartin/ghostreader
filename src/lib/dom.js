@@ -6,10 +6,11 @@
 /**
  * Makes an element. A function attribute is an event listener (`onclick`); `true` sets an empty
  * attribute; null, undefined and false leave it out.
- * @param {string} tag
- * @param {Record<string, string | number | boolean | null | undefined | Function> | null} [attrs=null]
+ * @template {keyof HTMLElementTagNameMap} K
+ * @param {K} tag
+ * @param {Record<string, string | number | boolean | null | undefined | ((event: any) => unknown)> | null} [attrs=null]
  * @param {...(Child | Child[])} children
- * @returns {HTMLElement}
+ * @returns {HTMLElementTagNameMap[K]}
  */
 export function h(tag, attrs = null, ...children) {
   const el = document.createElement(tag);

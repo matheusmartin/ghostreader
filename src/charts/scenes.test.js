@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { labelBox, sceneLayout, styledRuns, wrapRuns } from '../src/charts/scenes.js';
-import { validateBook } from '../src/model/validate.js';
+import { labelBox, sceneLayout, styledRuns, wrapRuns } from './scenes.js';
+import { validateBook } from '../model/validate.js';
 
 const chart = {
   type: 'scenes',

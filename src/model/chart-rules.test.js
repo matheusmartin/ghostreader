@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { validateBook } from '../src/model/validate.js';
-import { lintBook } from '../src/model/lint.js';
+import { validateBook } from './validate.js';
+import { lintBook } from './lint.js';
 
 const bookWith = (chart) => ({
   format: 1,

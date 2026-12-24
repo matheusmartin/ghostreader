@@ -1,12 +1,12 @@
 // `npm run validate` runs this file: every book in src/books must pass the format check.
 
 import { describe, expect, it } from 'vitest';
-import { validateBook } from '../src/model/validate.js';
-import { lintBook } from '../src/model/lint.js';
-import { resolveBookId } from '../src/data/books.js';
-import { CHART_KINDS, SCREEN_TYPES } from '../src/model/format.js';
+import { validateBook } from '../model/validate.js';
+import { lintBook } from '../model/lint.js';
+import { resolveBookId } from './books.js';
+import { CHART_KINDS, SCREEN_TYPES } from '../model/format.js';
 
-const files = import.meta.glob('../src/books/*.json', { eager: true, import: 'default' });
+const files = import.meta.glob('../books/*.json', { eager: true, import: 'default' });
 
 describe('bundled books', () => {
   it('has at least one book', () => {

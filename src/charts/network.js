@@ -118,8 +118,10 @@ export function network(c, width) {
   // Spacing walk: each node takes the first angle where it clears the one before; the room left
   // over is shared out, so nodes spread evenly where the ring is short of room and where it is not.
   const STEP = Math.PI / 720;
-  /** Spacing walk with a gap of `pad` px: each node takes the first angle where it clears the two
-   *  before it. Returns the angle of the last node. */
+  /**
+   * Spacing walk with a gap of `pad` px: each node takes the first angle where it clears the two
+   *  before it. Returns the angle of the last node.
+   */
   const walk = (arc, pad) => {
     const pos = [];
     arc.nodes.forEach((n, i) => {
@@ -226,7 +228,8 @@ export function network(c, width) {
   for (const ln of links) {
     if (!ln.label) continue;
     const lw = textWidth(ln.label, LABEL_FS) + 12;
-    let best = null;
+    /** @type {import('./svg.js').Box} */
+    let best = { x: 0, y: 0, w: lw, h: 16 };
     let bestScore = Infinity;
     const ts = ln.spoke ? [0.6, 0.68, 0.52, 0.76, 0.44, 0.36] : [0.5, 0.42, 0.58, 0.34, 0.66, 0.26, 0.74];
     for (const t of ts)

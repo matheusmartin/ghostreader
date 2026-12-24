@@ -1,6 +1,6 @@
 /* The themes (docs/design.md#themes). The reader picks one on the theme screen (src/lib/scheme.js has
    the same themes, in the order of that screen). Any element can carry data-scheme, so the samples on
-   the screen show their own colours. tests/colours.test.js checks the contrast rules in every theme.
+   the screen show their own colours. src/styles/themes.test.js checks the contrast rules in every theme.
 
    Paper comes first, because it is also the default (:root) and the others must win over it. Then
    light pages, dark pages, and whites, greys and blacks. */

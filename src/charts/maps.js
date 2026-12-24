@@ -266,6 +266,7 @@ export function xy(c, width) {
       ...note.map((t) => textWidth(t, NOTE_FS)),
     );
     const lh = title.length * 13 + note.length * 12;
+    /** @type {[Box, 'l' | 'r' | 'c'][]} */
     const cands = [
       [{ x: cx + 9, y: cy - lh / 2, w: lw, h: lh }, 'l'],
       [{ x: cx - 9 - lw, y: cy - lh / 2, w: lw, h: lh }, 'r'],
@@ -315,6 +316,7 @@ export function xy(c, width) {
     const sy = ay + ((by - ay) / len) * 9;
     const ex = bx - ((bx - ax) / len) * 11;
     const ey = by - ((by - ay) / len) * 11;
+    /** @type {{ d: string; lx: number; ly: number; score: number } | null} */
     let best = null;
     for (const bend of [18, -18, 34, -34]) {
       const cx = (sx + ex) / 2 - ((ey - sy) / len) * bend;
@@ -336,6 +338,7 @@ export function xy(c, width) {
       if (!best || score < best.score)
         best = { d: `M ${sx} ${sy} Q ${cx} ${cy} ${ex} ${ey}`, lx: mx, ly: my - 4, score };
     }
+    if (!best) continue;
     if (best.score > 0) overlap++;
     moves.push(s('path', { class: 'ara', d: best.d }));
     if (a.label) moves.push(s('text', { class: 't4 c', x: best.lx, y: best.ly }, a.label));

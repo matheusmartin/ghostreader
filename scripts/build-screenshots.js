@@ -34,8 +34,10 @@ const plans = {};
 const planOf = (book) =>
   (plans[book] ??= buildPlan(JSON.parse(readFileSync(join(root, `src/books/${book}.json`), 'utf8'))));
 
-/** The address of the first screen of a chapter that passes the test. Screens are found by what they
- * are, not by number, so an edit of the book does not move the pictures to other screens. */
+/**
+ * The address of the first screen of a chapter that passes the test. Screens are found by what they
+ * are, not by number, so an edit of the book does not move the pictures to other screens.
+ */
 function at(chapterId, test, book = BOOK) {
   const s = planOf(book).screens.find((x) => x.chapter.id === chapterId && test(x));
   if (!s) throw new Error(`no such screen in ${chapterId}: change the entry in scripts/build-screenshots.js`);
@@ -127,9 +129,11 @@ async function still(browser, base, name) {
   await page.context().close();
 }
 
-/** Two pages of the built PDF, one above the other, each in another theme: the cover and the start of
+/**
+ * Two pages of the built PDF, one above the other, each in another theme: the cover and the start of
  * Chapter 1. The picture has the size of a phone screen, like all the others. The app's own code
- * changes the colours. */
+ * changes the colours.
+ */
 async function pdf(browser, app) {
   const file = join(root, `dist/pdf/${BOOK}.pdf`);
   if (!existsSync(file)) throw new Error('no PDF in dist/pdf: run `npm run build` first');

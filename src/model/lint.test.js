@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { lintBook } from '../src/model/lint.js';
+import { lintBook } from './lint.js';
 
 const bookWith = (screens, extra = {}) => ({
   format: 1,

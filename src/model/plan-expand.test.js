@@ -1,7 +1,7 @@
 // The plan's handling of the PDF-only marks and of blocks that become several screens.
 
 import { describe, expect, it } from 'vitest';
-import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } from '../src/model/plan.js';
+import { buildPlan, chapterBlocks, sceneRuns, threadRanges, THREAD_COLUMNS } from './plan.js';
 
 const scene = (words, key = false) => ({ text: `{Then} ${'word '.repeat(words - 3)}at [home].`, with: ['A'], key });
 

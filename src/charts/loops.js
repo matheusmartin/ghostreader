@@ -45,6 +45,7 @@ export function cycle(c, width) {
     if (!moved) break;
   }
 
+  /** @type {(a: number) => [x: number, y: number]} */
   const point = (a) => [cx + rx * Math.cos(a), cy + ry * Math.sin(a)];
   const arrows = [];
   for (let i = 0; i < n; i++) {
@@ -98,7 +99,7 @@ export function cycle(c, width) {
   return root('cycle', W, H, label, arrows, nodes, middle);
 }
 
-/** The most accent colour behind the text of a ring. tests/colours.test.js checks the text on it. */
+/** The most accent colour behind the text of a ring. src/styles/themes.test.js checks the text on it. */
 export const LAYER_MAX = 0.27;
 
 /**

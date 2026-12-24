@@ -3,7 +3,7 @@
 // colours of Paper; in another theme, the app changes them before it saves the file.
 
 import { h } from './dom.js';
-import { TYPE_NAMES } from '../screens/render.js';
+import { TYPE_NAMES } from '../model/format.js';
 import { printHash } from '../router.js';
 import { schemeInUse } from './scheme.js';
 import { colourMap, recolourPdf } from './pdf-colours.js';

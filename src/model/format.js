@@ -21,6 +21,17 @@
 export const BOOK_TYPES = ['fiction', 'true-story', 'ideas', 'how-to'];
 
 /**
+ * The name of each type, as the reader sees it.
+ * @type {Record<BookType, string>}
+ */
+export const TYPE_NAMES = {
+  fiction: 'Fiction',
+  'true-story': 'True story',
+  ideas: 'Ideas',
+  'how-to': 'How-to',
+};
+
+/**
  * Where a screen or section shows: in the app only, or in the PDF only. Default: both.
  * @typedef {'app' | 'pdf'} Only
  */

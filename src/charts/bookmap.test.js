@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { chipShares } from '../src/charts/bookmap.js';
+import { chipShares } from './bookmap.js';
 
 const part = (...lengths) => ({ chapters: lengths.map((length) => ({ length })) });
 

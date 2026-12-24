@@ -1,6 +1,6 @@
 # Colour system
 
-All colours are tokens in `src/styles/themes.css`, one block for each theme. `tests/colours.test.js`
+All colours are tokens in `src/styles/themes.css`, one block for each theme. `src/styles/themes.test.js`
 reads that file and checks every contrast rule below in every theme, so `npm test` fails if an edit breaks one.
 
 ## Roles
@@ -255,5 +255,5 @@ Data charts (bars, story threads) have no key element; their caption says what t
 A downloaded PDF has the colours of the theme in use: the page to its edges, text, charts and footer.
 The build makes one PDF for each book, in Paper's colours, and the app replaces them at the download
 (`src/lib/pdf-colours.js`). So in Paper every token needs its own colour, and a new token needs an entry in
-`TOKENS` in that file; `tests/pdf-colours.test.js` checks both. A colour that is not a token does not change:
+`TOKENS` in that file; `src/lib/pdf-colours.test.js` checks both. A colour that is not a token does not change:
 always use a token, alone or mixed with `transparent`.

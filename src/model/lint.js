@@ -20,8 +20,10 @@
 
 /** @import { Book } from './format.js' */
 
-/** Numbers of the overview chapters earlier skill versions added (Where you stopped, The book in
- * one page, Key concepts, Who's who, Story threads, map). A guide has only the book's chapters. */
+/**
+ * Numbers of the overview chapters earlier skill versions added (Where you stopped, The book in
+ * one page, Key concepts, Who's who, Story threads, map). A guide has only the book's chapters.
+ */
 const GUIDE_MADE = new Set(['S', 'B', 'K', 'W', 'T', 'M']);
 
 /** Most words or items: one number, or [on a phone screen, in a PDF-only block]. */
@@ -100,8 +102,10 @@ const L = {
 
 const NAME_CHARS = 22;
 
-/** The resume screens at the end of every written chapter (skill: references/resume.md).
- * "Where it stands" has these four parts, in this order. */
+/**
+ * The resume screens at the end of every written chapter (skill: references/resume.md).
+ * "Where it stands" has these four parts, in this order.
+ */
 const WHERE_IT_STANDS = 'Where it stands';
 const STILL_OPEN = 'Still open';
 const STORY_STANDS = ['When and where', 'Who is there', 'What they want', 'What just happened'];

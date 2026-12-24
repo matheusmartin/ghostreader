@@ -1,14 +1,22 @@
 # Ghostreader
 
-A web app that shows guides to books. What it does: `README.md`. How to change it: `docs/development.md`.
+A web app that shows guides to books. What it does: `README.md`.
+
+- `docs/development.md` gives the commands, the common changes and the deploy.
+- `docs/architecture.md` gives the technology, the layers, the files and the code conventions.
+- `docs/design.md` gives the colours and the themes.
+- `docs/content-format.md` gives the format of the book files.
 
 ## The same pattern as Trackula
 
 The repository `matheusmartin/trackula` is organised in the same way: the README's logo, sections and pictures,
-`docs/development.md` for the developer detail, one more file in `docs/` for each other subject, the pictures in
-`docs/images/`, `scripts/build-screenshots.js`, and the sections "Keep the documentation true", "README.md" and
-"Pictures" of this file. Keep it so. If you change this pattern here, make the same change in Trackula if the
-session has that repository; if not, say in your last message that Trackula needs it.
+`docs/development.md` for the developer detail, `docs/architecture.md` for the code, one more file in `docs/` for each
+other subject, the pictures in `docs/images/`, `scripts/build-screenshots.js`, the names of the npm scripts, the checks
+(ESLint, Prettier, the type check, the tests next to the code, `.github/workflows/ci.yml`), and the sections "Keep the
+documentation true", "README.md", "Pictures", "Standards", "Tests" and "Commits" of this file. Keep it so.
+Two differences: the README of Trackula has no section "How it does it", and Trackula has Preact and its own layers. If
+you change this pattern here, make the same change in Trackula if the session has that repository; if not, say in your
+last message that Trackula needs it.
 
 ## Keep the documentation true
 
@@ -18,9 +26,10 @@ commit or pull request as the change, without being asked. Before you finish, go
 | You changed | Update |
 |---|---|
 | Something a reader sees or does: a screen, a gesture, the menu, a theme, the PDF | `README.md` and its pictures (below) |
-| A command, a dependency, a file's purpose, a route, the build or the deploy | `docs/development.md` |
+| A command, the build or the deploy | `docs/development.md` |
+| A file's purpose, a layer, a package, a route or a convention | `docs/architecture.md` |
 | A field, a screen type, a chart type or a limit of the book files | `docs/content-format.md`, and the skill's `references/` |
-| A colour, a colour rule or a theme | `docs/design.md`; the number of themes is also in `README.md` |
+| A colour, a colour rule or a theme | `docs/design.md` |
 | The app icon or its colours | the icon files, and the logo of `README.md` (below) |
 | The skill: inputs, effort levels, prompts, steps | its `SKILL.md` and `references/`, and "Add a book" in `README.md` |
 | The books in the library | the sentence about the library in the opening text, `README.md` |
@@ -66,3 +75,27 @@ except the logo. Never make or edit one by hand.
 Look at every new picture before you commit it. Check that it shows what its paragraph and its `alt` text say,
 and that no menu or animation is half open. Commit only the pictures that needed a change. The script also
 reports pictures that the README does not show, and pictures that are missing.
+
+## Standards
+
+- `npm run check` must pass: ESLint, Prettier, the type check, the tests and the build. Without Chromium, use
+  `SKIP_PDF=1 npm run check`.
+- Prettier gives the format. Run `npm run format`; do not format by hand.
+- Each exported function has a JSDoc with the types of its parameters and of its result. TypeScript checks them. Do not
+  write `.ts` files. Give types to the private functions that you change ("Open items" in `docs/architecture.md`).
+- A folder of `src/` can use only the folders that "Layers" in `docs/architecture.md` lists. ESLint checks it. If you
+  add a folder, add it there and to `LAYERS` in `eslint.config.js`.
+- The app uses no package at run time. Give each development package an exact version, and commit `package-lock.json`.
+
+## Tests
+
+- The tests of `<name>.js` are in `<name>.test.js` in the same folder.
+- A UI test starts with `// @vitest-environment happy-dom` and uses Testing Library. Find elements by their role and
+  their name.
+- When you change code that has tests, change or add tests in the same commit.
+
+## Commits
+
+- Use Conventional Commits: `type(scope): summary`. Types: `feat`, `fix`, `refactor`, `test`, `docs`, `style`, `chore`.
+  Scopes: `ui`, `books`, `skill`. Example: `feat(ui): show the chapter in the menu`.
+- Write the summary in lowercase, in the imperative.

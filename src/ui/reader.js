@@ -51,10 +51,14 @@ export class Reader {
   #hud;
   /** Index of the current screen in `plan.screens`, and its element. */
   #index;
+  /** @type {HTMLElement | null} */
   #current = null;
   /** @type {Drag | null} */
   #drag = null;
-  /** The running slide: its animations, and what to do when it ends. */
+  /**
+   * The running slide: its animations, and what to do when it ends.
+   * @type {{ anims: Animation[]; done: () => void } | null}
+   */
   #transition = null;
   #cleanups = [];
 
@@ -246,7 +250,9 @@ export class Reader {
       return;
     }
     this.#settle();
+    // The end of a running slide can change the current screen.
     const from = this.#current;
+    if (!from) return;
     const size = this.#size(axis);
     const incoming = this.#mount(target, axis, dir * size);
     this.#animate(

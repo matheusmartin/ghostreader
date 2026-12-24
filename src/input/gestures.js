@@ -165,6 +165,7 @@ export function attachHold(h) {
   let id = null;
   let x0 = 0,
     y0 = 0;
+  /** @type {ReturnType<typeof setTimeout> | 0} */
   let timer = 0;
   let held = false;
   /** The pointer type of the last touch: the browser's own long-press menu is stopped for touch and pen only. */

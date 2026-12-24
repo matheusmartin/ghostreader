@@ -158,13 +158,16 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
   const LX0 = withText ? TW + 10 : 30;
   const step = Math.min((X1 - X0) / Math.max(n - 1, 1), 72);
   const left = (X0 + X1) / 2 - (step * (n - 1)) / 2;
-  const home = new Map(names.map((nm, i) => [nm, left + i * step]));
+  const homes = new Map(names.map((nm, i) => [nm, left + i * step]));
+  /** The column of a person: each name of the chart has one. */
+  const home = (nm) => homes.get(nm) ?? left;
+  /** @returns {LineState} */
   const where = (nm, j) => {
     const sc = c.scenes[j];
     return sc.with.includes(nm) ? 'in' : sc.off?.includes(nm) ? 'off' : 'gone';
   };
   const labelW = (nm, tag) => textWidth(nm, NAME_FS, true) + tagW(tag);
-  const labelX = (nm, w) => Math.min(Math.max(home.get(nm), LX0 + w / 2), W - 2 - w / 2);
+  const labelX = (nm, w) => Math.min(Math.max(home(nm), LX0 + w / 2), W - 2 - w / 2);
 
   // Room above the first scene for the names of the people who start there (staggered when close).
   const lv = [];
@@ -183,6 +186,7 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
   const extra = c.scenes.map(() => 0);
   for (let round = 0; ; round++) {
     // Rows: one paragraph per scene (wide) or one band (narrow).
+    /** @type {SceneRow[]} */
     const rows = [];
     let y = 38 + lift;
     const rowGap = withText ? NAME_GAP : 30;
@@ -200,7 +204,7 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
     // Where each person sits in each scene: the people of a scene close together, in lane order.
     const pos = c.scenes.map((_, j) => {
       const here = names.filter((nm) => where(nm, j) !== 'gone');
-      const mid = here.reduce((t, nm) => t + home.get(nm), 0) / Math.max(here.length, 1);
+      const mid = here.reduce((t, nm) => t + home(nm), 0) / Math.max(here.length, 1);
       const half = ((here.length - 1) * GAP) / 2;
       const cx = Math.max(X0 + half, Math.min(X1 - half, mid));
       const at = new Map(here.map((nm, k) => [nm, cx + (k - (here.length - 1) / 2) * GAP]));
@@ -210,6 +214,7 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
     });
 
     // Lines first, then the names (a name keeps clear of the bands, the other names and the lines).
+    /** @type {PersonLine[]} */
     const people = [];
     const firsts = [];
     for (const p of c.people) {
@@ -221,10 +226,11 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
       const role = nm === focus[0] ? 'ink' : focus.slice(1).includes(nm) ? 'acc' : 'grey';
       // A person who enters later starts in the space between the band before and their own band.
       const y0 = f === 0 ? 24 + lift : (rows[f - 1].band + rows[f].band) / 2;
-      const points = [{ x: home.get(nm), y: y0, state: 'in' }];
+      /** @type {PersonLine['points']} */
+      const points = [{ x: home(nm), y: y0, state: 'in' }];
       for (let j = f; j <= l; j++) {
         const st = where(nm, j);
-        const x = st === 'gone' ? home.get(nm) : pos[j].get(nm);
+        const x = (st === 'gone' ? undefined : pos[j].get(nm)) ?? home(nm);
         // In one scene between two absences: both parts of the line are faint, so a part as high as
         // the band shows that the person is there.
         const alone = st !== 'gone' && j > f && j < l && where(nm, j - 1) === 'gone' && where(nm, j + 1) === 'gone';
@@ -232,13 +238,13 @@ export function sceneLayout(c, width, withText = width >= SCENE_TEXT_WIDTH) {
       }
       const leaves = l < c.scenes.length - 1;
       const yEnd = leaves ? rows[l].band + BAND_H : H - 2;
-      points.push({ x: home.get(nm), y: yEnd, state: 'in' });
+      points.push({ x: home(nm), y: yEnd, state: 'in' });
       people.push({
         name: nm,
         tag: p.tag,
         role,
         points,
-        end: leaves ? { x: home.get(nm), y: yEnd } : undefined,
+        end: leaves ? { x: home(nm), y: yEnd } : undefined,
         label: { x: 0, y: 0, w: labelW(nm, p.tag) },
       });
       firsts.push(f);
@@ -431,6 +437,7 @@ export function threadChart(c, width) {
   while (colW * every < 17) every++;
   const big = Math.max(3.6, Math.min(6.5, colW / 2 - 0.8));
 
+  /** @type {SVGElement[]} */
   const parts = [s('text', { class: 't4', x: 0, y: 14 }, 'Chapter')];
   c.columns.forEach((col, j) => {
     if (colW >= 9) parts.push(s('line', { class: 'rail dash', x1: x(j), y1: head - 2, x2: x(j), y2: H - 2 }));

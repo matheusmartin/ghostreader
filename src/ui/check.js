@@ -62,8 +62,8 @@ export function renderCheck(root, plan) {
     const screen = renderScreen(ps, ctx);
     stage.append(screen);
     fitScreen(screen);
-    const body = screen.querySelector('.screen-body');
-    const svgs = [...screen.querySelectorAll('svg.chart-svg')];
+    const body = /** @type {HTMLElement} */ (screen.querySelector('.screen-body'));
+    const svgs = /** @type {SVGSVGElement[]} */ ([...screen.querySelectorAll('svg.chart-svg')]);
     const scale = Math.min(1, ...svgs.map((svg) => svg.getBoundingClientRect().width / svg.viewBox.baseVal.width));
     const ch = ps.chapter;
     results.push({
@@ -78,7 +78,7 @@ export function renderCheck(root, plan) {
     });
     screen.remove();
   }
-  window.__check = results;
+  Object.assign(window, { __check: results });
   document.documentElement.dataset.checkReady = '1';
   el.append(h('pre', { class: 'check-report' }, JSON.stringify(results, null, 1)));
   return { destroy: () => el.remove() };

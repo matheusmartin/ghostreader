@@ -2,12 +2,10 @@
 
 How to run, test, change and deploy the app. For what the app does, see the [README](../README.md).
 
-Ghostreader is plain JavaScript (ES modules) and CSS, with no framework. Vite builds it.
+[architecture.md](architecture.md) gives the technology, the layers, the files and the conventions of the code.
 
 - [Start](#start)
 - [Commands](#commands)
-- [How the app is built](#how-the-app-is-built)
-- [Code map](#code-map)
 - [Common changes](#common-changes)
 - [Deploy](#deploy)
 
@@ -39,115 +37,27 @@ npx playwright install chromium
 | Command | Does |
 |---|---|
 | `npm run dev` | Development server |
-| `npm run check` | ESLint: undefined names, unused code and similar mistakes |
-| `npm test` | Unit tests, including the colour contrast checks and every book's content checks |
-| `npm run validate` | Only the book files in `src/books/` and `scripts/samples/`: format and writing rules |
+| `npm run check` | Everything the deploy checks: `lint`, `typecheck`, `test` and `build` |
+| `npm run lint` | ESLint (mistakes, the JSDoc, the [layers](architecture.md#layers)) and the format (Prettier) |
+| `npm run format` | Correct the format, and what ESLint can correct |
+| `npm run typecheck` | TypeScript checks the types in the JSDoc |
+| `npm test` | All tests: the logic, the UI, the colour contrast and every book's content. `npm run test:watch` runs them again at each change |
+| `npm run validate` | Only the book files in `src/books/`: format and writing rules |
 | `npm run check:screens` | Render every screen of every book at 360, 390 and 820 px; report screens that do not fit. For one book: `npm run check:screens -- <id>` |
-| `npm run build` | `npm run check`, then the production build in `dist/`, and one PDF per book in `dist/pdf/` |
+| `npm run build` | The production build in `dist/`, and one PDF per book in `dist/pdf/` |
 | `npm run build:pdf` | Only the PDFs (after a build). For one book: `npm run build:pdf -- <id>` |
 | `npm run preview` | Serve the production build, service worker included |
 | `npm run build:icons` | Draw the app icon and write every icon file in `public/icons/`, and the README's logo, `docs/images/logo.png` |
 | `npm run build:screenshots` | Make the README's pictures in `docs/images/`. For some of them: `npm run build:screenshots -- menu theme` |
 
-To build without PDFs:
+To check or build without the PDFs, which need Chromium:
 
 ```bash
-SKIP_PDF=1 npm run build
+SKIP_PDF=1 npm run check
 ```
 
-Before you push, run `npm test` and `npm run build`: the deploy runs both. Run `npm run check:screens` too
-if you changed a book, a chart or a screen style, because the deploy does not run it.
-
-## How the app is built
-
-```mermaid
-flowchart LR
-    J["src/books/*.json"] --> V["model/validate.js<br/>check the format"]
-    V --> P["model/plan.js<br/>flat list of screens"]
-    P --> R["screens/render.js<br/>+ charts/"]
-    R --> A["ui/reader.js<br/>the app"]
-    V --> PR["print/print.js<br/>+ charts/"]
-    PR --> PDF["scripts/build-pdfs.js<br/>the PDF, in Paper's colours"]
-    PDF --> T["lib/pdf-colours.js<br/>the PDF in the reader's theme"]
-```
-
-- **A book is data.** The app checks each file when it loads it. A broken file shows an error tile in the
-  library, and the other books still work.
-- **One flat list.** `model/plan.js` turns parts, chapters and sections into one list of screens. A swipe
-  up is the next item in the list.
-- **One screen, one address.** The routes are in `src/router.js`:
-
-  | Address | Shows |
-  |---|---|
-  | `#/` | Library |
-  | `#/read/<book>` | A book, at its cover |
-  | `#/read/<book>/<chapter>/<n>` | Screen `n` of a chapter |
-  | `#/print/<book>` | The book on A4 pages; `build-pdfs.js` prints it |
-  | `#/check/<book>` | Every screen, for `check-screens.js` |
-
-- **A screen must fit.** `fitScreen()` makes the type of a full screen up to 28% smaller. In development, a
-  screen that still does not fit has a red line at the bottom.
-- **Offline.** The service worker keeps the app and every book. PDFs are built after the app, so it keeps
-  each PDF only after the first download. An update waits for the library screen, and never reloads the
-  page in the middle of a chapter.
-- **A PDF in every theme.** The build makes one PDF for each book, in Paper's colours. "Download PDF" gets that
-  file, and `lib/pdf-colours.js` changes its colours to the theme in use, in the browser. If that fails (an old
-  browser), the reader gets the file in Paper's colours.
-- **No personal data.** `lib/storage.js` keeps one setting: the theme. Do not add a reading place, highlights or notes.
-
-In development, "Download PDF" opens the print view (`#/print/<id>`), because the PDF file does not exist
-yet. The print view shows the theme in use.
-
-## Code map
-
-```
-src/
-  main.js              start, and the change of route
-  router.js            the addresses
-  pwa.js               service worker and update
-  books/               the book files (docs/content-format.md)
-  data/books.js        finds and loads the book files; opens old links to style files
-  model/
-    format.js          the book format: JSDoc types, and the lists of types, screens and charts
-    validate.js        checks a book file and lists every problem
-    lint.js            writing rules for book files: limits, style, spelling, spoilers
-    plan.js            book → flat list of screens with part, chapter and section; navigation
-  input/
-    gestures.js        swipe (axis lock, drag, commit or spring back) and long press
-    keys.js            keyboard and wheel
-  ui/
-    library.js         main screen
-    reader.js          read mode: the stage, the slide between screens, moves
-    hud.js             the "where am I" indicator
-    menu.js            the one menu for the whole app
-    book-menu.js       the reader's part of the menu: library, contents, PDF
-    icons.js           the menu's icons
-    theme-screen.js    the theme screen
-    check.js           the screen check (#/check/<book>)
-  screens/render.js    one renderer per screen type; fit to screen
-  charts/
-    charts.js          HTML charts: bars, compare, flow, timeline, matrix, branches
-    network.js         cast maps and concept maps (SVG, like the ones below)
-    scenes.js          scenes and story threads
-    loops.js           cycle and layers
-    maps.js            mind map and x/y chart
-    svg.js             shared SVG helpers
-    bookmap.js         the book map on the cover
-  print/print.js       the PDF: the book on A4 pages
-  lib/                 DOM helpers, SVG sanitiser, PDF link and its colours, full screen and wake lock,
-                       settings storage, theme choice (scheme.js)
-  styles/              tokens.css and themes.css (docs/design.md), and one file per area of the app
-scripts/
-  build-pdfs.js        dist/ → dist/pdf/<book>.pdf with Chromium
-  check-screens.js     every screen of every book at three sizes
-  build-icons.js       one drawing → public/icons/ (SVG and PNG), and the logo → docs/images/logo.png
-  build-screenshots.js the README's pictures → docs/images/ (PNG)
-tests/                 unit tests (Vitest)
-.claude/skills/ghostreader-book/   the skill that writes the books
-```
-
-JSDoc comments describe the data (`@typedef`) and the exported functions (`@param`, `@returns`). Editors
-show them, but no tool checks them: change them together with the code.
+Before you push, run `npm run check`. `.github/workflows/ci.yml` runs it on each pull request, without the PDFs. Run
+`npm run check:screens` too if you changed a book, a chart or a screen style, because no workflow runs it.
 
 ## Common changes
 
@@ -199,8 +109,8 @@ the README and for when to update each document.
 
 ## Deploy
 
-`.github/workflows/pages.yml` runs the tests, builds the app and the PDFs, and publishes them to GitHub
-Pages. It runs on every push to `main`, and on demand from the Actions tab.
+`.github/workflows/pages.yml` runs `npm run check`, which also builds the app and the PDFs, and publishes them to
+GitHub Pages. It runs on every push to `main`, and on demand from the Actions tab.
 
 One-time setup: in the repository, open Settings → Pages → Build and deployment, and set Source to
 **GitHub Actions**. The site is then at `https://<owner>.github.io/<repository>/`.

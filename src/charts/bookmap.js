@@ -30,10 +30,10 @@ const MIN_AVERAGE = 0.16;
  * @returns {number[] | null}
  */
 export function chipShares(parts) {
-  const lengths = parts.flatMap((p) => p.chapters.map((c) => c.length));
-  const total = lengths.reduce((sum, n) => sum + (n ?? 0), 0);
-  if (total === 0 || lengths.includes(undefined)) return null;
-  const longestPart = Math.max(...parts.map((p) => p.chapters.reduce((sum, c) => sum + c.length, 0)));
+  const lengths = parts.flatMap((p) => p.chapters.map((c) => c.length ?? 0));
+  const total = lengths.reduce((sum, n) => sum + n, 0);
+  if (total === 0 || parts.some((p) => p.chapters.some((c) => c.length === undefined))) return null;
+  const longestPart = Math.max(...parts.map((p) => p.chapters.reduce((sum, c) => sum + (c.length ?? 0), 0)));
   const average = total / lengths.length / longestPart;
   const rows = Math.max(1, Math.ceil(MIN_AVERAGE / average));
   return lengths.map((n) => Math.min(1, (n / longestPart) * rows));
@@ -46,6 +46,7 @@ export function chipShares(parts) {
  */
 export function bookMap(plan, opts = {}) {
   const shares = chipShares(plan.parts);
+  const { onPick } = opts;
   const labelled = plan.parts.some((p) => p.kicker);
   let i = 0;
 
@@ -65,10 +66,10 @@ export function bookMap(plan, opts = {}) {
             const cls = `bm-chip${written ? '' : ' later'}${ch === opts.current ? ' key' : ''}`;
             const label = written ? `${ch.number} ${ch.title}` : `${ch.number}, not in this guide yet`;
             const chip =
-              written && opts.onPick
+              written && onPick
                 ? h(
                     'button',
-                    { class: cls, type: 'button', 'aria-label': label, onclick: () => opts.onPick(ch) },
+                    { class: cls, type: 'button', 'aria-label': label, onclick: () => onPick(ch) },
                     chipNumber(ch.number),
                   )
                 : h('span', { class: cls, 'aria-label': label, role: 'img' }, chipNumber(ch.number));

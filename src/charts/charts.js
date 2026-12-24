@@ -59,7 +59,7 @@ export function renderChart(c, width = PHONE_WIDTH) {
     case 'xy':
       return xy(c, width);
     default:
-      throw new Error(`No renderer for chart "${c.chart}"`);
+      throw new Error(`No renderer for chart "${/** @type {{ chart: string }} */ (c).chart}"`);
   }
 }
 

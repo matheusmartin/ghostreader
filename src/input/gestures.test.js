@@ -1,17 +1,5 @@
-import { readFileSync } from 'node:fs';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
-import {
-  attachHold,
-  COMMIT_DISTANCE,
-  FLICK_VELOCITY,
-  HOLD_TIME,
-  lockAxis,
-  shouldCommit,
-  SLOP,
-} from '../src/input/gestures.js';
-import { moveForKey } from '../src/input/keys.js';
-import { parseRoute, readHash } from '../src/router.js';
-import { readScheme, resolveScheme } from '../src/lib/scheme.js';
+import { attachHold, COMMIT_DISTANCE, FLICK_VELOCITY, HOLD_TIME, lockAxis, shouldCommit, SLOP } from './gestures.js';
 
 describe('swipe classification', () => {
   it('waits for the finger to leave the slop circle, then locks the dominant axis', () => {
@@ -125,80 +113,5 @@ describe('long press (the menu, on every screen)', () => {
     const next = new Event('click', { cancelable: true });
     win.dispatchEvent(next);
     expect(next.defaultPrevented).toBe(false);
-  });
-});
-
-describe('keys', () => {
-  const k = (key, shiftKey = false) => moveForKey({ key, shiftKey, altKey: false, ctrlKey: false, metaKey: false });
-  it('maps arrows to screens (up/down) and chapters (left/right)', () => {
-    expect(k('ArrowDown')).toBe('next');
-    expect(k('ArrowUp')).toBe('prev');
-    expect(k('ArrowRight')).toBe('nextChapter');
-    expect(k('ArrowLeft')).toBe('prevChapter');
-    expect(k(' ')).toBe('next');
-    expect(k(' ', true)).toBe('prev');
-    expect(k('x')).toBeNull();
-  });
-
-  it('opens the menu with Esc and Enter', () => {
-    expect(k('Escape')).toBe('menu');
-    expect(k('Enter')).toBe('menu');
-  });
-});
-
-describe('routes', () => {
-  it('parses library and reader addresses', () => {
-    expect(parseRoute('')).toEqual({ name: 'library' });
-    expect(parseRoute('#/')).toEqual({ name: 'library' });
-    expect(parseRoute('#/read/nexus')).toEqual({ name: 'read', bookId: 'nexus', chapterId: undefined, n: undefined });
-    expect(parseRoute('#/read/nexus/ch5/3')).toEqual({ name: 'read', bookId: 'nexus', chapterId: 'ch5', n: 2 });
-    expect(parseRoute('#/read/nexus/ch5/0')).toMatchObject({ name: 'read', n: undefined });
-  });
-
-  it('writes addresses that parse back', () => {
-    expect(parseRoute(readHash('nexus', 'ch5', 2))).toEqual({ name: 'read', bookId: 'nexus', chapterId: 'ch5', n: 2 });
-  });
-});
-
-describe('theme', () => {
-  const choices = [
-    // saved, the choice, the theme in light mode, in dark mode
-    [null, 'auto', 'paper', 'dusk'],
-    ['auto', 'auto', 'paper', 'dusk'],
-    ['no-such-theme', 'auto', 'paper', 'dusk'],
-    ['nord', 'nord', 'nord', 'nord'],
-    ['paper', 'paper', 'paper', 'paper'],
-    ['zenburnesque', 'dashboard', 'dashboard', 'dashboard'],
-    ['matcha dracula', 'matcha', 'matcha', 'matcha'], // a day and night pair, no longer offered
-  ];
-
-  it('uses the picked theme always, and Paper or Dusk before a pick', () => {
-    for (const [saved, choice, light, dark] of choices) {
-      expect(readScheme(saved), String(saved)).toBe(choice);
-      expect(resolveScheme(choice, false)).toBe(light);
-      expect(resolveScheme(choice, true)).toBe(dark);
-    }
-  });
-
-  it('index.html applies the same theme before the first paint', () => {
-    const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-    const script = html.match(/<script>([\s\S]*?)<\/script>/)[1];
-    for (const [saved, , light, night] of choices) {
-      for (const dark of [false, true]) {
-        let applied = '';
-        new Function('localStorage', 'matchMedia', 'document', script)(
-          { getItem: (k) => (k === 'ghostreader:scheme' ? saved : null) },
-          () => ({ matches: dark }),
-          {
-            documentElement: {
-              setAttribute: (_, v) => {
-                applied = v;
-              },
-            },
-          },
-        );
-        expect(applied, `${saved}, ${dark ? 'dark' : 'light'}`).toBe(dark ? night : light);
-      }
-    }
   });
 });

@@ -28,7 +28,7 @@ startScheme();
 // Hold anywhere, on every screen, for the menu.
 startMenu();
 
-const root = document.getElementById('app');
+const root = /** @type {HTMLElement} */ (document.getElementById('app'));
 let view = null;
 /** True when the reader was opened from the library, so "back" can use the browser history. */
 let openedFromLibrary = false;

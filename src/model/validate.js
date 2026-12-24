@@ -24,6 +24,7 @@ export function validateBook(raw) {
   const err = (path, msg) => errors.push(path ? `${path}: ${msg}` : msg);
 
   const at = (path, key) => (path ? `${path}.${key}` : key);
+  /** @type {(v: unknown) => v is Record<string, any>} */
   const isObj = (v) => typeof v === 'object' && v !== null && !Array.isArray(v);
   const isStr = (v) => typeof v === 'string' && v.trim() !== '';
   const str = (o, key, path, required = true) => {
@@ -480,5 +481,5 @@ export function validateBook(raw) {
   });
   if (errors.length === 0 && screens === 0) err('', 'the book has no screens: write at least one chapter');
 
-  return { book: errors.length === 0 ? raw : null, errors };
+  return { book: errors.length === 0 ? /** @type {Book} */ (/** @type {unknown} */ (raw)) : null, errors };
 }

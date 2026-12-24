@@ -3,10 +3,10 @@
 import { readFileSync } from 'node:fs';
 import { deflateSync, inflateSync } from 'node:zlib';
 import { describe, expect, it } from 'vitest';
-import { hexColour, parseColour, recolour, recolourPdf, SOURCE_ACC_FG, TOKENS } from '../src/lib/pdf-colours.js';
+import { hexColour, parseColour, recolour, recolourPdf, SOURCE_ACC_FG, TOKENS } from './pdf-colours.js';
 
 const read = (name) =>
-  readFileSync(new URL(`../src/styles/${name}.css`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+  readFileSync(new URL(`../styles/${name}.css`, import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 const paperBlock = /\[data-scheme="paper"\]\s*\{([^}]*)\}/.exec(read('themes'))[1];
 const paper = Object.fromEntries(
   [...paperBlock.matchAll(/--([\w-]+):\s*(#\w{6})/g)].map(([, k, v]) => [k, hexColour(v)]),

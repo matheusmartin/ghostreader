@@ -1,13 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import {
-  buildPlan,
-  contentChapters,
-  locate,
-  nextChapter,
-  nextScreen,
-  prevChapter,
-  prevScreen,
-} from '../src/model/plan.js';
+import { buildPlan, contentChapters, locate, nextChapter, nextScreen, prevChapter, prevScreen } from './plan.js';
 
 const book = {
   format: 1,

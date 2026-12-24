@@ -4,10 +4,10 @@
 
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { LAYER_MAX } from '../src/charts/loops.js';
-import { SCHEMES as PICKER, REPLACED, readScheme } from '../src/lib/scheme.js';
+import { LAYER_MAX } from '../charts/loops.js';
+import { SCHEMES as PICKER, REPLACED, readScheme } from '../lib/scheme.js';
 
-const css = readFileSync(new URL('../src/styles/themes.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+const css = readFileSync(new URL('./themes.css', import.meta.url), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
 
 const blocks = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].map(([, sel, body]) => ({
   selectors: sel.split(',').map((s) => s.trim()),
@@ -47,7 +47,7 @@ const mix = (a, b, p) =>
 const SCHEMES = PICKER.map((s) => s.id);
 
 it('index.html applies every theme before the first paint', () => {
-  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
   const ok = html
     .match(/var ok = \[([^\]]*)\]/)?.[1]
     .match(/'[\w-]+'/g)
@@ -61,7 +61,7 @@ it('every theme of the theme screen has its colours, and no colours are left ove
 });
 
 it('a saved theme that is gone moves to its replacement, in the app and before the first paint', () => {
-  const html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+  const html = readFileSync(new URL('../../index.html', import.meta.url), 'utf8');
   const early = Object.fromEntries(
     [...(html.match(/var replaced = \{([^}]*)\}/)?.[1] ?? '').matchAll(/'([\w-]+)': '([\w-]+)'/g)].map((m) => [
       m[1],

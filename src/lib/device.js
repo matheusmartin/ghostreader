@@ -8,7 +8,8 @@ function isInstalled() {
     matchMedia('(display-mode: standalone)').matches ||
     // A browser tab in full screen (Fullscreen API) also matches display-mode: fullscreen.
     (matchMedia('(display-mode: fullscreen)').matches && !isFullscreen()) ||
-    navigator.standalone === true
+    // Only Safari on iPhone and iPad has it.
+    ('standalone' in navigator && navigator.standalone === true)
   );
 }
 

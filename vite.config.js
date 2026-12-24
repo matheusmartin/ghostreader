@@ -1,4 +1,4 @@
-import { defineConfig } from 'vite';
+import { defineConfig } from 'vitest/config';
 import { VitePWA } from 'vite-plugin-pwa';
 
 // Relative base: the built app works from any folder (GitHub Pages, a sub-path, a local server).
@@ -48,7 +48,7 @@ export default defineConfig({
     }),
   ],
   test: {
-    include: ['tests/**/*.test.js'],
+    include: ['src/**/*.test.js'],
     environment: 'node',
   },
 });

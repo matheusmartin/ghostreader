@@ -8,10 +8,11 @@ const NS = 'http://www.w3.org/2000/svg';
 
 /**
  * Makes an SVG element. Numbers are rounded to 0.1; null, undefined and false are left out.
- * @param {string} tag
+ * @template {keyof SVGElementTagNameMap} K
+ * @param {K} tag
  * @param {Record<string, string | number | null | undefined | false>} [attrs={}]
  * @param {...(Child | Child[])} kids
- * @returns {SVGElement}
+ * @returns {SVGElementTagNameMap[K]}
  */
 export function s(tag, attrs = {}, ...kids) {
   const el = document.createElementNS(NS, tag);
@@ -21,7 +22,7 @@ export function s(tag, attrs = {}, ...kids) {
   }
   for (const kid of kids.flat()) {
     if (kid === null || kid === undefined || kid === false) continue;
-    el.append(typeof kid === 'string' ? document.createTextNode(kid) : kid);
+    el.append(kid instanceof Node ? kid : String(kid));
   }
   return el;
 }

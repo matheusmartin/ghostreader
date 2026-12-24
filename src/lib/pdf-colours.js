@@ -4,7 +4,7 @@
 // Chromium writes each colour in a PDF as "r g b rg" (fill) or "r g b RG" (line), in compressed
 // streams. Here each stream is opened, Paper's colours are replaced by the theme's, and the file's
 // table of offsets is written again. This works only while every token has its own colour in the
-// built PDF: tests/pdf-colours.test.js checks that.
+// built PDF: src/lib/pdf-colours.test.js checks that.
 
 /** Every colour token that a page can use (styles/tokens.css). */
 export const TOKENS = [
@@ -28,8 +28,10 @@ export const TOKENS = [
   'sea',
 ];
 
-/** In Paper, --acc-fg is the same colour as --acc, but not in every theme. In the built PDF it
- * differs by an amount that nobody sees, so that the two can be told apart. */
+/**
+ * In Paper, --acc-fg is the same colour as --acc, but not in every theme. In the built PDF it
+ * differs by an amount that nobody sees, so that the two can be told apart.
+ */
 export const SOURCE_ACC_FG = '#b7452b';
 
 /** @typedef {[number, number, number]} Rgb Red, green and blue, each 0 to 1. */
@@ -125,7 +127,7 @@ export async function recolourPdf(file, map) {
     at += part.length;
   }
   parts.push(bytes(`${head[0]}${entries.join('')}${trailer}startxref\n${at}\n%%EOF\n`));
-  return new Blob(parts, { type: 'application/pdf' });
+  return new Blob(/** @type {BlobPart[]} */ (parts), { type: 'application/pdf' });
 }
 
 /** One object of the file. Only a stream with colours changes. */

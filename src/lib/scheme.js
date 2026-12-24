@@ -2,9 +2,11 @@
 // used. Before a pick ('auto'), the app follows the device: Paper in light mode, Dusk in dark mode.
 // index.html applies the theme before the first paint, with the same rules, so it never flashes.
 
-/** The themes (styles/themes.css), in the order of the theme screen: a rainbow by base colour, pink
+/**
+ * The themes (styles/themes.css), in the order of the theme screen: a rainbow by base colour, pink
  * and red to violet, then the themes without a colour. The base colour is the page's if the page
- * is colourful, else the accent's. Each three run from light to dark: one row on a phone. */
+ * is colourful, else the accent's. Each three run from light to dark: one row on a phone.
+ */
 export const SCHEMES = [
   { id: 'riso-pink', name: 'Riso Pink' },
   { id: 'fitness-pink', name: 'Fitness Pink' },
@@ -164,8 +166,10 @@ export const SCHEMES = [
   { id: 'graphite', name: 'Graphite' },
 ];
 
-/** The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended.
- * It need not change for a new theme that stands among themes of its colour. */
+/**
+ * The colour strip of the theme screen, left to right: the base colours of SCHEMES, blended.
+ * It need not change for a new theme that stands among themes of its colour.
+ */
 export const STRIP = [
   '#e56d97',
   '#cc597f',
@@ -222,8 +226,10 @@ export const STRIP = [
   '#a27a93',
 ];
 
-/** Themes of earlier versions that were too similar to another one, and the theme that replaces each.
- * A choice saved on the device moves to the replacement. */
+/**
+ * Themes of earlier versions that were too similar to another one, and the theme that replaces each.
+ * A choice saved on the device moves to the replacement.
+ */
 export const REPLACED = {
   'ayu-light': 'gruvbox-light',
   'base16-tomorrow-dark': 'tokyo-night',

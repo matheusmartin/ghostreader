@@ -108,19 +108,20 @@ export function themeScreen(back) {
   const strip = h('div', { class: 'ts-strip' }, h('span', { class: 'ts-colours' }), knob, range);
   strip.style.setProperty('--strip', `linear-gradient(to right, ${STRIP.join(', ')})`);
 
+  const backButton = h('button', {
+    type: 'button',
+    class: 'ts-back',
+    'aria-label': 'Back to the menu',
+    onclick: () => back(),
+  });
   const main = h(
     'div',
     { class: 'ts-main' },
-    h(
-      'header',
-      { class: 'ts-top' },
-      h('button', { type: 'button', class: 'ts-back', 'aria-label': 'Back to the menu', onclick: () => back() }),
-      h('h2', null, 'Theme'),
-    ),
+    h('header', { class: 'ts-top' }, backButton, h('h2', null, 'Theme')),
     strip,
     list,
   );
-  main.querySelector('.ts-back').innerHTML =
+  backButton.innerHTML =
     '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
   const el = h(
     'div',
@@ -215,7 +216,7 @@ export function themeScreen(back) {
 
   /* The pages are drawn at one size and scaled to the space they have. */
   const sizes = new ResizeObserver(() => {
-    const w = list.querySelector('.ts-thumb').offsetWidth;
+    const w = /** @type {HTMLElement | null} */ (list.querySelector('.ts-thumb'))?.offsetWidth;
     if (w) list.style.setProperty('--scale', String(w / PAGE_WIDTH));
     if (one)
       one.pages.style.setProperty(

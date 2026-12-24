@@ -71,6 +71,7 @@ export function sceneRuns(scenes) {
   const total = scenes.reduce((sum, s) => sum + words(s.text), 0);
   const parts = Math.max(Math.ceil(total / SCENE_WORDS), Math.ceil(scenes.length / SCENES_PER_SCREEN), 1);
   const target = total / parts;
+  /** @type {[number, number][]} */
   const runs = [];
   let from = 0;
   let acc = 0;
@@ -121,7 +122,7 @@ export function threadRanges(c) {
  * @returns {ListScreen | null}
  */
 export function threadList(c) {
-  const rows = c.threads.filter((t) => t.text).map((t) => ({ name: t.name, text: t.text }));
+  const rows = c.threads.flatMap((t) => (t.text ? [{ name: t.name, text: t.text }] : []));
   return rows.length > 0 ? { type: 'list', label: c.label ?? 'Story threads', rows } : null;
 }
 
@@ -181,7 +182,9 @@ export function threadList(c) {
  * @returns {Plan}
  */
 export function buildPlan(book) {
+  /** @type {PlanScreen[]} */
   const screens = [];
+  /** @type {PlanChapter[]} */
   const chapters = [];
 
   const add = (chapter, content, section) => {
@@ -194,8 +197,10 @@ export function buildPlan(book) {
     screens.push({ index: screens.length, key: `${chapter.id}/${inChapter}`, content, chapter, section, inChapter });
   };
 
+  /** @returns {PlanPart} */
   const pseudoPart = (id) => ({ id, kicker: '', chapters: [] });
   const pseudoChapter = (kind, part) => {
+    /** @type {PlanChapter} */
     const ch = {
       id: `_${kind}`,
       kind,
@@ -216,12 +221,14 @@ export function buildPlan(book) {
 
   const parts = book.parts.map((part) => {
     const kicker = [part.label, part.title].filter(Boolean).join(' · ');
+    /** @type {PlanPart} */
     const planPart = { id: part.id, label: part.label, title: part.title, kicker, chapters: [] };
     for (const ch of part.chapters) planPart.chapters.push(planChapter(ch, planPart));
     return planPart;
   });
 
   function planChapter(ch, part) {
+    /** @type {PlanChapter} */
     const pc = {
       id: ch.id,
       kind: 'chapter',

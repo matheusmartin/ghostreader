@@ -98,7 +98,7 @@ export function startMenu() {
 
   addEventListener('keydown', (e) => {
     if (moveForKey(e) !== 'menu') return;
-    const t = e.target;
+    const t = e.target instanceof HTMLElement ? e.target : null;
     if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
     // Enter on a button or a link belongs to it; Esc always works.
     if (e.key === 'Enter' && t?.closest('button, a[href]')) return;
@@ -129,6 +129,7 @@ export function isMenuOpen() {
   return el !== null && !el.hidden;
 }
 
+/** Opens the menu with the parts of the screen in use. */
 export function openMenu() {
   if (!el || isMenuOpen()) return;
   guardUntil = performance.now() + MENU_CLICK_GUARD;
@@ -142,6 +143,7 @@ export function openMenu() {
   sheet.querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
 }
 
+/** Closes the menu, and the theme screen over it. */
 export function closeMenu() {
   if (!el || !isMenuOpen()) return;
   closeThemes();

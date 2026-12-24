@@ -2,6 +2,7 @@
 // without scrolling. `fitScreen` shrinks the type a little when a screen is too full; the real
 // fix is to split the content into two screens.
 
+import { TYPE_NAMES } from '../model/format.js';
 import { append, h, rich, sceneText } from '../lib/dom.js';
 import { sanitizeSvg } from '../lib/sanitize.js';
 import { DEFAULT_CAPTION, isSvgChart, PHONE_WIDTH, renderChart } from '../charts/charts.js';
@@ -20,13 +21,6 @@ import { bookMap } from '../charts/bookmap.js';
  * @property {() => void} exit Leave the book.
  */
 
-export const TYPE_NAMES = {
-  fiction: 'Fiction',
-  'true-story': 'True story',
-  ideas: 'Ideas',
-  'how-to': 'How-to',
-};
-
 /**
  * "Fiction · to Chapter 3": the book type and the limit.
  * @param {Book} b
@@ -38,7 +32,7 @@ export function guideLabel(b) {
 
 /** Element.append() would print null as "null"; this skips empty children. */
 const add = (el, ...kids) => append(el, kids);
-const label = (text, tag = 'h2') => h(tag, { class: 'label' }, text);
+const label = (text, tag = /** @type {'h2' | 'span' | 'h3'} */ ('h2')) => h(tag, { class: 'label' }, text);
 const tag = (text, kind = '') => h('span', { class: `tag ${kind}`.trim() }, text);
 
 /**
@@ -352,7 +346,7 @@ export function renderBlock(body, s, opts = {}) {
     }
 
     default:
-      throw new Error(`No renderer for screen "${s.type}"`);
+      throw new Error(`No renderer for screen "${/** @type {{ type: string }} */ (s).type}"`);
   }
 }
 
@@ -365,7 +359,7 @@ const MIN_FIT = 0.72;
  * @param {HTMLElement} screen
  */
 export function fitScreen(screen) {
-  const body = screen.querySelector('.screen-body');
+  const body = /** @type {HTMLElement | null} */ (screen.querySelector('.screen-body'));
   if (!body) return;
   body.style.setProperty('--fit', '1');
   const over = () => body.scrollHeight > body.clientHeight + 1;

@@ -31,10 +31,12 @@ export const onUpdateReady = {
   subscribe: updater.subscribe,
 };
 
+/** Starts the waiting version, and loads the page again. */
 export function applyUpdate() {
   void updater.get()?.(true);
 }
 
+/** Registers the service worker. Call once. */
 export function startPwa() {
   register = registerSW({
     immediate: true,

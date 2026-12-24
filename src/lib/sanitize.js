@@ -45,5 +45,5 @@ export function sanitizeSvg(source) {
   // Size comes from the page, not from the file.
   svg.removeAttribute('width');
   svg.removeAttribute('height');
-  return document.importNode(svg, true);
+  return /** @type {SVGSVGElement} */ (/** @type {Element} */ (document.importNode(svg, true)));
 }
