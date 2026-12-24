@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Builds one A4 PDF per book: dist/pdf/<book>.pdf. Run after `vite build` (npm run build does).
 // It serves dist/, opens #/print/<book> in Chromium (Playwright) and saves each page as a PDF, in
-// the colours of Paper. The app changes them to the reader's theme (src/services/PdfColours.js).
+// the colours of Paper. The app changes them to the reader's theme (src/services/pdf_colours.js).
 //
 //   node scripts/build-pdfs.js            every book in src/books
 //   node scripts/build-pdfs.js nexus-summary
@@ -12,7 +12,7 @@
 import { existsSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { preview } from 'vite';
-import { SOURCE_ACC_FG } from '../src/services/PdfColours.js';
+import { SOURCE_ACC_FG } from '../src/services/pdf_colours.js';
 
 if (process.env.SKIP_PDF) {
   console.log('build-pdfs: SKIP_PDF is set, no PDFs built');

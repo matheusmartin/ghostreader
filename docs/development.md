@@ -63,12 +63,12 @@ Before you push, run `npm run check`. `.github/workflows/ci.yml` runs it on each
 
 For example, to add a chart type `pyramid`:
 
-1. `src/model/Format.js`: add it to `ChartScreen` and `CHART_KINDS` (a screen: `Screen` and
+1. `src/model/format.js`: add it to `ChartScreen` and `CHART_KINDS` (a screen: `Screen` and
    `SCREEN_TYPES`).
-2. `src/model/Validate.js` and `src/model/Lint.js`: check its fields and its limits.
-3. `src/app/charts/Pyramid.jsx`: a component that draws it, with its look in `Pyramid.css`. Add it to
-   `src/app/charts/Chart.jsx`. A screen: a component in `src/app/screens/`, and `src/app/screens/Block.jsx`.
-4. `src/app/pages/PrintPage.jsx`: only if the PDF needs a different layout.
+2. `src/model/validate.js` and `src/model/lint.js`: check its fields and its limits.
+3. `src/app/charts/pyramid.jsx`: a component that draws it, with its look in `pyramid.css`. Add it to
+   `src/app/charts/chart.jsx`. A screen: a component in `src/app/screens/`, and `src/app/screens/block.jsx`.
+4. `src/app/pages/print_page.jsx`: only if the PDF needs a different layout.
 5. [content-format.md](content-format.md): describe its fields.
 6. `.claude/skills/ghostreader-book/references/visuals.md`: tell the skill when to use it.
 

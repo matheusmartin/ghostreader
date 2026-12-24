@@ -1,5 +1,5 @@
 // Sets the theme before the first paint, so it never flashes. index.html loads this file as it is, before the app. It has
-// the same rules as src/model/Schemes.js and src/services/Scheme.js, and src/app/themes.test.js checks the two lists.
+// the same rules as src/model/schemes.js and src/services/scheme.js, and src/app/themes.test.js checks the two lists.
 (() => {
   const schemes = [
     'riso-pink', 'rose-garden', 'crowd-pink', 'blossom-trip', 'cosmetic', 'dawn', 'wada-seashell', 'peach', 'adobe',
@@ -36,7 +36,7 @@
   };
   let id = 'auto';
   try {
-    // 'ghostwriter:scheme': the old name of the app. src/services/Storage.js moves it to the new key.
+    // 'ghostwriter:scheme': the old name of the app. src/services/storage.js moves it to the new key.
     id = localStorage.getItem('ghostreader:scheme') || localStorage.getItem('ghostwriter:scheme') || id;
   } catch {
     // The browser blocks the storage: use the theme of the device.

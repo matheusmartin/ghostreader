@@ -17,7 +17,7 @@
     "preview": "vite preview --host",
     "test": "vitest run",
     "test:watch": "vitest",
-    "validate": "vitest run src/data/Books.test.js",
+    "validate": "vitest run src/data/books.test.js",
     "lint": "eslint . && prettier --check .",
     "format": "prettier --write . && eslint --fix .",
     "typecheck": "tsc -p tsconfig.json",

@@ -19,12 +19,12 @@ import { join, resolve } from 'node:path';
 import { chromium } from 'playwright';
 import sharp from 'sharp';
 import { createServer } from 'vite';
-import { recolourPdf } from '../src/services/PdfColours.js';
-import { buildPlan } from '../src/model/Plan.js';
+import { recolourPdf } from '../src/services/pdf_colours.js';
+import { buildPlan } from '../src/model/plan.js';
 
 /**
  * @import { Browser, Locator, Page } from 'playwright'
- * @import { PlanScreen } from '../src/model/Plan.js'
+ * @import { PlanScreen } from '../src/model/plan.js'
  */
 
 const BOOK = 'nexus-summary';
@@ -169,7 +169,7 @@ async function pdf(browser, app) {
       [1, 'paper'],
       [6, 'matcha'],
     ]) {
-      const map = await page.evaluate(async (id) => (await import('/src/services/PdfColours.js')).colourMap(id), theme);
+      const map = await page.evaluate(async (id) => (await import('/src/services/pdf_colours.js')).colourMap(id), theme);
       const themed = join(dir, `${theme}.pdf`);
       writeFileSync(themed, await (await recolourPdf(new Uint8Array(readFileSync(file)), map)).bytes());
       execFileSync(
